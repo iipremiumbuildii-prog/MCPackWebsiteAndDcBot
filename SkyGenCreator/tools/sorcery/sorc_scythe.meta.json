@@ -1,0 +1,12 @@
+{
+  "id": "sg:sorc_scythe",
+  "name": "Sevenfold Echo",
+  "iconKey": "sg_sorc_scythe",
+  "iconPath": "textures/items/sorc/sorc_scythe",
+  "lore": [
+    "Seven voices hum in the blade, very far below.",
+    "What it cuts falls a little way into the grey."
+  ],
+  "class": "hollowborn",
+  "look": "A long violet-black haft (grey cloth grip, echo-crystal pommel) ends in a pale hollow-stone crescent whose inner edge glows cyan-white, with seven echo runes along the blade and a little crying-obsidian door charm hanging on a chain inside the curve."
+}

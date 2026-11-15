@@ -1,0 +1,12 @@
+{
+  "id": "sg:sorc_blade",
+  "name": "Echoless",
+  "iconKey": "sg_sorc_blade",
+  "iconPath": "textures/items/sorc/sorc_blade",
+  "lore": [
+    "The Hush etched silence into its steel.",
+    "Strike once. Strike first. Leave no echo."
+  ],
+  "class": "hushblade",
+  "look": "A slim blackened-steel stiletto with a faint violet rune channel down its spine, rising from a crescent guard set with a violet seedstone, on a grey cloth-wrapped grip that ends in an open key-ring pommel."
+}

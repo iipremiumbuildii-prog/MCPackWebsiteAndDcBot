@@ -1,0 +1,110 @@
+eco/balance.js	/bal	any	Show your balance, or another player's
+eco/balance.js	/baltop	any	Show the richest players
+eco/balance.js	/eco	admin	Give, take, set or reset a player's balance	actions=["give", "take", "set", "reset"]
+eco/balance.js	/pay	any	Send money to another online player
+eco/boosters.js	/booster	admin	Give a player a temporary sell multiplier
+eco/ranks.js	/ranks	any	Show the rank ladder
+eco/ranks.js	/rankup	any	Spend money to rank up
+eco/sell.js	/sell	any	Sell the item in your hand, or your whole inventory	actions=["hand", "all"]
+eco/sell.js	/sellall	any	Sell every sellable item in your inventory
+eco/sell.js	/setprice	admin	Set (or remove with 0) the sell price of the item in your hand
+eco/sell.js	/worth	any	Show the sell value of your whole inventory
+eco/shop.js	/shop	any	Open the SkyGen shop
+gens/commands.js	/gens	any	Your gens: how many, what kind and where.
+gens/commands.js	/gensnear	admin	List the gens around you.
+gens/commands.js	/gentrust	any	Let another player mine every gen you own.
+gens/commands.js	/gentypes	admin	List every gen type id.
+gens/commands.js	/genuntrust	any	Stop another player from mining your gens.
+gens/commands.js	/givegen	admin	Give gen eggs: a gen type id, or any block name (it becomes a gen type).
+gens/commands.js	/publicgens	admin	Toggle placing ownerless public gens.
+gens/commands.js	/removegens	admin	Delete every gen a player owns.
+hud/hud.js	/hud	any	Toggle your on-screen scoreboard
+hud/index.js	/sbcreator	admin	Open the Scoreboard Creator
+hud/stats.js	/stats	any	Show your stats, or another player's
+hud/stats.js	/top	any	Show a leaderboard	actions=["money", "kills", "mined", "playtime"]
+menus.js	/menu	any	Open the SkyGen player menu
+menus.js	/sgadmin	admin	Open the SkyGen admin panel
+menus.js	/sghelp	any	List SkyGen commands
+menus.js	/sgsetup	admin	Run the SkyGen Setup Wizard
+plots/commands.js	/plot	any	Place, move and manage your plot	actions=["list", "load", "auto", "unload", "home", "sethome", "info", "trust", "untrust", "delete"]
+plots/commands.js	/plotadmin	admin	Place and manage plot spaces	actions=["create", "grid", "template", "list", "tp", "unload", "delete", "deleteall", "setprice", "wipe", "storage"]
+pvp/index.js	/bounties	any	List every bounty
+pvp/index.js	/bounty	any	Put money on another player's head
+pvp/index.js	/duel	any	Challenge a player to a 1v1 duel, optionally for a wager
+pvp/index.js	/duelaccept	any	Accept the duel request you were sent
+pvp/index.js	/duelarena	admin	Create and edit duel arenas	actions=["create", "delete", "list", "pos1", "pos2", "tp"]
+pvp/index.js	/dueldeny	any	Deny the duel request you were sent
+pvp/index.js	/duels	any	Open the duels menu
+social/commands.js	/bank	any	Open your bank
+social/commands.js	/daily	any	Claim your daily reward
+social/commands.js	/rules	any	Show the server rules
+social/commands.js	/team	any	Teams: create, invite, chat and more	actions=["create", "invite", "accept", "deny", "leave", "kick", "disband", "info", "list", "sethome", "home", "chat"]
+social/commands.js	/tpa	any	Ask to teleport to another player
+social/commands.js	/tpaccept	any	Accept a pending teleport request
+social/commands.js	/tpahere	any	Ask another player to teleport to you
+social/commands.js	/tpdeny	any	Deny a pending teleport request
+we/cmd_clip.js	/copy	builder	Copy the selection to your clipboard
+we/cmd_clip.js	/cut	builder	Copy the selection and clear it
+we/cmd_clip.js	/flip	builder	Mirror the clipboard along x or z
+we/cmd_clip.js	/paste	builder	Paste your clipboard where you stand
+we/cmd_clip.js	/rotate	builder	Turn the clipboard 90, 180 or 270 degrees
+we/cmd_clip.js	/schem	builder	Save, load, list or delete a saved build
+we/cmd_misc.js	/ascend	builder	Go up to the next floor
+we/cmd_misc.js	/brush	builder	Set your brush - hold the WorldEdit Brush and aim
+we/cmd_misc.js	/clearhistory	builder	Forget your undo history
+we/cmd_misc.js	/count	builder	
+we/cmd_misc.js	/descend	builder	Go down to the floor below
+we/cmd_misc.js	/redo	builder	Put back what you undid
+we/cmd_misc.js	/thru	builder	Step through the wall in front of you
+we/cmd_misc.js	/undo	builder	Take back your last edit
+we/cmd_misc.js	/unstuck	builder	Get out of a block you are inside
+we/cmd_misc.js	/up	builder	Teleport up and put a block under your feet
+we/cmd_misc.js	/we	builder	Open the WorldEdit menu
+we/cmd_misc.js	/wecancel	builder	Stop the edit you have running
+we/cmd_region.js	/center	builder	Set the middle block(s) of the selection
+we/cmd_region.js	/drain	builder	Remove water and lava (selection, or a radius around you)
+we/cmd_region.js	/faces	builder	Fill all six sides of the selection
+we/cmd_region.js	/hollow	builder	Empty the inside of the selection
+we/cmd_region.js	/line	builder	Draw a line from corner 1 to corner 2
+we/cmd_region.js	/move	builder	Move the selection contents
+we/cmd_region.js	/naturalize	builder	Re-layer the selection into grass, dirt and stone
+we/cmd_region.js	/overlay	builder	Lay a block on top of the surface in the selection
+we/cmd_region.js	/replace	builder	Swap one block for another inside the selection
+we/cmd_region.js	/stack	builder	Repeat the selection in a direction
+we/cmd_region.js	/walls	builder	Fill the four sides of the selection
+we/cmd_select.js	/contract	builder	Shrink the selection on one side
+we/cmd_select.js	/count	builder	Count blocks matching a mask in the selection
+we/cmd_select.js	/desel	builder	Clear your selection
+we/cmd_select.js	/distr	builder	List which blocks fill the selection
+we/cmd_select.js	/expand	builder	Grow the selection on one side
+we/cmd_select.js	/hpos1	builder	Set corner 1 to the block you are looking at
+we/cmd_select.js	/hpos2	builder	Set corner 2 to the block you are looking at
+we/cmd_select.js	/inset	builder	Shrink the selection on all six sides
+we/cmd_select.js	/outset	builder	Grow the selection on all six sides
+we/cmd_select.js	/pos1	builder	Set selection corner 1 (your feet, or a position)
+we/cmd_select.js	/pos2	builder	Set selection corner 2 (your feet, or a position)
+we/cmd_select.js	/shift	builder	Slide the whole selection
+we/cmd_select.js	/size	builder	Show the size of your selection
+we/cmd_select.js	/wand	builder	Get the WorldEdit selection wand
+we/cmd_shapes.js	/cyl	builder	Build a cylinder where you stand
+we/cmd_shapes.js	/island	builder	Grow a floating sky island under your feet
+we/cmd_shapes.js	/platform	builder	Drop a flat disc under your feet - how you start in the void
+we/cmd_shapes.js	/pyramid	builder	Build a pyramid where you stand
+we/cmd_shapes.js	/radius	builder	
+we/cmd_shapes.js	/sphere	builder	Build a sphere where you stand
+world/commands.js	/delhome	any	Delete a home
+world/commands.js	/delwarp	admin	Delete a warp
+world/commands.js	/holo	admin	Manage holograms	actions=["create", "delete", "list", "move", "edit"]
+world/commands.js	/home	any	Teleport to a home
+world/commands.js	/homes	any	List your homes
+world/commands.js	/kit	any	Claim a kit, or list them
+world/commands.js	/kitcreate	admin	Save your inventory and armour as a new kit
+world/commands.js	/kitdelete	admin	Delete a kit
+world/commands.js	/leaderboard	admin	Spawn an auto-updating leaderboard hologram	actions=["money", "kills", "mined", "playtime"]
+world/commands.js	/rg	admin	Manage protection regions	actions=["create", "delete", "redefine", "list", "info", "flag", "priority", "addowner", "removeowner", "tp", "global"]
+world/commands.js	/sethome	any	Set a home at your position
+world/commands.js	/setspawn	admin	Set the server spawn point to your position
+world/commands.js	/setwarp	admin	Save a warp at your position
+world/commands.js	/spawn	any	Teleport to spawn
+world/commands.js	/warp	any	Teleport to a warp, or list them
+world/commands.js	/zones	admin	Open the Protected Zones menu

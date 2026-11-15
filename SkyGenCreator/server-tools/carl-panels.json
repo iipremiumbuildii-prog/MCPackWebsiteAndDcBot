@@ -1,0 +1,25 @@
+{
+  "meta": { "footer": "💎 PREMIUM SKYGEN • Bedrock SkyGen", "editMarker": "{edit me}" },
+  "verifyReact": {
+    "channel": "✅・verify",
+    "embeds": [
+      {
+        "title": "✅ Verify to unlock PREMIUM SKYGEN",
+        "description": "Welcome! One tap and the whole server opens up 🔓\n\n**By verifying you agree to:**\n🤝 Be respectful - no hate or harassment\n🔞 Keep everything SFW\n🚫 No cheating, scams or advertising\n📜 Follow Discord's Terms and Community Guidelines\n\nThe full rules unlock as soon as you verify.\n\n👇 **React with ✅ below to get in**",
+        "color": "#22C55E",
+        "footer": "💎 PREMIUM SKYGEN • Bedrock SkyGen"
+      }
+    ]
+  },
+  "pingsReact": {
+    "channel": "📍・reaction-roles",
+    "embeds": [
+      {
+        "title": "🔔 Notification Roles",
+        "description": "Pick what you want to be pinged for - react to add, remove your reaction to drop it.\n\n📣 ▸ **Announcements** - big news and launches\n🎮 ▸ **Realm Updates** - new features in game\n🌐 ▸ **Discord Updates** - server changes here\n👀 ▸ **Sneak Peeks** - unlocks the 👀・sneak-peaks channel\n🤝 ▸ **Partnerships** - new partner servers",
+        "color": "#F5B301",
+        "footer": "💎 PREMIUM SKYGEN • Bedrock SkyGen"
+      }
+    ]
+  }
+}

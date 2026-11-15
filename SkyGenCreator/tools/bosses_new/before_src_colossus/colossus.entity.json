@@ -1,0 +1,43 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "sg:boss_colossus",
+			"materials": { "default": "entity_emissive_alpha" },
+			"textures": { "default": "textures/bosses_new/colossus" },
+			"geometry": { "default": "geometry.sg_colossus" },
+			"render_controllers": ["controller.render.sg_colossus"],
+			"spawn_egg": { "base_color": "#2b2833", "overlay_color": "#ff8a1c" },
+			"animations": {
+				"idle": "animation.sg_colossus.idle",
+				"look": "animation.sg_colossus.look",
+				"fx": "animation.sg_colossus.fx",
+				"walk": "animation.sg_colossus.walk",
+				"attack": "animation.sg_colossus.attack",
+				"slam": "animation.sg_colossus.slam",
+				"throw": "animation.sg_colossus.throw",
+				"rise": "animation.sg_colossus.rise",
+				"move_ctrl": "controller.animation.sg_colossus.move",
+				"action_ctrl": "controller.animation.sg_colossus.action"
+			},
+			"scripts": {
+				"animate": ["idle", "look", "fx", "move_ctrl", "action_ctrl"]
+			},
+			"particle_effects": {
+				"dust": "minecraft:large_explosion",
+				"boom": "minecraft:huge_explosion_emitter",
+				"shock": "minecraft:knockback_roar_particle",
+				"sparks": "minecraft:lava_particle",
+				"smoke": "minecraft:campfire_smoke_particle"
+			},
+			"sound_effects": {
+				"step": "mob.irongolem.walk",
+				"swing": "mob.irongolem.throw",
+				"throw": "mob.irongolem.throw",
+				"smash": "random.anvil_land",
+				"roar": "mob.ravager.roar",
+				"boom": "random.explode"
+			}
+		}
+	}
+}

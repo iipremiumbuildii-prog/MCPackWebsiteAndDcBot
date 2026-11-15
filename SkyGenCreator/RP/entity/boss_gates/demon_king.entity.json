@@ -1,0 +1,41 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "sg:gate_demon_king",
+			"materials": {
+				"default": "entity_emissive_alpha"
+			},
+			"textures": {
+				"default": "textures/boss_gates/demon_king",
+				"f1": "textures/boss_gates/demon_king_f1",
+				"f2": "textures/boss_gates/demon_king_f2",
+				"f3": "textures/boss_gates/demon_king_f3",
+				"f4": "textures/boss_gates/demon_king_f4",
+				"f5": "textures/boss_gates/demon_king_f5"
+			},
+			"geometry": {
+				"default": "geometry.sg_gate_demon_king"
+			},
+			"render_controllers": [
+				"controller.render.sg_gate_demon_king"
+			],
+			"animations": {
+				"idle": "animation.sg_gate_demon_king.idle",
+				"fx": "controller.animation.sg_gate_demon_king.fx"
+			},
+			"scripts": {
+				"animate": [
+					"idle",
+					"fx"
+				]
+			},
+			"particle_effects": {
+				"embers": "sg:gate_demon_king_embers",
+				"haze": "sg:gate_demon_king_haze",
+				"eye": "sg:gate_demon_king_eye",
+				"sparks": "sg:gate_demon_king_sparks"
+			}
+		}
+	}
+}

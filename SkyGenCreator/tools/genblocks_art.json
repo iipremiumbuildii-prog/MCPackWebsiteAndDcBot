@@ -1,0 +1,7317 @@
+{
+ "dirt": {
+  "block": "minecraft:dirt",
+  "product": "minecraft:dirt",
+  "source": "block:dirt",
+  "render": "opaque",
+  "faces": {
+   "up": "flattened_dirt",
+   "down": "flattened_dirt",
+   "north": "flattened_dirt",
+   "south": "flattened_dirt",
+   "east": "flattened_dirt",
+   "west": "flattened_dirt"
+  },
+  "sound": "gravel"
+ },
+ "coarse_dirt": {
+  "block": "minecraft:coarse_dirt",
+  "product": "minecraft:coarse_dirt",
+  "source": "block:coarse_dirt",
+  "render": "opaque",
+  "faces": {
+   "up": "coarse_dirt",
+   "down": "coarse_dirt",
+   "north": "coarse_dirt",
+   "south": "coarse_dirt",
+   "east": "coarse_dirt",
+   "west": "coarse_dirt"
+  },
+  "sound": "gravel"
+ },
+ "grass_block": {
+  "block": "minecraft:grass_block",
+  "product": "minecraft:grass_block",
+  "source": "block:grass_block",
+  "render": "opaque",
+  "faces": {
+   "up": "grass_carried_top",
+   "down": "grass_carried_bottom",
+   "north": "grass_carried",
+   "south": "grass_carried",
+   "east": "grass_carried",
+   "west": "grass_carried"
+  },
+  "sound": "grass"
+ },
+ "sand": {
+  "block": "minecraft:sand",
+  "product": "minecraft:sand",
+  "source": "block:sand",
+  "render": "opaque",
+  "faces": {
+   "up": "flattened_sand",
+   "down": "flattened_sand",
+   "north": "flattened_sand",
+   "south": "flattened_sand",
+   "east": "flattened_sand",
+   "west": "flattened_sand"
+  },
+  "sound": "sand"
+ },
+ "red_sand": {
+  "block": "minecraft:red_sand",
+  "product": "minecraft:red_sand",
+  "source": "block:red_sand",
+  "render": "opaque",
+  "faces": {
+   "up": "red_sand",
+   "down": "red_sand",
+   "north": "red_sand",
+   "south": "red_sand",
+   "east": "red_sand",
+   "west": "red_sand"
+  },
+  "sound": "sand"
+ },
+ "glass": {
+  "block": "minecraft:glass",
+  "product": "minecraft:glass",
+  "source": "block:glass",
+  "render": "alpha_test",
+  "faces": {
+   "up": "glass",
+   "down": "glass",
+   "north": "glass",
+   "south": "glass",
+   "east": "glass",
+   "west": "glass"
+  },
+  "sound": "glass"
+ },
+ "gravel": {
+  "block": "minecraft:gravel",
+  "product": "minecraft:gravel",
+  "source": "block:gravel",
+  "render": "opaque",
+  "faces": {
+   "up": "gravel",
+   "down": "gravel",
+   "north": "gravel",
+   "south": "gravel",
+   "east": "gravel",
+   "west": "gravel"
+  },
+  "sound": "gravel"
+ },
+ "cobblestone": {
+  "block": "minecraft:cobblestone",
+  "product": "minecraft:cobblestone",
+  "source": "block:cobblestone",
+  "render": "opaque",
+  "faces": {
+   "up": "cobblestone",
+   "down": "cobblestone",
+   "north": "cobblestone",
+   "south": "cobblestone",
+   "east": "cobblestone",
+   "west": "cobblestone"
+  },
+  "sound": "stone"
+ },
+ "stone": {
+  "block": "minecraft:stone",
+  "product": "minecraft:stone",
+  "source": "block:stone",
+  "render": "opaque",
+  "faces": {
+   "up": "flattened_stone",
+   "down": "flattened_stone",
+   "north": "flattened_stone",
+   "south": "flattened_stone",
+   "east": "flattened_stone",
+   "west": "flattened_stone"
+  },
+  "sound": "stone"
+ },
+ "dandelion": {
+  "block": "minecraft:dandelion",
+  "product": "minecraft:dandelion",
+  "source": "block:dandelion",
+  "render": "alpha_test",
+  "faces": {
+   "up": "dandelion",
+   "down": "dandelion",
+   "north": "dandelion",
+   "south": "dandelion",
+   "east": "dandelion",
+   "west": "dandelion"
+  },
+  "sound": "grass"
+ },
+ "poppy": {
+  "block": "minecraft:poppy",
+  "product": "minecraft:poppy",
+  "source": "block:poppy",
+  "render": "alpha_test",
+  "faces": {
+   "up": "poppy",
+   "down": "poppy",
+   "north": "poppy",
+   "south": "poppy",
+   "east": "poppy",
+   "west": "poppy"
+  },
+  "sound": "grass"
+ },
+ "oak_sapling": {
+  "block": "minecraft:oak_sapling",
+  "product": "minecraft:oak_sapling",
+  "source": "block:oak_sapling",
+  "render": "alpha_test",
+  "faces": {
+   "up": "oak_sapling",
+   "down": "oak_sapling",
+   "north": "oak_sapling",
+   "south": "oak_sapling",
+   "east": "oak_sapling",
+   "west": "oak_sapling"
+  },
+  "sound": "grass"
+ },
+ "fern": {
+  "block": "minecraft:fern",
+  "product": "minecraft:fern",
+  "source": "block:fern",
+  "render": "alpha_test",
+  "faces": {
+   "up": "fern_carried",
+   "down": "fern_carried",
+   "north": "fern_carried",
+   "south": "fern_carried",
+   "east": "fern_carried",
+   "west": "fern_carried"
+  },
+  "sound": "grass"
+ },
+ "deadbush": {
+  "block": "minecraft:deadbush",
+  "product": "minecraft:deadbush",
+  "source": "block:deadbush",
+  "render": "alpha_test",
+  "faces": {
+   "up": "deadbush",
+   "down": "deadbush",
+   "north": "deadbush",
+   "south": "deadbush",
+   "east": "deadbush",
+   "west": "deadbush"
+  },
+  "sound": "deadbush"
+ },
+ "oak_wood": {
+  "block": "minecraft:oak_wood",
+  "product": "minecraft:oak_wood",
+  "source": "block:oak_wood",
+  "render": "opaque",
+  "faces": {
+   "up": "oak_wood",
+   "down": "oak_wood",
+   "north": "oak_wood",
+   "south": "oak_wood",
+   "east": "oak_wood",
+   "west": "oak_wood"
+  },
+  "sound": "wood"
+ },
+ "oak_leaves": {
+  "block": "minecraft:oak_leaves",
+  "product": "minecraft:oak_leaves",
+  "source": "block:oak_leaves",
+  "render": "alpha_test",
+  "faces": {
+   "up": "oak_leaves_carried",
+   "down": "oak_leaves_carried",
+   "north": "oak_leaves_carried",
+   "south": "oak_leaves_carried",
+   "east": "oak_leaves_carried",
+   "west": "oak_leaves_carried"
+  },
+  "sound": "grass"
+ },
+ "spruce_sapling": {
+  "block": "minecraft:spruce_sapling",
+  "product": "minecraft:spruce_sapling",
+  "source": "block:spruce_sapling",
+  "render": "alpha_test",
+  "faces": {
+   "up": "spruce_sapling",
+   "down": "spruce_sapling",
+   "north": "spruce_sapling",
+   "south": "spruce_sapling",
+   "east": "spruce_sapling",
+   "west": "spruce_sapling"
+  },
+  "sound": "grass"
+ },
+ "birch_sapling": {
+  "block": "minecraft:birch_sapling",
+  "product": "minecraft:birch_sapling",
+  "source": "block:birch_sapling",
+  "render": "alpha_test",
+  "faces": {
+   "up": "birch_sapling",
+   "down": "birch_sapling",
+   "north": "birch_sapling",
+   "south": "birch_sapling",
+   "east": "birch_sapling",
+   "west": "birch_sapling"
+  },
+  "sound": "grass"
+ },
+ "granite": {
+  "block": "minecraft:granite",
+  "product": "minecraft:granite",
+  "source": "block:granite",
+  "render": "opaque",
+  "faces": {
+   "up": "granite",
+   "down": "granite",
+   "north": "granite",
+   "south": "granite",
+   "east": "granite",
+   "west": "granite"
+  },
+  "sound": "stone"
+ },
+ "diorite": {
+  "block": "minecraft:diorite",
+  "product": "minecraft:diorite",
+  "source": "block:diorite",
+  "render": "opaque",
+  "faces": {
+   "up": "diorite",
+   "down": "diorite",
+   "north": "diorite",
+   "south": "diorite",
+   "east": "diorite",
+   "west": "diorite"
+  },
+  "sound": "stone"
+ },
+ "andesite": {
+  "block": "minecraft:andesite",
+  "product": "minecraft:andesite",
+  "source": "block:andesite",
+  "render": "opaque",
+  "faces": {
+   "up": "andesite",
+   "down": "andesite",
+   "north": "andesite",
+   "south": "andesite",
+   "east": "andesite",
+   "west": "andesite"
+  },
+  "sound": "stone"
+ },
+ "spruce_wood": {
+  "block": "minecraft:spruce_wood",
+  "product": "minecraft:spruce_wood",
+  "source": "block:spruce_wood",
+  "render": "opaque",
+  "faces": {
+   "up": "spruce_wood",
+   "down": "spruce_wood",
+   "north": "spruce_wood",
+   "south": "spruce_wood",
+   "east": "spruce_wood",
+   "west": "spruce_wood"
+  },
+  "sound": "wood"
+ },
+ "birch_wood": {
+  "block": "minecraft:birch_wood",
+  "product": "minecraft:birch_wood",
+  "source": "block:birch_wood",
+  "render": "opaque",
+  "faces": {
+   "up": "birch_wood",
+   "down": "birch_wood",
+   "north": "birch_wood",
+   "south": "birch_wood",
+   "east": "birch_wood",
+   "west": "birch_wood"
+  },
+  "sound": "wood"
+ },
+ "spruce_leaves": {
+  "block": "minecraft:spruce_leaves",
+  "product": "minecraft:spruce_leaves",
+  "source": "block:spruce_leaves",
+  "render": "alpha_test",
+  "faces": {
+   "up": "spruce_leaves_carried",
+   "down": "spruce_leaves_carried",
+   "north": "spruce_leaves_carried",
+   "south": "spruce_leaves_carried",
+   "east": "spruce_leaves_carried",
+   "west": "spruce_leaves_carried"
+  },
+  "sound": "grass"
+ },
+ "birch_leaves": {
+  "block": "minecraft:birch_leaves",
+  "product": "minecraft:birch_leaves",
+  "source": "block:birch_leaves",
+  "render": "alpha_test",
+  "faces": {
+   "up": "birch_leaves_carried",
+   "down": "birch_leaves_carried",
+   "north": "birch_leaves_carried",
+   "south": "birch_leaves_carried",
+   "east": "birch_leaves_carried",
+   "west": "birch_leaves_carried"
+  },
+  "sound": "grass"
+ },
+ "oak_planks": {
+  "block": "minecraft:oak_planks",
+  "product": "minecraft:oak_planks",
+  "source": "block:oak_planks",
+  "render": "opaque",
+  "faces": {
+   "up": "oak_planks",
+   "down": "oak_planks",
+   "north": "oak_planks",
+   "south": "oak_planks",
+   "east": "oak_planks",
+   "west": "oak_planks"
+  },
+  "sound": "wood"
+ },
+ "spruce_planks": {
+  "block": "minecraft:spruce_planks",
+  "product": "minecraft:spruce_planks",
+  "source": "block:spruce_planks",
+  "render": "opaque",
+  "faces": {
+   "up": "spruce_planks",
+   "down": "spruce_planks",
+   "north": "spruce_planks",
+   "south": "spruce_planks",
+   "east": "spruce_planks",
+   "west": "spruce_planks"
+  },
+  "sound": "wood"
+ },
+ "birch_planks": {
+  "block": "minecraft:birch_planks",
+  "product": "minecraft:birch_planks",
+  "source": "block:birch_planks",
+  "render": "opaque",
+  "faces": {
+   "up": "birch_planks",
+   "down": "birch_planks",
+   "north": "birch_planks",
+   "south": "birch_planks",
+   "east": "birch_planks",
+   "west": "birch_planks"
+  },
+  "sound": "wood"
+ },
+ "reeds": {
+  "block": "minecraft:reeds",
+  "product": "minecraft:sugar_cane",
+  "source": "block:reeds",
+  "render": "alpha_test",
+  "faces": {
+   "up": "reeds",
+   "down": "reeds",
+   "north": "reeds",
+   "south": "reeds",
+   "east": "reeds",
+   "west": "reeds"
+  },
+  "sound": "grass"
+ },
+ "cactus": {
+  "block": "minecraft:cactus",
+  "product": "minecraft:cactus",
+  "source": "block:cactus",
+  "render": "alpha_test",
+  "faces": {
+   "up": "cactus_top",
+   "down": "cactus_bottom",
+   "north": "cactus_side",
+   "south": "cactus_side",
+   "east": "cactus_side",
+   "west": "cactus_side"
+  },
+  "sound": "cloth"
+ },
+ "wheat": {
+  "block": "minecraft:wheat",
+  "product": "minecraft:wheat",
+  "source": "block:wheat",
+  "render": "alpha_test",
+  "faces": {
+   "up": "wheat#7",
+   "down": "wheat#7",
+   "north": "wheat#7",
+   "south": "wheat#7",
+   "east": "wheat#7",
+   "west": "wheat#7"
+  },
+  "sound": "grass"
+ },
+ "carrots": {
+  "block": "minecraft:carrots",
+  "product": "minecraft:carrot",
+  "source": "block:carrots",
+  "render": "alpha_test",
+  "faces": {
+   "up": "carrots#3",
+   "down": "carrots#3",
+   "north": "carrots#3",
+   "south": "carrots#3",
+   "east": "carrots#3",
+   "west": "carrots#3"
+  },
+  "sound": "grass"
+ },
+ "potatoes": {
+  "block": "minecraft:potatoes",
+  "product": "minecraft:potato",
+  "source": "block:potatoes",
+  "render": "alpha_test",
+  "faces": {
+   "up": "potatoes#3",
+   "down": "potatoes#3",
+   "north": "potatoes#3",
+   "south": "potatoes#3",
+   "east": "potatoes#3",
+   "west": "potatoes#3"
+  },
+  "sound": "grass"
+ },
+ "dead_shrub": {
+  "block": "minecraft:deadbush",
+  "product": "minecraft:deadbush",
+  "source": "block:deadbush",
+  "render": "alpha_test",
+  "faces": {
+   "up": "deadbush",
+   "down": "deadbush",
+   "north": "deadbush",
+   "south": "deadbush",
+   "east": "deadbush",
+   "west": "deadbush"
+  },
+  "sound": "deadbush"
+ },
+ "beetroot": {
+  "block": "minecraft:beetroot",
+  "product": "minecraft:beetroot",
+  "source": "block:beetroot",
+  "render": "alpha_test",
+  "faces": {
+   "up": "beetroot#3",
+   "down": "beetroot#3",
+   "north": "beetroot#3",
+   "south": "beetroot#3",
+   "east": "beetroot#3",
+   "west": "beetroot#3"
+  },
+  "sound": "wood"
+ },
+ "pumpkin_stem": {
+  "block": "minecraft:pumpkin_stem",
+  "product": "minecraft:pumpkin_seeds",
+  "source": "block:pumpkin_stem",
+  "render": "alpha_test",
+  "faces": {
+   "up": "pumpkin_stem",
+   "down": "pumpkin_stem",
+   "north": "pumpkin_stem",
+   "south": "pumpkin_stem",
+   "east": "pumpkin_stem",
+   "west": "pumpkin_stem"
+  },
+  "sound": "wood"
+ },
+ "melon_stem": {
+  "block": "minecraft:melon_stem",
+  "product": "minecraft:melon_seeds",
+  "source": "block:melon_stem",
+  "render": "alpha_test",
+  "faces": {
+   "up": "melon_stem",
+   "down": "melon_stem",
+   "north": "melon_stem",
+   "south": "melon_stem",
+   "east": "melon_stem",
+   "west": "melon_stem"
+  },
+  "sound": "wood"
+ },
+ "cocoa": {
+  "block": "minecraft:cocoa",
+  "product": "minecraft:cocoa_beans",
+  "source": "block:cocoa",
+  "render": "alpha_test",
+  "faces": {
+   "up": "cocoa#2",
+   "down": "cocoa#2",
+   "north": "cocoa#2",
+   "south": "cocoa#2",
+   "east": "cocoa#2",
+   "west": "cocoa#2"
+  },
+  "sound": "wood"
+ },
+ "clay": {
+  "block": "minecraft:clay",
+  "product": "minecraft:clay",
+  "source": "block:clay",
+  "render": "opaque",
+  "faces": {
+   "up": "clay",
+   "down": "clay",
+   "north": "clay",
+   "south": "clay",
+   "east": "clay",
+   "west": "clay"
+  },
+  "sound": "gravel"
+ },
+ "blue_orchid": {
+  "block": "minecraft:blue_orchid",
+  "product": "minecraft:blue_orchid",
+  "source": "block:blue_orchid",
+  "render": "alpha_test",
+  "faces": {
+   "up": "blue_orchid",
+   "down": "blue_orchid",
+   "north": "blue_orchid",
+   "south": "blue_orchid",
+   "east": "blue_orchid",
+   "west": "blue_orchid"
+  },
+  "sound": "grass"
+ },
+ "allium": {
+  "block": "minecraft:allium",
+  "product": "minecraft:allium",
+  "source": "block:allium",
+  "render": "alpha_test",
+  "faces": {
+   "up": "allium",
+   "down": "allium",
+   "north": "allium",
+   "south": "allium",
+   "east": "allium",
+   "west": "allium"
+  },
+  "sound": "grass"
+ },
+ "azure_bluet": {
+  "block": "minecraft:azure_bluet",
+  "product": "minecraft:azure_bluet",
+  "source": "block:azure_bluet",
+  "render": "alpha_test",
+  "faces": {
+   "up": "azure_bluet",
+   "down": "azure_bluet",
+   "north": "azure_bluet",
+   "south": "azure_bluet",
+   "east": "azure_bluet",
+   "west": "azure_bluet"
+  },
+  "sound": "grass"
+ },
+ "red_tulip": {
+  "block": "minecraft:red_tulip",
+  "product": "minecraft:red_tulip",
+  "source": "block:red_tulip",
+  "render": "alpha_test",
+  "faces": {
+   "up": "red_tulip",
+   "down": "red_tulip",
+   "north": "red_tulip",
+   "south": "red_tulip",
+   "east": "red_tulip",
+   "west": "red_tulip"
+  },
+  "sound": "grass"
+ },
+ "orange_tulip": {
+  "block": "minecraft:orange_tulip",
+  "product": "minecraft:orange_tulip",
+  "source": "block:orange_tulip",
+  "render": "alpha_test",
+  "faces": {
+   "up": "orange_tulip",
+   "down": "orange_tulip",
+   "north": "orange_tulip",
+   "south": "orange_tulip",
+   "east": "orange_tulip",
+   "west": "orange_tulip"
+  },
+  "sound": "grass"
+ },
+ "white_tulip": {
+  "block": "minecraft:white_tulip",
+  "product": "minecraft:white_tulip",
+  "source": "block:white_tulip",
+  "render": "alpha_test",
+  "faces": {
+   "up": "white_tulip",
+   "down": "white_tulip",
+   "north": "white_tulip",
+   "south": "white_tulip",
+   "east": "white_tulip",
+   "west": "white_tulip"
+  },
+  "sound": "grass"
+ },
+ "pink_tulip": {
+  "block": "minecraft:pink_tulip",
+  "product": "minecraft:pink_tulip",
+  "source": "block:pink_tulip",
+  "render": "alpha_test",
+  "faces": {
+   "up": "pink_tulip",
+   "down": "pink_tulip",
+   "north": "pink_tulip",
+   "south": "pink_tulip",
+   "east": "pink_tulip",
+   "west": "pink_tulip"
+  },
+  "sound": "grass"
+ },
+ "oxeye_daisy": {
+  "block": "minecraft:oxeye_daisy",
+  "product": "minecraft:oxeye_daisy",
+  "source": "block:oxeye_daisy",
+  "render": "alpha_test",
+  "faces": {
+   "up": "oxeye_daisy",
+   "down": "oxeye_daisy",
+   "north": "oxeye_daisy",
+   "south": "oxeye_daisy",
+   "east": "oxeye_daisy",
+   "west": "oxeye_daisy"
+  },
+  "sound": "grass"
+ },
+ "tall_grass": {
+  "block": "minecraft:tall_grass",
+  "product": "minecraft:tall_grass",
+  "source": "block:tall_grass",
+  "render": "alpha_test",
+  "faces": {
+   "up": "tall_grass_carried",
+   "down": "tall_grass_carried",
+   "north": "tall_grass_carried",
+   "south": "tall_grass_carried",
+   "east": "tall_grass_carried",
+   "west": "tall_grass_carried"
+  },
+  "sound": "grass"
+ },
+ "large_fern": {
+  "block": "minecraft:large_fern",
+  "product": "minecraft:large_fern",
+  "source": "block:large_fern",
+  "render": "alpha_test",
+  "faces": {
+   "up": "large_fern_carried",
+   "down": "large_fern_carried",
+   "north": "large_fern_carried",
+   "south": "large_fern_carried",
+   "east": "large_fern_carried",
+   "west": "large_fern_carried"
+  },
+  "sound": "grass"
+ },
+ "sunflower": {
+  "block": "minecraft:sunflower",
+  "product": "minecraft:sunflower",
+  "source": "block:sunflower",
+  "render": "alpha_test",
+  "faces": {
+   "up": "sunflower_carried",
+   "down": "sunflower_carried",
+   "north": "sunflower_carried",
+   "south": "sunflower_carried",
+   "east": "sunflower_carried",
+   "west": "sunflower_carried"
+  },
+  "sound": "grass"
+ },
+ "lilac": {
+  "block": "minecraft:lilac",
+  "product": "minecraft:lilac",
+  "source": "block:lilac",
+  "render": "alpha_test",
+  "faces": {
+   "up": "lilac_carried",
+   "down": "lilac_carried",
+   "north": "lilac_carried",
+   "south": "lilac_carried",
+   "east": "lilac_carried",
+   "west": "lilac_carried"
+  },
+  "sound": "grass"
+ },
+ "rose_bush": {
+  "block": "minecraft:rose_bush",
+  "product": "minecraft:rose_bush",
+  "source": "block:rose_bush",
+  "render": "alpha_test",
+  "faces": {
+   "up": "rose_bush_carried",
+   "down": "rose_bush_carried",
+   "north": "rose_bush_carried",
+   "south": "rose_bush_carried",
+   "east": "rose_bush_carried",
+   "west": "rose_bush_carried"
+  },
+  "sound": "grass"
+ },
+ "peony": {
+  "block": "minecraft:peony",
+  "product": "minecraft:peony",
+  "source": "block:peony",
+  "render": "alpha_test",
+  "faces": {
+   "up": "peony_carried",
+   "down": "peony_carried",
+   "north": "peony_carried",
+   "south": "peony_carried",
+   "east": "peony_carried",
+   "west": "peony_carried"
+  },
+  "sound": "grass"
+ },
+ "waterlily": {
+  "block": "minecraft:waterlily",
+  "product": "minecraft:waterlily",
+  "source": "block:waterlily",
+  "render": "alpha_test",
+  "faces": {
+   "up": "waterlily_carried",
+   "down": "waterlily_carried",
+   "north": "waterlily_carried",
+   "south": "waterlily_carried",
+   "east": "waterlily_carried",
+   "west": "waterlily_carried"
+  },
+  "sound": "grass"
+ },
+ "vine": {
+  "block": "minecraft:vine",
+  "product": "minecraft:vine",
+  "source": "block:vine",
+  "render": "alpha_test",
+  "faces": {
+   "up": "vine_carried",
+   "down": "vine_carried",
+   "north": "vine_carried",
+   "south": "vine_carried",
+   "east": "vine_carried",
+   "west": "vine_carried"
+  },
+  "sound": "vines"
+ },
+ "brown_mushroom": {
+  "block": "minecraft:brown_mushroom",
+  "product": "minecraft:brown_mushroom",
+  "source": "block:brown_mushroom",
+  "render": "alpha_test",
+  "faces": {
+   "up": "mushroom_brown",
+   "down": "mushroom_brown",
+   "north": "mushroom_brown",
+   "south": "mushroom_brown",
+   "east": "mushroom_brown",
+   "west": "mushroom_brown"
+  },
+  "light": 1,
+  "sound": "grass"
+ },
+ "red_mushroom": {
+  "block": "minecraft:red_mushroom",
+  "product": "minecraft:red_mushroom",
+  "source": "block:red_mushroom",
+  "render": "alpha_test",
+  "faces": {
+   "up": "mushroom_red",
+   "down": "mushroom_red",
+   "north": "mushroom_red",
+   "south": "mushroom_red",
+   "east": "mushroom_red",
+   "west": "mushroom_red"
+  },
+  "sound": "grass"
+ },
+ "brown_mushroom_block": {
+  "block": "minecraft:brown_mushroom_block",
+  "product": "minecraft:brown_mushroom_block",
+  "source": "block:brown_mushroom_block",
+  "render": "opaque",
+  "faces": {
+   "up": "mushroom_brown_top#14",
+   "down": "mushroom_brown_bottom#14",
+   "north": "mushroom_brown_north#14",
+   "south": "mushroom_brown_south#14",
+   "east": "mushroom_brown_east#14",
+   "west": "mushroom_brown_west#14"
+  },
+  "sound": "wood"
+ },
+ "red_mushroom_block": {
+  "block": "minecraft:red_mushroom_block",
+  "product": "minecraft:red_mushroom_block",
+  "source": "block:red_mushroom_block",
+  "render": "opaque",
+  "faces": {
+   "up": "mushroom_red_top#14",
+   "down": "mushroom_red_bottom#14",
+   "north": "mushroom_red_north#14",
+   "south": "mushroom_red_south#14",
+   "east": "mushroom_red_east#14",
+   "west": "mushroom_red_west#14"
+  },
+  "sound": "wood"
+ },
+ "pumpkin": {
+  "block": "minecraft:pumpkin",
+  "product": "minecraft:pumpkin",
+  "source": "block:pumpkin",
+  "render": "opaque",
+  "faces": {
+   "up": "pumpkin_top",
+   "down": "pumpkin_top",
+   "north": "pumpkin_side",
+   "south": "pumpkin_face",
+   "east": "pumpkin_side",
+   "west": "pumpkin_side"
+  },
+  "sound": "wood"
+ },
+ "melon": {
+  "block": "minecraft:melon_block",
+  "product": "minecraft:melon_block",
+  "source": "block:melon_block",
+  "render": "opaque",
+  "faces": {
+   "up": "melon_top",
+   "down": "melon_top",
+   "north": "melon_side",
+   "south": "melon_side",
+   "east": "melon_side",
+   "west": "melon_side"
+  },
+  "sound": "wood"
+ },
+ "snow": {
+  "block": "minecraft:snow",
+  "product": "minecraft:snow",
+  "source": "block:snow",
+  "render": "opaque",
+  "faces": {
+   "up": "snow",
+   "down": "snow",
+   "north": "snow",
+   "south": "snow",
+   "east": "snow",
+   "west": "snow"
+  },
+  "sound": "snow"
+ },
+ "snow_layer": {
+  "block": "minecraft:snow_layer",
+  "product": "minecraft:snow_layer",
+  "source": "block:snow_layer",
+  "render": "opaque",
+  "faces": {
+   "up": "snow",
+   "down": "snow",
+   "north": "snow",
+   "south": "snow",
+   "east": "snow",
+   "west": "snow"
+  },
+  "sound": "snow"
+ },
+ "ice": {
+  "block": "minecraft:ice",
+  "product": "minecraft:ice",
+  "source": "block:ice",
+  "render": "blend",
+  "faces": {
+   "up": "ice",
+   "down": "ice",
+   "north": "ice",
+   "south": "ice",
+   "east": "ice",
+   "west": "ice"
+  },
+  "sound": "glass"
+ },
+ "torch": {
+  "block": "minecraft:torch",
+  "product": "minecraft:torch",
+  "source": "block:torch",
+  "render": "alpha_test",
+  "faces": {
+   "up": "torch_on",
+   "down": "torch_on",
+   "north": "torch_on",
+   "south": "torch_on",
+   "east": "torch_on",
+   "west": "torch_on"
+  },
+  "light": 14,
+  "sound": "wood"
+ },
+ "crafting_table": {
+  "block": "minecraft:crafting_table",
+  "product": "minecraft:crafting_table",
+  "source": "block:crafting_table",
+  "render": "opaque",
+  "faces": {
+   "up": "crafting_table_top",
+   "down": "crafting_table_bottom",
+   "north": "crafting_table_front",
+   "south": "crafting_table_front",
+   "east": "crafting_table_side",
+   "west": "crafting_table_side"
+  },
+  "sound": "wood"
+ },
+ "oak_slab": {
+  "block": "minecraft:oak_slab",
+  "product": "minecraft:oak_slab",
+  "source": "block:oak_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "oak_planks",
+   "down": "oak_planks",
+   "north": "oak_planks",
+   "south": "oak_planks",
+   "east": "oak_planks",
+   "west": "oak_planks"
+  },
+  "sound": "wood"
+ },
+ "oak_stairs": {
+  "block": "minecraft:oak_stairs",
+  "product": "minecraft:oak_stairs",
+  "source": "block:oak_stairs",
+  "render": "opaque",
+  "faces": {
+   "up": "wood_oak",
+   "down": "wood_oak",
+   "north": "wood_oak",
+   "south": "wood_oak",
+   "east": "wood_oak",
+   "west": "wood_oak"
+  },
+  "sound": "wood"
+ },
+ "oak_fence": {
+  "block": "minecraft:oak_fence",
+  "product": "minecraft:oak_fence",
+  "source": "block:oak_fence",
+  "render": "opaque",
+  "faces": {
+   "up": "oak_planks",
+   "down": "oak_planks",
+   "north": "oak_planks",
+   "south": "oak_planks",
+   "east": "oak_planks",
+   "west": "oak_planks"
+  },
+  "sound": "wood"
+ },
+ "wooden_button": {
+  "block": "minecraft:wooden_button",
+  "product": "minecraft:wooden_button",
+  "source": "block:wooden_button",
+  "render": "opaque",
+  "faces": {
+   "up": "planks",
+   "down": "planks",
+   "north": "planks",
+   "south": "planks",
+   "east": "planks",
+   "west": "planks"
+  },
+  "sound": "wood"
+ },
+ "wooden_pressure_plate": {
+  "block": "minecraft:wooden_pressure_plate",
+  "product": "minecraft:wooden_pressure_plate",
+  "source": "block:wooden_pressure_plate",
+  "render": "opaque",
+  "faces": {
+   "up": "planks",
+   "down": "planks",
+   "north": "planks",
+   "south": "planks",
+   "east": "planks",
+   "west": "planks"
+  },
+  "sound": "wood"
+ },
+ "jungle_sapling": {
+  "block": "minecraft:jungle_sapling",
+  "product": "minecraft:jungle_sapling",
+  "source": "block:jungle_sapling",
+  "render": "alpha_test",
+  "faces": {
+   "up": "jungle_sapling",
+   "down": "jungle_sapling",
+   "north": "jungle_sapling",
+   "south": "jungle_sapling",
+   "east": "jungle_sapling",
+   "west": "jungle_sapling"
+  },
+  "sound": "grass"
+ },
+ "acacia_sapling": {
+  "block": "minecraft:acacia_sapling",
+  "product": "minecraft:acacia_sapling",
+  "source": "block:acacia_sapling",
+  "render": "alpha_test",
+  "faces": {
+   "up": "acacia_sapling",
+   "down": "acacia_sapling",
+   "north": "acacia_sapling",
+   "south": "acacia_sapling",
+   "east": "acacia_sapling",
+   "west": "acacia_sapling"
+  },
+  "sound": "grass"
+ },
+ "dark_oak_sapling": {
+  "block": "minecraft:dark_oak_sapling",
+  "product": "minecraft:dark_oak_sapling",
+  "source": "block:dark_oak_sapling",
+  "render": "alpha_test",
+  "faces": {
+   "up": "dark_oak_sapling",
+   "down": "dark_oak_sapling",
+   "north": "dark_oak_sapling",
+   "south": "dark_oak_sapling",
+   "east": "dark_oak_sapling",
+   "west": "dark_oak_sapling"
+  },
+  "sound": "grass"
+ },
+ "jungle_wood": {
+  "block": "minecraft:jungle_wood",
+  "product": "minecraft:jungle_wood",
+  "source": "block:jungle_wood",
+  "render": "opaque",
+  "faces": {
+   "up": "jungle_wood",
+   "down": "jungle_wood",
+   "north": "jungle_wood",
+   "south": "jungle_wood",
+   "east": "jungle_wood",
+   "west": "jungle_wood"
+  },
+  "sound": "wood"
+ },
+ "acacia_wood": {
+  "block": "minecraft:acacia_wood",
+  "product": "minecraft:acacia_wood",
+  "source": "block:acacia_wood",
+  "render": "opaque",
+  "faces": {
+   "up": "acacia_wood",
+   "down": "acacia_wood",
+   "north": "acacia_wood",
+   "south": "acacia_wood",
+   "east": "acacia_wood",
+   "west": "acacia_wood"
+  },
+  "sound": "wood"
+ },
+ "dark_oak_wood": {
+  "block": "minecraft:dark_oak_wood",
+  "product": "minecraft:dark_oak_wood",
+  "source": "block:dark_oak_wood",
+  "render": "opaque",
+  "faces": {
+   "up": "dark_oak_wood",
+   "down": "dark_oak_wood",
+   "north": "dark_oak_wood",
+   "south": "dark_oak_wood",
+   "east": "dark_oak_wood",
+   "west": "dark_oak_wood"
+  },
+  "sound": "wood"
+ },
+ "jungle_leaves": {
+  "block": "minecraft:jungle_leaves",
+  "product": "minecraft:jungle_leaves",
+  "source": "block:jungle_leaves",
+  "render": "alpha_test",
+  "faces": {
+   "up": "jungle_leaves_carried",
+   "down": "jungle_leaves_carried",
+   "north": "jungle_leaves_carried",
+   "south": "jungle_leaves_carried",
+   "east": "jungle_leaves_carried",
+   "west": "jungle_leaves_carried"
+  },
+  "sound": "grass"
+ },
+ "acacia_leaves": {
+  "block": "minecraft:acacia_leaves",
+  "product": "minecraft:acacia_leaves",
+  "source": "block:acacia_leaves",
+  "render": "alpha_test",
+  "faces": {
+   "up": "acacia_leaves_carried",
+   "down": "acacia_leaves_carried",
+   "north": "acacia_leaves_carried",
+   "south": "acacia_leaves_carried",
+   "east": "acacia_leaves_carried",
+   "west": "acacia_leaves_carried"
+  },
+  "sound": "grass"
+ },
+ "dark_oak_leaves": {
+  "block": "minecraft:dark_oak_leaves",
+  "product": "minecraft:dark_oak_leaves",
+  "source": "block:dark_oak_leaves",
+  "render": "alpha_test",
+  "faces": {
+   "up": "big_oak_leaves_carried",
+   "down": "big_oak_leaves_carried",
+   "north": "big_oak_leaves_carried",
+   "south": "big_oak_leaves_carried",
+   "east": "big_oak_leaves_carried",
+   "west": "big_oak_leaves_carried"
+  },
+  "sound": "grass"
+ },
+ "acacia_planks": {
+  "block": "minecraft:acacia_planks",
+  "product": "minecraft:acacia_planks",
+  "source": "block:acacia_planks",
+  "render": "opaque",
+  "faces": {
+   "up": "acacia_planks",
+   "down": "acacia_planks",
+   "north": "acacia_planks",
+   "south": "acacia_planks",
+   "east": "acacia_planks",
+   "west": "acacia_planks"
+  },
+  "sound": "wood"
+ },
+ "dark_oak_planks": {
+  "block": "minecraft:dark_oak_planks",
+  "product": "minecraft:dark_oak_planks",
+  "source": "block:dark_oak_planks",
+  "render": "opaque",
+  "faces": {
+   "up": "dark_oak_planks",
+   "down": "dark_oak_planks",
+   "north": "dark_oak_planks",
+   "south": "dark_oak_planks",
+   "east": "dark_oak_planks",
+   "west": "dark_oak_planks"
+  },
+  "sound": "wood"
+ },
+ "spruce_slab": {
+  "block": "minecraft:spruce_slab",
+  "product": "minecraft:spruce_slab",
+  "source": "block:spruce_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "spruce_planks",
+   "down": "spruce_planks",
+   "north": "spruce_planks",
+   "south": "spruce_planks",
+   "east": "spruce_planks",
+   "west": "spruce_planks"
+  },
+  "sound": "wood"
+ },
+ "birch_slab": {
+  "block": "minecraft:birch_slab",
+  "product": "minecraft:birch_slab",
+  "source": "block:birch_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "birch_planks",
+   "down": "birch_planks",
+   "north": "birch_planks",
+   "south": "birch_planks",
+   "east": "birch_planks",
+   "west": "birch_planks"
+  },
+  "sound": "wood"
+ },
+ "jungle_slab": {
+  "block": "minecraft:jungle_slab",
+  "product": "minecraft:jungle_slab",
+  "source": "block:jungle_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "jungle_planks",
+   "down": "jungle_planks",
+   "north": "jungle_planks",
+   "south": "jungle_planks",
+   "east": "jungle_planks",
+   "west": "jungle_planks"
+  },
+  "sound": "wood"
+ },
+ "acacia_slab": {
+  "block": "minecraft:acacia_slab",
+  "product": "minecraft:acacia_slab",
+  "source": "block:acacia_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "acacia_planks",
+   "down": "acacia_planks",
+   "north": "acacia_planks",
+   "south": "acacia_planks",
+   "east": "acacia_planks",
+   "west": "acacia_planks"
+  },
+  "sound": "wood"
+ },
+ "dark_oak_slab": {
+  "block": "minecraft:dark_oak_slab",
+  "product": "minecraft:dark_oak_slab",
+  "source": "block:dark_oak_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "dark_oak_planks",
+   "down": "dark_oak_planks",
+   "north": "dark_oak_planks",
+   "south": "dark_oak_planks",
+   "east": "dark_oak_planks",
+   "west": "dark_oak_planks"
+  },
+  "sound": "wood"
+ },
+ "spruce_stairs": {
+  "block": "minecraft:spruce_stairs",
+  "product": "minecraft:spruce_stairs",
+  "source": "block:spruce_stairs",
+  "render": "opaque",
+  "faces": {
+   "up": "wood_spruce",
+   "down": "wood_spruce",
+   "north": "wood_spruce",
+   "south": "wood_spruce",
+   "east": "wood_spruce",
+   "west": "wood_spruce"
+  },
+  "sound": "wood"
+ },
+ "birch_stairs": {
+  "block": "minecraft:birch_stairs",
+  "product": "minecraft:birch_stairs",
+  "source": "block:birch_stairs",
+  "render": "opaque",
+  "faces": {
+   "up": "wood_birch",
+   "down": "wood_birch",
+   "north": "wood_birch",
+   "south": "wood_birch",
+   "east": "wood_birch",
+   "west": "wood_birch"
+  },
+  "sound": "wood"
+ },
+ "jungle_stairs": {
+  "block": "minecraft:jungle_stairs",
+  "product": "minecraft:jungle_stairs",
+  "source": "block:jungle_stairs",
+  "render": "opaque",
+  "faces": {
+   "up": "wood_jungle",
+   "down": "wood_jungle",
+   "north": "wood_jungle",
+   "south": "wood_jungle",
+   "east": "wood_jungle",
+   "west": "wood_jungle"
+  },
+  "sound": "wood"
+ },
+ "acacia_stairs": {
+  "block": "minecraft:acacia_stairs",
+  "product": "minecraft:acacia_stairs",
+  "source": "block:acacia_stairs",
+  "render": "opaque",
+  "faces": {
+   "up": "wood_acacia",
+   "down": "wood_acacia",
+   "north": "wood_acacia",
+   "south": "wood_acacia",
+   "east": "wood_acacia",
+   "west": "wood_acacia"
+  },
+  "sound": "wood"
+ },
+ "dark_oak_stairs": {
+  "block": "minecraft:dark_oak_stairs",
+  "product": "minecraft:dark_oak_stairs",
+  "source": "block:dark_oak_stairs",
+  "render": "opaque",
+  "faces": {
+   "up": "wood_big_oak",
+   "down": "wood_big_oak",
+   "north": "wood_big_oak",
+   "south": "wood_big_oak",
+   "east": "wood_big_oak",
+   "west": "wood_big_oak"
+  },
+  "sound": "wood"
+ },
+ "spruce_fence": {
+  "block": "minecraft:spruce_fence",
+  "product": "minecraft:spruce_fence",
+  "source": "block:spruce_fence",
+  "render": "opaque",
+  "faces": {
+   "up": "spruce_planks",
+   "down": "spruce_planks",
+   "north": "spruce_planks",
+   "south": "spruce_planks",
+   "east": "spruce_planks",
+   "west": "spruce_planks"
+  },
+  "sound": "wood"
+ },
+ "birch_fence": {
+  "block": "minecraft:birch_fence",
+  "product": "minecraft:birch_fence",
+  "source": "block:birch_fence",
+  "render": "opaque",
+  "faces": {
+   "up": "birch_planks",
+   "down": "birch_planks",
+   "north": "birch_planks",
+   "south": "birch_planks",
+   "east": "birch_planks",
+   "west": "birch_planks"
+  },
+  "sound": "wood"
+ },
+ "oak_double_slab": {
+  "block": "minecraft:oak_double_slab",
+  "product": "minecraft:oak_slab",
+  "source": "block:oak_double_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "oak_planks",
+   "down": "oak_planks",
+   "north": "oak_planks",
+   "south": "oak_planks",
+   "east": "oak_planks",
+   "west": "oak_planks"
+  },
+  "sound": "wood"
+ },
+ "jungle_fence": {
+  "block": "minecraft:jungle_fence",
+  "product": "minecraft:jungle_fence",
+  "source": "block:jungle_fence",
+  "render": "opaque",
+  "faces": {
+   "up": "jungle_planks",
+   "down": "jungle_planks",
+   "north": "jungle_planks",
+   "south": "jungle_planks",
+   "east": "jungle_planks",
+   "west": "jungle_planks"
+  },
+  "sound": "wood"
+ },
+ "acacia_fence": {
+  "block": "minecraft:acacia_fence",
+  "product": "minecraft:acacia_fence",
+  "source": "block:acacia_fence",
+  "render": "opaque",
+  "faces": {
+   "up": "acacia_planks",
+   "down": "acacia_planks",
+   "north": "acacia_planks",
+   "south": "acacia_planks",
+   "east": "acacia_planks",
+   "west": "acacia_planks"
+  },
+  "sound": "wood"
+ },
+ "dark_oak_fence": {
+  "block": "minecraft:dark_oak_fence",
+  "product": "minecraft:dark_oak_fence",
+  "source": "block:dark_oak_fence",
+  "render": "opaque",
+  "faces": {
+   "up": "dark_oak_planks",
+   "down": "dark_oak_planks",
+   "north": "dark_oak_planks",
+   "south": "dark_oak_planks",
+   "east": "dark_oak_planks",
+   "west": "dark_oak_planks"
+  },
+  "sound": "wood"
+ },
+ "fence_gate": {
+  "block": "minecraft:fence_gate",
+  "product": "minecraft:fence_gate",
+  "source": "block:fence_gate",
+  "render": "opaque",
+  "faces": {
+   "up": "wood_oak",
+   "down": "wood_oak",
+   "north": "wood_oak",
+   "south": "wood_oak",
+   "east": "wood_oak",
+   "west": "wood_oak"
+  },
+  "sound": "wood"
+ },
+ "spruce_fence_gate": {
+  "block": "minecraft:spruce_fence_gate",
+  "product": "minecraft:spruce_fence_gate",
+  "source": "block:spruce_fence_gate",
+  "render": "opaque",
+  "faces": {
+   "up": "wood_spruce",
+   "down": "wood_spruce",
+   "north": "wood_spruce",
+   "south": "wood_spruce",
+   "east": "wood_spruce",
+   "west": "wood_spruce"
+  },
+  "sound": "wood"
+ },
+ "birch_fence_gate": {
+  "block": "minecraft:birch_fence_gate",
+  "product": "minecraft:birch_fence_gate",
+  "source": "block:birch_fence_gate",
+  "render": "opaque",
+  "faces": {
+   "up": "wood_birch",
+   "down": "wood_birch",
+   "north": "wood_birch",
+   "south": "wood_birch",
+   "east": "wood_birch",
+   "west": "wood_birch"
+  },
+  "sound": "wood"
+ },
+ "jungle_fence_gate": {
+  "block": "minecraft:jungle_fence_gate",
+  "product": "minecraft:jungle_fence_gate",
+  "source": "block:jungle_fence_gate",
+  "render": "opaque",
+  "faces": {
+   "up": "wood_jungle",
+   "down": "wood_jungle",
+   "north": "wood_jungle",
+   "south": "wood_jungle",
+   "east": "wood_jungle",
+   "west": "wood_jungle"
+  },
+  "sound": "wood"
+ },
+ "acacia_fence_gate": {
+  "block": "minecraft:acacia_fence_gate",
+  "product": "minecraft:acacia_fence_gate",
+  "source": "block:acacia_fence_gate",
+  "render": "opaque",
+  "faces": {
+   "up": "wood_acacia",
+   "down": "wood_acacia",
+   "north": "wood_acacia",
+   "south": "wood_acacia",
+   "east": "wood_acacia",
+   "west": "wood_acacia"
+  },
+  "sound": "wood"
+ },
+ "dark_oak_fence_gate": {
+  "block": "minecraft:dark_oak_fence_gate",
+  "product": "minecraft:dark_oak_fence_gate",
+  "source": "block:dark_oak_fence_gate",
+  "render": "opaque",
+  "faces": {
+   "up": "wood_big_oak",
+   "down": "wood_big_oak",
+   "north": "wood_big_oak",
+   "south": "wood_big_oak",
+   "east": "wood_big_oak",
+   "west": "wood_big_oak"
+  },
+  "sound": "wood"
+ },
+ "trapdoor": {
+  "block": "minecraft:trapdoor",
+  "product": "minecraft:trapdoor",
+  "source": "block:trapdoor",
+  "render": "alpha_test",
+  "faces": {
+   "up": "trapdoor",
+   "down": "trapdoor",
+   "north": "trapdoor",
+   "south": "trapdoor",
+   "east": "trapdoor",
+   "west": "trapdoor"
+  },
+  "sound": "wood"
+ },
+ "spruce_door": {
+  "block": "minecraft:spruce_door",
+  "product": "minecraft:spruce_door",
+  "source": "block:spruce_door",
+  "render": "opaque",
+  "faces": {
+   "up": "door_lower#1",
+   "down": "door_lower#1",
+   "north": "door_upper#1",
+   "south": "door_upper#1",
+   "east": "door_upper#1",
+   "west": "door_upper#1"
+  },
+  "sound": "wood"
+ },
+ "birch_door": {
+  "block": "minecraft:birch_door",
+  "product": "minecraft:birch_door",
+  "source": "block:birch_door",
+  "render": "opaque",
+  "faces": {
+   "up": "door_lower#2",
+   "down": "door_lower#2",
+   "north": "door_upper#2",
+   "south": "door_upper#2",
+   "east": "door_upper#2",
+   "west": "door_upper#2"
+  },
+  "sound": "wood"
+ },
+ "jungle_door": {
+  "block": "minecraft:jungle_door",
+  "product": "minecraft:jungle_door",
+  "source": "block:jungle_door",
+  "render": "alpha_test",
+  "faces": {
+   "up": "door_lower#3",
+   "down": "door_lower#3",
+   "north": "door_upper#3",
+   "south": "door_upper#3",
+   "east": "door_upper#3",
+   "west": "door_upper#3"
+  },
+  "sound": "wood"
+ },
+ "acacia_door": {
+  "block": "minecraft:acacia_door",
+  "product": "minecraft:acacia_door",
+  "source": "block:acacia_door",
+  "render": "alpha_test",
+  "faces": {
+   "up": "door_lower#4",
+   "down": "door_lower#4",
+   "north": "door_upper#4",
+   "south": "door_upper#4",
+   "east": "door_upper#4",
+   "west": "door_upper#4"
+  },
+  "sound": "wood"
+ },
+ "dark_oak_door": {
+  "block": "minecraft:dark_oak_door",
+  "product": "minecraft:dark_oak_door",
+  "source": "block:dark_oak_door",
+  "render": "opaque",
+  "faces": {
+   "up": "door_lower#5",
+   "down": "door_lower#5",
+   "north": "door_upper#5",
+   "south": "door_upper#5",
+   "east": "door_upper#5",
+   "west": "door_upper#5"
+  },
+  "sound": "wood"
+ },
+ "standing_sign": {
+  "block": "minecraft:standing_sign",
+  "product": "minecraft:oak_sign",
+  "source": "item:sign",
+  "why": "its block texture is only a particle stand-in (ITEM_LOOK)",
+  "render": "alpha_test",
+  "faces": {
+   "up": "sign",
+   "down": "sign",
+   "north": "sign",
+   "south": "sign",
+   "east": "sign",
+   "west": "sign"
+  },
+  "sound": "wood"
+ },
+ "chest": {
+  "block": "minecraft:chest",
+  "product": "minecraft:chest",
+  "source": "block:chest",
+  "render": "opaque",
+  "faces": {
+   "up": "chest_inventory_top",
+   "down": "chest_inventory_top",
+   "north": "chest_inventory_side",
+   "south": "chest_inventory_front",
+   "east": "chest_inventory_side",
+   "west": "chest_inventory_side"
+  },
+  "sound": "wood"
+ },
+ "spruce_double_slab": {
+  "block": "minecraft:spruce_double_slab",
+  "product": "minecraft:spruce_slab",
+  "source": "block:spruce_double_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "spruce_planks",
+   "down": "spruce_planks",
+   "north": "spruce_planks",
+   "south": "spruce_planks",
+   "east": "spruce_planks",
+   "west": "spruce_planks"
+  },
+  "sound": "wood"
+ },
+ "birch_double_slab": {
+  "block": "minecraft:birch_double_slab",
+  "product": "minecraft:birch_slab",
+  "source": "block:birch_double_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "birch_planks",
+   "down": "birch_planks",
+   "north": "birch_planks",
+   "south": "birch_planks",
+   "east": "birch_planks",
+   "west": "birch_planks"
+  },
+  "sound": "wood"
+ },
+ "bed": {
+  "block": "minecraft:bed",
+  "product": "minecraft:bed",
+  "source": "item:bed#0",
+  "why": "its block texture is only a particle stand-in (ITEM_LOOK)",
+  "render": "alpha_test",
+  "faces": {
+   "up": "bed#0",
+   "down": "bed#0",
+   "north": "bed#0",
+   "south": "bed#0",
+   "east": "bed#0",
+   "west": "bed#0"
+  },
+  "sound": "wood"
+ },
+ "jungle_double_slab": {
+  "block": "minecraft:jungle_double_slab",
+  "product": "minecraft:jungle_slab",
+  "source": "block:jungle_double_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "jungle_planks",
+   "down": "jungle_planks",
+   "north": "jungle_planks",
+   "south": "jungle_planks",
+   "east": "jungle_planks",
+   "west": "jungle_planks"
+  },
+  "sound": "wood"
+ },
+ "hay_block": {
+  "block": "minecraft:hay_block",
+  "product": "minecraft:hay_block",
+  "source": "block:hay_block",
+  "render": "opaque",
+  "faces": {
+   "up": "hayblock_top",
+   "down": "hayblock_top",
+   "north": "hayblock_side",
+   "south": "hayblock_side",
+   "east": "hayblock_side",
+   "west": "hayblock_side"
+  },
+  "sound": "grass"
+ },
+ "farmland": {
+  "block": "minecraft:farmland",
+  "product": "minecraft:farmland",
+  "source": "block:farmland",
+  "render": "opaque",
+  "faces": {
+   "up": "farmland",
+   "down": "farmland_side",
+   "north": "farmland_side",
+   "south": "farmland_side",
+   "east": "farmland_side",
+   "west": "farmland_side"
+  },
+  "sound": "gravel"
+ },
+ "acacia_double_slab": {
+  "block": "minecraft:acacia_double_slab",
+  "product": "minecraft:acacia_slab",
+  "source": "block:acacia_double_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "acacia_planks",
+   "down": "acacia_planks",
+   "north": "acacia_planks",
+   "south": "acacia_planks",
+   "east": "acacia_planks",
+   "west": "acacia_planks"
+  },
+  "sound": "wood"
+ },
+ "dark_oak_double_slab": {
+  "block": "minecraft:dark_oak_double_slab",
+  "product": "minecraft:dark_oak_slab",
+  "source": "block:dark_oak_double_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "dark_oak_planks",
+   "down": "dark_oak_planks",
+   "north": "dark_oak_planks",
+   "south": "dark_oak_planks",
+   "east": "dark_oak_planks",
+   "west": "dark_oak_planks"
+  },
+  "sound": "wood"
+ },
+ "grass_path": {
+  "block": "minecraft:grass_path",
+  "product": "minecraft:grass_path",
+  "source": "block:grass_path",
+  "render": "alpha_test",
+  "faces": {
+   "up": "grass_path_top",
+   "down": "dirt",
+   "north": "grass_path_side",
+   "south": "grass_path_side",
+   "east": "grass_path_side",
+   "west": "grass_path_side"
+  },
+  "sound": "grass"
+ },
+ "mossy_cobblestone": {
+  "block": "minecraft:mossy_cobblestone",
+  "product": "minecraft:mossy_cobblestone",
+  "source": "block:mossy_cobblestone",
+  "render": "opaque",
+  "faces": {
+   "up": "cobblestone_mossy",
+   "down": "cobblestone_mossy",
+   "north": "cobblestone_mossy",
+   "south": "cobblestone_mossy",
+   "east": "cobblestone_mossy",
+   "west": "cobblestone_mossy"
+  },
+  "sound": "stone"
+ },
+ "cobblestone_wall": {
+  "block": "minecraft:cobblestone_wall",
+  "product": "minecraft:cobblestone_wall",
+  "source": "block:cobblestone_wall",
+  "render": "opaque",
+  "faces": {
+   "up": "flattened_cobblestone_wall",
+   "down": "flattened_cobblestone_wall",
+   "north": "flattened_cobblestone_wall",
+   "south": "flattened_cobblestone_wall",
+   "east": "flattened_cobblestone_wall",
+   "west": "flattened_cobblestone_wall"
+  },
+  "sound": "stone"
+ },
+ "mossy_cobblestone_wall": {
+  "block": "minecraft:mossy_cobblestone_wall",
+  "product": "minecraft:mossy_cobblestone_wall",
+  "source": "block:mossy_cobblestone_wall",
+  "render": "opaque",
+  "faces": {
+   "up": "mossy_cobblestone_wall",
+   "down": "mossy_cobblestone_wall",
+   "north": "mossy_cobblestone_wall",
+   "south": "mossy_cobblestone_wall",
+   "east": "mossy_cobblestone_wall",
+   "west": "mossy_cobblestone_wall"
+  },
+  "sound": "stone"
+ },
+ "cobblestone_slab": {
+  "block": "minecraft:cobblestone_slab",
+  "product": "minecraft:cobblestone_slab",
+  "source": "block:cobblestone_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "cobblestone_slab",
+   "down": "cobblestone_slab",
+   "north": "cobblestone_slab",
+   "south": "cobblestone_slab",
+   "east": "cobblestone_slab",
+   "west": "cobblestone_slab"
+  },
+  "sound": "stone"
+ },
+ "stone_bricks": {
+  "block": "minecraft:stone_bricks",
+  "product": "minecraft:stone_bricks",
+  "source": "block:stone_bricks",
+  "render": "opaque",
+  "faces": {
+   "up": "stone_bricks",
+   "down": "stone_bricks",
+   "north": "stone_bricks",
+   "south": "stone_bricks",
+   "east": "stone_bricks",
+   "west": "stone_bricks"
+  },
+  "sound": "stone"
+ },
+ "stone_button": {
+  "block": "minecraft:stone_button",
+  "product": "minecraft:stone_button",
+  "source": "block:stone_button",
+  "render": "opaque",
+  "faces": {
+   "up": "stone",
+   "down": "stone",
+   "north": "stone",
+   "south": "stone",
+   "east": "stone",
+   "west": "stone"
+  },
+  "sound": "stone"
+ },
+ "stone_pressure_plate": {
+  "block": "minecraft:stone_pressure_plate",
+  "product": "minecraft:stone_pressure_plate",
+  "source": "block:stone_pressure_plate",
+  "render": "opaque",
+  "faces": {
+   "up": "stone",
+   "down": "stone",
+   "north": "stone",
+   "south": "stone",
+   "east": "stone",
+   "west": "stone"
+  },
+  "sound": "stone"
+ },
+ "furnace": {
+  "block": "minecraft:furnace",
+  "product": "minecraft:furnace",
+  "source": "block:furnace",
+  "render": "opaque",
+  "faces": {
+   "up": "furnace_top",
+   "down": "furnace_top",
+   "north": "furnace_side",
+   "south": "furnace_front_off",
+   "east": "furnace_side",
+   "west": "furnace_side"
+  },
+  "sound": "stone"
+ },
+ "polished_granite": {
+  "block": "minecraft:polished_granite",
+  "product": "minecraft:polished_granite",
+  "source": "block:polished_granite",
+  "render": "opaque",
+  "faces": {
+   "up": "polished_granite",
+   "down": "polished_granite",
+   "north": "polished_granite",
+   "south": "polished_granite",
+   "east": "polished_granite",
+   "west": "polished_granite"
+  },
+  "sound": "stone"
+ },
+ "polished_diorite": {
+  "block": "minecraft:polished_diorite",
+  "product": "minecraft:polished_diorite",
+  "source": "block:polished_diorite",
+  "render": "opaque",
+  "faces": {
+   "up": "polished_diorite",
+   "down": "polished_diorite",
+   "north": "polished_diorite",
+   "south": "polished_diorite",
+   "east": "polished_diorite",
+   "west": "polished_diorite"
+  },
+  "sound": "stone"
+ },
+ "polished_andesite": {
+  "block": "minecraft:polished_andesite",
+  "product": "minecraft:polished_andesite",
+  "source": "block:polished_andesite",
+  "render": "opaque",
+  "faces": {
+   "up": "polished_andesite",
+   "down": "polished_andesite",
+   "north": "polished_andesite",
+   "south": "polished_andesite",
+   "east": "polished_andesite",
+   "west": "polished_andesite"
+  },
+  "sound": "stone"
+ },
+ "coal": {
+  "block": "minecraft:coal_ore",
+  "product": "minecraft:coal",
+  "source": "block:coal_ore",
+  "render": "opaque",
+  "faces": {
+   "up": "coal_ore",
+   "down": "coal_ore",
+   "north": "coal_ore",
+   "south": "coal_ore",
+   "east": "coal_ore",
+   "west": "coal_ore"
+  },
+  "sound": "stone"
+ },
+ "iron": {
+  "block": "minecraft:iron_ore",
+  "product": "minecraft:raw_iron",
+  "source": "block:iron_ore",
+  "render": "opaque",
+  "faces": {
+   "up": "iron_ore",
+   "down": "iron_ore",
+   "north": "iron_ore",
+   "south": "iron_ore",
+   "east": "iron_ore",
+   "west": "iron_ore"
+  },
+  "sound": "stone"
+ },
+ "sandstone": {
+  "block": "minecraft:sandstone",
+  "product": "minecraft:sandstone",
+  "source": "block:sandstone",
+  "render": "opaque",
+  "faces": {
+   "up": "flattened_sandstone_top",
+   "down": "flattened_sandstone_bottom",
+   "north": "flattened_sandstone",
+   "south": "flattened_sandstone",
+   "east": "flattened_sandstone",
+   "west": "flattened_sandstone"
+  },
+  "sound": "stone"
+ },
+ "chiseled_sandstone": {
+  "block": "minecraft:chiseled_sandstone",
+  "product": "minecraft:chiseled_sandstone",
+  "source": "block:chiseled_sandstone",
+  "render": "opaque",
+  "faces": {
+   "up": "flattened_sandstone_top",
+   "down": "flattened_sandstone_top",
+   "north": "chiseled_sandstone",
+   "south": "chiseled_sandstone",
+   "east": "chiseled_sandstone",
+   "west": "chiseled_sandstone"
+  },
+  "sound": "stone"
+ },
+ "smooth_sandstone": {
+  "block": "minecraft:smooth_sandstone",
+  "product": "minecraft:smooth_sandstone",
+  "source": "block:smooth_sandstone",
+  "render": "opaque",
+  "faces": {
+   "up": "flattened_sandstone_top",
+   "down": "flattened_sandstone_top",
+   "north": "smooth_sandstone",
+   "south": "smooth_sandstone",
+   "east": "smooth_sandstone",
+   "west": "smooth_sandstone"
+  },
+  "sound": "stone"
+ },
+ "sandstone_slab": {
+  "block": "minecraft:sandstone_slab",
+  "product": "minecraft:sandstone_slab",
+  "source": "block:sandstone_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "sandstone_slab_top",
+   "down": "sandstone_slab_bottom",
+   "north": "sandstone_slab_side",
+   "south": "sandstone_slab_side",
+   "east": "sandstone_slab_side",
+   "west": "sandstone_slab_side"
+  },
+  "sound": "stone"
+ },
+ "sandstone_stairs": {
+  "block": "minecraft:sandstone_stairs",
+  "product": "minecraft:sandstone_stairs",
+  "source": "block:sandstone_stairs",
+  "render": "opaque",
+  "faces": {
+   "up": "sandstone_top",
+   "down": "sandstone_bottom",
+   "north": "sandstone_side",
+   "south": "sandstone_side",
+   "east": "sandstone_side",
+   "west": "sandstone_side"
+  },
+  "sound": "stone"
+ },
+ "red_sandstone": {
+  "block": "minecraft:red_sandstone",
+  "product": "minecraft:red_sandstone",
+  "source": "block:red_sandstone",
+  "render": "opaque",
+  "faces": {
+   "up": "flattened_redsandstone_top",
+   "down": "flattened_redsandstone_bottom",
+   "north": "flattened_redsandstone",
+   "south": "flattened_redsandstone",
+   "east": "flattened_redsandstone",
+   "west": "flattened_redsandstone"
+  },
+  "sound": "stone"
+ },
+ "chiseled_red_sandstone": {
+  "block": "minecraft:chiseled_red_sandstone",
+  "product": "minecraft:chiseled_red_sandstone",
+  "source": "block:chiseled_red_sandstone",
+  "render": "opaque",
+  "faces": {
+   "up": "flattened_redsandstone_top",
+   "down": "flattened_redsandstone_top",
+   "north": "chiseled_red_sandstone",
+   "south": "chiseled_red_sandstone",
+   "east": "chiseled_red_sandstone",
+   "west": "chiseled_red_sandstone"
+  },
+  "sound": "stone"
+ },
+ "smooth_red_sandstone": {
+  "block": "minecraft:smooth_red_sandstone",
+  "product": "minecraft:smooth_red_sandstone",
+  "source": "block:smooth_red_sandstone",
+  "render": "opaque",
+  "faces": {
+   "up": "flattened_redsandstone_top",
+   "down": "flattened_redsandstone_top",
+   "north": "smooth_red_sandstone",
+   "south": "smooth_red_sandstone",
+   "east": "smooth_red_sandstone",
+   "west": "smooth_red_sandstone"
+  },
+  "sound": "stone"
+ },
+ "red_sandstone_slab": {
+  "block": "minecraft:red_sandstone_slab",
+  "product": "minecraft:red_sandstone_slab",
+  "source": "block:red_sandstone_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "red_sandstone_slab_top",
+   "down": "red_sandstone_slab_bottom",
+   "north": "red_sandstone_slab_side",
+   "south": "red_sandstone_slab_side",
+   "east": "red_sandstone_slab_side",
+   "west": "red_sandstone_slab_side"
+  },
+  "sound": "stone"
+ },
+ "red_sandstone_stairs": {
+  "block": "minecraft:red_sandstone_stairs",
+  "product": "minecraft:red_sandstone_stairs",
+  "source": "block:red_sandstone_stairs",
+  "render": "opaque",
+  "faces": {
+   "up": "redsandstone_top",
+   "down": "redsandstone_bottom",
+   "north": "redsandstone_side",
+   "south": "redsandstone_side",
+   "east": "redsandstone_side",
+   "west": "redsandstone_side"
+  },
+  "sound": "stone"
+ },
+ "bricks": {
+  "block": "minecraft:brick_block",
+  "product": "minecraft:brick_block",
+  "source": "block:brick_block",
+  "render": "opaque",
+  "faces": {
+   "up": "brick",
+   "down": "brick",
+   "north": "brick",
+   "south": "brick",
+   "east": "brick",
+   "west": "brick"
+  },
+  "sound": "stone"
+ },
+ "brick_slab": {
+  "block": "minecraft:brick_slab",
+  "product": "minecraft:brick_slab",
+  "source": "block:brick_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "brick_slab",
+   "down": "brick_slab",
+   "north": "brick_slab",
+   "south": "brick_slab",
+   "east": "brick_slab",
+   "west": "brick_slab"
+  },
+  "sound": "stone"
+ },
+ "brick_stairs": {
+  "block": "minecraft:brick_stairs",
+  "product": "minecraft:brick_stairs",
+  "source": "block:brick_stairs",
+  "render": "opaque",
+  "faces": {
+   "up": "brick",
+   "down": "brick",
+   "north": "brick",
+   "south": "brick",
+   "east": "brick",
+   "west": "brick"
+  },
+  "sound": "stone"
+ },
+ "mossy_stone_bricks": {
+  "block": "minecraft:mossy_stone_bricks",
+  "product": "minecraft:mossy_stone_bricks",
+  "source": "block:mossy_stone_bricks",
+  "render": "opaque",
+  "faces": {
+   "up": "mossy_stone_bricks",
+   "down": "mossy_stone_bricks",
+   "north": "mossy_stone_bricks",
+   "south": "mossy_stone_bricks",
+   "east": "mossy_stone_bricks",
+   "west": "mossy_stone_bricks"
+  },
+  "sound": "stone"
+ },
+ "cracked_stone_bricks": {
+  "block": "minecraft:cracked_stone_bricks",
+  "product": "minecraft:cracked_stone_bricks",
+  "source": "block:cracked_stone_bricks",
+  "render": "opaque",
+  "faces": {
+   "up": "cracked_stone_bricks",
+   "down": "cracked_stone_bricks",
+   "north": "cracked_stone_bricks",
+   "south": "cracked_stone_bricks",
+   "east": "cracked_stone_bricks",
+   "west": "cracked_stone_bricks"
+  },
+  "sound": "stone"
+ },
+ "chiseled_stone_bricks": {
+  "block": "minecraft:chiseled_stone_bricks",
+  "product": "minecraft:chiseled_stone_bricks",
+  "source": "block:chiseled_stone_bricks",
+  "render": "opaque",
+  "faces": {
+   "up": "chiseled_stone_bricks",
+   "down": "chiseled_stone_bricks",
+   "north": "chiseled_stone_bricks",
+   "south": "chiseled_stone_bricks",
+   "east": "chiseled_stone_bricks",
+   "west": "chiseled_stone_bricks"
+  },
+  "sound": "stone"
+ },
+ "stone_brick_slab": {
+  "block": "minecraft:stone_brick_slab",
+  "product": "minecraft:stone_brick_slab",
+  "source": "block:stone_brick_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "stone_brick_slab",
+   "down": "stone_brick_slab",
+   "north": "stone_brick_slab",
+   "south": "stone_brick_slab",
+   "east": "stone_brick_slab",
+   "west": "stone_brick_slab"
+  },
+  "sound": "stone"
+ },
+ "stone_brick_stairs": {
+  "block": "minecraft:stone_brick_stairs",
+  "product": "minecraft:stone_brick_stairs",
+  "source": "block:stone_brick_stairs",
+  "render": "opaque",
+  "faces": {
+   "up": "stonebrick",
+   "down": "stonebrick",
+   "north": "stonebrick",
+   "south": "stonebrick",
+   "east": "stonebrick",
+   "west": "stonebrick"
+  },
+  "sound": "stone"
+ },
+ "cobblestone_double_slab": {
+  "block": "minecraft:cobblestone_double_slab",
+  "product": "minecraft:cobblestone_slab",
+  "source": "block:cobblestone_double_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "cobblestone_slab",
+   "down": "cobblestone_slab",
+   "north": "cobblestone_slab",
+   "south": "cobblestone_slab",
+   "east": "cobblestone_slab",
+   "west": "cobblestone_slab"
+  },
+  "sound": "stone"
+ },
+ "smooth_stone_slab": {
+  "block": "minecraft:smooth_stone_slab",
+  "product": "minecraft:smooth_stone_slab",
+  "source": "block:smooth_stone_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "smooth_stone_slab_top",
+   "down": "smooth_stone_slab_bottom",
+   "north": "smooth_stone_slab_side",
+   "south": "smooth_stone_slab_side",
+   "east": "smooth_stone_slab_side",
+   "west": "smooth_stone_slab_side"
+  },
+  "sound": "stone"
+ },
+ "petrified_oak_slab": {
+  "block": "minecraft:petrified_oak_slab",
+  "product": "minecraft:petrified_oak_slab",
+  "source": "block:petrified_oak_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "oak_planks",
+   "down": "oak_planks",
+   "north": "oak_planks",
+   "south": "oak_planks",
+   "east": "oak_planks",
+   "west": "oak_planks"
+  },
+  "sound": "stone"
+ },
+ "glass_pane": {
+  "block": "minecraft:glass_pane",
+  "product": "minecraft:glass_pane",
+  "source": "block:glass_pane",
+  "render": "alpha_test",
+  "faces": {
+   "up": "glass",
+   "down": "glass",
+   "north": "glass",
+   "south": "glass",
+   "east": "glass_pane_top",
+   "west": "glass"
+  },
+  "sound": "glass"
+ },
+ "white_wool": {
+  "block": "minecraft:white_wool",
+  "product": "minecraft:white_wool",
+  "source": "block:white_wool",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_white",
+   "down": "wool_colored_white",
+   "north": "wool_colored_white",
+   "south": "wool_colored_white",
+   "east": "wool_colored_white",
+   "west": "wool_colored_white"
+  },
+  "sound": "cloth"
+ },
+ "white_carpet": {
+  "block": "minecraft:white_carpet",
+  "product": "minecraft:white_carpet",
+  "source": "block:white_carpet",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_white",
+   "down": "wool_colored_white",
+   "north": "wool_colored_white",
+   "south": "wool_colored_white",
+   "east": "wool_colored_white",
+   "west": "wool_colored_white"
+  },
+  "sound": "cloth"
+ },
+ "orange_wool": {
+  "block": "minecraft:orange_wool",
+  "product": "minecraft:orange_wool",
+  "source": "block:orange_wool",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_orange",
+   "down": "wool_colored_orange",
+   "north": "wool_colored_orange",
+   "south": "wool_colored_orange",
+   "east": "wool_colored_orange",
+   "west": "wool_colored_orange"
+  },
+  "sound": "cloth"
+ },
+ "orange_carpet": {
+  "block": "minecraft:orange_carpet",
+  "product": "minecraft:orange_carpet",
+  "source": "block:orange_carpet",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_orange",
+   "down": "wool_colored_orange",
+   "north": "wool_colored_orange",
+   "south": "wool_colored_orange",
+   "east": "wool_colored_orange",
+   "west": "wool_colored_orange"
+  },
+  "sound": "cloth"
+ },
+ "magenta_wool": {
+  "block": "minecraft:magenta_wool",
+  "product": "minecraft:magenta_wool",
+  "source": "block:magenta_wool",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_magenta",
+   "down": "wool_colored_magenta",
+   "north": "wool_colored_magenta",
+   "south": "wool_colored_magenta",
+   "east": "wool_colored_magenta",
+   "west": "wool_colored_magenta"
+  },
+  "sound": "cloth"
+ },
+ "magenta_carpet": {
+  "block": "minecraft:magenta_carpet",
+  "product": "minecraft:magenta_carpet",
+  "source": "block:magenta_carpet",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_magenta",
+   "down": "wool_colored_magenta",
+   "north": "wool_colored_magenta",
+   "south": "wool_colored_magenta",
+   "east": "wool_colored_magenta",
+   "west": "wool_colored_magenta"
+  },
+  "sound": "cloth"
+ },
+ "light_blue_wool": {
+  "block": "minecraft:light_blue_wool",
+  "product": "minecraft:light_blue_wool",
+  "source": "block:light_blue_wool",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_light_blue",
+   "down": "wool_colored_light_blue",
+   "north": "wool_colored_light_blue",
+   "south": "wool_colored_light_blue",
+   "east": "wool_colored_light_blue",
+   "west": "wool_colored_light_blue"
+  },
+  "sound": "cloth"
+ },
+ "light_blue_carpet": {
+  "block": "minecraft:light_blue_carpet",
+  "product": "minecraft:light_blue_carpet",
+  "source": "block:light_blue_carpet",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_light_blue",
+   "down": "wool_colored_light_blue",
+   "north": "wool_colored_light_blue",
+   "south": "wool_colored_light_blue",
+   "east": "wool_colored_light_blue",
+   "west": "wool_colored_light_blue"
+  },
+  "sound": "cloth"
+ },
+ "yellow_wool": {
+  "block": "minecraft:yellow_wool",
+  "product": "minecraft:yellow_wool",
+  "source": "block:yellow_wool",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_yellow",
+   "down": "wool_colored_yellow",
+   "north": "wool_colored_yellow",
+   "south": "wool_colored_yellow",
+   "east": "wool_colored_yellow",
+   "west": "wool_colored_yellow"
+  },
+  "sound": "cloth"
+ },
+ "yellow_carpet": {
+  "block": "minecraft:yellow_carpet",
+  "product": "minecraft:yellow_carpet",
+  "source": "block:yellow_carpet",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_yellow",
+   "down": "wool_colored_yellow",
+   "north": "wool_colored_yellow",
+   "south": "wool_colored_yellow",
+   "east": "wool_colored_yellow",
+   "west": "wool_colored_yellow"
+  },
+  "sound": "cloth"
+ },
+ "lime_wool": {
+  "block": "minecraft:lime_wool",
+  "product": "minecraft:lime_wool",
+  "source": "block:lime_wool",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_lime",
+   "down": "wool_colored_lime",
+   "north": "wool_colored_lime",
+   "south": "wool_colored_lime",
+   "east": "wool_colored_lime",
+   "west": "wool_colored_lime"
+  },
+  "sound": "cloth"
+ },
+ "sandstone_double_slab": {
+  "block": "minecraft:sandstone_double_slab",
+  "product": "minecraft:sandstone_slab",
+  "source": "block:sandstone_double_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "sandstone_slab_top",
+   "down": "sandstone_slab_bottom",
+   "north": "sandstone_slab_side",
+   "south": "sandstone_slab_side",
+   "east": "sandstone_slab_side",
+   "west": "sandstone_slab_side"
+  },
+  "sound": "stone"
+ },
+ "lime_carpet": {
+  "block": "minecraft:lime_carpet",
+  "product": "minecraft:lime_carpet",
+  "source": "block:lime_carpet",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_lime",
+   "down": "wool_colored_lime",
+   "north": "wool_colored_lime",
+   "south": "wool_colored_lime",
+   "east": "wool_colored_lime",
+   "west": "wool_colored_lime"
+  },
+  "sound": "cloth"
+ },
+ "pink_wool": {
+  "block": "minecraft:pink_wool",
+  "product": "minecraft:pink_wool",
+  "source": "block:pink_wool",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_pink",
+   "down": "wool_colored_pink",
+   "north": "wool_colored_pink",
+   "south": "wool_colored_pink",
+   "east": "wool_colored_pink",
+   "west": "wool_colored_pink"
+  },
+  "sound": "cloth"
+ },
+ "pink_carpet": {
+  "block": "minecraft:pink_carpet",
+  "product": "minecraft:pink_carpet",
+  "source": "block:pink_carpet",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_pink",
+   "down": "wool_colored_pink",
+   "north": "wool_colored_pink",
+   "south": "wool_colored_pink",
+   "east": "wool_colored_pink",
+   "west": "wool_colored_pink"
+  },
+  "sound": "cloth"
+ },
+ "gray_wool": {
+  "block": "minecraft:gray_wool",
+  "product": "minecraft:gray_wool",
+  "source": "block:gray_wool",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_gray",
+   "down": "wool_colored_gray",
+   "north": "wool_colored_gray",
+   "south": "wool_colored_gray",
+   "east": "wool_colored_gray",
+   "west": "wool_colored_gray"
+  },
+  "sound": "cloth"
+ },
+ "gray_carpet": {
+  "block": "minecraft:gray_carpet",
+  "product": "minecraft:gray_carpet",
+  "source": "block:gray_carpet",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_gray",
+   "down": "wool_colored_gray",
+   "north": "wool_colored_gray",
+   "south": "wool_colored_gray",
+   "east": "wool_colored_gray",
+   "west": "wool_colored_gray"
+  },
+  "sound": "cloth"
+ },
+ "red_sandstone_double_slab": {
+  "block": "minecraft:red_sandstone_double_slab",
+  "product": "minecraft:red_sandstone_slab",
+  "source": "block:red_sandstone_double_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "red_sandstone_slab_top",
+   "down": "red_sandstone_slab_bottom",
+   "north": "red_sandstone_slab_side",
+   "south": "red_sandstone_slab_side",
+   "east": "red_sandstone_slab_side",
+   "west": "red_sandstone_slab_side"
+  },
+  "sound": "stone"
+ },
+ "light_gray_wool": {
+  "block": "minecraft:light_gray_wool",
+  "product": "minecraft:light_gray_wool",
+  "source": "block:light_gray_wool",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_silver",
+   "down": "wool_colored_silver",
+   "north": "wool_colored_silver",
+   "south": "wool_colored_silver",
+   "east": "wool_colored_silver",
+   "west": "wool_colored_silver"
+  },
+  "sound": "cloth"
+ },
+ "light_gray_carpet": {
+  "block": "minecraft:light_gray_carpet",
+  "product": "minecraft:light_gray_carpet",
+  "source": "block:light_gray_carpet",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_silver",
+   "down": "wool_colored_silver",
+   "north": "wool_colored_silver",
+   "south": "wool_colored_silver",
+   "east": "wool_colored_silver",
+   "west": "wool_colored_silver"
+  },
+  "sound": "cloth"
+ },
+ "cyan_wool": {
+  "block": "minecraft:cyan_wool",
+  "product": "minecraft:cyan_wool",
+  "source": "block:cyan_wool",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_cyan",
+   "down": "wool_colored_cyan",
+   "north": "wool_colored_cyan",
+   "south": "wool_colored_cyan",
+   "east": "wool_colored_cyan",
+   "west": "wool_colored_cyan"
+  },
+  "sound": "cloth"
+ },
+ "brick_double_slab": {
+  "block": "minecraft:brick_double_slab",
+  "product": "minecraft:brick_slab",
+  "source": "block:brick_double_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "brick_slab",
+   "down": "brick_slab",
+   "north": "brick_slab",
+   "south": "brick_slab",
+   "east": "brick_slab",
+   "west": "brick_slab"
+  },
+  "sound": "stone"
+ },
+ "cyan_carpet": {
+  "block": "minecraft:cyan_carpet",
+  "product": "minecraft:cyan_carpet",
+  "source": "block:cyan_carpet",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_cyan",
+   "down": "wool_colored_cyan",
+   "north": "wool_colored_cyan",
+   "south": "wool_colored_cyan",
+   "east": "wool_colored_cyan",
+   "west": "wool_colored_cyan"
+  },
+  "sound": "cloth"
+ },
+ "purple_wool": {
+  "block": "minecraft:purple_wool",
+  "product": "minecraft:purple_wool",
+  "source": "block:purple_wool",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_purple",
+   "down": "wool_colored_purple",
+   "north": "wool_colored_purple",
+   "south": "wool_colored_purple",
+   "east": "wool_colored_purple",
+   "west": "wool_colored_purple"
+  },
+  "sound": "cloth"
+ },
+ "purple_carpet": {
+  "block": "minecraft:purple_carpet",
+  "product": "minecraft:purple_carpet",
+  "source": "block:purple_carpet",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_purple",
+   "down": "wool_colored_purple",
+   "north": "wool_colored_purple",
+   "south": "wool_colored_purple",
+   "east": "wool_colored_purple",
+   "west": "wool_colored_purple"
+  },
+  "sound": "cloth"
+ },
+ "blue_wool": {
+  "block": "minecraft:blue_wool",
+  "product": "minecraft:blue_wool",
+  "source": "block:blue_wool",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_blue",
+   "down": "wool_colored_blue",
+   "north": "wool_colored_blue",
+   "south": "wool_colored_blue",
+   "east": "wool_colored_blue",
+   "west": "wool_colored_blue"
+  },
+  "sound": "cloth"
+ },
+ "stone_brick_double_slab": {
+  "block": "minecraft:stone_brick_double_slab",
+  "product": "minecraft:stone_brick_slab",
+  "source": "block:stone_brick_double_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "stone_brick_slab",
+   "down": "stone_brick_slab",
+   "north": "stone_brick_slab",
+   "south": "stone_brick_slab",
+   "east": "stone_brick_slab",
+   "west": "stone_brick_slab"
+  },
+  "sound": "stone"
+ },
+ "blue_carpet": {
+  "block": "minecraft:blue_carpet",
+  "product": "minecraft:blue_carpet",
+  "source": "block:blue_carpet",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_blue",
+   "down": "wool_colored_blue",
+   "north": "wool_colored_blue",
+   "south": "wool_colored_blue",
+   "east": "wool_colored_blue",
+   "west": "wool_colored_blue"
+  },
+  "sound": "cloth"
+ },
+ "brown_wool": {
+  "block": "minecraft:brown_wool",
+  "product": "minecraft:brown_wool",
+  "source": "block:brown_wool",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_brown",
+   "down": "wool_colored_brown",
+   "north": "wool_colored_brown",
+   "south": "wool_colored_brown",
+   "east": "wool_colored_brown",
+   "west": "wool_colored_brown"
+  },
+  "sound": "cloth"
+ },
+ "brown_carpet": {
+  "block": "minecraft:brown_carpet",
+  "product": "minecraft:brown_carpet",
+  "source": "block:brown_carpet",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_brown",
+   "down": "wool_colored_brown",
+   "north": "wool_colored_brown",
+   "south": "wool_colored_brown",
+   "east": "wool_colored_brown",
+   "west": "wool_colored_brown"
+  },
+  "sound": "cloth"
+ },
+ "smooth_stone_double_slab": {
+  "block": "minecraft:smooth_stone_double_slab",
+  "product": "minecraft:smooth_stone_slab",
+  "source": "block:smooth_stone_double_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "smooth_stone_slab_top",
+   "down": "smooth_stone_slab_bottom",
+   "north": "smooth_stone_slab_side",
+   "south": "smooth_stone_slab_side",
+   "east": "smooth_stone_slab_side",
+   "west": "smooth_stone_slab_side"
+  },
+  "sound": "stone"
+ },
+ "green_wool": {
+  "block": "minecraft:green_wool",
+  "product": "minecraft:green_wool",
+  "source": "block:green_wool",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_green",
+   "down": "wool_colored_green",
+   "north": "wool_colored_green",
+   "south": "wool_colored_green",
+   "east": "wool_colored_green",
+   "west": "wool_colored_green"
+  },
+  "sound": "cloth"
+ },
+ "petrified_oak_double_slab": {
+  "block": "minecraft:petrified_oak_double_slab",
+  "product": "minecraft:petrified_oak_slab",
+  "source": "block:petrified_oak_double_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "oak_planks",
+   "down": "oak_planks",
+   "north": "oak_planks",
+   "south": "oak_planks",
+   "east": "oak_planks",
+   "west": "oak_planks"
+  },
+  "sound": "stone"
+ },
+ "green_carpet": {
+  "block": "minecraft:green_carpet",
+  "product": "minecraft:green_carpet",
+  "source": "block:green_carpet",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_green",
+   "down": "wool_colored_green",
+   "north": "wool_colored_green",
+   "south": "wool_colored_green",
+   "east": "wool_colored_green",
+   "west": "wool_colored_green"
+  },
+  "sound": "cloth"
+ },
+ "red_wool": {
+  "block": "minecraft:red_wool",
+  "product": "minecraft:red_wool",
+  "source": "block:red_wool",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_red",
+   "down": "wool_colored_red",
+   "north": "wool_colored_red",
+   "south": "wool_colored_red",
+   "east": "wool_colored_red",
+   "west": "wool_colored_red"
+  },
+  "sound": "cloth"
+ },
+ "red_carpet": {
+  "block": "minecraft:red_carpet",
+  "product": "minecraft:red_carpet",
+  "source": "block:red_carpet",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_red",
+   "down": "wool_colored_red",
+   "north": "wool_colored_red",
+   "south": "wool_colored_red",
+   "east": "wool_colored_red",
+   "west": "wool_colored_red"
+  },
+  "sound": "cloth"
+ },
+ "black_wool": {
+  "block": "minecraft:black_wool",
+  "product": "minecraft:black_wool",
+  "source": "block:black_wool",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_black",
+   "down": "wool_colored_black",
+   "north": "wool_colored_black",
+   "south": "wool_colored_black",
+   "east": "wool_colored_black",
+   "west": "wool_colored_black"
+  },
+  "sound": "cloth"
+ },
+ "black_carpet": {
+  "block": "minecraft:black_carpet",
+  "product": "minecraft:black_carpet",
+  "source": "block:black_carpet",
+  "render": "opaque",
+  "faces": {
+   "up": "wool_colored_black",
+   "down": "wool_colored_black",
+   "north": "wool_colored_black",
+   "south": "wool_colored_black",
+   "east": "wool_colored_black",
+   "west": "wool_colored_black"
+  },
+  "sound": "cloth"
+ },
+ "bookshelf": {
+  "block": "minecraft:bookshelf",
+  "product": "minecraft:bookshelf",
+  "source": "block:bookshelf",
+  "render": "opaque",
+  "faces": {
+   "up": "bookshelf_top",
+   "down": "bookshelf_top",
+   "north": "bookshelf",
+   "south": "bookshelf",
+   "east": "bookshelf",
+   "west": "bookshelf"
+  },
+  "sound": "wood"
+ },
+ "lever": {
+  "block": "minecraft:lever",
+  "product": "minecraft:lever",
+  "source": "block:lever",
+  "render": "alpha_test",
+  "faces": {
+   "up": "lever",
+   "down": "lever",
+   "north": "lever",
+   "south": "lever",
+   "east": "lever",
+   "west": "lever"
+  },
+  "sound": "lever"
+ },
+ "redstone_torch": {
+  "block": "minecraft:redstone_torch",
+  "product": "minecraft:redstone_torch",
+  "source": "block:redstone_torch",
+  "render": "alpha_test",
+  "faces": {
+   "up": "redstone_torch_on",
+   "down": "redstone_torch_on",
+   "north": "redstone_torch_on",
+   "south": "redstone_torch_on",
+   "east": "redstone_torch_on",
+   "west": "redstone_torch_on"
+  },
+  "light": 7,
+  "sound": "wood"
+ },
+ "tripwire_hook": {
+  "block": "minecraft:tripwire_hook",
+  "product": "minecraft:tripwire_hook",
+  "source": "block:tripwire_hook",
+  "render": "alpha_test",
+  "faces": {
+   "up": "trip_wire_source",
+   "down": "trip_wire_base",
+   "north": "trip_wire_source",
+   "south": "trip_wire",
+   "east": "trip_wire",
+   "west": "trip_wire"
+  },
+  "sound": "stone"
+ },
+ "trip_wire": {
+  "block": "minecraft:trip_wire",
+  "product": "minecraft:string",
+  "source": "block:trip_wire",
+  "render": "alpha_test",
+  "faces": {
+   "up": "trip_wire",
+   "down": "trip_wire",
+   "north": "trip_wire",
+   "south": "trip_wire",
+   "east": "trip_wire",
+   "west": "trip_wire"
+  },
+  "sound": "stone"
+ },
+ "web": {
+  "block": "minecraft:web",
+  "product": "minecraft:web",
+  "source": "block:web",
+  "render": "alpha_test",
+  "faces": {
+   "up": "web",
+   "down": "web",
+   "north": "web",
+   "south": "web",
+   "east": "web",
+   "west": "web"
+  },
+  "sound": "web"
+ },
+ "activator_rail": {
+  "block": "minecraft:activator_rail",
+  "product": "minecraft:activator_rail",
+  "source": "block:activator_rail",
+  "render": "alpha_test",
+  "faces": {
+   "up": "rail_activator_powered",
+   "down": "rail_activator",
+   "north": "rail_activator",
+   "south": "rail_activator",
+   "east": "rail_activator",
+   "west": "rail_activator"
+  },
+  "sound": "metal"
+ },
+ "detector_rail": {
+  "block": "minecraft:detector_rail",
+  "product": "minecraft:detector_rail",
+  "source": "block:detector_rail",
+  "render": "alpha_test",
+  "faces": {
+   "up": "rail_detector_powered",
+   "down": "rail_detector",
+   "north": "rail_detector",
+   "south": "rail_detector",
+   "east": "rail_detector",
+   "west": "rail_detector"
+  },
+  "sound": "metal"
+ },
+ "golden_rail": {
+  "block": "minecraft:golden_rail",
+  "product": "minecraft:golden_rail",
+  "source": "block:golden_rail",
+  "render": "alpha_test",
+  "faces": {
+   "up": "rail_golden_powered",
+   "down": "rail_golden",
+   "north": "rail_golden",
+   "south": "rail_golden",
+   "east": "rail_golden",
+   "west": "rail_golden"
+  },
+  "sound": "metal"
+ },
+ "redstone_wire": {
+  "block": "minecraft:redstone_wire",
+  "product": "minecraft:redstone",
+  "source": "block:redstone_wire",
+  "render": "alpha_test",
+  "faces": {
+   "up": "redstone_dust_cross",
+   "down": "redstone_dust_line",
+   "north": "redstone_dust_line",
+   "south": "redstone_dust_line",
+   "east": "redstone_dust_line",
+   "west": "redstone_dust_line"
+  },
+  "sound": "stone"
+ },
+ "noteblock": {
+  "block": "minecraft:noteblock",
+  "product": "minecraft:noteblock",
+  "source": "block:noteblock",
+  "render": "opaque",
+  "faces": {
+   "up": "noteblock",
+   "down": "noteblock",
+   "north": "noteblock",
+   "south": "noteblock",
+   "east": "noteblock",
+   "west": "noteblock"
+  },
+  "sound": "wood"
+ },
+ "jukebox": {
+  "block": "minecraft:jukebox",
+  "product": "minecraft:jukebox",
+  "source": "block:jukebox",
+  "render": "opaque",
+  "faces": {
+   "up": "jukebox_top",
+   "down": "jukebox_side",
+   "north": "jukebox_side",
+   "south": "jukebox_side",
+   "east": "jukebox_side",
+   "west": "jukebox_side"
+  },
+  "sound": "wood"
+ },
+ "bone_block": {
+  "block": "minecraft:bone_block",
+  "product": "minecraft:bone_block",
+  "source": "block:bone_block",
+  "render": "opaque",
+  "faces": {
+   "up": "bone_block_top",
+   "down": "bone_block_top",
+   "north": "bone_block_side",
+   "south": "bone_block_side",
+   "east": "bone_block_side",
+   "west": "bone_block_side"
+  },
+  "sound": "bone_block"
+ },
+ "sponge": {
+  "block": "minecraft:sponge",
+  "product": "minecraft:sponge",
+  "source": "block:sponge",
+  "render": "opaque",
+  "faces": {
+   "up": "sponge",
+   "down": "sponge",
+   "north": "sponge",
+   "south": "sponge",
+   "east": "sponge",
+   "west": "sponge"
+  },
+  "sound": "sponge"
+ },
+ "wet_sponge": {
+  "block": "minecraft:wet_sponge",
+  "product": "minecraft:wet_sponge",
+  "source": "block:wet_sponge",
+  "render": "opaque",
+  "faces": {
+   "up": "wet_sponge",
+   "down": "wet_sponge",
+   "north": "wet_sponge",
+   "south": "wet_sponge",
+   "east": "wet_sponge",
+   "west": "wet_sponge"
+  },
+  "sound": "wet_sponge"
+ },
+ "hardened_clay": {
+  "block": "minecraft:hardened_clay",
+  "product": "minecraft:hardened_clay",
+  "source": "block:hardened_clay",
+  "render": "opaque",
+  "faces": {
+   "up": "hardened_clay",
+   "down": "hardened_clay",
+   "north": "hardened_clay",
+   "south": "hardened_clay",
+   "east": "hardened_clay",
+   "west": "hardened_clay"
+  },
+  "sound": "terracotta"
+ },
+ "white_terracotta": {
+  "block": "minecraft:white_terracotta",
+  "product": "minecraft:white_terracotta",
+  "source": "block:white_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "white_terracotta",
+   "down": "white_terracotta",
+   "north": "white_terracotta",
+   "south": "white_terracotta",
+   "east": "white_terracotta",
+   "west": "white_terracotta"
+  },
+  "sound": "terracotta"
+ },
+ "white_concrete_powder": {
+  "block": "minecraft:white_concrete_powder",
+  "product": "minecraft:white_concrete_powder",
+  "source": "block:white_concrete_powder",
+  "render": "opaque",
+  "faces": {
+   "up": "white_concrete_powder",
+   "down": "white_concrete_powder",
+   "north": "white_concrete_powder",
+   "south": "white_concrete_powder",
+   "east": "white_concrete_powder",
+   "west": "white_concrete_powder"
+  },
+  "sound": "sand"
+ },
+ "orange_terracotta": {
+  "block": "minecraft:orange_terracotta",
+  "product": "minecraft:orange_terracotta",
+  "source": "block:orange_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "orange_terracotta",
+   "down": "orange_terracotta",
+   "north": "orange_terracotta",
+   "south": "orange_terracotta",
+   "east": "orange_terracotta",
+   "west": "orange_terracotta"
+  },
+  "sound": "terracotta"
+ },
+ "orange_concrete_powder": {
+  "block": "minecraft:orange_concrete_powder",
+  "product": "minecraft:orange_concrete_powder",
+  "source": "block:orange_concrete_powder",
+  "render": "opaque",
+  "faces": {
+   "up": "orange_concrete_powder",
+   "down": "orange_concrete_powder",
+   "north": "orange_concrete_powder",
+   "south": "orange_concrete_powder",
+   "east": "orange_concrete_powder",
+   "west": "orange_concrete_powder"
+  },
+  "sound": "sand"
+ },
+ "magenta_terracotta": {
+  "block": "minecraft:magenta_terracotta",
+  "product": "minecraft:magenta_terracotta",
+  "source": "block:magenta_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "magenta_terracotta",
+   "down": "magenta_terracotta",
+   "north": "magenta_terracotta",
+   "south": "magenta_terracotta",
+   "east": "magenta_terracotta",
+   "west": "magenta_terracotta"
+  },
+  "sound": "terracotta"
+ },
+ "magenta_concrete_powder": {
+  "block": "minecraft:magenta_concrete_powder",
+  "product": "minecraft:magenta_concrete_powder",
+  "source": "block:magenta_concrete_powder",
+  "render": "opaque",
+  "faces": {
+   "up": "magenta_concrete_powder",
+   "down": "magenta_concrete_powder",
+   "north": "magenta_concrete_powder",
+   "south": "magenta_concrete_powder",
+   "east": "magenta_concrete_powder",
+   "west": "magenta_concrete_powder"
+  },
+  "sound": "sand"
+ },
+ "light_blue_terracotta": {
+  "block": "minecraft:light_blue_terracotta",
+  "product": "minecraft:light_blue_terracotta",
+  "source": "block:light_blue_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "light_blue_terracotta",
+   "down": "light_blue_terracotta",
+   "north": "light_blue_terracotta",
+   "south": "light_blue_terracotta",
+   "east": "light_blue_terracotta",
+   "west": "light_blue_terracotta"
+  },
+  "sound": "terracotta"
+ },
+ "light_blue_concrete_powder": {
+  "block": "minecraft:light_blue_concrete_powder",
+  "product": "minecraft:light_blue_concrete_powder",
+  "source": "block:light_blue_concrete_powder",
+  "render": "opaque",
+  "faces": {
+   "up": "light_blue_concrete_powder",
+   "down": "light_blue_concrete_powder",
+   "north": "light_blue_concrete_powder",
+   "south": "light_blue_concrete_powder",
+   "east": "light_blue_concrete_powder",
+   "west": "light_blue_concrete_powder"
+  },
+  "sound": "sand"
+ },
+ "yellow_terracotta": {
+  "block": "minecraft:yellow_terracotta",
+  "product": "minecraft:yellow_terracotta",
+  "source": "block:yellow_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "yellow_terracotta",
+   "down": "yellow_terracotta",
+   "north": "yellow_terracotta",
+   "south": "yellow_terracotta",
+   "east": "yellow_terracotta",
+   "west": "yellow_terracotta"
+  },
+  "sound": "terracotta"
+ },
+ "yellow_concrete_powder": {
+  "block": "minecraft:yellow_concrete_powder",
+  "product": "minecraft:yellow_concrete_powder",
+  "source": "block:yellow_concrete_powder",
+  "render": "opaque",
+  "faces": {
+   "up": "yellow_concrete_powder",
+   "down": "yellow_concrete_powder",
+   "north": "yellow_concrete_powder",
+   "south": "yellow_concrete_powder",
+   "east": "yellow_concrete_powder",
+   "west": "yellow_concrete_powder"
+  },
+  "sound": "sand"
+ },
+ "lime_terracotta": {
+  "block": "minecraft:lime_terracotta",
+  "product": "minecraft:lime_terracotta",
+  "source": "block:lime_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "lime_terracotta",
+   "down": "lime_terracotta",
+   "north": "lime_terracotta",
+   "south": "lime_terracotta",
+   "east": "lime_terracotta",
+   "west": "lime_terracotta"
+  },
+  "sound": "terracotta"
+ },
+ "lime_concrete_powder": {
+  "block": "minecraft:lime_concrete_powder",
+  "product": "minecraft:lime_concrete_powder",
+  "source": "block:lime_concrete_powder",
+  "render": "opaque",
+  "faces": {
+   "up": "lime_concrete_powder",
+   "down": "lime_concrete_powder",
+   "north": "lime_concrete_powder",
+   "south": "lime_concrete_powder",
+   "east": "lime_concrete_powder",
+   "west": "lime_concrete_powder"
+  },
+  "sound": "sand"
+ },
+ "pink_terracotta": {
+  "block": "minecraft:pink_terracotta",
+  "product": "minecraft:pink_terracotta",
+  "source": "block:pink_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "pink_terracotta",
+   "down": "pink_terracotta",
+   "north": "pink_terracotta",
+   "south": "pink_terracotta",
+   "east": "pink_terracotta",
+   "west": "pink_terracotta"
+  },
+  "sound": "terracotta"
+ },
+ "pink_concrete_powder": {
+  "block": "minecraft:pink_concrete_powder",
+  "product": "minecraft:pink_concrete_powder",
+  "source": "block:pink_concrete_powder",
+  "render": "opaque",
+  "faces": {
+   "up": "pink_concrete_powder",
+   "down": "pink_concrete_powder",
+   "north": "pink_concrete_powder",
+   "south": "pink_concrete_powder",
+   "east": "pink_concrete_powder",
+   "west": "pink_concrete_powder"
+  },
+  "sound": "sand"
+ },
+ "gray_terracotta": {
+  "block": "minecraft:gray_terracotta",
+  "product": "minecraft:gray_terracotta",
+  "source": "block:gray_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "gray_terracotta",
+   "down": "gray_terracotta",
+   "north": "gray_terracotta",
+   "south": "gray_terracotta",
+   "east": "gray_terracotta",
+   "west": "gray_terracotta"
+  },
+  "sound": "terracotta"
+ },
+ "gray_concrete_powder": {
+  "block": "minecraft:gray_concrete_powder",
+  "product": "minecraft:gray_concrete_powder",
+  "source": "block:gray_concrete_powder",
+  "render": "opaque",
+  "faces": {
+   "up": "gray_concrete_powder",
+   "down": "gray_concrete_powder",
+   "north": "gray_concrete_powder",
+   "south": "gray_concrete_powder",
+   "east": "gray_concrete_powder",
+   "west": "gray_concrete_powder"
+  },
+  "sound": "sand"
+ },
+ "light_gray_terracotta": {
+  "block": "minecraft:light_gray_terracotta",
+  "product": "minecraft:light_gray_terracotta",
+  "source": "block:light_gray_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "light_gray_terracotta",
+   "down": "light_gray_terracotta",
+   "north": "light_gray_terracotta",
+   "south": "light_gray_terracotta",
+   "east": "light_gray_terracotta",
+   "west": "light_gray_terracotta"
+  },
+  "sound": "terracotta"
+ },
+ "light_gray_concrete_powder": {
+  "block": "minecraft:light_gray_concrete_powder",
+  "product": "minecraft:light_gray_concrete_powder",
+  "source": "block:light_gray_concrete_powder",
+  "render": "opaque",
+  "faces": {
+   "up": "light_gray_concrete_powder",
+   "down": "light_gray_concrete_powder",
+   "north": "light_gray_concrete_powder",
+   "south": "light_gray_concrete_powder",
+   "east": "light_gray_concrete_powder",
+   "west": "light_gray_concrete_powder"
+  },
+  "sound": "sand"
+ },
+ "cyan_terracotta": {
+  "block": "minecraft:cyan_terracotta",
+  "product": "minecraft:cyan_terracotta",
+  "source": "block:cyan_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "cyan_terracotta",
+   "down": "cyan_terracotta",
+   "north": "cyan_terracotta",
+   "south": "cyan_terracotta",
+   "east": "cyan_terracotta",
+   "west": "cyan_terracotta"
+  },
+  "sound": "terracotta"
+ },
+ "cyan_concrete_powder": {
+  "block": "minecraft:cyan_concrete_powder",
+  "product": "minecraft:cyan_concrete_powder",
+  "source": "block:cyan_concrete_powder",
+  "render": "opaque",
+  "faces": {
+   "up": "cyan_concrete_powder",
+   "down": "cyan_concrete_powder",
+   "north": "cyan_concrete_powder",
+   "south": "cyan_concrete_powder",
+   "east": "cyan_concrete_powder",
+   "west": "cyan_concrete_powder"
+  },
+  "sound": "sand"
+ },
+ "purple_terracotta": {
+  "block": "minecraft:purple_terracotta",
+  "product": "minecraft:purple_terracotta",
+  "source": "block:purple_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "purple_terracotta",
+   "down": "purple_terracotta",
+   "north": "purple_terracotta",
+   "south": "purple_terracotta",
+   "east": "purple_terracotta",
+   "west": "purple_terracotta"
+  },
+  "sound": "terracotta"
+ },
+ "purple_concrete_powder": {
+  "block": "minecraft:purple_concrete_powder",
+  "product": "minecraft:purple_concrete_powder",
+  "source": "block:purple_concrete_powder",
+  "render": "opaque",
+  "faces": {
+   "up": "purple_concrete_powder",
+   "down": "purple_concrete_powder",
+   "north": "purple_concrete_powder",
+   "south": "purple_concrete_powder",
+   "east": "purple_concrete_powder",
+   "west": "purple_concrete_powder"
+  },
+  "sound": "sand"
+ },
+ "blue_terracotta": {
+  "block": "minecraft:blue_terracotta",
+  "product": "minecraft:blue_terracotta",
+  "source": "block:blue_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "blue_terracotta",
+   "down": "blue_terracotta",
+   "north": "blue_terracotta",
+   "south": "blue_terracotta",
+   "east": "blue_terracotta",
+   "west": "blue_terracotta"
+  },
+  "sound": "terracotta"
+ },
+ "blue_concrete_powder": {
+  "block": "minecraft:blue_concrete_powder",
+  "product": "minecraft:blue_concrete_powder",
+  "source": "block:blue_concrete_powder",
+  "render": "opaque",
+  "faces": {
+   "up": "blue_concrete_powder",
+   "down": "blue_concrete_powder",
+   "north": "blue_concrete_powder",
+   "south": "blue_concrete_powder",
+   "east": "blue_concrete_powder",
+   "west": "blue_concrete_powder"
+  },
+  "sound": "sand"
+ },
+ "brown_terracotta": {
+  "block": "minecraft:brown_terracotta",
+  "product": "minecraft:brown_terracotta",
+  "source": "block:brown_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "brown_terracotta",
+   "down": "brown_terracotta",
+   "north": "brown_terracotta",
+   "south": "brown_terracotta",
+   "east": "brown_terracotta",
+   "west": "brown_terracotta"
+  },
+  "sound": "terracotta"
+ },
+ "brown_concrete_powder": {
+  "block": "minecraft:brown_concrete_powder",
+  "product": "minecraft:brown_concrete_powder",
+  "source": "block:brown_concrete_powder",
+  "render": "opaque",
+  "faces": {
+   "up": "brown_concrete_powder",
+   "down": "brown_concrete_powder",
+   "north": "brown_concrete_powder",
+   "south": "brown_concrete_powder",
+   "east": "brown_concrete_powder",
+   "west": "brown_concrete_powder"
+  },
+  "sound": "sand"
+ },
+ "green_terracotta": {
+  "block": "minecraft:green_terracotta",
+  "product": "minecraft:green_terracotta",
+  "source": "block:green_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "green_terracotta",
+   "down": "green_terracotta",
+   "north": "green_terracotta",
+   "south": "green_terracotta",
+   "east": "green_terracotta",
+   "west": "green_terracotta"
+  },
+  "sound": "terracotta"
+ },
+ "green_concrete_powder": {
+  "block": "minecraft:green_concrete_powder",
+  "product": "minecraft:green_concrete_powder",
+  "source": "block:green_concrete_powder",
+  "render": "opaque",
+  "faces": {
+   "up": "green_concrete_powder",
+   "down": "green_concrete_powder",
+   "north": "green_concrete_powder",
+   "south": "green_concrete_powder",
+   "east": "green_concrete_powder",
+   "west": "green_concrete_powder"
+  },
+  "sound": "sand"
+ },
+ "red_terracotta": {
+  "block": "minecraft:red_terracotta",
+  "product": "minecraft:red_terracotta",
+  "source": "block:red_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "red_terracotta",
+   "down": "red_terracotta",
+   "north": "red_terracotta",
+   "south": "red_terracotta",
+   "east": "red_terracotta",
+   "west": "red_terracotta"
+  },
+  "sound": "terracotta"
+ },
+ "red_concrete_powder": {
+  "block": "minecraft:red_concrete_powder",
+  "product": "minecraft:red_concrete_powder",
+  "source": "block:red_concrete_powder",
+  "render": "opaque",
+  "faces": {
+   "up": "red_concrete_powder",
+   "down": "red_concrete_powder",
+   "north": "red_concrete_powder",
+   "south": "red_concrete_powder",
+   "east": "red_concrete_powder",
+   "west": "red_concrete_powder"
+  },
+  "sound": "sand"
+ },
+ "black_terracotta": {
+  "block": "minecraft:black_terracotta",
+  "product": "minecraft:black_terracotta",
+  "source": "block:black_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "black_terracotta",
+   "down": "black_terracotta",
+   "north": "black_terracotta",
+   "south": "black_terracotta",
+   "east": "black_terracotta",
+   "west": "black_terracotta"
+  },
+  "sound": "terracotta"
+ },
+ "black_concrete_powder": {
+  "block": "minecraft:black_concrete_powder",
+  "product": "minecraft:black_concrete_powder",
+  "source": "block:black_concrete_powder",
+  "render": "opaque",
+  "faces": {
+   "up": "black_concrete_powder",
+   "down": "black_concrete_powder",
+   "north": "black_concrete_powder",
+   "south": "black_concrete_powder",
+   "east": "black_concrete_powder",
+   "west": "black_concrete_powder"
+  },
+  "sound": "sand"
+ },
+ "gold": {
+  "block": "minecraft:gold_ore",
+  "product": "minecraft:raw_gold",
+  "source": "block:gold_ore",
+  "render": "opaque",
+  "faces": {
+   "up": "gold_ore",
+   "down": "gold_ore",
+   "north": "gold_ore",
+   "south": "gold_ore",
+   "east": "gold_ore",
+   "west": "gold_ore"
+  },
+  "sound": "stone"
+ },
+ "lapis": {
+  "block": "minecraft:lapis_ore",
+  "product": "minecraft:lapis_lazuli",
+  "source": "block:lapis_ore",
+  "render": "opaque",
+  "faces": {
+   "up": "lapis_ore",
+   "down": "lapis_ore",
+   "north": "lapis_ore",
+   "south": "lapis_ore",
+   "east": "lapis_ore",
+   "west": "lapis_ore"
+  },
+  "sound": "stone"
+ },
+ "coal_dropper": {
+  "block": "minecraft:coal_block",
+  "product": "minecraft:coal_block",
+  "source": "block:coal_block",
+  "render": "opaque",
+  "faces": {
+   "up": "coal_block",
+   "down": "coal_block",
+   "north": "coal_block",
+   "south": "coal_block",
+   "east": "coal_block",
+   "west": "coal_block"
+  },
+  "sound": "stone"
+ },
+ "netherrack": {
+  "block": "minecraft:netherrack",
+  "product": "minecraft:netherrack",
+  "source": "block:netherrack",
+  "render": "opaque",
+  "faces": {
+   "up": "netherrack",
+   "down": "netherrack",
+   "north": "netherrack",
+   "south": "netherrack",
+   "east": "netherrack",
+   "west": "netherrack"
+  },
+  "sound": "netherrack"
+ },
+ "soul_sand": {
+  "block": "minecraft:soul_sand",
+  "product": "minecraft:soul_sand",
+  "source": "block:soul_sand",
+  "render": "opaque",
+  "faces": {
+   "up": "soul_sand",
+   "down": "soul_sand",
+   "north": "soul_sand",
+   "south": "soul_sand",
+   "east": "soul_sand",
+   "west": "soul_sand"
+  },
+  "sound": "soul_sand"
+ },
+ "nether_wart": {
+  "block": "minecraft:nether_wart",
+  "product": "minecraft:nether_wart",
+  "source": "block:nether_wart",
+  "render": "alpha_test",
+  "faces": {
+   "up": "nether_wart#3",
+   "down": "nether_wart#3",
+   "north": "nether_wart#3",
+   "south": "nether_wart#3",
+   "east": "nether_wart#3",
+   "west": "nether_wart#3"
+  },
+  "sound": "nether_wart"
+ },
+ "glowstone": {
+  "block": "minecraft:glowstone",
+  "product": "minecraft:glowstone",
+  "source": "block:glowstone",
+  "render": "opaque",
+  "faces": {
+   "up": "glowstone",
+   "down": "glowstone",
+   "north": "glowstone",
+   "south": "glowstone",
+   "east": "glowstone",
+   "west": "glowstone"
+  },
+  "light": 15,
+  "sound": "glass"
+ },
+ "magma": {
+  "block": "minecraft:magma",
+  "product": "minecraft:magma",
+  "source": "block:magma",
+  "render": "opaque",
+  "faces": {
+   "up": "magma",
+   "down": "magma",
+   "north": "magma",
+   "south": "magma",
+   "east": "magma",
+   "west": "magma"
+  },
+  "light": 3,
+  "sound": "stone"
+ },
+ "nether_bricks": {
+  "block": "minecraft:nether_brick",
+  "product": "minecraft:nether_brick",
+  "source": "block:nether_brick",
+  "render": "opaque",
+  "faces": {
+   "up": "nether_brick",
+   "down": "nether_brick",
+   "north": "nether_brick",
+   "south": "nether_brick",
+   "east": "nether_brick",
+   "west": "nether_brick"
+  },
+  "sound": "nether_brick"
+ },
+ "nether_brick_fence": {
+  "block": "minecraft:nether_brick_fence",
+  "product": "minecraft:nether_brick_fence",
+  "source": "block:nether_brick_fence",
+  "render": "opaque",
+  "faces": {
+   "up": "nether_brick",
+   "down": "nether_brick",
+   "north": "nether_brick",
+   "south": "nether_brick",
+   "east": "nether_brick",
+   "west": "nether_brick"
+  },
+  "sound": "nether_brick"
+ },
+ "nether_brick_slab": {
+  "block": "minecraft:nether_brick_slab",
+  "product": "minecraft:nether_brick_slab",
+  "source": "block:nether_brick_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "nether_brick_slab",
+   "down": "nether_brick_slab",
+   "north": "nether_brick_slab",
+   "south": "nether_brick_slab",
+   "east": "nether_brick_slab",
+   "west": "nether_brick_slab"
+  },
+  "sound": "nether_brick"
+ },
+ "nether_brick_stairs": {
+  "block": "minecraft:nether_brick_stairs",
+  "product": "minecraft:nether_brick_stairs",
+  "source": "block:nether_brick_stairs",
+  "render": "opaque",
+  "faces": {
+   "up": "nether_brick",
+   "down": "nether_brick",
+   "north": "nether_brick",
+   "south": "nether_brick",
+   "east": "nether_brick",
+   "west": "nether_brick"
+  },
+  "sound": "nether_brick"
+ },
+ "nether_wart_block": {
+  "block": "minecraft:nether_wart_block",
+  "product": "minecraft:nether_wart_block",
+  "source": "block:nether_wart_block",
+  "render": "opaque",
+  "faces": {
+   "up": "nether_wart_block",
+   "down": "nether_wart_block",
+   "north": "nether_wart_block",
+   "south": "nether_wart_block",
+   "east": "nether_wart_block",
+   "west": "nether_wart_block"
+  },
+  "sound": "nether_wart"
+ },
+ "red_nether_bricks": {
+  "block": "minecraft:red_nether_brick",
+  "product": "minecraft:red_nether_brick",
+  "source": "block:red_nether_brick",
+  "render": "opaque",
+  "faces": {
+   "up": "red_nether_brick",
+   "down": "red_nether_brick",
+   "north": "red_nether_brick",
+   "south": "red_nether_brick",
+   "east": "red_nether_brick",
+   "west": "red_nether_brick"
+  },
+  "sound": "nether_brick"
+ },
+ "quartz": {
+  "block": "minecraft:quartz_ore",
+  "product": "minecraft:quartz",
+  "source": "block:quartz_ore",
+  "render": "opaque",
+  "faces": {
+   "up": "quartz_ore",
+   "down": "quartz_ore",
+   "north": "quartz_ore",
+   "south": "quartz_ore",
+   "east": "quartz_ore",
+   "west": "quartz_ore"
+  },
+  "sound": "nether_gold_ore"
+ },
+ "redstone_lamp": {
+  "block": "minecraft:redstone_lamp",
+  "product": "minecraft:redstone_lamp",
+  "source": "block:redstone_lamp",
+  "render": "opaque",
+  "faces": {
+   "up": "redstone_lamp_off",
+   "down": "redstone_lamp_off",
+   "north": "redstone_lamp_off",
+   "south": "redstone_lamp_off",
+   "east": "redstone_lamp_off",
+   "west": "redstone_lamp_off"
+  },
+  "sound": "glass"
+ },
+ "unpowered_repeater": {
+  "block": "minecraft:unpowered_repeater",
+  "product": "minecraft:repeater",
+  "source": "block:unpowered_repeater",
+  "render": "opaque",
+  "faces": {
+   "up": "repeater_up",
+   "down": "repeater_floor",
+   "north": "repeater_floor",
+   "south": "repeater_floor",
+   "east": "repeater_floor",
+   "west": "repeater_floor"
+  },
+  "sound": "wood"
+ },
+ "unpowered_comparator": {
+  "block": "minecraft:unpowered_comparator",
+  "product": "minecraft:comparator",
+  "source": "block:unpowered_comparator",
+  "render": "opaque",
+  "faces": {
+   "up": "comparator_up",
+   "down": "comparator_stone_slab",
+   "north": "comparator_stone_slab",
+   "south": "comparator_stone_slab",
+   "east": "comparator_stone_slab",
+   "west": "comparator_stone_slab"
+  },
+  "sound": "comparator"
+ },
+ "daylight_detector": {
+  "block": "minecraft:daylight_detector",
+  "product": "minecraft:daylight_detector",
+  "source": "block:daylight_detector",
+  "render": "opaque",
+  "faces": {
+   "up": "daylight_detector_top",
+   "down": "daylight_detector_side",
+   "north": "daylight_detector_side",
+   "south": "daylight_detector_side",
+   "east": "daylight_detector_side",
+   "west": "daylight_detector_side"
+  },
+  "sound": "wood"
+ },
+ "dropper": {
+  "block": "minecraft:dropper",
+  "product": "minecraft:dropper",
+  "source": "block:dropper",
+  "render": "opaque",
+  "faces": {
+   "up": "dropper_top",
+   "down": "dropper_top",
+   "north": "dropper_side",
+   "south": "dropper_front_horizontal",
+   "east": "dropper_side",
+   "west": "dropper_side"
+  },
+  "sound": "stone"
+ },
+ "dispenser": {
+  "block": "minecraft:dispenser",
+  "product": "minecraft:dispenser",
+  "source": "block:dispenser",
+  "render": "opaque",
+  "faces": {
+   "up": "dispenser_top",
+   "down": "dispenser_top",
+   "north": "dispenser_side",
+   "south": "dispenser_front_horizontal",
+   "east": "dispenser_side",
+   "west": "dispenser_side"
+  },
+  "sound": "stone"
+ },
+ "observer": {
+  "block": "minecraft:observer",
+  "product": "minecraft:observer",
+  "source": "block:observer",
+  "render": "opaque",
+  "faces": {
+   "up": "observer_top",
+   "down": "observer_bottom",
+   "north": "observer_north",
+   "south": "observer_south",
+   "east": "observer_east",
+   "west": "observer_west"
+  },
+  "sound": "metal"
+ },
+ "redstone": {
+  "block": "minecraft:redstone_ore",
+  "product": "minecraft:redstone",
+  "source": "block:redstone_ore",
+  "render": "opaque",
+  "faces": {
+   "up": "redstone_ore",
+   "down": "redstone_ore",
+   "north": "redstone_ore",
+   "south": "redstone_ore",
+   "east": "redstone_ore",
+   "west": "redstone_ore"
+  },
+  "sound": "stone"
+ },
+ "piston": {
+  "block": "minecraft:piston",
+  "product": "minecraft:piston",
+  "source": "block:piston",
+  "render": "opaque",
+  "faces": {
+   "up": "piston_top_normal",
+   "down": "piston_bottom",
+   "north": "piston_side",
+   "south": "piston_side",
+   "east": "piston_side",
+   "west": "piston_side"
+  },
+  "sound": "stone"
+ },
+ "sticky_piston": {
+  "block": "minecraft:sticky_piston",
+  "product": "minecraft:sticky_piston",
+  "source": "block:sticky_piston",
+  "render": "opaque",
+  "faces": {
+   "up": "piston_top_sticky",
+   "down": "piston_bottom",
+   "north": "piston_side",
+   "south": "piston_side",
+   "east": "piston_side",
+   "west": "piston_side"
+  },
+  "sound": "stone"
+ },
+ "light_weighted_pressure_plate": {
+  "block": "minecraft:light_weighted_pressure_plate",
+  "product": "minecraft:light_weighted_pressure_plate",
+  "source": "block:light_weighted_pressure_plate",
+  "render": "opaque",
+  "faces": {
+   "up": "gold_block",
+   "down": "gold_block",
+   "north": "gold_block",
+   "south": "gold_block",
+   "east": "gold_block",
+   "west": "gold_block"
+  },
+  "sound": "metal"
+ },
+ "white_concrete": {
+  "block": "minecraft:white_concrete",
+  "product": "minecraft:white_concrete",
+  "source": "block:white_concrete",
+  "render": "opaque",
+  "faces": {
+   "up": "white_concrete",
+   "down": "white_concrete",
+   "north": "white_concrete",
+   "south": "white_concrete",
+   "east": "white_concrete",
+   "west": "white_concrete"
+  },
+  "sound": "stone"
+ },
+ "white_stained_glass": {
+  "block": "minecraft:white_stained_glass",
+  "product": "minecraft:white_stained_glass",
+  "source": "block:white_stained_glass",
+  "render": "blend",
+  "faces": {
+   "up": "white_stained_glass",
+   "down": "white_stained_glass",
+   "north": "white_stained_glass",
+   "south": "white_stained_glass",
+   "east": "white_stained_glass",
+   "west": "white_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "white_stained_glass_pane": {
+  "block": "minecraft:white_stained_glass_pane",
+  "product": "minecraft:white_stained_glass_pane",
+  "source": "block:white_stained_glass_pane",
+  "render": "blend",
+  "faces": {
+   "up": "white_stained_glass",
+   "down": "white_stained_glass",
+   "north": "white_stained_glass",
+   "south": "white_stained_glass",
+   "east": "white_stained_glass_pane_top",
+   "west": "white_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "orange_concrete": {
+  "block": "minecraft:orange_concrete",
+  "product": "minecraft:orange_concrete",
+  "source": "block:orange_concrete",
+  "render": "opaque",
+  "faces": {
+   "up": "orange_concrete",
+   "down": "orange_concrete",
+   "north": "orange_concrete",
+   "south": "orange_concrete",
+   "east": "orange_concrete",
+   "west": "orange_concrete"
+  },
+  "sound": "stone"
+ },
+ "orange_stained_glass": {
+  "block": "minecraft:orange_stained_glass",
+  "product": "minecraft:orange_stained_glass",
+  "source": "block:orange_stained_glass",
+  "render": "blend",
+  "faces": {
+   "up": "orange_stained_glass",
+   "down": "orange_stained_glass",
+   "north": "orange_stained_glass",
+   "south": "orange_stained_glass",
+   "east": "orange_stained_glass",
+   "west": "orange_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "orange_stained_glass_pane": {
+  "block": "minecraft:orange_stained_glass_pane",
+  "product": "minecraft:orange_stained_glass_pane",
+  "source": "block:orange_stained_glass_pane",
+  "render": "blend",
+  "faces": {
+   "up": "orange_stained_glass",
+   "down": "orange_stained_glass",
+   "north": "orange_stained_glass",
+   "south": "orange_stained_glass",
+   "east": "orange_stained_glass_pane_top",
+   "west": "orange_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "magenta_concrete": {
+  "block": "minecraft:magenta_concrete",
+  "product": "minecraft:magenta_concrete",
+  "source": "block:magenta_concrete",
+  "render": "opaque",
+  "faces": {
+   "up": "magenta_concrete",
+   "down": "magenta_concrete",
+   "north": "magenta_concrete",
+   "south": "magenta_concrete",
+   "east": "magenta_concrete",
+   "west": "magenta_concrete"
+  },
+  "sound": "stone"
+ },
+ "magenta_stained_glass": {
+  "block": "minecraft:magenta_stained_glass",
+  "product": "minecraft:magenta_stained_glass",
+  "source": "block:magenta_stained_glass",
+  "render": "blend",
+  "faces": {
+   "up": "magenta_stained_glass",
+   "down": "magenta_stained_glass",
+   "north": "magenta_stained_glass",
+   "south": "magenta_stained_glass",
+   "east": "magenta_stained_glass",
+   "west": "magenta_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "magenta_stained_glass_pane": {
+  "block": "minecraft:magenta_stained_glass_pane",
+  "product": "minecraft:magenta_stained_glass_pane",
+  "source": "block:magenta_stained_glass_pane",
+  "render": "blend",
+  "faces": {
+   "up": "magenta_stained_glass",
+   "down": "magenta_stained_glass",
+   "north": "magenta_stained_glass",
+   "south": "magenta_stained_glass",
+   "east": "magenta_stained_glass_pane_top",
+   "west": "magenta_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "light_blue_concrete": {
+  "block": "minecraft:light_blue_concrete",
+  "product": "minecraft:light_blue_concrete",
+  "source": "block:light_blue_concrete",
+  "render": "opaque",
+  "faces": {
+   "up": "light_blue_concrete",
+   "down": "light_blue_concrete",
+   "north": "light_blue_concrete",
+   "south": "light_blue_concrete",
+   "east": "light_blue_concrete",
+   "west": "light_blue_concrete"
+  },
+  "sound": "stone"
+ },
+ "light_blue_stained_glass": {
+  "block": "minecraft:light_blue_stained_glass",
+  "product": "minecraft:light_blue_stained_glass",
+  "source": "block:light_blue_stained_glass",
+  "render": "blend",
+  "faces": {
+   "up": "light_blue_stained_glass",
+   "down": "light_blue_stained_glass",
+   "north": "light_blue_stained_glass",
+   "south": "light_blue_stained_glass",
+   "east": "light_blue_stained_glass",
+   "west": "light_blue_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "light_blue_stained_glass_pane": {
+  "block": "minecraft:light_blue_stained_glass_pane",
+  "product": "minecraft:light_blue_stained_glass_pane",
+  "source": "block:light_blue_stained_glass_pane",
+  "render": "blend",
+  "faces": {
+   "up": "light_blue_stained_glass",
+   "down": "light_blue_stained_glass",
+   "north": "light_blue_stained_glass",
+   "south": "light_blue_stained_glass",
+   "east": "light_blue_stained_glass_pane_top",
+   "west": "light_blue_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "yellow_concrete": {
+  "block": "minecraft:yellow_concrete",
+  "product": "minecraft:yellow_concrete",
+  "source": "block:yellow_concrete",
+  "render": "opaque",
+  "faces": {
+   "up": "yellow_concrete",
+   "down": "yellow_concrete",
+   "north": "yellow_concrete",
+   "south": "yellow_concrete",
+   "east": "yellow_concrete",
+   "west": "yellow_concrete"
+  },
+  "sound": "stone"
+ },
+ "yellow_stained_glass": {
+  "block": "minecraft:yellow_stained_glass",
+  "product": "minecraft:yellow_stained_glass",
+  "source": "block:yellow_stained_glass",
+  "render": "blend",
+  "faces": {
+   "up": "yellow_stained_glass",
+   "down": "yellow_stained_glass",
+   "north": "yellow_stained_glass",
+   "south": "yellow_stained_glass",
+   "east": "yellow_stained_glass",
+   "west": "yellow_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "nether_brick_double_slab": {
+  "block": "minecraft:nether_brick_double_slab",
+  "product": "minecraft:nether_brick_slab",
+  "source": "block:nether_brick_double_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "nether_brick_slab",
+   "down": "nether_brick_slab",
+   "north": "nether_brick_slab",
+   "south": "nether_brick_slab",
+   "east": "nether_brick_slab",
+   "west": "nether_brick_slab"
+  },
+  "sound": "stone"
+ },
+ "yellow_stained_glass_pane": {
+  "block": "minecraft:yellow_stained_glass_pane",
+  "product": "minecraft:yellow_stained_glass_pane",
+  "source": "block:yellow_stained_glass_pane",
+  "render": "blend",
+  "faces": {
+   "up": "yellow_stained_glass",
+   "down": "yellow_stained_glass",
+   "north": "yellow_stained_glass",
+   "south": "yellow_stained_glass",
+   "east": "yellow_stained_glass_pane_top",
+   "west": "yellow_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "lime_concrete": {
+  "block": "minecraft:lime_concrete",
+  "product": "minecraft:lime_concrete",
+  "source": "block:lime_concrete",
+  "render": "opaque",
+  "faces": {
+   "up": "lime_concrete",
+   "down": "lime_concrete",
+   "north": "lime_concrete",
+   "south": "lime_concrete",
+   "east": "lime_concrete",
+   "west": "lime_concrete"
+  },
+  "sound": "stone"
+ },
+ "lime_stained_glass": {
+  "block": "minecraft:lime_stained_glass",
+  "product": "minecraft:lime_stained_glass",
+  "source": "block:lime_stained_glass",
+  "render": "blend",
+  "faces": {
+   "up": "lime_stained_glass",
+   "down": "lime_stained_glass",
+   "north": "lime_stained_glass",
+   "south": "lime_stained_glass",
+   "east": "lime_stained_glass",
+   "west": "lime_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "lime_stained_glass_pane": {
+  "block": "minecraft:lime_stained_glass_pane",
+  "product": "minecraft:lime_stained_glass_pane",
+  "source": "block:lime_stained_glass_pane",
+  "render": "blend",
+  "faces": {
+   "up": "lime_stained_glass",
+   "down": "lime_stained_glass",
+   "north": "lime_stained_glass",
+   "south": "lime_stained_glass",
+   "east": "lime_stained_glass_pane_top",
+   "west": "lime_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "pink_concrete": {
+  "block": "minecraft:pink_concrete",
+  "product": "minecraft:pink_concrete",
+  "source": "block:pink_concrete",
+  "render": "opaque",
+  "faces": {
+   "up": "pink_concrete",
+   "down": "pink_concrete",
+   "north": "pink_concrete",
+   "south": "pink_concrete",
+   "east": "pink_concrete",
+   "west": "pink_concrete"
+  },
+  "sound": "stone"
+ },
+ "pink_stained_glass": {
+  "block": "minecraft:pink_stained_glass",
+  "product": "minecraft:pink_stained_glass",
+  "source": "block:pink_stained_glass",
+  "render": "blend",
+  "faces": {
+   "up": "pink_stained_glass",
+   "down": "pink_stained_glass",
+   "north": "pink_stained_glass",
+   "south": "pink_stained_glass",
+   "east": "pink_stained_glass",
+   "west": "pink_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "pink_stained_glass_pane": {
+  "block": "minecraft:pink_stained_glass_pane",
+  "product": "minecraft:pink_stained_glass_pane",
+  "source": "block:pink_stained_glass_pane",
+  "render": "blend",
+  "faces": {
+   "up": "pink_stained_glass",
+   "down": "pink_stained_glass",
+   "north": "pink_stained_glass",
+   "south": "pink_stained_glass",
+   "east": "pink_stained_glass_pane_top",
+   "west": "pink_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "daylight_detector_inverted": {
+  "block": "minecraft:daylight_detector_inverted",
+  "product": "minecraft:daylight_detector",
+  "source": "block:daylight_detector_inverted",
+  "render": "opaque",
+  "faces": {
+   "up": "daylight_detector_top",
+   "down": "daylight_detector_side",
+   "north": "daylight_detector_side",
+   "south": "daylight_detector_side",
+   "east": "daylight_detector_side",
+   "west": "daylight_detector_side"
+  },
+  "sound": "wood"
+ },
+ "gray_concrete": {
+  "block": "minecraft:gray_concrete",
+  "product": "minecraft:gray_concrete",
+  "source": "block:gray_concrete",
+  "render": "opaque",
+  "faces": {
+   "up": "gray_concrete",
+   "down": "gray_concrete",
+   "north": "gray_concrete",
+   "south": "gray_concrete",
+   "east": "gray_concrete",
+   "west": "gray_concrete"
+  },
+  "sound": "stone"
+ },
+ "gray_stained_glass": {
+  "block": "minecraft:gray_stained_glass",
+  "product": "minecraft:gray_stained_glass",
+  "source": "block:gray_stained_glass",
+  "render": "blend",
+  "faces": {
+   "up": "gray_stained_glass",
+   "down": "gray_stained_glass",
+   "north": "gray_stained_glass",
+   "south": "gray_stained_glass",
+   "east": "gray_stained_glass",
+   "west": "gray_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "gray_stained_glass_pane": {
+  "block": "minecraft:gray_stained_glass_pane",
+  "product": "minecraft:gray_stained_glass_pane",
+  "source": "block:gray_stained_glass_pane",
+  "render": "blend",
+  "faces": {
+   "up": "gray_stained_glass",
+   "down": "gray_stained_glass",
+   "north": "gray_stained_glass",
+   "south": "gray_stained_glass",
+   "east": "gray_stained_glass_pane_top",
+   "west": "gray_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "light_gray_concrete": {
+  "block": "minecraft:light_gray_concrete",
+  "product": "minecraft:light_gray_concrete",
+  "source": "block:light_gray_concrete",
+  "render": "opaque",
+  "faces": {
+   "up": "light_gray_concrete",
+   "down": "light_gray_concrete",
+   "north": "light_gray_concrete",
+   "south": "light_gray_concrete",
+   "east": "light_gray_concrete",
+   "west": "light_gray_concrete"
+  },
+  "sound": "stone"
+ },
+ "light_gray_stained_glass": {
+  "block": "minecraft:light_gray_stained_glass",
+  "product": "minecraft:light_gray_stained_glass",
+  "source": "block:light_gray_stained_glass",
+  "render": "blend",
+  "faces": {
+   "up": "light_gray_stained_glass",
+   "down": "light_gray_stained_glass",
+   "north": "light_gray_stained_glass",
+   "south": "light_gray_stained_glass",
+   "east": "light_gray_stained_glass",
+   "west": "light_gray_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "light_gray_stained_glass_pane": {
+  "block": "minecraft:light_gray_stained_glass_pane",
+  "product": "minecraft:light_gray_stained_glass_pane",
+  "source": "block:light_gray_stained_glass_pane",
+  "render": "blend",
+  "faces": {
+   "up": "light_gray_stained_glass",
+   "down": "light_gray_stained_glass",
+   "north": "light_gray_stained_glass",
+   "south": "light_gray_stained_glass",
+   "east": "light_gray_stained_glass_pane_top",
+   "west": "light_gray_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "cyan_concrete": {
+  "block": "minecraft:cyan_concrete",
+  "product": "minecraft:cyan_concrete",
+  "source": "block:cyan_concrete",
+  "render": "opaque",
+  "faces": {
+   "up": "cyan_concrete",
+   "down": "cyan_concrete",
+   "north": "cyan_concrete",
+   "south": "cyan_concrete",
+   "east": "cyan_concrete",
+   "west": "cyan_concrete"
+  },
+  "sound": "stone"
+ },
+ "cyan_stained_glass": {
+  "block": "minecraft:cyan_stained_glass",
+  "product": "minecraft:cyan_stained_glass",
+  "source": "block:cyan_stained_glass",
+  "render": "blend",
+  "faces": {
+   "up": "cyan_stained_glass",
+   "down": "cyan_stained_glass",
+   "north": "cyan_stained_glass",
+   "south": "cyan_stained_glass",
+   "east": "cyan_stained_glass",
+   "west": "cyan_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "cyan_stained_glass_pane": {
+  "block": "minecraft:cyan_stained_glass_pane",
+  "product": "minecraft:cyan_stained_glass_pane",
+  "source": "block:cyan_stained_glass_pane",
+  "render": "blend",
+  "faces": {
+   "up": "cyan_stained_glass",
+   "down": "cyan_stained_glass",
+   "north": "cyan_stained_glass",
+   "south": "cyan_stained_glass",
+   "east": "cyan_stained_glass_pane_top",
+   "west": "cyan_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "purple_concrete": {
+  "block": "minecraft:purple_concrete",
+  "product": "minecraft:purple_concrete",
+  "source": "block:purple_concrete",
+  "render": "opaque",
+  "faces": {
+   "up": "purple_concrete",
+   "down": "purple_concrete",
+   "north": "purple_concrete",
+   "south": "purple_concrete",
+   "east": "purple_concrete",
+   "west": "purple_concrete"
+  },
+  "sound": "stone"
+ },
+ "purple_stained_glass": {
+  "block": "minecraft:purple_stained_glass",
+  "product": "minecraft:purple_stained_glass",
+  "source": "block:purple_stained_glass",
+  "render": "blend",
+  "faces": {
+   "up": "purple_stained_glass",
+   "down": "purple_stained_glass",
+   "north": "purple_stained_glass",
+   "south": "purple_stained_glass",
+   "east": "purple_stained_glass",
+   "west": "purple_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "purple_stained_glass_pane": {
+  "block": "minecraft:purple_stained_glass_pane",
+  "product": "minecraft:purple_stained_glass_pane",
+  "source": "block:purple_stained_glass_pane",
+  "render": "blend",
+  "faces": {
+   "up": "purple_stained_glass",
+   "down": "purple_stained_glass",
+   "north": "purple_stained_glass",
+   "south": "purple_stained_glass",
+   "east": "purple_stained_glass_pane_top",
+   "west": "purple_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "blue_concrete": {
+  "block": "minecraft:blue_concrete",
+  "product": "minecraft:blue_concrete",
+  "source": "block:blue_concrete",
+  "render": "opaque",
+  "faces": {
+   "up": "blue_concrete",
+   "down": "blue_concrete",
+   "north": "blue_concrete",
+   "south": "blue_concrete",
+   "east": "blue_concrete",
+   "west": "blue_concrete"
+  },
+  "sound": "stone"
+ },
+ "blue_stained_glass": {
+  "block": "minecraft:blue_stained_glass",
+  "product": "minecraft:blue_stained_glass",
+  "source": "block:blue_stained_glass",
+  "render": "blend",
+  "faces": {
+   "up": "blue_stained_glass",
+   "down": "blue_stained_glass",
+   "north": "blue_stained_glass",
+   "south": "blue_stained_glass",
+   "east": "blue_stained_glass",
+   "west": "blue_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "blue_stained_glass_pane": {
+  "block": "minecraft:blue_stained_glass_pane",
+  "product": "minecraft:blue_stained_glass_pane",
+  "source": "block:blue_stained_glass_pane",
+  "render": "blend",
+  "faces": {
+   "up": "blue_stained_glass",
+   "down": "blue_stained_glass",
+   "north": "blue_stained_glass",
+   "south": "blue_stained_glass",
+   "east": "blue_stained_glass_pane_top",
+   "west": "blue_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "brown_concrete": {
+  "block": "minecraft:brown_concrete",
+  "product": "minecraft:brown_concrete",
+  "source": "block:brown_concrete",
+  "render": "opaque",
+  "faces": {
+   "up": "brown_concrete",
+   "down": "brown_concrete",
+   "north": "brown_concrete",
+   "south": "brown_concrete",
+   "east": "brown_concrete",
+   "west": "brown_concrete"
+  },
+  "sound": "stone"
+ },
+ "brown_stained_glass": {
+  "block": "minecraft:brown_stained_glass",
+  "product": "minecraft:brown_stained_glass",
+  "source": "block:brown_stained_glass",
+  "render": "blend",
+  "faces": {
+   "up": "brown_stained_glass",
+   "down": "brown_stained_glass",
+   "north": "brown_stained_glass",
+   "south": "brown_stained_glass",
+   "east": "brown_stained_glass",
+   "west": "brown_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "brown_stained_glass_pane": {
+  "block": "minecraft:brown_stained_glass_pane",
+  "product": "minecraft:brown_stained_glass_pane",
+  "source": "block:brown_stained_glass_pane",
+  "render": "blend",
+  "faces": {
+   "up": "brown_stained_glass",
+   "down": "brown_stained_glass",
+   "north": "brown_stained_glass",
+   "south": "brown_stained_glass",
+   "east": "brown_stained_glass_pane_top",
+   "west": "brown_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "green_concrete": {
+  "block": "minecraft:green_concrete",
+  "product": "minecraft:green_concrete",
+  "source": "block:green_concrete",
+  "render": "opaque",
+  "faces": {
+   "up": "green_concrete",
+   "down": "green_concrete",
+   "north": "green_concrete",
+   "south": "green_concrete",
+   "east": "green_concrete",
+   "west": "green_concrete"
+  },
+  "sound": "stone"
+ },
+ "green_stained_glass": {
+  "block": "minecraft:green_stained_glass",
+  "product": "minecraft:green_stained_glass",
+  "source": "block:green_stained_glass",
+  "render": "blend",
+  "faces": {
+   "up": "green_stained_glass",
+   "down": "green_stained_glass",
+   "north": "green_stained_glass",
+   "south": "green_stained_glass",
+   "east": "green_stained_glass",
+   "west": "green_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "green_stained_glass_pane": {
+  "block": "minecraft:green_stained_glass_pane",
+  "product": "minecraft:green_stained_glass_pane",
+  "source": "block:green_stained_glass_pane",
+  "render": "blend",
+  "faces": {
+   "up": "green_stained_glass",
+   "down": "green_stained_glass",
+   "north": "green_stained_glass",
+   "south": "green_stained_glass",
+   "east": "green_stained_glass_pane_top",
+   "west": "green_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "red_concrete": {
+  "block": "minecraft:red_concrete",
+  "product": "minecraft:red_concrete",
+  "source": "block:red_concrete",
+  "render": "opaque",
+  "faces": {
+   "up": "red_concrete",
+   "down": "red_concrete",
+   "north": "red_concrete",
+   "south": "red_concrete",
+   "east": "red_concrete",
+   "west": "red_concrete"
+  },
+  "sound": "stone"
+ },
+ "red_stained_glass": {
+  "block": "minecraft:red_stained_glass",
+  "product": "minecraft:red_stained_glass",
+  "source": "block:red_stained_glass",
+  "render": "blend",
+  "faces": {
+   "up": "red_stained_glass",
+   "down": "red_stained_glass",
+   "north": "red_stained_glass",
+   "south": "red_stained_glass",
+   "east": "red_stained_glass",
+   "west": "red_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "red_stained_glass_pane": {
+  "block": "minecraft:red_stained_glass_pane",
+  "product": "minecraft:red_stained_glass_pane",
+  "source": "block:red_stained_glass_pane",
+  "render": "blend",
+  "faces": {
+   "up": "red_stained_glass",
+   "down": "red_stained_glass",
+   "north": "red_stained_glass",
+   "south": "red_stained_glass",
+   "east": "red_stained_glass_pane_top",
+   "west": "red_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "black_concrete": {
+  "block": "minecraft:black_concrete",
+  "product": "minecraft:black_concrete",
+  "source": "block:black_concrete",
+  "render": "opaque",
+  "faces": {
+   "up": "black_concrete",
+   "down": "black_concrete",
+   "north": "black_concrete",
+   "south": "black_concrete",
+   "east": "black_concrete",
+   "west": "black_concrete"
+  },
+  "sound": "stone"
+ },
+ "black_stained_glass": {
+  "block": "minecraft:black_stained_glass",
+  "product": "minecraft:black_stained_glass",
+  "source": "block:black_stained_glass",
+  "render": "blend",
+  "faces": {
+   "up": "black_stained_glass",
+   "down": "black_stained_glass",
+   "north": "black_stained_glass",
+   "south": "black_stained_glass",
+   "east": "black_stained_glass",
+   "west": "black_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "black_stained_glass_pane": {
+  "block": "minecraft:black_stained_glass_pane",
+  "product": "minecraft:black_stained_glass_pane",
+  "source": "block:black_stained_glass_pane",
+  "render": "blend",
+  "faces": {
+   "up": "black_stained_glass",
+   "down": "black_stained_glass",
+   "north": "black_stained_glass",
+   "south": "black_stained_glass",
+   "east": "black_stained_glass_pane_top",
+   "west": "black_stained_glass"
+  },
+  "sound": "glass"
+ },
+ "quartz_block": {
+  "block": "minecraft:quartz_block",
+  "product": "minecraft:quartz_block",
+  "source": "block:quartz_block",
+  "render": "opaque",
+  "faces": {
+   "up": "flattened_quartz_block_top",
+   "down": "flattened_quartz_block_top",
+   "north": "flattened_quartz_block_side",
+   "south": "flattened_quartz_block_side",
+   "east": "flattened_quartz_block_side",
+   "west": "flattened_quartz_block_side"
+  },
+  "sound": "stone"
+ },
+ "chiseled_quartz": {
+  "block": "minecraft:chiseled_quartz_block",
+  "product": "minecraft:chiseled_quartz_block",
+  "source": "block:chiseled_quartz_block",
+  "render": "opaque",
+  "faces": {
+   "up": "chiseled_quartz_block_top",
+   "down": "chiseled_quartz_block_top",
+   "north": "chiseled_quartz_block_side",
+   "south": "chiseled_quartz_block_side",
+   "east": "chiseled_quartz_block_side",
+   "west": "chiseled_quartz_block_side"
+  },
+  "sound": "stone"
+ },
+ "quartz_pillar": {
+  "block": "minecraft:quartz_pillar",
+  "product": "minecraft:quartz_pillar",
+  "source": "block:quartz_pillar",
+  "render": "opaque",
+  "faces": {
+   "up": "quartz_pillar_top",
+   "down": "quartz_pillar_top",
+   "north": "quartz_pillar_side",
+   "south": "quartz_pillar_side",
+   "east": "quartz_pillar_side",
+   "west": "quartz_pillar_side"
+  },
+  "sound": "stone"
+ },
+ "quartz_slab": {
+  "block": "minecraft:quartz_slab",
+  "product": "minecraft:quartz_slab",
+  "source": "block:quartz_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "quartz_slab_top",
+   "down": "quartz_slab_bottom",
+   "north": "quartz_slab_side",
+   "south": "quartz_slab_side",
+   "east": "quartz_slab_side",
+   "west": "quartz_slab_side"
+  },
+  "sound": "stone"
+ },
+ "quartz_stairs": {
+  "block": "minecraft:quartz_stairs",
+  "product": "minecraft:quartz_stairs",
+  "source": "block:quartz_stairs",
+  "render": "opaque",
+  "faces": {
+   "up": "stair_quartz_block_top",
+   "down": "stair_quartz_block_bottom",
+   "north": "stair_quartz_block_side",
+   "south": "stair_quartz_block_side",
+   "east": "stair_quartz_block_side",
+   "west": "stair_quartz_block_side"
+  },
+  "sound": "stone"
+ },
+ "iron_dropper": {
+  "block": "minecraft:iron_block",
+  "product": "minecraft:iron_block",
+  "source": "block:iron_block",
+  "render": "opaque",
+  "faces": {
+   "up": "iron_block",
+   "down": "iron_block",
+   "north": "iron_block",
+   "south": "iron_block",
+   "east": "iron_block",
+   "west": "iron_block"
+  },
+  "sound": "iron"
+ },
+ "iron_bars": {
+  "block": "minecraft:iron_bars",
+  "product": "minecraft:iron_bars",
+  "source": "block:iron_bars",
+  "render": "alpha_test",
+  "faces": {
+   "up": "iron_bars",
+   "down": "iron_bars",
+   "north": "iron_bars",
+   "south": "iron_bars",
+   "east": "iron_bars_edge",
+   "west": "iron_bars"
+  },
+  "sound": "iron"
+ },
+ "iron_door": {
+  "block": "minecraft:iron_door",
+  "product": "minecraft:iron_door",
+  "source": "block:iron_door",
+  "render": "alpha_test",
+  "faces": {
+   "up": "door_lower#6",
+   "down": "door_lower#6",
+   "north": "door_upper#6",
+   "south": "door_upper#6",
+   "east": "door_upper#6",
+   "west": "door_upper#6"
+  },
+  "sound": "iron"
+ },
+ "iron_trapdoor": {
+  "block": "minecraft:iron_trapdoor",
+  "product": "minecraft:iron_trapdoor",
+  "source": "block:iron_trapdoor",
+  "render": "alpha_test",
+  "faces": {
+   "up": "iron_trapdoor",
+   "down": "iron_trapdoor",
+   "north": "iron_trapdoor",
+   "south": "iron_trapdoor",
+   "east": "iron_trapdoor",
+   "west": "iron_trapdoor"
+  },
+  "sound": "iron"
+ },
+ "heavy_weighted_pressure_plate": {
+  "block": "minecraft:heavy_weighted_pressure_plate",
+  "product": "minecraft:heavy_weighted_pressure_plate",
+  "source": "block:heavy_weighted_pressure_plate",
+  "render": "opaque",
+  "faces": {
+   "up": "iron_block",
+   "down": "iron_block",
+   "north": "iron_block",
+   "south": "iron_block",
+   "east": "iron_block",
+   "west": "iron_block"
+  },
+  "sound": "iron"
+ },
+ "cauldron": {
+  "block": "minecraft:cauldron",
+  "product": "minecraft:cauldron",
+  "source": "block:cauldron",
+  "render": "alpha_test",
+  "faces": {
+   "up": "cauldron_top",
+   "down": "cauldron_bottom",
+   "north": "cauldron_side",
+   "south": "cauldron_side",
+   "east": "cauldron_side",
+   "west": "cauldron_side"
+  },
+  "sound": "stone"
+ },
+ "prismarine": {
+  "block": "minecraft:prismarine",
+  "product": "minecraft:prismarine",
+  "source": "block:prismarine",
+  "render": "opaque",
+  "faces": {
+   "up": "flattened_prismarine",
+   "down": "flattened_prismarine",
+   "north": "flattened_prismarine",
+   "south": "flattened_prismarine",
+   "east": "flattened_prismarine",
+   "west": "flattened_prismarine"
+  },
+  "sound": "stone"
+ },
+ "prismarine_bricks": {
+  "block": "minecraft:prismarine_bricks",
+  "product": "minecraft:prismarine_bricks",
+  "source": "block:prismarine_bricks",
+  "render": "opaque",
+  "faces": {
+   "up": "prismarine_bricks",
+   "down": "prismarine_bricks",
+   "north": "prismarine_bricks",
+   "south": "prismarine_bricks",
+   "east": "prismarine_bricks",
+   "west": "prismarine_bricks"
+  },
+  "sound": "stone"
+ },
+ "dark_prismarine": {
+  "block": "minecraft:dark_prismarine",
+  "product": "minecraft:dark_prismarine",
+  "source": "block:dark_prismarine",
+  "render": "opaque",
+  "faces": {
+   "up": "dark_prismarine",
+   "down": "dark_prismarine",
+   "north": "dark_prismarine",
+   "south": "dark_prismarine",
+   "east": "dark_prismarine",
+   "west": "dark_prismarine"
+  },
+  "sound": "stone"
+ },
+ "sea_lantern": {
+  "block": "minecraft:sea_lantern",
+  "product": "minecraft:sea_lantern",
+  "source": "block:sea_lantern",
+  "render": "opaque",
+  "faces": {
+   "up": "sea_lantern",
+   "down": "sea_lantern",
+   "north": "sea_lantern",
+   "south": "sea_lantern",
+   "east": "sea_lantern",
+   "west": "sea_lantern"
+  },
+  "light": 15,
+  "sound": "glass"
+ },
+ "mycelium": {
+  "block": "minecraft:mycelium",
+  "product": "minecraft:mycelium",
+  "source": "block:mycelium",
+  "render": "opaque",
+  "faces": {
+   "up": "mycelium_top",
+   "down": "mycelium_bottom",
+   "north": "mycelium_side",
+   "south": "mycelium_side",
+   "east": "mycelium_side",
+   "west": "mycelium_side"
+  },
+  "sound": "grass"
+ },
+ "podzol": {
+  "block": "minecraft:podzol",
+  "product": "minecraft:podzol",
+  "source": "block:podzol",
+  "render": "opaque",
+  "faces": {
+   "up": "dirt_podzol_top",
+   "down": "dirt_podzol_bottom",
+   "north": "dirt_podzol_side",
+   "south": "dirt_podzol_side",
+   "east": "dirt_podzol_side",
+   "west": "dirt_podzol_side"
+  },
+  "sound": "gravel"
+ },
+ "packed_ice": {
+  "block": "minecraft:packed_ice",
+  "product": "minecraft:packed_ice",
+  "source": "block:packed_ice",
+  "render": "opaque",
+  "faces": {
+   "up": "ice_packed",
+   "down": "ice_packed",
+   "north": "ice_packed",
+   "south": "ice_packed",
+   "east": "ice_packed",
+   "west": "ice_packed"
+  },
+  "sound": "glass"
+ },
+ "slime": {
+  "block": "minecraft:slime",
+  "product": "minecraft:slime",
+  "source": "block:slime",
+  "render": "blend",
+  "faces": {
+   "up": "slime_block",
+   "down": "slime_block",
+   "north": "slime_block",
+   "south": "slime_block",
+   "east": "slime_block",
+   "west": "slime_block"
+  },
+  "sound": "slime"
+ },
+ "white_glazed_terracotta": {
+  "block": "minecraft:white_glazed_terracotta",
+  "product": "minecraft:white_glazed_terracotta",
+  "source": "block:white_glazed_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "white_glazed_terracotta",
+   "down": "white_glazed_terracotta",
+   "north": "white_glazed_terracotta",
+   "south": "white_glazed_terracotta",
+   "east": "white_glazed_terracotta",
+   "west": "white_glazed_terracotta"
+  },
+  "sound": "stone"
+ },
+ "orange_glazed_terracotta": {
+  "block": "minecraft:orange_glazed_terracotta",
+  "product": "minecraft:orange_glazed_terracotta",
+  "source": "block:orange_glazed_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "orange_glazed_terracotta",
+   "down": "orange_glazed_terracotta",
+   "north": "orange_glazed_terracotta",
+   "south": "orange_glazed_terracotta",
+   "east": "orange_glazed_terracotta",
+   "west": "orange_glazed_terracotta"
+  },
+  "sound": "stone"
+ },
+ "magenta_glazed_terracotta": {
+  "block": "minecraft:magenta_glazed_terracotta",
+  "product": "minecraft:magenta_glazed_terracotta",
+  "source": "block:magenta_glazed_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "magenta_glazed_terracotta",
+   "down": "magenta_glazed_terracotta",
+   "north": "magenta_glazed_terracotta",
+   "south": "magenta_glazed_terracotta",
+   "east": "magenta_glazed_terracotta",
+   "west": "magenta_glazed_terracotta"
+  },
+  "sound": "stone"
+ },
+ "light_blue_glazed_terracotta": {
+  "block": "minecraft:light_blue_glazed_terracotta",
+  "product": "minecraft:light_blue_glazed_terracotta",
+  "source": "block:light_blue_glazed_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "light_blue_glazed_terracotta",
+   "down": "light_blue_glazed_terracotta",
+   "north": "light_blue_glazed_terracotta",
+   "south": "light_blue_glazed_terracotta",
+   "east": "light_blue_glazed_terracotta",
+   "west": "light_blue_glazed_terracotta"
+  },
+  "sound": "stone"
+ },
+ "yellow_glazed_terracotta": {
+  "block": "minecraft:yellow_glazed_terracotta",
+  "product": "minecraft:yellow_glazed_terracotta",
+  "source": "block:yellow_glazed_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "yellow_glazed_terracotta",
+   "down": "yellow_glazed_terracotta",
+   "north": "yellow_glazed_terracotta",
+   "south": "yellow_glazed_terracotta",
+   "east": "yellow_glazed_terracotta",
+   "west": "yellow_glazed_terracotta"
+  },
+  "sound": "stone"
+ },
+ "lime_glazed_terracotta": {
+  "block": "minecraft:lime_glazed_terracotta",
+  "product": "minecraft:lime_glazed_terracotta",
+  "source": "block:lime_glazed_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "lime_glazed_terracotta",
+   "down": "lime_glazed_terracotta",
+   "north": "lime_glazed_terracotta",
+   "south": "lime_glazed_terracotta",
+   "east": "lime_glazed_terracotta",
+   "west": "lime_glazed_terracotta"
+  },
+  "sound": "stone"
+ },
+ "pink_glazed_terracotta": {
+  "block": "minecraft:pink_glazed_terracotta",
+  "product": "minecraft:pink_glazed_terracotta",
+  "source": "block:pink_glazed_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "pink_glazed_terracotta",
+   "down": "pink_glazed_terracotta",
+   "north": "pink_glazed_terracotta",
+   "south": "pink_glazed_terracotta",
+   "east": "pink_glazed_terracotta",
+   "west": "pink_glazed_terracotta"
+  },
+  "sound": "stone"
+ },
+ "gray_glazed_terracotta": {
+  "block": "minecraft:gray_glazed_terracotta",
+  "product": "minecraft:gray_glazed_terracotta",
+  "source": "block:gray_glazed_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "gray_glazed_terracotta",
+   "down": "gray_glazed_terracotta",
+   "north": "gray_glazed_terracotta",
+   "south": "gray_glazed_terracotta",
+   "east": "gray_glazed_terracotta",
+   "west": "gray_glazed_terracotta"
+  },
+  "sound": "stone"
+ },
+ "silver_glazed_terracotta": {
+  "block": "minecraft:silver_glazed_terracotta",
+  "product": "minecraft:silver_glazed_terracotta",
+  "source": "block:silver_glazed_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "silver_glazed_terracotta",
+   "down": "silver_glazed_terracotta",
+   "north": "silver_glazed_terracotta",
+   "south": "silver_glazed_terracotta",
+   "east": "silver_glazed_terracotta",
+   "west": "silver_glazed_terracotta"
+  },
+  "sound": "stone"
+ },
+ "cyan_glazed_terracotta": {
+  "block": "minecraft:cyan_glazed_terracotta",
+  "product": "minecraft:cyan_glazed_terracotta",
+  "source": "block:cyan_glazed_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "cyan_glazed_terracotta",
+   "down": "cyan_glazed_terracotta",
+   "north": "cyan_glazed_terracotta",
+   "south": "cyan_glazed_terracotta",
+   "east": "cyan_glazed_terracotta",
+   "west": "cyan_glazed_terracotta"
+  },
+  "sound": "stone"
+ },
+ "purple_glazed_terracotta": {
+  "block": "minecraft:purple_glazed_terracotta",
+  "product": "minecraft:purple_glazed_terracotta",
+  "source": "block:purple_glazed_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "purple_glazed_terracotta",
+   "down": "purple_glazed_terracotta",
+   "north": "purple_glazed_terracotta",
+   "south": "purple_glazed_terracotta",
+   "east": "purple_glazed_terracotta",
+   "west": "purple_glazed_terracotta"
+  },
+  "sound": "stone"
+ },
+ "blue_glazed_terracotta": {
+  "block": "minecraft:blue_glazed_terracotta",
+  "product": "minecraft:blue_glazed_terracotta",
+  "source": "block:blue_glazed_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "blue_glazed_terracotta",
+   "down": "blue_glazed_terracotta",
+   "north": "blue_glazed_terracotta",
+   "south": "blue_glazed_terracotta",
+   "east": "blue_glazed_terracotta",
+   "west": "blue_glazed_terracotta"
+  },
+  "sound": "stone"
+ },
+ "brown_glazed_terracotta": {
+  "block": "minecraft:brown_glazed_terracotta",
+  "product": "minecraft:brown_glazed_terracotta",
+  "source": "block:brown_glazed_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "brown_glazed_terracotta",
+   "down": "brown_glazed_terracotta",
+   "north": "brown_glazed_terracotta",
+   "south": "brown_glazed_terracotta",
+   "east": "brown_glazed_terracotta",
+   "west": "brown_glazed_terracotta"
+  },
+  "sound": "stone"
+ },
+ "quartz_double_slab": {
+  "block": "minecraft:quartz_double_slab",
+  "product": "minecraft:quartz_slab",
+  "source": "block:quartz_double_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "quartz_slab_top",
+   "down": "quartz_slab_bottom",
+   "north": "quartz_slab_side",
+   "south": "quartz_slab_side",
+   "east": "quartz_slab_side",
+   "west": "quartz_slab_side"
+  },
+  "sound": "stone"
+ },
+ "green_glazed_terracotta": {
+  "block": "minecraft:green_glazed_terracotta",
+  "product": "minecraft:green_glazed_terracotta",
+  "source": "block:green_glazed_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "green_glazed_terracotta",
+   "down": "green_glazed_terracotta",
+   "north": "green_glazed_terracotta",
+   "south": "green_glazed_terracotta",
+   "east": "green_glazed_terracotta",
+   "west": "green_glazed_terracotta"
+  },
+  "sound": "stone"
+ },
+ "red_glazed_terracotta": {
+  "block": "minecraft:red_glazed_terracotta",
+  "product": "minecraft:red_glazed_terracotta",
+  "source": "block:red_glazed_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "red_glazed_terracotta",
+   "down": "red_glazed_terracotta",
+   "north": "red_glazed_terracotta",
+   "south": "red_glazed_terracotta",
+   "east": "red_glazed_terracotta",
+   "west": "red_glazed_terracotta"
+  },
+  "sound": "stone"
+ },
+ "black_glazed_terracotta": {
+  "block": "minecraft:black_glazed_terracotta",
+  "product": "minecraft:black_glazed_terracotta",
+  "source": "block:black_glazed_terracotta",
+  "render": "opaque",
+  "faces": {
+   "up": "black_glazed_terracotta",
+   "down": "black_glazed_terracotta",
+   "north": "black_glazed_terracotta",
+   "south": "black_glazed_terracotta",
+   "east": "black_glazed_terracotta",
+   "west": "black_glazed_terracotta"
+  },
+  "sound": "stone"
+ },
+ "lapis_block": {
+  "block": "minecraft:lapis_block",
+  "product": "minecraft:lapis_block",
+  "source": "block:lapis_block",
+  "render": "opaque",
+  "faces": {
+   "up": "lapis_block",
+   "down": "lapis_block",
+   "north": "lapis_block",
+   "south": "lapis_block",
+   "east": "lapis_block",
+   "west": "lapis_block"
+  },
+  "sound": "stone"
+ },
+ "redstone_block": {
+  "block": "minecraft:redstone_block",
+  "product": "minecraft:redstone_block",
+  "source": "block:redstone_block",
+  "render": "opaque",
+  "faces": {
+   "up": "redstone_block",
+   "down": "redstone_block",
+   "north": "redstone_block",
+   "south": "redstone_block",
+   "east": "redstone_block",
+   "west": "redstone_block"
+  },
+  "sound": "stone"
+ },
+ "end_stone": {
+  "block": "minecraft:end_stone",
+  "product": "minecraft:end_stone",
+  "source": "block:end_stone",
+  "render": "opaque",
+  "faces": {
+   "up": "end_stone",
+   "down": "end_stone",
+   "north": "end_stone",
+   "south": "end_stone",
+   "east": "end_stone",
+   "west": "end_stone"
+  },
+  "sound": "stone"
+ },
+ "end_bricks": {
+  "block": "minecraft:end_bricks",
+  "product": "minecraft:end_bricks",
+  "source": "block:end_bricks",
+  "render": "opaque",
+  "faces": {
+   "up": "end_bricks",
+   "down": "end_bricks",
+   "north": "end_bricks",
+   "south": "end_bricks",
+   "east": "end_bricks",
+   "west": "end_bricks"
+  },
+  "sound": "stone"
+ },
+ "purpur": {
+  "block": "minecraft:purpur_block",
+  "product": "minecraft:purpur_block",
+  "source": "block:purpur_block",
+  "render": "opaque",
+  "faces": {
+   "up": "flattened_purpur_block",
+   "down": "flattened_purpur_block",
+   "north": "flattened_purpur_block",
+   "south": "flattened_purpur_block",
+   "east": "flattened_purpur_block",
+   "west": "flattened_purpur_block"
+  },
+  "sound": "stone"
+ },
+ "purpur_pillar": {
+  "block": "minecraft:purpur_pillar",
+  "product": "minecraft:purpur_pillar",
+  "source": "block:purpur_pillar",
+  "render": "opaque",
+  "faces": {
+   "up": "purpur_pillar_top",
+   "down": "purpur_pillar_top",
+   "north": "purpur_pillar_side",
+   "south": "purpur_pillar_side",
+   "east": "purpur_pillar_side",
+   "west": "purpur_pillar_side"
+  },
+  "sound": "stone"
+ },
+ "purpur_slab": {
+  "block": "minecraft:purpur_slab",
+  "product": "minecraft:purpur_slab",
+  "source": "block:purpur_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "purpur_slab",
+   "down": "purpur_slab",
+   "north": "purpur_slab",
+   "south": "purpur_slab",
+   "east": "purpur_slab",
+   "west": "purpur_slab"
+  },
+  "sound": "stone"
+ },
+ "purpur_stairs": {
+  "block": "minecraft:purpur_stairs",
+  "product": "minecraft:purpur_stairs",
+  "source": "block:purpur_stairs",
+  "render": "opaque",
+  "faces": {
+   "up": "stair_purpur_block",
+   "down": "stair_purpur_block",
+   "north": "stair_purpur_block",
+   "south": "stair_purpur_block",
+   "east": "stair_purpur_block",
+   "west": "stair_purpur_block"
+  },
+  "sound": "stone"
+ },
+ "end_rod": {
+  "block": "minecraft:end_rod",
+  "product": "minecraft:end_rod",
+  "source": "block:end_rod",
+  "render": "alpha_test",
+  "faces": {
+   "up": "end_rod",
+   "down": "end_rod",
+   "north": "end_rod",
+   "south": "end_rod",
+   "east": "end_rod",
+   "west": "end_rod"
+  },
+  "light": 14,
+  "sound": "wood"
+ },
+ "chorus_flower": {
+  "block": "minecraft:chorus_flower",
+  "product": "minecraft:chorus_flower",
+  "source": "block:chorus_flower",
+  "render": "opaque",
+  "faces": {
+   "up": "chorus_flower",
+   "down": "chorus_flower",
+   "north": "chorus_flower",
+   "south": "chorus_flower",
+   "east": "chorus_flower",
+   "west": "chorus_flower"
+  },
+  "sound": "stone"
+ },
+ "tnt": {
+  "block": "minecraft:tnt",
+  "product": "minecraft:tnt",
+  "source": "block:tnt",
+  "render": "opaque",
+  "faces": {
+   "up": "flattened_tnt_top",
+   "down": "flattened_tnt_bottom",
+   "north": "flattened_tnt_side",
+   "south": "flattened_tnt_side",
+   "east": "flattened_tnt_side",
+   "west": "flattened_tnt_side"
+  },
+  "sound": "grass"
+ },
+ "anvil": {
+  "block": "minecraft:anvil",
+  "product": "minecraft:anvil",
+  "source": "block:anvil",
+  "render": "alpha_test",
+  "faces": {
+   "up": "flattened_anvil_top",
+   "down": "flattened_anvil_base",
+   "north": "flattened_anvil_base",
+   "south": "flattened_anvil_base",
+   "east": "flattened_anvil_base",
+   "west": "flattened_anvil_base"
+  },
+  "sound": "anvil"
+ },
+ "brewing_stand": {
+  "block": "minecraft:brewing_stand",
+  "product": "minecraft:brewing_stand",
+  "source": "block:brewing_stand",
+  "render": "alpha_test",
+  "faces": {
+   "up": "brewing_stand",
+   "down": "brewing_stand_base",
+   "north": "brewing_stand",
+   "south": "brewing_stand",
+   "east": "brewing_stand",
+   "west": "brewing_stand"
+  },
+  "light": 1,
+  "sound": "stone"
+ },
+ "enchanting_table": {
+  "block": "minecraft:enchanting_table",
+  "product": "minecraft:enchanting_table",
+  "source": "block:enchanting_table",
+  "render": "alpha_test",
+  "faces": {
+   "up": "enchanting_table_top",
+   "down": "enchanting_table_bottom",
+   "north": "enchanting_table_side",
+   "south": "enchanting_table_side",
+   "east": "enchanting_table_side",
+   "west": "enchanting_table_side"
+  },
+  "light": 7,
+  "sound": "stone"
+ },
+ "flower_pot": {
+  "block": "minecraft:flower_pot",
+  "product": "minecraft:flower_pot",
+  "source": "block:flower_pot",
+  "render": "alpha_test",
+  "faces": {
+   "up": "flower_pot",
+   "down": "flower_pot",
+   "north": "flower_pot",
+   "south": "flower_pot",
+   "east": "flower_pot",
+   "west": "flower_pot"
+  },
+  "sound": "stone"
+ },
+ "skeleton_skull": {
+  "block": "minecraft:skeleton_skull",
+  "product": "minecraft:skeleton_skull",
+  "source": "block:skeleton_skull",
+  "render": "opaque",
+  "faces": {
+   "up": "skull",
+   "down": "skull",
+   "north": "skull",
+   "south": "skull",
+   "east": "skull",
+   "west": "skull"
+  },
+  "sound": "stone"
+ },
+ "cake": {
+  "block": "minecraft:cake",
+  "product": "minecraft:cake",
+  "source": "block:cake",
+  "render": "alpha_test",
+  "faces": {
+   "up": "cake_top",
+   "down": "cake_bottom",
+   "north": "cake_side",
+   "south": "cake_side",
+   "east": "cake_side",
+   "west": "cake_west"
+  },
+  "sound": "cloth"
+ },
+ "standing_banner": {
+  "block": "minecraft:standing_banner",
+  "product": "minecraft:banner",
+  "source": "block:standing_banner",
+  "render": "opaque",
+  "faces": {
+   "up": "planks",
+   "down": "planks",
+   "north": "planks",
+   "south": "planks",
+   "east": "planks",
+   "west": "planks"
+  },
+  "sound": "wood"
+ },
+ "trapped_chest": {
+  "block": "minecraft:trapped_chest",
+  "product": "minecraft:trapped_chest",
+  "source": "block:trapped_chest",
+  "render": "opaque",
+  "faces": {
+   "up": "chest_inventory_top",
+   "down": "chest_inventory_top",
+   "north": "chest_inventory_side",
+   "south": "trapped_chest_inventory_front",
+   "east": "chest_inventory_side",
+   "west": "chest_inventory_side"
+  },
+  "sound": "wood"
+ },
+ "frosted_ice": {
+  "block": "minecraft:frosted_ice",
+  "product": "minecraft:frosted_ice",
+  "source": "block:frosted_ice",
+  "render": "blend",
+  "faces": {
+   "up": "frosted_ice",
+   "down": "frosted_ice",
+   "north": "frosted_ice",
+   "south": "frosted_ice",
+   "east": "frosted_ice",
+   "west": "frosted_ice"
+  },
+  "sound": "glass"
+ },
+ "infested_stone": {
+  "block": "minecraft:infested_stone",
+  "product": "minecraft:infested_stone",
+  "source": "block:infested_stone",
+  "render": "opaque",
+  "faces": {
+   "up": "infested_stone",
+   "down": "infested_stone",
+   "north": "infested_stone",
+   "south": "infested_stone",
+   "east": "infested_stone",
+   "west": "infested_stone"
+  },
+  "sound": "stone"
+ },
+ "infested_cobblestone": {
+  "block": "minecraft:infested_cobblestone",
+  "product": "minecraft:infested_cobblestone",
+  "source": "block:infested_cobblestone",
+  "render": "opaque",
+  "faces": {
+   "up": "infested_cobblestone",
+   "down": "infested_cobblestone",
+   "north": "infested_cobblestone",
+   "south": "infested_cobblestone",
+   "east": "infested_cobblestone",
+   "west": "infested_cobblestone"
+  },
+  "sound": "stone"
+ },
+ "infested_stone_bricks": {
+  "block": "minecraft:infested_stone_bricks",
+  "product": "minecraft:infested_stone_bricks",
+  "source": "block:infested_stone_bricks",
+  "render": "opaque",
+  "faces": {
+   "up": "infested_stone_bricks",
+   "down": "infested_stone_bricks",
+   "north": "infested_stone_bricks",
+   "south": "infested_stone_bricks",
+   "east": "infested_stone_bricks",
+   "west": "infested_stone_bricks"
+  },
+  "sound": "stone"
+ },
+ "infested_mossy_stone_bricks": {
+  "block": "minecraft:infested_mossy_stone_bricks",
+  "product": "minecraft:infested_mossy_stone_bricks",
+  "source": "block:infested_mossy_stone_bricks",
+  "render": "opaque",
+  "faces": {
+   "up": "infested_mossy_stone_bricks",
+   "down": "infested_mossy_stone_bricks",
+   "north": "infested_mossy_stone_bricks",
+   "south": "infested_mossy_stone_bricks",
+   "east": "infested_mossy_stone_bricks",
+   "west": "infested_mossy_stone_bricks"
+  },
+  "sound": "stone"
+ },
+ "infested_cracked_stone_bricks": {
+  "block": "minecraft:infested_cracked_stone_bricks",
+  "product": "minecraft:infested_cracked_stone_bricks",
+  "source": "block:infested_cracked_stone_bricks",
+  "render": "opaque",
+  "faces": {
+   "up": "infested_cracked_stone_bricks",
+   "down": "infested_cracked_stone_bricks",
+   "north": "infested_cracked_stone_bricks",
+   "south": "infested_cracked_stone_bricks",
+   "east": "infested_cracked_stone_bricks",
+   "west": "infested_cracked_stone_bricks"
+  },
+  "sound": "stone"
+ },
+ "infested_chiseled_stone_bricks": {
+  "block": "minecraft:infested_chiseled_stone_bricks",
+  "product": "minecraft:infested_chiseled_stone_bricks",
+  "source": "block:infested_chiseled_stone_bricks",
+  "render": "opaque",
+  "faces": {
+   "up": "infested_chiseled_stone_bricks",
+   "down": "infested_chiseled_stone_bricks",
+   "north": "infested_chiseled_stone_bricks",
+   "south": "infested_chiseled_stone_bricks",
+   "east": "infested_chiseled_stone_bricks",
+   "west": "infested_chiseled_stone_bricks"
+  },
+  "sound": "stone"
+ },
+ "white_shulker_box": {
+  "block": "minecraft:white_shulker_box",
+  "product": "minecraft:white_shulker_box",
+  "source": "block:white_shulker_box",
+  "render": "opaque",
+  "faces": {
+   "up": "white_shulker_box",
+   "down": "white_shulker_box",
+   "north": "white_shulker_box",
+   "south": "white_shulker_box",
+   "east": "white_shulker_box",
+   "west": "white_shulker_box"
+  },
+  "sound": "stone"
+ },
+ "orange_shulker_box": {
+  "block": "minecraft:orange_shulker_box",
+  "product": "minecraft:orange_shulker_box",
+  "source": "block:orange_shulker_box",
+  "render": "opaque",
+  "faces": {
+   "up": "orange_shulker_box",
+   "down": "orange_shulker_box",
+   "north": "orange_shulker_box",
+   "south": "orange_shulker_box",
+   "east": "orange_shulker_box",
+   "west": "orange_shulker_box"
+  },
+  "sound": "stone"
+ },
+ "magenta_shulker_box": {
+  "block": "minecraft:magenta_shulker_box",
+  "product": "minecraft:magenta_shulker_box",
+  "source": "block:magenta_shulker_box",
+  "render": "opaque",
+  "faces": {
+   "up": "magenta_shulker_box",
+   "down": "magenta_shulker_box",
+   "north": "magenta_shulker_box",
+   "south": "magenta_shulker_box",
+   "east": "magenta_shulker_box",
+   "west": "magenta_shulker_box"
+  },
+  "sound": "stone"
+ },
+ "light_blue_shulker_box": {
+  "block": "minecraft:light_blue_shulker_box",
+  "product": "minecraft:light_blue_shulker_box",
+  "source": "block:light_blue_shulker_box",
+  "render": "opaque",
+  "faces": {
+   "up": "light_blue_shulker_box",
+   "down": "light_blue_shulker_box",
+   "north": "light_blue_shulker_box",
+   "south": "light_blue_shulker_box",
+   "east": "light_blue_shulker_box",
+   "west": "light_blue_shulker_box"
+  },
+  "sound": "stone"
+ },
+ "yellow_shulker_box": {
+  "block": "minecraft:yellow_shulker_box",
+  "product": "minecraft:yellow_shulker_box",
+  "source": "block:yellow_shulker_box",
+  "render": "opaque",
+  "faces": {
+   "up": "yellow_shulker_box",
+   "down": "yellow_shulker_box",
+   "north": "yellow_shulker_box",
+   "south": "yellow_shulker_box",
+   "east": "yellow_shulker_box",
+   "west": "yellow_shulker_box"
+  },
+  "sound": "stone"
+ },
+ "lime_shulker_box": {
+  "block": "minecraft:lime_shulker_box",
+  "product": "minecraft:lime_shulker_box",
+  "source": "block:lime_shulker_box",
+  "render": "opaque",
+  "faces": {
+   "up": "lime_shulker_box",
+   "down": "lime_shulker_box",
+   "north": "lime_shulker_box",
+   "south": "lime_shulker_box",
+   "east": "lime_shulker_box",
+   "west": "lime_shulker_box"
+  },
+  "sound": "stone"
+ },
+ "pink_shulker_box": {
+  "block": "minecraft:pink_shulker_box",
+  "product": "minecraft:pink_shulker_box",
+  "source": "block:pink_shulker_box",
+  "render": "opaque",
+  "faces": {
+   "up": "pink_shulker_box",
+   "down": "pink_shulker_box",
+   "north": "pink_shulker_box",
+   "south": "pink_shulker_box",
+   "east": "pink_shulker_box",
+   "west": "pink_shulker_box"
+  },
+  "sound": "stone"
+ },
+ "gray_shulker_box": {
+  "block": "minecraft:gray_shulker_box",
+  "product": "minecraft:gray_shulker_box",
+  "source": "block:gray_shulker_box",
+  "render": "opaque",
+  "faces": {
+   "up": "gray_shulker_box",
+   "down": "gray_shulker_box",
+   "north": "gray_shulker_box",
+   "south": "gray_shulker_box",
+   "east": "gray_shulker_box",
+   "west": "gray_shulker_box"
+  },
+  "sound": "stone"
+ },
+ "light_gray_shulker_box": {
+  "block": "minecraft:light_gray_shulker_box",
+  "product": "minecraft:light_gray_shulker_box",
+  "source": "block:light_gray_shulker_box",
+  "render": "opaque",
+  "faces": {
+   "up": "light_gray_shulker_box",
+   "down": "light_gray_shulker_box",
+   "north": "light_gray_shulker_box",
+   "south": "light_gray_shulker_box",
+   "east": "light_gray_shulker_box",
+   "west": "light_gray_shulker_box"
+  },
+  "sound": "stone"
+ },
+ "purpur_double_slab": {
+  "block": "minecraft:purpur_double_slab",
+  "product": "minecraft:purpur_slab",
+  "source": "block:purpur_double_slab",
+  "render": "opaque",
+  "faces": {
+   "up": "purpur_slab",
+   "down": "purpur_slab",
+   "north": "purpur_slab",
+   "south": "purpur_slab",
+   "east": "purpur_slab",
+   "west": "purpur_slab"
+  },
+  "sound": "stone"
+ },
+ "cyan_shulker_box": {
+  "block": "minecraft:cyan_shulker_box",
+  "product": "minecraft:cyan_shulker_box",
+  "source": "block:cyan_shulker_box",
+  "render": "opaque",
+  "faces": {
+   "up": "cyan_shulker_box",
+   "down": "cyan_shulker_box",
+   "north": "cyan_shulker_box",
+   "south": "cyan_shulker_box",
+   "east": "cyan_shulker_box",
+   "west": "cyan_shulker_box"
+  },
+  "sound": "stone"
+ },
+ "purple_shulker_box": {
+  "block": "minecraft:purple_shulker_box",
+  "product": "minecraft:purple_shulker_box",
+  "source": "block:purple_shulker_box",
+  "render": "opaque",
+  "faces": {
+   "up": "purple_shulker_box",
+   "down": "purple_shulker_box",
+   "north": "purple_shulker_box",
+   "south": "purple_shulker_box",
+   "east": "purple_shulker_box",
+   "west": "purple_shulker_box"
+  },
+  "sound": "stone"
+ },
+ "blue_shulker_box": {
+  "block": "minecraft:blue_shulker_box",
+  "product": "minecraft:blue_shulker_box",
+  "source": "block:blue_shulker_box",
+  "render": "opaque",
+  "faces": {
+   "up": "blue_shulker_box",
+   "down": "blue_shulker_box",
+   "north": "blue_shulker_box",
+   "south": "blue_shulker_box",
+   "east": "blue_shulker_box",
+   "west": "blue_shulker_box"
+  },
+  "sound": "stone"
+ },
+ "brown_shulker_box": {
+  "block": "minecraft:brown_shulker_box",
+  "product": "minecraft:brown_shulker_box",
+  "source": "block:brown_shulker_box",
+  "render": "opaque",
+  "faces": {
+   "up": "brown_shulker_box",
+   "down": "brown_shulker_box",
+   "north": "brown_shulker_box",
+   "south": "brown_shulker_box",
+   "east": "brown_shulker_box",
+   "west": "brown_shulker_box"
+  },
+  "sound": "stone"
+ },
+ "green_shulker_box": {
+  "block": "minecraft:green_shulker_box",
+  "product": "minecraft:green_shulker_box",
+  "source": "block:green_shulker_box",
+  "render": "opaque",
+  "faces": {
+   "up": "green_shulker_box",
+   "down": "green_shulker_box",
+   "north": "green_shulker_box",
+   "south": "green_shulker_box",
+   "east": "green_shulker_box",
+   "west": "green_shulker_box"
+  },
+  "sound": "stone"
+ },
+ "red_shulker_box": {
+  "block": "minecraft:red_shulker_box",
+  "product": "minecraft:red_shulker_box",
+  "source": "block:red_shulker_box",
+  "render": "opaque",
+  "faces": {
+   "up": "red_shulker_box",
+   "down": "red_shulker_box",
+   "north": "red_shulker_box",
+   "south": "red_shulker_box",
+   "east": "red_shulker_box",
+   "west": "red_shulker_box"
+  },
+  "sound": "stone"
+ },
+ "black_shulker_box": {
+  "block": "minecraft:black_shulker_box",
+  "product": "minecraft:black_shulker_box",
+  "source": "block:black_shulker_box",
+  "render": "opaque",
+  "faces": {
+   "up": "black_shulker_box",
+   "down": "black_shulker_box",
+   "north": "black_shulker_box",
+   "south": "black_shulker_box",
+   "east": "black_shulker_box",
+   "west": "black_shulker_box"
+  },
+  "sound": "stone"
+ },
+ "gold_dropper": {
+  "block": "minecraft:gold_block",
+  "product": "minecraft:gold_block",
+  "source": "block:gold_block",
+  "render": "opaque",
+  "faces": {
+   "up": "gold_block",
+   "down": "gold_block",
+   "north": "gold_block",
+   "south": "gold_block",
+   "east": "gold_block",
+   "west": "gold_block"
+  },
+  "sound": "metal"
+ },
+ "diamond": {
+  "block": "minecraft:diamond_ore",
+  "product": "minecraft:diamond",
+  "source": "block:diamond_ore",
+  "render": "opaque",
+  "faces": {
+   "up": "diamond_ore",
+   "down": "diamond_ore",
+   "north": "diamond_ore",
+   "south": "diamond_ore",
+   "east": "diamond_ore",
+   "west": "diamond_ore"
+  },
+  "sound": "stone"
+ },
+ "emerald": {
+  "block": "minecraft:emerald_ore",
+  "product": "minecraft:emerald",
+  "source": "block:emerald_ore",
+  "render": "opaque",
+  "faces": {
+   "up": "emerald_ore",
+   "down": "emerald_ore",
+   "north": "emerald_ore",
+   "south": "emerald_ore",
+   "east": "emerald_ore",
+   "west": "emerald_ore"
+  },
+  "sound": "stone"
+ },
+ "wall_banner": {
+  "block": "minecraft:wall_banner",
+  "product": "minecraft:banner",
+  "source": "block:wall_banner",
+  "render": "opaque",
+  "faces": {
+   "up": "planks",
+   "down": "planks",
+   "north": "planks",
+   "south": "planks",
+   "east": "planks",
+   "west": "planks"
+  },
+  "sound": "wood"
+ },
+ "diamond_dropper": {
+  "block": "minecraft:diamond_block",
+  "product": "minecraft:diamond_block",
+  "source": "block:diamond_block",
+  "render": "opaque",
+  "faces": {
+   "up": "diamond_block",
+   "down": "diamond_block",
+   "north": "diamond_block",
+   "south": "diamond_block",
+   "east": "diamond_block",
+   "west": "diamond_block"
+  },
+  "sound": "metal"
+ },
+ "emerald_dropper": {
+  "block": "minecraft:emerald_block",
+  "product": "minecraft:emerald_block",
+  "source": "block:emerald_block",
+  "render": "opaque",
+  "faces": {
+   "up": "emerald_block",
+   "down": "emerald_block",
+   "north": "emerald_block",
+   "south": "emerald_block",
+   "east": "emerald_block",
+   "west": "emerald_block"
+  },
+  "sound": "metal"
+ },
+ "air": {
+  "block": "minecraft:air",
+  "product": "minecraft:glass_bottle",
+  "source": "item:potion_bottle_empty",
+  "why": "no vanilla block texture for air",
+  "render": "alpha_test",
+  "faces": {
+   "up": "potion_bottle_empty",
+   "down": "potion_bottle_empty",
+   "north": "potion_bottle_empty",
+   "south": "potion_bottle_empty",
+   "east": "potion_bottle_empty",
+   "west": "potion_bottle_empty"
+  },
+  "sound": "stone"
+ },
+ "fire": {
+  "block": "minecraft:fire",
+  "product": "minecraft:fire_charge",
+  "source": "block:fire",
+  "render": "alpha_test",
+  "faces": {
+   "up": "fire_0",
+   "down": "fire_1",
+   "north": "fire_0",
+   "south": "fire_0",
+   "east": "fire_0",
+   "west": "fire_0"
+  },
+  "light": 15,
+  "sound": "wood"
+ },
+ "structure_void": {
+  "block": "minecraft:structure_void",
+  "product": "minecraft:structure_void",
+  "source": "block:structure_void",
+  "render": "blend",
+  "faces": {
+   "up": "flattened_structure_void",
+   "down": "flattened_structure_void",
+   "north": "flattened_structure_void",
+   "south": "flattened_structure_void",
+   "east": "flattened_structure_void",
+   "west": "flattened_structure_void"
+  },
+  "sound": "stone"
+ },
+ "mob_spawner": {
+  "block": "minecraft:mob_spawner",
+  "product": "minecraft:mob_spawner",
+  "source": "block:mob_spawner",
+  "render": "alpha_test",
+  "faces": {
+   "up": "mob_spawner",
+   "down": "mob_spawner",
+   "north": "mob_spawner",
+   "south": "mob_spawner",
+   "east": "mob_spawner",
+   "west": "mob_spawner"
+  },
+  "sound": "mob_spawner"
+ },
+ "dragon_egg": {
+  "block": "minecraft:dragon_egg",
+  "product": "minecraft:dragon_egg",
+  "source": "block:dragon_egg",
+  "render": "opaque",
+  "faces": {
+   "up": "dragon_egg",
+   "down": "dragon_egg",
+   "north": "dragon_egg",
+   "south": "dragon_egg",
+   "east": "dragon_egg",
+   "west": "dragon_egg"
+  },
+  "light": 1,
+  "sound": "stone"
+ },
+ "beacon": {
+  "block": "minecraft:beacon",
+  "product": "minecraft:beacon",
+  "source": "block:beacon",
+  "render": "alpha_test",
+  "faces": {
+   "up": "beacon_core",
+   "down": "beacon_base",
+   "north": "beacon_shell",
+   "south": "beacon_shell",
+   "east": "beacon_shell",
+   "west": "beacon_shell"
+  },
+  "light": 15,
+  "sound": "glass"
+ },
+ "ender_chest": {
+  "block": "minecraft:ender_chest",
+  "product": "minecraft:ender_chest",
+  "source": "block:ender_chest",
+  "render": "opaque",
+  "faces": {
+   "up": "ender_chest_inventory_top",
+   "down": "ender_chest_inventory_top",
+   "north": "ender_chest_inventory_side",
+   "south": "ender_chest_inventory_front",
+   "east": "ender_chest_inventory_side",
+   "west": "ender_chest_inventory_side"
+  },
+  "light": 7,
+  "sound": "stone"
+ },
+ "flowing_water": {
+  "block": "minecraft:flowing_water",
+  "product": "minecraft:water_bucket",
+  "source": "block:flowing_water",
+  "render": "blend",
+  "faces": {
+   "up": "still_water_grey",
+   "down": "still_water_grey",
+   "north": "flowing_water_grey",
+   "south": "flowing_water_grey",
+   "east": "flowing_water_grey",
+   "west": "flowing_water_grey"
+  },
+  "sound": "stone"
+ },
+ "flowing_lava": {
+  "block": "minecraft:flowing_lava",
+  "product": "minecraft:lava_bucket",
+  "source": "block:flowing_lava",
+  "render": "opaque",
+  "faces": {
+   "up": "still_lava",
+   "down": "still_lava",
+   "north": "flowing_lava",
+   "south": "flowing_lava",
+   "east": "flowing_lava",
+   "west": "flowing_lava"
+  },
+  "light": 15,
+  "sound": "stone"
+ },
+ "obsidian": {
+  "block": "minecraft:obsidian",
+  "product": "minecraft:obsidian",
+  "source": "block:obsidian",
+  "render": "opaque",
+  "faces": {
+   "up": "obsidian",
+   "down": "obsidian",
+   "north": "obsidian",
+   "south": "obsidian",
+   "east": "obsidian",
+   "west": "obsidian"
+  },
+  "sound": "stone"
+ },
+ "bedrock": {
+  "block": "minecraft:bedrock",
+  "product": "minecraft:bedrock",
+  "source": "block:bedrock",
+  "render": "opaque",
+  "faces": {
+   "up": "bedrock",
+   "down": "bedrock",
+   "north": "bedrock",
+   "south": "bedrock",
+   "east": "bedrock",
+   "west": "bedrock"
+  },
+  "sound": "stone"
+ },
+ "barrier": {
+  "block": "minecraft:barrier",
+  "product": "minecraft:barrier",
+  "source": "block:barrier",
+  "render": "alpha_test",
+  "faces": {
+   "up": "barrier",
+   "down": "barrier",
+   "north": "barrier",
+   "south": "barrier",
+   "east": "barrier",
+   "west": "barrier"
+  },
+  "sound": "stone"
+ },
+ "end_portal_frame": {
+  "block": "minecraft:end_portal_frame",
+  "product": "minecraft:end_portal_frame",
+  "source": "block:end_portal_frame",
+  "render": "alpha_test",
+  "faces": {
+   "up": "endframe_eye",
+   "down": "endframe_eye",
+   "north": "endframe_eye",
+   "south": "endframe_eye",
+   "east": "endframe_eye",
+   "west": "endframe_eye"
+  },
+  "light": 1,
+  "sound": "glass"
+ },
+ "command_block": {
+  "block": "minecraft:command_block",
+  "product": "minecraft:command_block",
+  "source": "block:command_block",
+  "render": "opaque",
+  "faces": {
+   "up": "command_block_conditional_side",
+   "down": "command_block_conditional_side",
+   "north": "command_block_front",
+   "south": "command_block_back",
+   "east": "command_block_side",
+   "west": "command_block_side"
+  },
+  "sound": "metal"
+ },
+ "chain_command_block": {
+  "block": "minecraft:chain_command_block",
+  "product": "minecraft:chain_command_block",
+  "source": "block:chain_command_block",
+  "render": "opaque",
+  "faces": {
+   "up": "command_block_chain_conditional_side",
+   "down": "command_block_chain_conditional_side",
+   "north": "command_block_chain_front",
+   "south": "command_block_chain_back",
+   "east": "command_block_chain_side",
+   "west": "command_block_chain_side"
+  },
+  "sound": "metal"
+ },
+ "repeating_command_block": {
+  "block": "minecraft:repeating_command_block",
+  "product": "minecraft:repeating_command_block",
+  "source": "block:repeating_command_block",
+  "render": "opaque",
+  "faces": {
+   "up": "command_block_repeating_conditional_side",
+   "down": "command_block_repeating_conditional_side",
+   "north": "command_block_repeating_front",
+   "south": "command_block_repeating_back",
+   "east": "command_block_repeating_side",
+   "west": "command_block_repeating_side"
+  },
+  "sound": "metal"
+ },
+ "structure_block": {
+  "block": "minecraft:structure_block",
+  "product": "minecraft:structure_block",
+  "source": "block:structure_block",
+  "render": "opaque",
+  "faces": {
+   "up": "structure_block",
+   "down": "structure_block",
+   "north": "structure_block",
+   "south": "structure_block",
+   "east": "structure_block",
+   "west": "structure_block"
+  },
+  "sound": "stone"
+ },
+ "portal": {
+  "block": "minecraft:portal",
+  "product": "minecraft:crying_obsidian",
+  "source": "block:portal",
+  "render": "blend",
+  "faces": {
+   "up": "portal",
+   "down": "portal",
+   "north": "portal",
+   "south": "portal",
+   "east": "portal",
+   "west": "portal"
+  },
+  "light": 11,
+  "sound": "glass"
+ },
+ "end_portal": {
+  "block": "minecraft:end_portal",
+  "product": "minecraft:ender_eye",
+  "source": "block:end_portal",
+  "render": "alpha_test",
+  "faces": {
+   "up": "end_portal",
+   "down": "end_portal",
+   "north": "end_portal",
+   "south": "end_portal",
+   "east": "end_portal",
+   "west": "end_portal"
+  },
+  "light": 15,
+  "sound": "stone"
+ },
+ "end_gateway": {
+  "block": "minecraft:end_portal_frame",
+  "product": "minecraft:ender_pearl",
+  "source": "item:ender_pearl",
+  "why": "a stand-in block (GEN_ITEM)",
+  "render": "alpha_test",
+  "faces": {
+   "up": "ender_pearl",
+   "down": "ender_pearl",
+   "north": "ender_pearl",
+   "south": "ender_pearl",
+   "east": "ender_pearl",
+   "west": "ender_pearl"
+  },
+  "light": 15,
+  "sound": "glass"
+ },
+ "water": {
+  "block": "minecraft:water",
+  "product": "minecraft:water_bucket",
+  "source": "block:water",
+  "render": "blend",
+  "faces": {
+   "up": "still_water_grey",
+   "down": "still_water_grey",
+   "north": "flowing_water_grey",
+   "south": "flowing_water_grey",
+   "east": "flowing_water_grey",
+   "west": "flowing_water_grey"
+  },
+  "sound": "stone"
+ },
+ "lava": {
+  "block": "minecraft:lava",
+  "product": "minecraft:lava_bucket",
+  "source": "block:lava",
+  "render": "opaque",
+  "faces": {
+   "up": "still_lava",
+   "down": "still_lava",
+   "north": "flowing_lava",
+   "south": "flowing_lava",
+   "east": "flowing_lava",
+   "west": "flowing_lava"
+  },
+  "light": 15,
+  "sound": "stone"
+ },
+ "smooth_stone": {
+  "block": "minecraft:smooth_stone",
+  "product": "minecraft:smooth_stone",
+  "source": "block:smooth_stone",
+  "render": "opaque",
+  "faces": {
+   "up": "smooth_stone",
+   "down": "smooth_stone",
+   "north": "smooth_stone",
+   "south": "smooth_stone",
+   "east": "smooth_stone",
+   "west": "smooth_stone"
+  },
+  "sound": "stone"
+ },
+ "oak_log": {
+  "block": "minecraft:oak_log",
+  "product": "minecraft:oak_log",
+  "source": "block:oak_log",
+  "render": "opaque",
+  "faces": {
+   "up": "oak_log_top",
+   "down": "oak_log_top",
+   "north": "oak_log_side",
+   "south": "oak_log_side",
+   "east": "oak_log_side",
+   "west": "oak_log_side"
+  },
+  "sound": "wood"
+ },
+ "birch_log": {
+  "block": "minecraft:birch_log",
+  "product": "minecraft:birch_log",
+  "source": "block:birch_log",
+  "render": "opaque",
+  "faces": {
+   "up": "birch_log_top",
+   "down": "birch_log_top",
+   "north": "birch_log_side",
+   "south": "birch_log_side",
+   "east": "birch_log_side",
+   "west": "birch_log_side"
+  },
+  "sound": "wood"
+ },
+ "dried_kelp": {
+  "block": "minecraft:dried_kelp_block",
+  "product": "minecraft:dried_kelp_block",
+  "source": "block:dried_kelp_block",
+  "render": "opaque",
+  "faces": {
+   "up": "dried_kelp_block_top",
+   "down": "dried_kelp_block_top",
+   "north": "dried_kelp_block_side_b",
+   "south": "dried_kelp_block_side_a",
+   "east": "dried_kelp_block_side_a",
+   "west": "dried_kelp_block_side_b"
+  },
+  "sound": "grass"
+ },
+ "spruce_log": {
+  "block": "minecraft:spruce_log",
+  "product": "minecraft:spruce_log",
+  "source": "block:spruce_log",
+  "render": "opaque",
+  "faces": {
+   "up": "spruce_log_top",
+   "down": "spruce_log_top",
+   "north": "spruce_log_side",
+   "south": "spruce_log_side",
+   "east": "spruce_log_side",
+   "west": "spruce_log_side"
+  },
+  "sound": "wood"
+ },
+ "tuff": {
+  "block": "minecraft:tuff",
+  "product": "minecraft:tuff",
+  "source": "block:tuff",
+  "render": "opaque",
+  "faces": {
+   "up": "tuff",
+   "down": "tuff",
+   "north": "tuff",
+   "south": "tuff",
+   "east": "tuff",
+   "west": "tuff"
+  },
+  "sound": "tuff"
+ },
+ "calcite": {
+  "block": "minecraft:calcite",
+  "product": "minecraft:calcite",
+  "source": "block:calcite",
+  "render": "opaque",
+  "faces": {
+   "up": "calcite",
+   "down": "calcite",
+   "north": "calcite",
+   "south": "calcite",
+   "east": "calcite",
+   "west": "calcite"
+  },
+  "sound": "calcite"
+ },
+ "copper": {
+  "block": "minecraft:copper_ore",
+  "product": "minecraft:raw_copper",
+  "source": "block:copper_ore",
+  "render": "opaque",
+  "faces": {
+   "up": "copper_ore",
+   "down": "copper_ore",
+   "north": "copper_ore",
+   "south": "copper_ore",
+   "east": "copper_ore",
+   "west": "copper_ore"
+  },
+  "sound": "stone"
+ },
+ "dripstone": {
+  "block": "minecraft:dripstone_block",
+  "product": "minecraft:dripstone_block",
+  "source": "block:dripstone_block",
+  "render": "opaque",
+  "faces": {
+   "up": "dripstone_block",
+   "down": "dripstone_block",
+   "north": "dripstone_block",
+   "south": "dripstone_block",
+   "east": "dripstone_block",
+   "west": "dripstone_block"
+  },
+  "sound": "dripstone_block"
+ },
+ "moss_block": {
+  "block": "minecraft:moss_block",
+  "product": "minecraft:moss_block",
+  "source": "block:moss_block",
+  "render": "opaque",
+  "faces": {
+   "up": "moss_block",
+   "down": "moss_block",
+   "north": "moss_block",
+   "south": "moss_block",
+   "east": "moss_block",
+   "west": "moss_block"
+  },
+  "sound": "moss_block"
+ },
+ "deepslate": {
+  "block": "minecraft:deepslate",
+  "product": "minecraft:deepslate",
+  "source": "block:deepslate",
+  "render": "opaque",
+  "faces": {
+   "up": "deepslate_top",
+   "down": "deepslate_top",
+   "north": "deepslate",
+   "south": "deepslate",
+   "east": "deepslate",
+   "west": "deepslate"
+  },
+  "sound": "deepslate"
+ },
+ "jungle_log": {
+  "block": "minecraft:jungle_log",
+  "product": "minecraft:jungle_log",
+  "source": "block:jungle_log",
+  "render": "opaque",
+  "faces": {
+   "up": "jungle_log_top",
+   "down": "jungle_log_top",
+   "north": "jungle_log_side",
+   "south": "jungle_log_side",
+   "east": "jungle_log_side",
+   "west": "jungle_log_side"
+  },
+  "sound": "wood"
+ },
+ "dark_oak_log": {
+  "block": "minecraft:dark_oak_log",
+  "product": "minecraft:dark_oak_log",
+  "source": "block:dark_oak_log",
+  "render": "opaque",
+  "faces": {
+   "up": "dark_oak_log_top",
+   "down": "dark_oak_log_top",
+   "north": "dark_oak_log_side",
+   "south": "dark_oak_log_side",
+   "east": "dark_oak_log_side",
+   "west": "dark_oak_log_side"
+  },
+  "sound": "wood"
+ },
+ "acacia_log": {
+  "block": "minecraft:acacia_log",
+  "product": "minecraft:acacia_log",
+  "source": "block:acacia_log",
+  "render": "opaque",
+  "faces": {
+   "up": "acacia_log_top",
+   "down": "acacia_log_top",
+   "north": "acacia_log_side",
+   "south": "acacia_log_side",
+   "east": "acacia_log_side",
+   "west": "acacia_log_side"
+  },
+  "sound": "wood"
+ },
+ "cut_sandstone": {
+  "block": "minecraft:cut_sandstone",
+  "product": "minecraft:cut_sandstone",
+  "source": "block:cut_sandstone",
+  "render": "opaque",
+  "faces": {
+   "up": "flattened_sandstone_top",
+   "down": "flattened_sandstone_top",
+   "north": "cut_sandstone",
+   "south": "cut_sandstone",
+   "east": "cut_sandstone",
+   "west": "cut_sandstone"
+  },
+  "sound": "stone"
+ },
+ "cherry_log": {
+  "block": "minecraft:cherry_log",
+  "product": "minecraft:cherry_log",
+  "source": "block:cherry_log",
+  "render": "opaque",
+  "faces": {
+   "up": "cherry_log_top",
+   "down": "cherry_log_top",
+   "north": "cherry_log_side",
+   "south": "cherry_log_side",
+   "east": "cherry_log_side",
+   "west": "cherry_log_side"
+  },
+  "sound": "cherry_wood"
+ },
+ "mangrove_log": {
+  "block": "minecraft:mangrove_log",
+  "product": "minecraft:mangrove_log",
+  "source": "block:mangrove_log",
+  "render": "opaque",
+  "faces": {
+   "up": "mangrove_log_top",
+   "down": "mangrove_log_top",
+   "north": "mangrove_log_side",
+   "south": "mangrove_log_side",
+   "east": "mangrove_log_side",
+   "west": "mangrove_log_side"
+  },
+  "sound": "wood"
+ },
+ "bamboo_block": {
+  "block": "minecraft:bamboo_block",
+  "product": "minecraft:bamboo_block",
+  "source": "block:bamboo_block",
+  "render": "opaque",
+  "faces": {
+   "up": "bamboo_block_top",
+   "down": "bamboo_block_top",
+   "north": "bamboo_block",
+   "south": "bamboo_block",
+   "east": "bamboo_block",
+   "west": "bamboo_block"
+  },
+  "sound": "bamboo_wood"
+ },
+ "mud_bricks": {
+  "block": "minecraft:mud_bricks",
+  "product": "minecraft:mud_bricks",
+  "source": "block:mud_bricks",
+  "render": "opaque",
+  "faces": {
+   "up": "mud_bricks",
+   "down": "mud_bricks",
+   "north": "mud_bricks",
+   "south": "mud_bricks",
+   "east": "mud_bricks",
+   "west": "mud_bricks"
+  },
+  "sound": "mud_bricks"
+ },
+ "packed_mud": {
+  "block": "minecraft:packed_mud",
+  "product": "minecraft:packed_mud",
+  "source": "block:packed_mud",
+  "render": "opaque",
+  "faces": {
+   "up": "packed_mud",
+   "down": "packed_mud",
+   "north": "packed_mud",
+   "south": "packed_mud",
+   "east": "packed_mud",
+   "west": "packed_mud"
+  },
+  "sound": "packed_mud"
+ },
+ "nether_gold": {
+  "block": "minecraft:nether_gold_ore",
+  "product": "minecraft:gold_nugget",
+  "source": "block:nether_gold_ore",
+  "render": "opaque",
+  "faces": {
+   "up": "nether_gold_ore",
+   "down": "nether_gold_ore",
+   "north": "nether_gold_ore",
+   "south": "nether_gold_ore",
+   "east": "nether_gold_ore",
+   "west": "nether_gold_ore"
+  },
+  "sound": "nether_gold_ore"
+ },
+ "polished_tuff": {
+  "block": "minecraft:polished_tuff",
+  "product": "minecraft:polished_tuff",
+  "source": "block:polished_tuff",
+  "render": "opaque",
+  "faces": {
+   "up": "polished_tuff",
+   "down": "polished_tuff",
+   "north": "polished_tuff",
+   "south": "polished_tuff",
+   "east": "polished_tuff",
+   "west": "polished_tuff"
+  },
+  "sound": "polished_tuff"
+ },
+ "basalt": {
+  "block": "minecraft:basalt",
+  "product": "minecraft:basalt",
+  "source": "block:basalt",
+  "render": "opaque",
+  "faces": {
+   "up": "basalt_top",
+   "down": "basalt_top",
+   "north": "basalt_side",
+   "south": "basalt_side",
+   "east": "basalt_side",
+   "west": "basalt_side"
+  },
+  "sound": "basalt"
+ },
+ "tuff_bricks": {
+  "block": "minecraft:tuff_bricks",
+  "product": "minecraft:tuff_bricks",
+  "source": "block:tuff_bricks",
+  "render": "opaque",
+  "faces": {
+   "up": "tuff_bricks",
+   "down": "tuff_bricks",
+   "north": "tuff_bricks",
+   "south": "tuff_bricks",
+   "east": "tuff_bricks",
+   "west": "tuff_bricks"
+  },
+  "sound": "tuff_bricks"
+ },
+ "blackstone": {
+  "block": "minecraft:blackstone",
+  "product": "minecraft:blackstone",
+  "source": "block:blackstone",
+  "render": "opaque",
+  "faces": {
+   "up": "blackstone_top",
+   "down": "blackstone_top",
+   "north": "blackstone",
+   "south": "blackstone",
+   "east": "blackstone",
+   "west": "blackstone"
+  },
+  "sound": "stone"
+ },
+ "soul_soil": {
+  "block": "minecraft:soul_soil",
+  "product": "minecraft:soul_soil",
+  "source": "block:soul_soil",
+  "render": "opaque",
+  "faces": {
+   "up": "soul_soil",
+   "down": "soul_soil",
+   "north": "soul_soil",
+   "south": "soul_soil",
+   "east": "soul_soil",
+   "west": "soul_soil"
+  },
+  "sound": "soul_soil"
+ },
+ "crimson_stem": {
+  "block": "minecraft:crimson_stem",
+  "product": "minecraft:crimson_stem",
+  "source": "block:crimson_stem",
+  "render": "opaque",
+  "faces": {
+   "up": "crimson_log_top",
+   "down": "crimson_log_top",
+   "north": "crimson_log_side",
+   "south": "crimson_log_side",
+   "east": "crimson_log_side",
+   "west": "crimson_log_side"
+  },
+  "sound": "stem"
+ },
+ "polished_deepslate": {
+  "block": "minecraft:polished_deepslate",
+  "product": "minecraft:polished_deepslate",
+  "source": "block:polished_deepslate",
+  "render": "opaque",
+  "faces": {
+   "up": "polished_deepslate",
+   "down": "polished_deepslate",
+   "north": "polished_deepslate",
+   "south": "polished_deepslate",
+   "east": "polished_deepslate",
+   "west": "polished_deepslate"
+  },
+  "sound": "deepslate"
+ },
+ "warped_stem": {
+  "block": "minecraft:warped_stem",
+  "product": "minecraft:warped_stem",
+  "source": "block:warped_stem",
+  "render": "opaque",
+  "faces": {
+   "up": "warped_stem_top",
+   "down": "warped_stem_top",
+   "north": "warped_stem_side",
+   "south": "warped_stem_side",
+   "east": "warped_stem_side",
+   "west": "warped_stem_side"
+  },
+  "sound": "stem"
+ },
+ "polished_basalt": {
+  "block": "minecraft:polished_basalt",
+  "product": "minecraft:polished_basalt",
+  "source": "block:polished_basalt",
+  "render": "opaque",
+  "faces": {
+   "up": "polished_basalt_top",
+   "down": "polished_basalt_top",
+   "north": "polished_basalt_side",
+   "south": "polished_basalt_side",
+   "east": "polished_basalt_side",
+   "west": "polished_basalt_side"
+  },
+  "sound": "basalt"
+ },
+ "deepslate_bricks": {
+  "block": "minecraft:deepslate_bricks",
+  "product": "minecraft:deepslate_bricks",
+  "source": "block:deepslate_bricks",
+  "render": "opaque",
+  "faces": {
+   "up": "deepslate_bricks",
+   "down": "deepslate_bricks",
+   "north": "deepslate_bricks",
+   "south": "deepslate_bricks",
+   "east": "deepslate_bricks",
+   "west": "deepslate_bricks"
+  },
+  "sound": "deepslate_bricks"
+ },
+ "smooth_basalt": {
+  "block": "minecraft:smooth_basalt",
+  "product": "minecraft:smooth_basalt",
+  "source": "block:smooth_basalt",
+  "render": "opaque",
+  "faces": {
+   "up": "smooth_basalt",
+   "down": "smooth_basalt",
+   "north": "smooth_basalt",
+   "south": "smooth_basalt",
+   "east": "smooth_basalt",
+   "west": "smooth_basalt"
+  },
+  "sound": "basalt"
+ },
+ "amethyst": {
+  "block": "minecraft:amethyst_block",
+  "product": "minecraft:amethyst_block",
+  "source": "block:amethyst_block",
+  "render": "opaque",
+  "faces": {
+   "up": "amethyst_block",
+   "down": "amethyst_block",
+   "north": "amethyst_block",
+   "south": "amethyst_block",
+   "east": "amethyst_block",
+   "west": "amethyst_block"
+  },
+  "sound": "amethyst_block"
+ },
+ "deepslate_tiles": {
+  "block": "minecraft:deepslate_tiles",
+  "product": "minecraft:deepslate_tiles",
+  "source": "block:deepslate_tiles",
+  "render": "opaque",
+  "faces": {
+   "up": "deepslate_tiles",
+   "down": "deepslate_tiles",
+   "north": "deepslate_tiles",
+   "south": "deepslate_tiles",
+   "east": "deepslate_tiles",
+   "west": "deepslate_tiles"
+  },
+  "sound": "deepslate_bricks"
+ },
+ "polished_blackstone": {
+  "block": "minecraft:polished_blackstone",
+  "product": "minecraft:polished_blackstone",
+  "source": "block:polished_blackstone",
+  "render": "opaque",
+  "faces": {
+   "up": "polished_blackstone",
+   "down": "polished_blackstone",
+   "north": "polished_blackstone",
+   "south": "polished_blackstone",
+   "east": "polished_blackstone",
+   "west": "polished_blackstone"
+  },
+  "sound": "stone"
+ },
+ "raw_copper_block": {
+  "block": "minecraft:raw_copper_block",
+  "product": "minecraft:raw_copper_block",
+  "source": "block:raw_copper_block",
+  "render": "opaque",
+  "faces": {
+   "up": "raw_copper_block",
+   "down": "raw_copper_block",
+   "north": "raw_copper_block",
+   "south": "raw_copper_block",
+   "east": "raw_copper_block",
+   "west": "raw_copper_block"
+  },
+  "sound": "stone"
+ },
+ "blackstone_bricks": {
+  "block": "minecraft:polished_blackstone_bricks",
+  "product": "minecraft:polished_blackstone_bricks",
+  "source": "block:polished_blackstone_bricks",
+  "render": "opaque",
+  "faces": {
+   "up": "polished_blackstone_bricks",
+   "down": "polished_blackstone_bricks",
+   "north": "polished_blackstone_bricks",
+   "south": "polished_blackstone_bricks",
+   "east": "polished_blackstone_bricks",
+   "west": "polished_blackstone_bricks"
+  },
+  "sound": "stone"
+ },
+ "warped_wart_block": {
+  "block": "minecraft:warped_wart_block",
+  "product": "minecraft:warped_wart_block",
+  "source": "block:warped_wart_block",
+  "render": "opaque",
+  "faces": {
+   "up": "warped_wart_block",
+   "down": "warped_wart_block",
+   "north": "warped_wart_block",
+   "south": "warped_wart_block",
+   "east": "warped_wart_block",
+   "west": "warped_wart_block"
+  },
+  "sound": "nether_wart"
+ },
+ "raw_iron_block": {
+  "block": "minecraft:raw_iron_block",
+  "product": "minecraft:raw_iron_block",
+  "source": "block:raw_iron_block",
+  "render": "opaque",
+  "faces": {
+   "up": "raw_iron_block",
+   "down": "raw_iron_block",
+   "north": "raw_iron_block",
+   "south": "raw_iron_block",
+   "east": "raw_iron_block",
+   "west": "raw_iron_block"
+  },
+  "sound": "stone"
+ },
+ "honeycomb_block": {
+  "block": "minecraft:honeycomb_block",
+  "product": "minecraft:honeycomb_block",
+  "source": "block:honeycomb_block",
+  "render": "opaque",
+  "faces": {
+   "up": "honeycomb_block",
+   "down": "honeycomb_block",
+   "north": "honeycomb_block",
+   "south": "honeycomb_block",
+   "east": "honeycomb_block",
+   "west": "honeycomb_block"
+  },
+  "sound": "coral"
+ },
+ "waxed_copper": {
+  "block": "minecraft:waxed_copper",
+  "product": "minecraft:waxed_copper",
+  "source": "block:waxed_copper",
+  "render": "opaque",
+  "faces": {
+   "up": "copper_block",
+   "down": "copper_block",
+   "north": "copper_block",
+   "south": "copper_block",
+   "east": "copper_block",
+   "west": "copper_block"
+  },
+  "sound": "copper"
+ },
+ "lodestone": {
+  "block": "minecraft:lodestone",
+  "product": "minecraft:lodestone",
+  "source": "block:lodestone",
+  "render": "opaque",
+  "faces": {
+   "up": "lodestone_top",
+   "down": "lodestone_top",
+   "north": "lodestone_side",
+   "south": "lodestone_side",
+   "east": "lodestone_side",
+   "west": "lodestone_side"
+  },
+  "sound": "lodestone"
+ },
+ "quartz_bricks": {
+  "block": "minecraft:quartz_bricks",
+  "product": "minecraft:quartz_bricks",
+  "source": "block:quartz_bricks",
+  "render": "opaque",
+  "faces": {
+   "up": "quartz_bricks",
+   "down": "quartz_bricks",
+   "north": "quartz_bricks",
+   "south": "quartz_bricks",
+   "east": "quartz_bricks",
+   "west": "quartz_bricks"
+  },
+  "sound": "stone"
+ },
+ "raw_gold_block": {
+  "block": "minecraft:raw_gold_block",
+  "product": "minecraft:raw_gold_block",
+  "source": "block:raw_gold_block",
+  "render": "opaque",
+  "faces": {
+   "up": "raw_gold_block",
+   "down": "raw_gold_block",
+   "north": "raw_gold_block",
+   "south": "raw_gold_block",
+   "east": "raw_gold_block",
+   "west": "raw_gold_block"
+  },
+  "sound": "stone"
+ },
+ "exposed_copper": {
+  "block": "minecraft:waxed_exposed_copper",
+  "product": "minecraft:waxed_exposed_copper",
+  "source": "block:waxed_exposed_copper",
+  "render": "opaque",
+  "faces": {
+   "up": "exposed_copper",
+   "down": "exposed_copper",
+   "north": "exposed_copper",
+   "south": "exposed_copper",
+   "east": "exposed_copper",
+   "west": "exposed_copper"
+  },
+  "sound": "copper"
+ },
+ "smooth_quartz": {
+  "block": "minecraft:smooth_quartz",
+  "product": "minecraft:smooth_quartz",
+  "source": "block:smooth_quartz",
+  "render": "opaque",
+  "faces": {
+   "up": "smooth_quartz",
+   "down": "smooth_quartz",
+   "north": "smooth_quartz",
+   "south": "smooth_quartz",
+   "east": "smooth_quartz",
+   "west": "smooth_quartz"
+  },
+  "sound": "stone"
+ },
+ "crying_obsidian": {
+  "block": "minecraft:crying_obsidian",
+  "product": "minecraft:crying_obsidian",
+  "source": "block:crying_obsidian",
+  "render": "opaque",
+  "faces": {
+   "up": "crying_obsidian",
+   "down": "crying_obsidian",
+   "north": "crying_obsidian",
+   "south": "crying_obsidian",
+   "east": "crying_obsidian",
+   "west": "crying_obsidian"
+  },
+  "light": 10,
+  "sound": "stone"
+ },
+ "weathered_copper": {
+  "block": "minecraft:waxed_weathered_copper",
+  "product": "minecraft:waxed_weathered_copper",
+  "source": "block:waxed_weathered_copper",
+  "render": "opaque",
+  "faces": {
+   "up": "weathered_copper",
+   "down": "weathered_copper",
+   "north": "weathered_copper",
+   "south": "weathered_copper",
+   "east": "weathered_copper",
+   "west": "weathered_copper"
+  },
+  "sound": "copper"
+ },
+ "netherite": {
+  "block": "minecraft:ancient_debris",
+  "product": "minecraft:ancient_debris",
+  "source": "block:ancient_debris",
+  "render": "opaque",
+  "faces": {
+   "up": "ancient_debris_top",
+   "down": "ancient_debris_top",
+   "north": "ancient_debris_side",
+   "south": "ancient_debris_side",
+   "east": "ancient_debris_side",
+   "west": "ancient_debris_side"
+  },
+  "sound": "ancient_debris"
+ },
+ "oxidized_copper": {
+  "block": "minecraft:waxed_oxidized_copper",
+  "product": "minecraft:waxed_oxidized_copper",
+  "source": "block:waxed_oxidized_copper",
+  "render": "opaque",
+  "faces": {
+   "up": "oxidized_copper",
+   "down": "oxidized_copper",
+   "north": "oxidized_copper",
+   "south": "oxidized_copper",
+   "east": "oxidized_copper",
+   "west": "oxidized_copper"
+  },
+  "sound": "copper"
+ },
+ "oxidized_cut_copper": {
+  "block": "minecraft:waxed_oxidized_cut_copper",
+  "product": "minecraft:waxed_oxidized_cut_copper",
+  "source": "block:waxed_oxidized_cut_copper",
+  "render": "opaque",
+  "faces": {
+   "up": "oxidized_cut_copper",
+   "down": "oxidized_cut_copper",
+   "north": "oxidized_cut_copper",
+   "south": "oxidized_cut_copper",
+   "east": "oxidized_cut_copper",
+   "west": "oxidized_cut_copper"
+  },
+  "sound": "copper"
+ },
+ "copper_grate": {
+  "block": "minecraft:waxed_oxidized_copper_grate",
+  "product": "minecraft:waxed_oxidized_copper_grate",
+  "source": "block:waxed_oxidized_copper_grate",
+  "render": "alpha_test",
+  "faces": {
+   "up": "oxidized_copper_grate",
+   "down": "oxidized_copper_grate",
+   "north": "oxidized_copper_grate",
+   "south": "oxidized_copper_grate",
+   "east": "oxidized_copper_grate",
+   "west": "oxidized_copper_grate"
+  },
+  "sound": "copper_grate"
+ },
+ "crimson_hyphae": {
+  "block": "minecraft:crimson_hyphae",
+  "product": "minecraft:crimson_hyphae",
+  "source": "block:crimson_hyphae",
+  "render": "opaque",
+  "faces": {
+   "up": "crimson_log_side",
+   "down": "crimson_log_side",
+   "north": "crimson_log_side",
+   "south": "crimson_log_side",
+   "east": "crimson_log_side",
+   "west": "crimson_log_side"
+  },
+  "sound": "stem"
+ },
+ "warped_hyphae": {
+  "block": "minecraft:warped_hyphae",
+  "product": "minecraft:warped_hyphae",
+  "source": "block:warped_hyphae",
+  "render": "opaque",
+  "faces": {
+   "up": "warped_stem_side",
+   "down": "warped_stem_side",
+   "north": "warped_stem_side",
+   "south": "warped_stem_side",
+   "east": "warped_stem_side",
+   "west": "warped_stem_side"
+  },
+  "sound": "stem"
+ },
+ "tinted_glass": {
+  "block": "minecraft:tinted_glass",
+  "product": "minecraft:tinted_glass",
+  "source": "block:tinted_glass",
+  "render": "blend",
+  "faces": {
+   "up": "tinted_glass",
+   "down": "tinted_glass",
+   "north": "tinted_glass",
+   "south": "tinted_glass",
+   "east": "tinted_glass",
+   "west": "tinted_glass"
+  },
+  "sound": "glass"
+ },
+ "resin": {
+  "block": "minecraft:resin_block",
+  "product": "minecraft:resin_block",
+  "source": "block:resin_block",
+  "render": "opaque",
+  "faces": {
+   "up": "resin_block",
+   "down": "resin_block",
+   "north": "resin_block",
+   "south": "resin_block",
+   "east": "resin_block",
+   "west": "resin_block"
+  },
+  "sound": "resin"
+ },
+ "resin_bricks": {
+  "block": "minecraft:chiseled_resin_bricks",
+  "product": "minecraft:chiseled_resin_bricks",
+  "source": "block:chiseled_resin_bricks",
+  "render": "opaque",
+  "faces": {
+   "up": "chiseled_resin_bricks",
+   "down": "chiseled_resin_bricks",
+   "north": "chiseled_resin_bricks",
+   "south": "chiseled_resin_bricks",
+   "east": "chiseled_resin_bricks",
+   "west": "chiseled_resin_bricks"
+  },
+  "sound": "resin_brick"
+ },
+ "chiseled_copper": {
+  "block": "minecraft:waxed_oxidized_chiseled_copper",
+  "product": "minecraft:waxed_oxidized_chiseled_copper",
+  "source": "block:waxed_oxidized_chiseled_copper",
+  "render": "opaque",
+  "faces": {
+   "up": "oxidized_chiseled_copper",
+   "down": "oxidized_chiseled_copper",
+   "north": "oxidized_chiseled_copper",
+   "south": "oxidized_chiseled_copper",
+   "east": "oxidized_chiseled_copper",
+   "west": "oxidized_chiseled_copper"
+  },
+  "sound": "copper"
+ },
+ "conduit": {
+  "block": "minecraft:conduit",
+  "product": "minecraft:conduit",
+  "source": "block:conduit",
+  "render": "alpha_test",
+  "faces": {
+   "up": "conduit",
+   "down": "conduit",
+   "north": "conduit",
+   "south": "conduit",
+   "east": "conduit",
+   "west": "conduit"
+  },
+  "light": 15,
+  "sound": "stone"
+ },
+ "heavy_core": {
+  "block": "minecraft:heavy_core",
+  "product": "minecraft:heavy_core",
+  "source": "block:heavy_core",
+  "render": "alpha_test",
+  "faces": {
+   "up": "heavy_core",
+   "down": "heavy_core",
+   "north": "heavy_core",
+   "south": "heavy_core",
+   "east": "heavy_core",
+   "west": "heavy_core"
+  },
+  "sound": "heavy_core"
+ },
+ "netherite_block": {
+  "block": "minecraft:netherite_block",
+  "product": "minecraft:netherite_block",
+  "source": "block:netherite_block",
+  "render": "opaque",
+  "faces": {
+   "up": "netherite_block",
+   "down": "netherite_block",
+   "north": "netherite_block",
+   "south": "netherite_block",
+   "east": "netherite_block",
+   "west": "netherite_block"
+  },
+  "sound": "netherite"
+ }
+}

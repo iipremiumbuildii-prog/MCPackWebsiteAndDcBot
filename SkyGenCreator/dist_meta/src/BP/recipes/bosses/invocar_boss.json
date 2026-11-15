@@ -1,0 +1,37 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "tnt:invocar_boss"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "XAX",
+      "C#C",
+      "ACA"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:blaze_powder"
+      },
+      "X": {
+        "item": "minecraft:magma_cream"
+      },
+      "C": {
+        "item": "minecraft:bone"
+      },
+      "A": {
+        "item": "minecraft:black_candle"
+      }
+    },
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "result": {
+      "item": "tnt:invocar_boss",
+      "count": 1
+    }
+  }
+}

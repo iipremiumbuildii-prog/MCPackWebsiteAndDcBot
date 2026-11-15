@@ -1,0 +1,52 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "sg:genblock_acacia_leaves",
+      "menu_category": {
+        "category": "items",
+        "group": "sg:itemGroup.name.generators"
+      }
+    },
+    "components": {
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.2
+      },
+      "minecraft:destructible_by_explosion": false,
+      "minecraft:loot": "loot_tables/empty.json",
+      "minecraft:map_color": "#2d740b",
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "sg_gen_leaves_acacia_carried",
+          "render_method": "alpha_test"
+        },
+        "up": {
+          "texture": "sg_gen_leaves_acacia_carried",
+          "render_method": "alpha_test"
+        },
+        "down": {
+          "texture": "sg_gen_leaves_acacia_carried",
+          "render_method": "alpha_test"
+        },
+        "north": {
+          "texture": "sg_gen_leaves_acacia_carried",
+          "render_method": "alpha_test"
+        },
+        "south": {
+          "texture": "sg_gen_leaves_acacia_carried",
+          "render_method": "alpha_test"
+        },
+        "east": {
+          "texture": "sg_gen_leaves_acacia_carried",
+          "render_method": "alpha_test"
+        },
+        "west": {
+          "texture": "sg_gen_leaves_acacia_carried",
+          "render_method": "alpha_test"
+        }
+      },
+      "tag:minecraft:is_shears_item_destructible": {}
+    }
+  }
+}

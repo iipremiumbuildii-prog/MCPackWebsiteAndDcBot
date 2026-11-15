@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:item": {
+    "description": {
+      "identifier": "sg:gen_clay",
+      "menu_category": {
+        "category": "none"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "textures": {
+          "default": "sg_gen_clay"
+        }
+      },
+      "minecraft:display_name": {
+        "value": "§eClay Gen"
+      },
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

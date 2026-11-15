@@ -1,0 +1,23 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "sg:colossus_shard",
+			"materials": { "default": "entity_emissive_alpha" },
+			"textures": { "default": "textures/bosses_new/colossus" },
+			"geometry": { "default": "geometry.sg_colossus_shard" },
+			"render_controllers": ["controller.render.sg_colossus"],
+			"animations": {
+				"spin": "animation.sg_colossus.shard_spin",
+				"fx": "animation.sg_colossus.shard_fx"
+			},
+			"scripts": {
+				"animate": ["spin", "fx"]
+			},
+			"particle_effects": {
+				"trail": "sg:colossus_shard_trail",
+				"smoke": "sg:colossus_shard_smoke"
+			}
+		}
+	}
+}

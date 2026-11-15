@@ -1,0 +1,750 @@
+[
+ {
+  "id": "dirt",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "notes": [
+   "art: top is close to coarse_dirt's (index 1) - both are the unmodified vanilla textures, which are themselves near-identical; acceptable."
+  ],
+  "facts": "\"Dirt Generator\" | block minecraft:dirt | drops minecraft:dirt x1 | tool shovel (needed: none) tag shovel | 0.5s (hardness 0.5) | light 0 | common rung 0 sell 0.07 | top block block:dirt:up"
+ },
+ {
+  "id": "coarse_dirt",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "notes": [
+   "art: see dirt - faithful to vanilla, the two tops differ only in speckle pattern."
+  ],
+  "facts": "\"Coarse Dirt Generator\" | block minecraft:coarse_dirt | drops minecraft:coarse_dirt x1 | tool shovel (needed: none) tag shovel | 0.5s (hardness 0.5) | light 0 | common rung 1 sell 0.08 | top block block:coarse_dirt:up"
+ },
+ {
+  "id": "grass_block",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Grass Block Generator\" | block minecraft:grass_block | drops minecraft:grass_block x1 | tool shovel (needed: none) tag shovel | 0.6s (hardness 0.6) | light 0 | common rung 2 sell 0.09 | top block face:north"
+ },
+ {
+  "id": "sand",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Sand Generator\" | block minecraft:sand | drops minecraft:sand x1 | tool shovel (needed: none) tag shovel | 0.5s (hardness 0.5) | light 0 | common rung 3 sell 0.1 | top block block:sand:up"
+ },
+ {
+  "id": "red_sand",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Red Sand Generator\" | block minecraft:red_sand | drops minecraft:red_sand x1 | tool shovel (needed: none) tag shovel | 0.5s (hardness 0.5) | light 0 | common rung 4 sell 0.11 | top block block:red_sand:up"
+ },
+ {
+  "id": "glass",
+  "ok": false,
+  "severity": "high",
+  "problems": [
+   "art: the top reads as an EMPTY inventory slot - 139 of the 144 inner pixels are bare slot grey #8b8b8b; only 5 glass pixels (the two tiny streaks) survive. Vanilla glass is identified by its pale-blue frame (#d0eae9 / #a8d0d9 / #8bc1cd, 60 px), which lies entirely on the texture's outer 1px ring - exactly the ring spriteTop's inside-mask and frame() overwrite. (Art kind is also 'sprite' while ice and all stained glass use 'glass'.)"
+  ],
+  "fix": {
+   "tools/genblock_rules.mjs GEN_ART.glass": "block:glass|kind:glass|scale:12",
+   "tools/make_genblocks.mjs resize()/cropScale()": "sample texel centres: Math.floor(((dx + 0.5) * w) / n) (same for dy) instead of Math.floor((dx * w) / n) - the current nearest downscale 16->12 never samples index 15, so the right/bottom frame would still be lost",
+   "then": "rerun tools/make_genblocks.mjs; expected top: slot plate with the pale-blue glass frame as a ring at x,y 2..13 plus the two streaks (reads as the vanilla glass icon). If the resize change is unwanted: hand-paint that ring (#d0eae9 top/left, #8bc1cd bottom/right, #a8d0d9 corners) on the current top."
+  },
+  "facts": "\"Glass Generator\" | block minecraft:glass | drops minecraft:glass x1 | tool none (needed: none) tag none | 0.3s (hardness 0.3) | light 0 | common rung 5 sell 0.12 | top sprite block:glass:up"
+ },
+ {
+  "id": "gravel",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Gravel Generator\" | block minecraft:gravel | drops minecraft:gravel x1 | tool shovel (needed: none) tag shovel | 0.6s (hardness 0.6) | light 0 | common rung 6 sell 0.13 | top block block:gravel:up"
+ },
+ {
+  "id": "cobblestone",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Cobblestone Generator\" | block minecraft:cobblestone | drops minecraft:cobblestone x1 | tool pickaxe (needed: pickaxe) tag pickaxe | 2s (hardness 2) | light 0 | common rung 7 sell 0.14 | top block block:cobblestone:up"
+ },
+ {
+  "id": "stone",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Stone Generator\" | block minecraft:stone | drops minecraft:stone x1 | tool pickaxe (needed: pickaxe) tag pickaxe | 1.5s (hardness 1.5) | light 0 | common rung 8 sell 0.15 | top block block:stone:up"
+ },
+ {
+  "id": "dandelion",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Dandelion Generator\" | block minecraft:dandelion | drops minecraft:dandelion x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 9 sell 0.16 | top sprite block:dandelion:up"
+ },
+ {
+  "id": "poppy",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Poppy Generator\" | block minecraft:poppy | drops minecraft:poppy x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 10 sell 0.17 | top sprite block:poppy:up"
+ },
+ {
+  "id": "oak_sapling",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Oak Sapling Generator\" | block minecraft:oak_sapling | drops minecraft:oak_sapling x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 11 sell 0.18 | top sprite block:oak_sapling:up"
+ },
+ {
+  "id": "fern",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Fern Generator\" | block minecraft:fern | drops minecraft:fern x1 | tool shears (needed: shears) tag shears | 0s (hardness 0) | light 0 | common rung 12 sell 0.19 | top sprite terrain:tallgrass_carried#2|kind:sprite"
+ },
+ {
+  "id": "deadbush",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "notes": [
+   "drop: same item as dead_shrub (minecraft:deadbush); the tops differ (dead_shrub draws the bush smaller) - see dead_shrub."
+  ],
+  "facts": "\"Dead Bush Generator\" | block minecraft:deadbush | drops minecraft:deadbush x1 | tool shears (needed: shears) tag shears | 0s (hardness 0) | light 0 | common rung 13 sell 0.2 | top sprite block:deadbush:up"
+ },
+ {
+  "id": "oak_wood",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Oak Wood Generator\" | block minecraft:oak_wood | drops minecraft:oak_wood x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | common rung 14 sell 0.21 | top block block:oak_wood:up"
+ },
+ {
+  "id": "oak_leaves",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "notes": [
+   "art: oak / acacia / dark oak leaf tops are all mid-green and differ only in pattern - that is the vanilla carried look; acceptable."
+  ],
+  "facts": "\"Oak Leaves Generator\" | block minecraft:oak_leaves | drops minecraft:oak_leaves x1 | tool shears (needed: shears) tag shears | 0.2s (hardness 0.2) | light 0 | common rung 15 sell 0.22 | top sprite block:oak_leaves:up"
+ },
+ {
+  "id": "spruce_sapling",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Spruce Sapling Generator\" | block minecraft:spruce_sapling | drops minecraft:spruce_sapling x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 16 sell 0.23 | top sprite block:spruce_sapling:up"
+ },
+ {
+  "id": "birch_sapling",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Birch Sapling Generator\" | block minecraft:birch_sapling | drops minecraft:birch_sapling x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 17 sell 0.24 | top sprite block:birch_sapling:up"
+ },
+ {
+  "id": "granite",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Granite Generator\" | block minecraft:granite | drops minecraft:granite x1 | tool pickaxe (needed: pickaxe) tag pickaxe | 1.5s (hardness 1.5) | light 0 | common rung 18 sell 0.25 | top block block:granite:up"
+ },
+ {
+  "id": "diorite",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Diorite Generator\" | block minecraft:diorite | drops minecraft:diorite x1 | tool pickaxe (needed: pickaxe) tag pickaxe | 1.5s (hardness 1.5) | light 0 | common rung 19 sell 0.26 | top block block:diorite:up"
+ },
+ {
+  "id": "andesite",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Andesite Generator\" | block minecraft:andesite | drops minecraft:andesite x1 | tool pickaxe (needed: pickaxe) tag pickaxe | 1.5s (hardness 1.5) | light 0 | common rung 20 sell 0.27 | top block block:andesite:up"
+ },
+ {
+  "id": "spruce_wood",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Spruce Wood Generator\" | block minecraft:spruce_wood | drops minecraft:spruce_wood x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | common rung 21 sell 0.28 | top block block:spruce_wood:up"
+ },
+ {
+  "id": "birch_wood",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Birch Wood Generator\" | block minecraft:birch_wood | drops minecraft:birch_wood x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | common rung 22 sell 0.29 | top block block:birch_wood:up"
+ },
+ {
+  "id": "spruce_leaves",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Spruce Leaves Generator\" | block minecraft:spruce_leaves | drops minecraft:spruce_leaves x1 | tool shears (needed: shears) tag shears | 0.2s (hardness 0.2) | light 0 | common rung 23 sell 0.3 | top sprite block:spruce_leaves:up"
+ },
+ {
+  "id": "birch_leaves",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Birch Leaves Generator\" | block minecraft:birch_leaves | drops minecraft:birch_leaves x1 | tool shears (needed: shears) tag shears | 0.2s (hardness 0.2) | light 0 | common rung 24 sell 0.31 | top sprite block:birch_leaves:up"
+ },
+ {
+  "id": "oak_planks",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Oak Planks Generator\" | block minecraft:oak_planks | drops minecraft:oak_planks x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | common rung 25 sell 0.32 | top block block:oak_planks:up"
+ },
+ {
+  "id": "spruce_planks",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Spruce Planks Generator\" | block minecraft:spruce_planks | drops minecraft:spruce_planks x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | common rung 26 sell 0.33 | top block block:spruce_planks:up"
+ },
+ {
+  "id": "birch_planks",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Birch Planks Generator\" | block minecraft:birch_planks | drops minecraft:birch_planks x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | common rung 27 sell 0.34 | top block block:birch_planks:up"
+ },
+ {
+  "id": "reeds",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Sugar Cane Generator\" | block minecraft:reeds | drops minecraft:sugar_cane x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 28 sell 0.35 | top sprite item:reeds"
+ },
+ {
+  "id": "cactus",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Cactus Generator\" | block minecraft:cactus | drops minecraft:cactus x1 | tool none (needed: none) tag none | 0.4s (hardness 0.4) | light 0 | common rung 29 sell 0.36 | top block face:north"
+ },
+ {
+  "id": "wheat",
+  "ok": false,
+  "severity": "medium",
+  "problems": [
+   "art: the top shows the Wheat item (sheaf; tools/genblock_rules.mjs ART.wheat = \"wheat\") but the gen drops Wheat Seeds (minecraft:wheat_seeds in defaults product + GEN_DROPS). The player sees wheat and gets seeds."
+  ],
+  "fix": {
+   "tools/genblock_rules.mjs ART.wheat": "seeds_wheat",
+   "then": "rerun tools/make_genblocks.mjs (top = item:seeds_wheat, kind sprite). Recommended: keeps drop, price and catalog (catalog item = minecraft:wheat_seeds; the original USG gen set an age-0 crop, which drops only seeds) and matches pumpkin_stem/melon_stem, whose tops already show their seeds.",
+   "alternative": "give the produce instead: product + GEN_DROPS.item = minecraft:wheat (a mature wheat crop drops 1 wheat; no other gen makes minecraft:wheat) and move the 0.37 price row from minecraft:wheat_seeds to minecraft:wheat, via tools/gen_roster.mjs + sync_prices.mjs - the art is then already right."
+  },
+  "notes": [
+   "name 'Wheat Crops' is the pack/catalog name (vanilla block lang is just 'Crops'); fine."
+  ],
+  "facts": "\"Wheat Crops Generator\" | block minecraft:wheat | drops minecraft:wheat_seeds x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 30 sell 0.37 | top sprite item:wheat"
+ },
+ {
+  "id": "carrots",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Carrots Generator\" | block minecraft:carrots | drops minecraft:carrot x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 31 sell 0.38 | top sprite item:carrot"
+ },
+ {
+  "id": "potatoes",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Potatoes Generator\" | block minecraft:potatoes | drops minecraft:potato x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 32 sell 0.39 | top sprite item:potato"
+ },
+ {
+  "id": "dead_shrub",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "notes": [
+   "known compromise, not a defect: the USG pack's Dead Shrub gen was `setblock deadbush` (catalog: DUPLICATE of Dead Bush), so it gives minecraft:deadbush x2 by the roster rule 'a gen whose item another gen also makes gives a count of 2' (valuePerBreak 0.4 = 2 x 0.20 ok), and GEN_ART draws it smaller so the tops differ.",
+   "name 'Dead Shrub' is not a vanilla English name (vanilla: tile.tallgrass.shrub = 'Shrub'; it gives 'Dead Bush') but it is the owner's pack name and cannot also be 'Dead Bush'.",
+   "only if the lead wants a strictly unique product: minecraft:short_dry_grass ('Short Dry Grass', hardness 0, shears for the item, exists in 1.26.51 vanilla-data, used by no gen) - that would need a rename, so the current state is recommended."
+  ],
+  "facts": "\"Dead Shrub Generator\" | block minecraft:deadbush | drops minecraft:deadbush x2 | tool shears (needed: shears) tag shears | 0s (hardness 0) | light 0 | common rung 33 sell 0.2 | top sprite terrain:deadbush|kind:sprite|scale:11"
+ },
+ {
+  "id": "beetroot",
+  "ok": false,
+  "severity": "medium",
+  "problems": [
+   "art: the top shows the Beetroot item (tools/genblock_rules.mjs ART.beetroot = \"beetroot\") but the gen drops Beetroot Seeds (minecraft:beetroot_seeds). The player sees a beetroot and gets seeds."
+  ],
+  "fix": {
+   "tools/genblock_rules.mjs ART.beetroot": "seeds_beetroot",
+   "then": "rerun tools/make_genblocks.mjs (top = item:seeds_beetroot, kind sprite). Recommended for the same reasons as wheat (catalog item = beetroot_seeds, original gen gave seeds).",
+   "alternative": "give the produce: product + GEN_DROPS.item = minecraft:beetroot (mature beetroot drops 1 beetroot; unused by any other gen; vanilla item name is exactly 'Beetroot', so the gen name would match the item too) and move the 0.41 price row from minecraft:beetroot_seeds to minecraft:beetroot via tools/gen_roster.mjs."
+  },
+  "facts": "\"Beetroot Generator\" | block minecraft:beetroot | drops minecraft:beetroot_seeds x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 34 sell 0.41 | top sprite item:beetroot"
+ },
+ {
+  "id": "pumpkin_stem",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Pumpkin Stem Generator\" | block minecraft:pumpkin_stem | drops minecraft:pumpkin_seeds x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 35 sell 0.42 | top sprite item:seeds_pumpkin"
+ },
+ {
+  "id": "melon_stem",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Melon Stem Generator\" | block minecraft:melon_stem | drops minecraft:melon_seeds x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 36 sell 0.43 | top sprite item:seeds_melon"
+ },
+ {
+  "id": "cocoa",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Cocoa Generator\" | block minecraft:cocoa | drops minecraft:cocoa_beans x1 | tool axe (needed: none) tag axe | 0.2s (hardness 0.2) | light 0 | common rung 37 sell 0.44 | top sprite item:dye_powder#3"
+ },
+ {
+  "id": "clay",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Clay Generator\" | block minecraft:clay | drops minecraft:clay x1 | tool shovel (needed: none) tag shovel | 0.6s (hardness 0.6) | light 0 | common rung 38 sell 0.45 | top block block:clay:up"
+ },
+ {
+  "id": "blue_orchid",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Blue Orchid Generator\" | block minecraft:blue_orchid | drops minecraft:blue_orchid x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 39 sell 0.46 | top sprite block:blue_orchid:up"
+ },
+ {
+  "id": "allium",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Allium Generator\" | block minecraft:allium | drops minecraft:allium x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 40 sell 0.47 | top sprite block:allium:up"
+ },
+ {
+  "id": "azure_bluet",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Azure Bluet Generator\" | block minecraft:azure_bluet | drops minecraft:azure_bluet x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 41 sell 0.48 | top sprite block:azure_bluet:up"
+ },
+ {
+  "id": "red_tulip",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Red Tulip Generator\" | block minecraft:red_tulip | drops minecraft:red_tulip x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 42 sell 0.49 | top sprite block:red_tulip:up"
+ },
+ {
+  "id": "orange_tulip",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Orange Tulip Generator\" | block minecraft:orange_tulip | drops minecraft:orange_tulip x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 43 sell 0.5 | top sprite block:orange_tulip:up"
+ },
+ {
+  "id": "white_tulip",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"White Tulip Generator\" | block minecraft:white_tulip | drops minecraft:white_tulip x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 44 sell 0.51 | top sprite block:white_tulip:up"
+ },
+ {
+  "id": "pink_tulip",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Pink Tulip Generator\" | block minecraft:pink_tulip | drops minecraft:pink_tulip x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 45 sell 0.52 | top sprite block:pink_tulip:up"
+ },
+ {
+  "id": "oxeye_daisy",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Oxeye Daisy Generator\" | block minecraft:oxeye_daisy | drops minecraft:oxeye_daisy x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 46 sell 0.54 | top sprite block:oxeye_daisy:up"
+ },
+ {
+  "id": "tall_grass",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Tall Grass Generator\" | block minecraft:tall_grass | drops minecraft:tall_grass x1 | tool shears (needed: shears) tag shears | 0s (hardness 0) | light 0 | common rung 47 sell 0.55 | top sprite terrain:double_plant_carried#2|kind:sprite"
+ },
+ {
+  "id": "large_fern",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Large Fern Generator\" | block minecraft:large_fern | drops minecraft:large_fern x1 | tool shears (needed: shears) tag shears | 0s (hardness 0) | light 0 | common rung 48 sell 0.57 | top sprite terrain:double_plant_carried#3|kind:sprite"
+ },
+ {
+  "id": "sunflower",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Sunflower Generator\" | block minecraft:sunflower | drops minecraft:sunflower x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 49 sell 0.58 | top sprite terrain:double_plant_carried#0|kind:sprite"
+ },
+ {
+  "id": "lilac",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Lilac Generator\" | block minecraft:lilac | drops minecraft:lilac x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 50 sell 0.59 | top sprite terrain:double_plant_carried#1|kind:sprite"
+ },
+ {
+  "id": "rose_bush",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Rose Bush Generator\" | block minecraft:rose_bush | drops minecraft:rose_bush x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 51 sell 0.61 | top sprite terrain:double_plant_carried#4|kind:sprite"
+ },
+ {
+  "id": "peony",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Peony Generator\" | block minecraft:peony | drops minecraft:peony x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 52 sell 0.62 | top sprite terrain:double_plant_carried#5|kind:sprite"
+ },
+ {
+  "id": "waterlily",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Lily Pad Generator\" | block minecraft:waterlily | drops minecraft:waterlily x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 53 sell 0.64 | top sprite terrain:waterlily_carried|kind:sprite"
+ },
+ {
+  "id": "vine",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Vines Generator\" | block minecraft:vine | drops minecraft:vine x1 | tool shears (needed: shears) tag shears | 0.2s (hardness 0.2) | light 0 | common rung 54 sell 0.66 | top sprite terrain:vine_carried|kind:sprite"
+ },
+ {
+  "id": "brown_mushroom",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "notes": [
+   "light 1 is set - correct, vanilla brown mushroom emits light level 1."
+  ],
+  "facts": "\"Brown Mushroom Generator\" | block minecraft:brown_mushroom | drops minecraft:brown_mushroom x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 1 | common rung 55 sell 0.67 | top sprite block:brown_mushroom:up"
+ },
+ {
+  "id": "red_mushroom",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Red Mushroom Generator\" | block minecraft:red_mushroom | drops minecraft:red_mushroom x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | common rung 56 sell 0.69 | top sprite block:red_mushroom:up"
+ },
+ {
+  "id": "brown_mushroom_block",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "notes": [
+   "art: plain brown window - that is vanilla's brown cap skin (no spots in vanilla); acceptable."
+  ],
+  "facts": "\"Brown Mushroom Block Generator\" | block minecraft:brown_mushroom_block | drops minecraft:brown_mushroom_block x1 | tool axe (needed: none) tag axe | 0.2s (hardness 0.2) | light 0 | common rung 57 sell 0.71 | top block terrain:mushroom_brown_top#1|kind:block"
+ },
+ {
+  "id": "red_mushroom_block",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Red Mushroom Block Generator\" | block minecraft:red_mushroom_block | drops minecraft:red_mushroom_block x1 | tool axe (needed: none) tag axe | 0.2s (hardness 0.2) | light 0 | common rung 58 sell 0.72 | top block terrain:mushroom_red_top#1|kind:block"
+ },
+ {
+  "id": "pumpkin",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Pumpkin Generator\" | block minecraft:pumpkin | drops minecraft:pumpkin x1 | tool axe (needed: none) tag axe | 1s (hardness 1) | light 0 | common rung 59 sell 0.74 | top block face:north"
+ },
+ {
+  "id": "melon",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Melon Generator\" | block minecraft:melon_block | drops minecraft:melon_block x1 | tool axe (needed: none) tag axe | 1s (hardness 1) | light 0 | common rung 60 sell 0.76 | top block face:north"
+ },
+ {
+  "id": "snow",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Snow Block Generator\" | block minecraft:snow | drops minecraft:snow x1 | tool shovel (needed: shovel) tag shovel | 0.2s (hardness 0.2) | light 0 | uncommon rung 61 sell 0.78 | top block block:snow:up"
+ },
+ {
+  "id": "snow_layer",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Snow Generator\" | block minecraft:snow_layer | drops minecraft:snow_layer x1 | tool shovel (needed: shovel) tag shovel | 0.1s (hardness 0.1) | light 0 | uncommon rung 62 sell 0.8 | top shape shape:layer:snow"
+ },
+ {
+  "id": "ice",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Ice Generator\" | block minecraft:ice | drops minecraft:ice x1 | tool pickaxe (needed: none) tag pickaxe | 0.5s (hardness 0.5) | light 0 | uncommon rung 63 sell 0.82 | top glass block:ice:up"
+ },
+ {
+  "id": "torch",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "notes": [
+   "light 14 - correct (vanilla torch 14)."
+  ],
+  "facts": "\"Torch Generator\" | block minecraft:torch | drops minecraft:torch x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 14 | uncommon rung 64 sell 0.84 | top sprite terrain:torch_on|kind:sprite"
+ },
+ {
+  "id": "crafting_table",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Crafting Table Generator\" | block minecraft:crafting_table | drops minecraft:crafting_table x1 | tool axe (needed: none) tag axe | 2.5s (hardness 2.5) | light 0 | uncommon rung 65 sell 0.86 | top block block:crafting_table:up"
+ },
+ {
+  "id": "oak_slab",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "notes": [
+   "drop: same item as oak_double_slab (x2 there) - intended."
+  ],
+  "facts": "\"Oak Slab Generator\" | block minecraft:oak_slab | drops minecraft:oak_slab x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | uncommon rung 66 sell 0.88 | top shape shape:slab:oak_slab"
+ },
+ {
+  "id": "oak_stairs",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Oak Stairs Generator\" | block minecraft:oak_stairs | drops minecraft:oak_stairs x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | uncommon rung 67 sell 0.9 | top shape shape:stairs:oak_stairs"
+ },
+ {
+  "id": "oak_fence",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Oak Fence Generator\" | block minecraft:oak_fence | drops minecraft:oak_fence x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | uncommon rung 68 sell 0.93 | top shape shape:fence:oak_fence"
+ },
+ {
+  "id": "wooden_button",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Oak Button Generator\" | block minecraft:wooden_button | drops minecraft:wooden_button x1 | tool axe (needed: none) tag axe | 0.5s (hardness 0.5) | light 0 | uncommon rung 69 sell 0.95 | top shape shape:button:wooden_button"
+ },
+ {
+  "id": "wooden_pressure_plate",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Oak Pressure Plate Generator\" | block minecraft:wooden_pressure_plate | drops minecraft:wooden_pressure_plate x1 | tool axe (needed: none) tag axe | 0.5s (hardness 0.5) | light 0 | uncommon rung 70 sell 0.97 | top shape shape:plate:wooden_pressure_plate"
+ },
+ {
+  "id": "jungle_sapling",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Jungle Sapling Generator\" | block minecraft:jungle_sapling | drops minecraft:jungle_sapling x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | uncommon rung 71 sell 1 | top sprite block:jungle_sapling:up"
+ },
+ {
+  "id": "acacia_sapling",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Acacia Sapling Generator\" | block minecraft:acacia_sapling | drops minecraft:acacia_sapling x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | uncommon rung 72 sell 1.02 | top sprite block:acacia_sapling:up"
+ },
+ {
+  "id": "dark_oak_sapling",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Dark Oak Sapling Generator\" | block minecraft:dark_oak_sapling | drops minecraft:dark_oak_sapling x1 | tool none (needed: none) tag none | 0s (hardness 0) | light 0 | uncommon rung 73 sell 1.05 | top sprite block:dark_oak_sapling:up"
+ },
+ {
+  "id": "jungle_wood",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Jungle Wood Generator\" | block minecraft:jungle_wood | drops minecraft:jungle_wood x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | uncommon rung 74 sell 1.07 | top block block:jungle_wood:up"
+ },
+ {
+  "id": "acacia_wood",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Acacia Wood Generator\" | block minecraft:acacia_wood | drops minecraft:acacia_wood x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | uncommon rung 75 sell 1.1 | top block block:acacia_wood:up"
+ },
+ {
+  "id": "dark_oak_wood",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Dark Oak Wood Generator\" | block minecraft:dark_oak_wood | drops minecraft:dark_oak_wood x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | uncommon rung 76 sell 1.13 | top block block:dark_oak_wood:up"
+ },
+ {
+  "id": "jungle_leaves",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Jungle Leaves Generator\" | block minecraft:jungle_leaves | drops minecraft:jungle_leaves x1 | tool shears (needed: shears) tag shears | 0.2s (hardness 0.2) | light 0 | uncommon rung 77 sell 1.16 | top sprite block:jungle_leaves:up"
+ },
+ {
+  "id": "acacia_leaves",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "notes": [
+   "art: see oak_leaves (similar to oak / dark oak, faithful to vanilla)."
+  ],
+  "facts": "\"Acacia Leaves Generator\" | block minecraft:acacia_leaves | drops minecraft:acacia_leaves x1 | tool shears (needed: shears) tag shears | 0.2s (hardness 0.2) | light 0 | uncommon rung 78 sell 1.19 | top sprite block:acacia_leaves:up"
+ },
+ {
+  "id": "dark_oak_leaves",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "notes": [
+   "art: see oak_leaves (similar to oak / acacia, faithful to vanilla)."
+  ],
+  "facts": "\"Dark Oak Leaves Generator\" | block minecraft:dark_oak_leaves | drops minecraft:dark_oak_leaves x1 | tool shears (needed: shears) tag shears | 0.2s (hardness 0.2) | light 0 | uncommon rung 79 sell 1.22 | top sprite block:dark_oak_leaves:up"
+ },
+ {
+  "id": "acacia_planks",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Acacia Planks Generator\" | block minecraft:acacia_planks | drops minecraft:acacia_planks x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | uncommon rung 80 sell 1.25 | top block block:acacia_planks:up"
+ },
+ {
+  "id": "dark_oak_planks",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Dark Oak Planks Generator\" | block minecraft:dark_oak_planks | drops minecraft:dark_oak_planks x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | uncommon rung 81 sell 1.28 | top block block:dark_oak_planks:up"
+ },
+ {
+  "id": "spruce_slab",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Spruce Slab Generator\" | block minecraft:spruce_slab | drops minecraft:spruce_slab x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | uncommon rung 82 sell 1.31 | top shape shape:slab:spruce_slab"
+ },
+ {
+  "id": "birch_slab",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Birch Slab Generator\" | block minecraft:birch_slab | drops minecraft:birch_slab x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | uncommon rung 83 sell 1.34 | top shape shape:slab:birch_slab"
+ },
+ {
+  "id": "jungle_slab",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Jungle Slab Generator\" | block minecraft:jungle_slab | drops minecraft:jungle_slab x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | uncommon rung 84 sell 1.37 | top shape shape:slab:jungle_slab"
+ },
+ {
+  "id": "acacia_slab",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Acacia Slab Generator\" | block minecraft:acacia_slab | drops minecraft:acacia_slab x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | uncommon rung 85 sell 1.41 | top shape shape:slab:acacia_slab"
+ },
+ {
+  "id": "dark_oak_slab",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Dark Oak Slab Generator\" | block minecraft:dark_oak_slab | drops minecraft:dark_oak_slab x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | uncommon rung 86 sell 1.44 | top shape shape:slab:dark_oak_slab"
+ },
+ {
+  "id": "spruce_stairs",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Spruce Stairs Generator\" | block minecraft:spruce_stairs | drops minecraft:spruce_stairs x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | uncommon rung 87 sell 1.48 | top shape shape:stairs:spruce_stairs"
+ },
+ {
+  "id": "birch_stairs",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Birch Stairs Generator\" | block minecraft:birch_stairs | drops minecraft:birch_stairs x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | uncommon rung 88 sell 1.52 | top shape shape:stairs:birch_stairs"
+ },
+ {
+  "id": "jungle_stairs",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Jungle Stairs Generator\" | block minecraft:jungle_stairs | drops minecraft:jungle_stairs x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | uncommon rung 89 sell 1.56 | top shape shape:stairs:jungle_stairs"
+ },
+ {
+  "id": "acacia_stairs",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Acacia Stairs Generator\" | block minecraft:acacia_stairs | drops minecraft:acacia_stairs x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | uncommon rung 90 sell 1.59 | top shape shape:stairs:acacia_stairs"
+ },
+ {
+  "id": "dark_oak_stairs",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Dark Oak Stairs Generator\" | block minecraft:dark_oak_stairs | drops minecraft:dark_oak_stairs x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | uncommon rung 91 sell 1.63 | top shape shape:stairs:dark_oak_stairs"
+ },
+ {
+  "id": "spruce_fence",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Spruce Fence Generator\" | block minecraft:spruce_fence | drops minecraft:spruce_fence x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | uncommon rung 92 sell 1.68 | top shape shape:fence:spruce_fence"
+ },
+ {
+  "id": "birch_fence",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Birch Fence Generator\" | block minecraft:birch_fence | drops minecraft:birch_fence x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | uncommon rung 93 sell 1.72 | top shape shape:fence:birch_fence"
+ },
+ {
+  "id": "oak_double_slab",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "notes": [
+   "drop 2 x minecraft:oak_slab = vanilla double-slab drop (intended duplicate of oak_slab's item); top shows a planks block with a slab seam, distinct from oak_planks and oak_slab."
+  ],
+  "facts": "\"Oak Double Slab Generator\" | block minecraft:oak_double_slab | drops minecraft:oak_slab x2 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | uncommon rung 94 sell 0.88 | top shape shape:double_slab:oak_double_slab"
+ },
+ {
+  "id": "jungle_fence",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Jungle Fence Generator\" | block minecraft:jungle_fence | drops minecraft:jungle_fence x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | uncommon rung 95 sell 1.77 | top shape shape:fence:jungle_fence"
+ },
+ {
+  "id": "acacia_fence",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Acacia Fence Generator\" | block minecraft:acacia_fence | drops minecraft:acacia_fence x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | uncommon rung 96 sell 1.8 | top shape shape:fence:acacia_fence"
+ },
+ {
+  "id": "dark_oak_fence",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "facts": "\"Dark Oak Fence Generator\" | block minecraft:dark_oak_fence | drops minecraft:dark_oak_fence x1 | tool axe (needed: none) tag axe | 2s (hardness 2) | light 0 | uncommon rung 97 sell 1.85 | top shape shape:fence:dark_oak_fence"
+ }
+]

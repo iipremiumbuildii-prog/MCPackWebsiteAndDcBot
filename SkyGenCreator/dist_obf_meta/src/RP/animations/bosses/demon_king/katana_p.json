@@ -1,0 +1,23 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.katana_p": {
+			"loop": true,
+			"override_previous_animation": true,
+			"bones": {
+				"katana": {
+					"rotation": [
+						-23.22788,
+						59.61755,
+						-53.15218
+					],
+					"position": [
+						1.65182,
+						1.39959,
+						2.30491
+					]
+				}
+			}
+		}
+	}
+}

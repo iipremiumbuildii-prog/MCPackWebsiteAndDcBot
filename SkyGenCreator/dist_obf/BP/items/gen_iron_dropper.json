@@ -1,0 +1,1 @@
+{"format_version":"1.21.40","minecraft:item":{"description":{"identifier":"sg:gen_iron_dropper","menu_category":{"category":"none"}},"components":{"minecraft:icon":{"textures":{"default":"sg_gen_iron_dropper"}},"minecraft:display_name":{"value":"§eBlock of Iron Gen"},"minecraft:max_stack_size":64}}}

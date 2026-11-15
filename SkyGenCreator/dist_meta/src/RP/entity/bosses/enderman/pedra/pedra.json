@@ -1,0 +1,21 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "tnt:pedra",
+			"materials": {
+				"default": "egg"
+			},
+			"textures": {
+				"default": "textures/bosses/tudo/pedra/pedra_"
+			},
+			"geometry": {
+				"default": "geometry.pedra"
+			},
+			"render_controllers": [
+				"controller.render.true_zombie",
+				"controller.render.item_sprite"
+			]
+		}
+	}
+}

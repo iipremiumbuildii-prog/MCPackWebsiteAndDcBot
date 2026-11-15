@@ -1,0 +1,40 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "sg:summon_wraith"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "PAP",
+      "ELE",
+      "OPO"
+    ],
+    "key": {
+      "P": {
+        "item": "minecraft:phantom_membrane"
+      },
+      "A": {
+        "item": "minecraft:amethyst_block"
+      },
+      "E": {
+        "item": "minecraft:ender_eye"
+      },
+      "L": {
+        "item": "minecraft:soul_lantern"
+      },
+      "O": {
+        "item": "minecraft:crying_obsidian"
+      }
+    },
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "result": {
+      "item": "sg:summon_wraith",
+      "count": 1
+    }
+  }
+}

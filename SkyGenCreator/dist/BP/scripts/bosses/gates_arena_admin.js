@@ -1,0 +1,18 @@
+import{world as e}from"@minecraft/server"
+import{requireAdmin as t}from"../core/perm.js"
+import{confirm as n,err as r,menu as a,modal as o,ok as s}from"../core/ui.js"
+import{exempt as i}from"../anticheat/core.js"
+import{bossById as u}from"./data.js"
+import{arenaMissing as h,arenaOf as c,clearArena as d,clearReturn as p,RADIUS_DEFAULT as l,RADIUS_MAX as f,RADIUS_MIN as m,setArenaPoint as w,setArenaRadius as g}from"./gates_arena.js"
+import{sessionOf as $}from"./gates_session.js"
+const b={"minecraft:overworld":"Overworld","minecraft:nether":"Nether","minecraft:the_end":"The End"},y=e=>`${Math.floor(e.x)}, ${Math.floor(e.y)}, ${Math.floor(e.z)}`
+export function arenaLine(e){const t=h(e)
+if(!t.length){const t=c(e)
+return`§aready§7 (${b[t.dim]??t.dim}, boss at ${y(t.boss)}, radius ${t.radius})`}return`§cnot ready§7 - set ${t.join(" and ")}`}function x(e){const t=c(e),n=u(e)?.name??e,r=e=>e?`§f${y(e)}`:"§cnot set"
+return`§7A challenge at a ${n} gate teleports the challenger here and the ${n} comes out at the boss spawn after a short countdown. Walk to each spot and tap its button: the spot is where you stand (the arena spawn also keeps the way you look).\n\n§fArena spawn: ${r(t?.spawn)}\n§fBoss spawn: ${r(t?.boss)}\n§fReturn point: ${t?.ret?`§f${y(t.ret)} (${b[t.ret.dim]??t.ret.dim})`:"§7not set - players go back in front of the gate they used"}\n§fRadius: §7${t?.radius??l} blocks around the boss spawn (further out counts as having left)\n§fDimension: §7${t?.dim?b[t.dim]??t.dim:"-"}\n\n${arenaLine(e)}`+($(e)?"\n§eA fight is running in this arena right now.":"")}export function openArenaAdmin(h,$,b){const A=()=>openArenaAdmin(h,$,b),k=e=>()=>t(h)?e():void 0,_=u($)?.name??$,v=(e,t)=>k(()=>{const n=w($,e,h)
+return n.ok?(s(h,`${_}: ${t} set at ${y(h.location)}.`),n.note&&r(h,n.note),A()):r(h,"That point can't be set.")}),j=c($)
+return a(h,{title:`${_}: Arena`,body:x($),buttons:[{text:"Set arena spawn here\n§7where players land",icon:"textures/ui/FriendsIcon",run:v("spawn","arena spawn")},{text:"Set boss spawn here\n§7where the boss appears",icon:u($)?.icon,run:v("boss","boss spawn")},{text:"Set return point\n§7optional, here",icon:"textures/ui/arrow_left",run:v("ret","return point")},j?.ret&&{text:"Clear return point\n§7back to the gate",icon:"textures/ui/refresh_light",run:k(()=>(p($),s(h,`${_}: players go back in front of the gate they used.`),A()))},{text:`Radius: ${j?.radius??l}\n§7how big the arena is`,icon:"textures/ui/settings_glyph_color_2x",run:k(()=>async function(e,n,r){const a=c(n),i=await o(e,{title:"Arena radius",fields:[{key:"radius",type:"slider",label:"Blocks around the boss spawn that count as the arena\n§7A challenger further out (or dead) has left; nobody left for 30s ends the fight.",min:m,max:f,step:1,value:a?.radius??l}],submit:"Save"})
+if(!i)return r()
+if(!t(e))return
+const u=g(n,i.radius)
+return s(e,`Arena radius: ${u} blocks.`),r()}(h,$,A))},j?.spawn&&{text:"Teleport there\n§7to the arena spawn",icon:"textures/ui/world_glyph_color",run:k(()=>{i(h,"move",60),h.teleport({x:j.spawn.x,y:j.spawn.y,z:j.spawn.z},{dimension:e.getDimension(j.dim),rotation:{x:0,y:j.spawn.ry}})})},j&&{text:"Clear Arena\n§7forget every point",icon:"textures/ui/trash_default",run:k(async()=>await n(h,`${_}: Arena`,`Forget the ${_}'s arena? Its gates can't be challenged until you set it again.`,"Clear")?t(h)?(d($),s(h,`${_}: arena cleared.`),A()):void 0:A())}],back:b})}

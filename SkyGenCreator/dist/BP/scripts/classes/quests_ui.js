@@ -1,0 +1,17 @@
+import{menu as e}from"../core/ui.js"
+import{commas as t,duration as o}from"../core/util.js"
+import{BOUNTY_SLOTS as s,bountyView as n,questView as r}from"./quests_logic.js"
+import{actLabel as u,goalText as i,progressLine as a,rewardText as l,unlocksFor as c}from"./quests_text.js"
+function d(t,o,s){return e(t,{title:o,body:"§7You have not joined a class yet.\n\n§fAncient Shrines§7 are hidden around the world. Find one, interact with it, and its path - and its story - becomes yours.",buttons:[],back:s,closeText:s?void 0:"Close"})}function f(e){return e?`§7§o${e}§r`:""}function h(e){const{pos:t,def:o,bag:s}=e,n=t.act.quests??[],r=c(t.quest,t.a,t.last),d=[`${o.color??"§6"}§l${t.act.name??u(t.a)}§r §7(${u(t.a)} of ${e.acts.length})`]
+return t.act.story&&d.push(f(t.act.story)),d.push("",`§e> §f§l${t.quest.name??"?"}§r §7(quest ${t.q+1} of ${n.length})`),t.quest.story&&d.push(f(t.quest.story)),d.push("",`§7Goal: §f${i(t.quest.objective)}`,a(t.quest.objective,s.p),`§7Reward: ${l(t.quest.reward,r)}`),d.join("\n")}function p(e){return[`${e.def.color??"§6"}§lQuestline complete§r`,`§7Every act of the §f${e.def.name}§7 story is done. You carry the title §f${e.def.title??""}§7.`,"","§7Your daily bounties keep coming - they pay money, class XP and a short perk."].join("\n")}export function openClassQuests(o,u){const i=r(o)
+if(!i)return d(o,"Class Quests",u)
+const a=()=>openClassQuests(o,u),l=i.acts.reduce((e,t)=>e+(Array.isArray(t?.quests)?t.quests.length:0),0),c=[`§7Story progress: §f${i.done.length}§7/§f${l}§7 quests`,"",i.pos.done?p(i):h(i)].join("\n"),f=n(o),$=f?f.rows.filter(e=>e.b.c).length:0
+return e(o,{title:`${i.def.name} Quests`,body:c,buttons:[i.done.length&&{text:`§lCompleted§r\n§8${t(i.done.length)} quest${1===i.done.length?"":"s"}`,icon:"textures/items/book_enchanted",run:()=>openCompletedQuests(o,a)},{text:`§lBounties§r\n§8${$}/${f?.rows.length??s} done today`,icon:"textures/ui/timer",run:()=>openClassBounties(o,a)}],back:u,closeText:u?void 0:"Close"})}export function openCompletedQuests(t,o){const s=r(t)
+if(!s)return d(t,"Completed Quests",o)
+const n=[]
+let a=-1
+for(const e of s.done)e.a!==a&&(a=e.a,n.push(`${n.length?"\n":""}${s.def.color??"§6"}§l${e.act.name??u(e.a)}§r`)),n.push(`§a[Done] §f${e.quest.name??"?"} §7- ${i(e.quest.objective)}`),e.quest.story&&n.push(f(e.quest.story))
+return e(t,{title:"Completed Quests",body:n.length?n.join("\n"):"§7No quests finished yet - your story is just starting.",buttons:[],back:o,closeText:o?void 0:"Close"})}function $(e){return e.b.c?`§a[Done] §f${e.def.name??"?"} §7- ${i(e.def.objective)}`:[`§e> §f${e.def.name??"?"} §7- ${i(e.def.objective)}`,a(e.def.objective,e.b.p),`  §7Reward: ${l(e.def.reward)}`].join("\n")}export function openClassBounties(s,r){const u=n(s)
+if(!u)return d(s,"Class Bounties",r)
+const i=u.rows.filter(e=>e.b.c).length,a=[`§6§lToday's bounties§r §7- new ones in §f${o(u.left)}`,`§7Done today: §f${i}/${u.rows.length}§7   All time: §f${t(Number(u.bag.n)||0)}`,"",u.rows.length?u.rows.map($).join("\n\n"):"§7This class has no bounties.","","§7Each bounty pays once a day. Finishing one also counts for a bounty quest."].join("\n")
+return e(s,{title:`${u.def.name} Bounties`,body:a,buttons:[{text:"§lRefresh",icon:"textures/ui/refresh",run:()=>openClassBounties(s,r)}],back:r,closeText:r?void 0:"Close"})}

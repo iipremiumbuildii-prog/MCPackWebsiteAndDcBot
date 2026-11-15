@@ -1,0 +1,1465 @@
+{
+  "format_version": [
+    1,
+    1,
+    0
+  ],
+  "sg:genblock_dirt": {
+    "sound": "gravel"
+  },
+  "sg:genblock_coarse_dirt": {
+    "sound": "gravel"
+  },
+  "sg:genblock_grass_block": {
+    "sound": "grass"
+  },
+  "sg:genblock_sand": {
+    "sound": "sand"
+  },
+  "sg:genblock_red_sand": {
+    "sound": "sand"
+  },
+  "sg:genblock_glass": {
+    "sound": "glass"
+  },
+  "sg:genblock_gravel": {
+    "sound": "gravel"
+  },
+  "sg:genblock_cobblestone": {
+    "sound": "stone"
+  },
+  "sg:genblock_stone": {
+    "sound": "stone"
+  },
+  "sg:genblock_dandelion": {
+    "sound": "grass"
+  },
+  "sg:genblock_poppy": {
+    "sound": "grass"
+  },
+  "sg:genblock_oak_sapling": {
+    "sound": "grass"
+  },
+  "sg:genblock_fern": {
+    "sound": "grass"
+  },
+  "sg:genblock_deadbush": {
+    "sound": "deadbush"
+  },
+  "sg:genblock_oak_wood": {
+    "sound": "wood"
+  },
+  "sg:genblock_oak_leaves": {
+    "sound": "grass"
+  },
+  "sg:genblock_spruce_sapling": {
+    "sound": "grass"
+  },
+  "sg:genblock_birch_sapling": {
+    "sound": "grass"
+  },
+  "sg:genblock_granite": {
+    "sound": "stone"
+  },
+  "sg:genblock_diorite": {
+    "sound": "stone"
+  },
+  "sg:genblock_andesite": {
+    "sound": "stone"
+  },
+  "sg:genblock_spruce_wood": {
+    "sound": "wood"
+  },
+  "sg:genblock_birch_wood": {
+    "sound": "wood"
+  },
+  "sg:genblock_spruce_leaves": {
+    "sound": "grass"
+  },
+  "sg:genblock_birch_leaves": {
+    "sound": "grass"
+  },
+  "sg:genblock_oak_planks": {
+    "sound": "wood"
+  },
+  "sg:genblock_spruce_planks": {
+    "sound": "wood"
+  },
+  "sg:genblock_birch_planks": {
+    "sound": "wood"
+  },
+  "sg:genblock_reeds": {
+    "sound": "grass"
+  },
+  "sg:genblock_cactus": {
+    "sound": "cloth"
+  },
+  "sg:genblock_wheat": {
+    "sound": "grass"
+  },
+  "sg:genblock_carrots": {
+    "sound": "grass"
+  },
+  "sg:genblock_potatoes": {
+    "sound": "grass"
+  },
+  "sg:genblock_dead_shrub": {
+    "sound": "deadbush"
+  },
+  "sg:genblock_beetroot": {
+    "sound": "wood"
+  },
+  "sg:genblock_pumpkin_stem": {
+    "sound": "wood"
+  },
+  "sg:genblock_melon_stem": {
+    "sound": "wood"
+  },
+  "sg:genblock_cocoa": {
+    "sound": "wood"
+  },
+  "sg:genblock_clay": {
+    "sound": "gravel"
+  },
+  "sg:genblock_blue_orchid": {
+    "sound": "grass"
+  },
+  "sg:genblock_allium": {
+    "sound": "grass"
+  },
+  "sg:genblock_azure_bluet": {
+    "sound": "grass"
+  },
+  "sg:genblock_red_tulip": {
+    "sound": "grass"
+  },
+  "sg:genblock_orange_tulip": {
+    "sound": "grass"
+  },
+  "sg:genblock_white_tulip": {
+    "sound": "grass"
+  },
+  "sg:genblock_pink_tulip": {
+    "sound": "grass"
+  },
+  "sg:genblock_oxeye_daisy": {
+    "sound": "grass"
+  },
+  "sg:genblock_tall_grass": {
+    "sound": "grass"
+  },
+  "sg:genblock_large_fern": {
+    "sound": "grass"
+  },
+  "sg:genblock_sunflower": {
+    "sound": "grass"
+  },
+  "sg:genblock_lilac": {
+    "sound": "grass"
+  },
+  "sg:genblock_rose_bush": {
+    "sound": "grass"
+  },
+  "sg:genblock_peony": {
+    "sound": "grass"
+  },
+  "sg:genblock_waterlily": {
+    "sound": "grass"
+  },
+  "sg:genblock_vine": {
+    "sound": "vines"
+  },
+  "sg:genblock_brown_mushroom": {
+    "sound": "grass"
+  },
+  "sg:genblock_red_mushroom": {
+    "sound": "grass"
+  },
+  "sg:genblock_brown_mushroom_block": {
+    "sound": "wood"
+  },
+  "sg:genblock_red_mushroom_block": {
+    "sound": "wood"
+  },
+  "sg:genblock_pumpkin": {
+    "sound": "wood"
+  },
+  "sg:genblock_melon": {
+    "sound": "wood"
+  },
+  "sg:genblock_snow": {
+    "sound": "snow"
+  },
+  "sg:genblock_snow_layer": {
+    "sound": "snow"
+  },
+  "sg:genblock_ice": {
+    "sound": "glass"
+  },
+  "sg:genblock_torch": {
+    "sound": "wood"
+  },
+  "sg:genblock_crafting_table": {
+    "sound": "wood"
+  },
+  "sg:genblock_oak_slab": {
+    "sound": "wood"
+  },
+  "sg:genblock_oak_stairs": {
+    "sound": "wood"
+  },
+  "sg:genblock_oak_fence": {
+    "sound": "wood"
+  },
+  "sg:genblock_wooden_button": {
+    "sound": "wood"
+  },
+  "sg:genblock_wooden_pressure_plate": {
+    "sound": "wood"
+  },
+  "sg:genblock_jungle_sapling": {
+    "sound": "grass"
+  },
+  "sg:genblock_acacia_sapling": {
+    "sound": "grass"
+  },
+  "sg:genblock_dark_oak_sapling": {
+    "sound": "grass"
+  },
+  "sg:genblock_jungle_wood": {
+    "sound": "wood"
+  },
+  "sg:genblock_acacia_wood": {
+    "sound": "wood"
+  },
+  "sg:genblock_dark_oak_wood": {
+    "sound": "wood"
+  },
+  "sg:genblock_jungle_leaves": {
+    "sound": "grass"
+  },
+  "sg:genblock_acacia_leaves": {
+    "sound": "grass"
+  },
+  "sg:genblock_dark_oak_leaves": {
+    "sound": "grass"
+  },
+  "sg:genblock_acacia_planks": {
+    "sound": "wood"
+  },
+  "sg:genblock_dark_oak_planks": {
+    "sound": "wood"
+  },
+  "sg:genblock_spruce_slab": {
+    "sound": "wood"
+  },
+  "sg:genblock_birch_slab": {
+    "sound": "wood"
+  },
+  "sg:genblock_jungle_slab": {
+    "sound": "wood"
+  },
+  "sg:genblock_acacia_slab": {
+    "sound": "wood"
+  },
+  "sg:genblock_dark_oak_slab": {
+    "sound": "wood"
+  },
+  "sg:genblock_spruce_stairs": {
+    "sound": "wood"
+  },
+  "sg:genblock_birch_stairs": {
+    "sound": "wood"
+  },
+  "sg:genblock_jungle_stairs": {
+    "sound": "wood"
+  },
+  "sg:genblock_acacia_stairs": {
+    "sound": "wood"
+  },
+  "sg:genblock_dark_oak_stairs": {
+    "sound": "wood"
+  },
+  "sg:genblock_spruce_fence": {
+    "sound": "wood"
+  },
+  "sg:genblock_birch_fence": {
+    "sound": "wood"
+  },
+  "sg:genblock_oak_double_slab": {
+    "sound": "wood"
+  },
+  "sg:genblock_jungle_fence": {
+    "sound": "wood"
+  },
+  "sg:genblock_acacia_fence": {
+    "sound": "wood"
+  },
+  "sg:genblock_dark_oak_fence": {
+    "sound": "wood"
+  },
+  "sg:genblock_fence_gate": {
+    "sound": "wood"
+  },
+  "sg:genblock_spruce_fence_gate": {
+    "sound": "wood"
+  },
+  "sg:genblock_birch_fence_gate": {
+    "sound": "wood"
+  },
+  "sg:genblock_jungle_fence_gate": {
+    "sound": "wood"
+  },
+  "sg:genblock_acacia_fence_gate": {
+    "sound": "wood"
+  },
+  "sg:genblock_dark_oak_fence_gate": {
+    "sound": "wood"
+  },
+  "sg:genblock_trapdoor": {
+    "sound": "wood"
+  },
+  "sg:genblock_spruce_door": {
+    "sound": "wood"
+  },
+  "sg:genblock_birch_door": {
+    "sound": "wood"
+  },
+  "sg:genblock_jungle_door": {
+    "sound": "wood"
+  },
+  "sg:genblock_acacia_door": {
+    "sound": "wood"
+  },
+  "sg:genblock_dark_oak_door": {
+    "sound": "wood"
+  },
+  "sg:genblock_standing_sign": {
+    "sound": "wood"
+  },
+  "sg:genblock_chest": {
+    "sound": "wood"
+  },
+  "sg:genblock_spruce_double_slab": {
+    "sound": "wood"
+  },
+  "sg:genblock_birch_double_slab": {
+    "sound": "wood"
+  },
+  "sg:genblock_bed": {
+    "sound": "wood"
+  },
+  "sg:genblock_jungle_double_slab": {
+    "sound": "wood"
+  },
+  "sg:genblock_hay_block": {
+    "sound": "grass"
+  },
+  "sg:genblock_farmland": {
+    "sound": "gravel"
+  },
+  "sg:genblock_acacia_double_slab": {
+    "sound": "wood"
+  },
+  "sg:genblock_dark_oak_double_slab": {
+    "sound": "wood"
+  },
+  "sg:genblock_grass_path": {
+    "sound": "grass"
+  },
+  "sg:genblock_mossy_cobblestone": {
+    "sound": "stone"
+  },
+  "sg:genblock_cobblestone_wall": {
+    "sound": "stone"
+  },
+  "sg:genblock_mossy_cobblestone_wall": {
+    "sound": "stone"
+  },
+  "sg:genblock_cobblestone_slab": {
+    "sound": "stone"
+  },
+  "sg:genblock_stone_bricks": {
+    "sound": "stone"
+  },
+  "sg:genblock_stone_button": {
+    "sound": "stone"
+  },
+  "sg:genblock_stone_pressure_plate": {
+    "sound": "stone"
+  },
+  "sg:genblock_furnace": {
+    "sound": "stone"
+  },
+  "sg:genblock_polished_granite": {
+    "sound": "stone"
+  },
+  "sg:genblock_polished_diorite": {
+    "sound": "stone"
+  },
+  "sg:genblock_polished_andesite": {
+    "sound": "stone"
+  },
+  "sg:genblock_coal": {
+    "sound": "stone"
+  },
+  "sg:genblock_iron": {
+    "sound": "stone"
+  },
+  "sg:genblock_sandstone": {
+    "sound": "stone"
+  },
+  "sg:genblock_chiseled_sandstone": {
+    "sound": "stone"
+  },
+  "sg:genblock_smooth_sandstone": {
+    "sound": "stone"
+  },
+  "sg:genblock_sandstone_slab": {
+    "sound": "stone"
+  },
+  "sg:genblock_sandstone_stairs": {
+    "sound": "metal"
+  },
+  "sg:genblock_red_sandstone": {
+    "sound": "stone"
+  },
+  "sg:genblock_chiseled_red_sandstone": {
+    "sound": "stone"
+  },
+  "sg:genblock_smooth_red_sandstone": {
+    "sound": "stone"
+  },
+  "sg:genblock_red_sandstone_slab": {
+    "sound": "stone"
+  },
+  "sg:genblock_red_sandstone_stairs": {
+    "sound": "metal"
+  },
+  "sg:genblock_bricks": {
+    "sound": "metal"
+  },
+  "sg:genblock_brick_slab": {
+    "sound": "stone"
+  },
+  "sg:genblock_brick_stairs": {
+    "sound": "metal"
+  },
+  "sg:genblock_mossy_stone_bricks": {
+    "sound": "stone"
+  },
+  "sg:genblock_cracked_stone_bricks": {
+    "sound": "stone"
+  },
+  "sg:genblock_chiseled_stone_bricks": {
+    "sound": "stone"
+  },
+  "sg:genblock_stone_brick_slab": {
+    "sound": "stone"
+  },
+  "sg:genblock_stone_brick_stairs": {
+    "sound": "metal"
+  },
+  "sg:genblock_cobblestone_double_slab": {
+    "sound": "stone"
+  },
+  "sg:genblock_smooth_stone_slab": {
+    "sound": "stone"
+  },
+  "sg:genblock_petrified_oak_slab": {
+    "sound": "stone"
+  },
+  "sg:genblock_glass_pane": {
+    "sound": "glass"
+  },
+  "sg:genblock_white_wool": {
+    "sound": "cloth"
+  },
+  "sg:genblock_white_carpet": {
+    "sound": "cloth"
+  },
+  "sg:genblock_orange_wool": {
+    "sound": "cloth"
+  },
+  "sg:genblock_orange_carpet": {
+    "sound": "cloth"
+  },
+  "sg:genblock_magenta_wool": {
+    "sound": "cloth"
+  },
+  "sg:genblock_magenta_carpet": {
+    "sound": "cloth"
+  },
+  "sg:genblock_light_blue_wool": {
+    "sound": "cloth"
+  },
+  "sg:genblock_light_blue_carpet": {
+    "sound": "cloth"
+  },
+  "sg:genblock_yellow_wool": {
+    "sound": "cloth"
+  },
+  "sg:genblock_yellow_carpet": {
+    "sound": "cloth"
+  },
+  "sg:genblock_lime_wool": {
+    "sound": "cloth"
+  },
+  "sg:genblock_sandstone_double_slab": {
+    "sound": "stone"
+  },
+  "sg:genblock_lime_carpet": {
+    "sound": "cloth"
+  },
+  "sg:genblock_pink_wool": {
+    "sound": "cloth"
+  },
+  "sg:genblock_pink_carpet": {
+    "sound": "cloth"
+  },
+  "sg:genblock_gray_wool": {
+    "sound": "cloth"
+  },
+  "sg:genblock_gray_carpet": {
+    "sound": "cloth"
+  },
+  "sg:genblock_red_sandstone_double_slab": {
+    "sound": "stone"
+  },
+  "sg:genblock_light_gray_wool": {
+    "sound": "cloth"
+  },
+  "sg:genblock_light_gray_carpet": {
+    "sound": "cloth"
+  },
+  "sg:genblock_cyan_wool": {
+    "sound": "cloth"
+  },
+  "sg:genblock_brick_double_slab": {
+    "sound": "stone"
+  },
+  "sg:genblock_cyan_carpet": {
+    "sound": "cloth"
+  },
+  "sg:genblock_purple_wool": {
+    "sound": "cloth"
+  },
+  "sg:genblock_purple_carpet": {
+    "sound": "cloth"
+  },
+  "sg:genblock_blue_wool": {
+    "sound": "cloth"
+  },
+  "sg:genblock_stone_brick_double_slab": {
+    "sound": "stone"
+  },
+  "sg:genblock_blue_carpet": {
+    "sound": "cloth"
+  },
+  "sg:genblock_brown_wool": {
+    "sound": "cloth"
+  },
+  "sg:genblock_brown_carpet": {
+    "sound": "cloth"
+  },
+  "sg:genblock_smooth_stone_double_slab": {
+    "sound": "stone"
+  },
+  "sg:genblock_green_wool": {
+    "sound": "cloth"
+  },
+  "sg:genblock_petrified_oak_double_slab": {
+    "sound": "stone"
+  },
+  "sg:genblock_green_carpet": {
+    "sound": "cloth"
+  },
+  "sg:genblock_red_wool": {
+    "sound": "cloth"
+  },
+  "sg:genblock_red_carpet": {
+    "sound": "cloth"
+  },
+  "sg:genblock_black_wool": {
+    "sound": "cloth"
+  },
+  "sg:genblock_black_carpet": {
+    "sound": "cloth"
+  },
+  "sg:genblock_bookshelf": {
+    "sound": "wood"
+  },
+  "sg:genblock_lever": {
+    "sound": "lever"
+  },
+  "sg:genblock_redstone_torch": {
+    "sound": "wood"
+  },
+  "sg:genblock_tripwire_hook": {
+    "sound": "metal"
+  },
+  "sg:genblock_trip_wire": {
+    "sound": "metal"
+  },
+  "sg:genblock_web": {
+    "sound": "web"
+  },
+  "sg:genblock_activator_rail": {
+    "sound": "metal"
+  },
+  "sg:genblock_detector_rail": {
+    "sound": "metal"
+  },
+  "sg:genblock_golden_rail": {
+    "sound": "metal"
+  },
+  "sg:genblock_redstone_wire": {
+    "sound": "metal"
+  },
+  "sg:genblock_noteblock": {
+    "sound": "wood"
+  },
+  "sg:genblock_jukebox": {
+    "sound": "wood"
+  },
+  "sg:genblock_bone_block": {
+    "sound": "bone_block"
+  },
+  "sg:genblock_sponge": {
+    "sound": "sponge"
+  },
+  "sg:genblock_wet_sponge": {
+    "sound": "wet_sponge"
+  },
+  "sg:genblock_hardened_clay": {
+    "sound": "terracotta"
+  },
+  "sg:genblock_white_terracotta": {
+    "sound": "terracotta"
+  },
+  "sg:genblock_white_concrete_powder": {
+    "sound": "sand"
+  },
+  "sg:genblock_orange_terracotta": {
+    "sound": "terracotta"
+  },
+  "sg:genblock_orange_concrete_powder": {
+    "sound": "sand"
+  },
+  "sg:genblock_magenta_terracotta": {
+    "sound": "terracotta"
+  },
+  "sg:genblock_magenta_concrete_powder": {
+    "sound": "sand"
+  },
+  "sg:genblock_light_blue_terracotta": {
+    "sound": "terracotta"
+  },
+  "sg:genblock_light_blue_concrete_powder": {
+    "sound": "sand"
+  },
+  "sg:genblock_yellow_terracotta": {
+    "sound": "terracotta"
+  },
+  "sg:genblock_yellow_concrete_powder": {
+    "sound": "sand"
+  },
+  "sg:genblock_lime_terracotta": {
+    "sound": "terracotta"
+  },
+  "sg:genblock_lime_concrete_powder": {
+    "sound": "sand"
+  },
+  "sg:genblock_pink_terracotta": {
+    "sound": "terracotta"
+  },
+  "sg:genblock_pink_concrete_powder": {
+    "sound": "sand"
+  },
+  "sg:genblock_gray_terracotta": {
+    "sound": "terracotta"
+  },
+  "sg:genblock_gray_concrete_powder": {
+    "sound": "sand"
+  },
+  "sg:genblock_light_gray_terracotta": {
+    "sound": "terracotta"
+  },
+  "sg:genblock_light_gray_concrete_powder": {
+    "sound": "sand"
+  },
+  "sg:genblock_cyan_terracotta": {
+    "sound": "terracotta"
+  },
+  "sg:genblock_cyan_concrete_powder": {
+    "sound": "sand"
+  },
+  "sg:genblock_purple_terracotta": {
+    "sound": "terracotta"
+  },
+  "sg:genblock_purple_concrete_powder": {
+    "sound": "sand"
+  },
+  "sg:genblock_blue_terracotta": {
+    "sound": "terracotta"
+  },
+  "sg:genblock_blue_concrete_powder": {
+    "sound": "sand"
+  },
+  "sg:genblock_brown_terracotta": {
+    "sound": "terracotta"
+  },
+  "sg:genblock_brown_concrete_powder": {
+    "sound": "sand"
+  },
+  "sg:genblock_green_terracotta": {
+    "sound": "terracotta"
+  },
+  "sg:genblock_green_concrete_powder": {
+    "sound": "sand"
+  },
+  "sg:genblock_red_terracotta": {
+    "sound": "terracotta"
+  },
+  "sg:genblock_red_concrete_powder": {
+    "sound": "sand"
+  },
+  "sg:genblock_black_terracotta": {
+    "sound": "terracotta"
+  },
+  "sg:genblock_black_concrete_powder": {
+    "sound": "sand"
+  },
+  "sg:genblock_gold": {
+    "sound": "stone"
+  },
+  "sg:genblock_lapis": {
+    "sound": "stone"
+  },
+  "sg:genblock_coal_dropper": {
+    "sound": "stone"
+  },
+  "sg:genblock_netherrack": {
+    "sound": "netherrack"
+  },
+  "sg:genblock_soul_sand": {
+    "sound": "soul_sand"
+  },
+  "sg:genblock_nether_wart": {
+    "sound": "nether_wart"
+  },
+  "sg:genblock_glowstone": {
+    "sound": "glass"
+  },
+  "sg:genblock_magma": {
+    "sound": "stone"
+  },
+  "sg:genblock_nether_bricks": {
+    "sound": "nether_brick"
+  },
+  "sg:genblock_nether_brick_fence": {
+    "sound": "nether_brick"
+  },
+  "sg:genblock_nether_brick_slab": {
+    "sound": "nether_brick"
+  },
+  "sg:genblock_nether_brick_stairs": {
+    "sound": "nether_brick"
+  },
+  "sg:genblock_nether_wart_block": {
+    "sound": "nether_wart"
+  },
+  "sg:genblock_red_nether_bricks": {
+    "sound": "nether_brick"
+  },
+  "sg:genblock_quartz": {
+    "sound": "nether_gold_ore"
+  },
+  "sg:genblock_redstone_lamp": {
+    "sound": "glass"
+  },
+  "sg:genblock_unpowered_repeater": {
+    "sound": "wood"
+  },
+  "sg:genblock_unpowered_comparator": {
+    "sound": "comparator"
+  },
+  "sg:genblock_daylight_detector": {
+    "sound": "wood"
+  },
+  "sg:genblock_dropper": {
+    "sound": "stone"
+  },
+  "sg:genblock_dispenser": {
+    "sound": "stone"
+  },
+  "sg:genblock_observer": {
+    "sound": "metal"
+  },
+  "sg:genblock_redstone": {
+    "sound": "stone"
+  },
+  "sg:genblock_piston": {
+    "sound": "stone"
+  },
+  "sg:genblock_sticky_piston": {
+    "sound": "stone"
+  },
+  "sg:genblock_light_weighted_pressure_plate": {
+    "sound": "metal"
+  },
+  "sg:genblock_white_concrete": {
+    "sound": "stone"
+  },
+  "sg:genblock_white_stained_glass": {
+    "sound": "glass"
+  },
+  "sg:genblock_white_stained_glass_pane": {
+    "sound": "glass"
+  },
+  "sg:genblock_orange_concrete": {
+    "sound": "stone"
+  },
+  "sg:genblock_orange_stained_glass": {
+    "sound": "glass"
+  },
+  "sg:genblock_orange_stained_glass_pane": {
+    "sound": "glass"
+  },
+  "sg:genblock_magenta_concrete": {
+    "sound": "stone"
+  },
+  "sg:genblock_magenta_stained_glass": {
+    "sound": "glass"
+  },
+  "sg:genblock_magenta_stained_glass_pane": {
+    "sound": "glass"
+  },
+  "sg:genblock_light_blue_concrete": {
+    "sound": "stone"
+  },
+  "sg:genblock_light_blue_stained_glass": {
+    "sound": "glass"
+  },
+  "sg:genblock_light_blue_stained_glass_pane": {
+    "sound": "glass"
+  },
+  "sg:genblock_yellow_concrete": {
+    "sound": "stone"
+  },
+  "sg:genblock_yellow_stained_glass": {
+    "sound": "glass"
+  },
+  "sg:genblock_nether_brick_double_slab": {
+    "sound": "stone"
+  },
+  "sg:genblock_yellow_stained_glass_pane": {
+    "sound": "glass"
+  },
+  "sg:genblock_lime_concrete": {
+    "sound": "stone"
+  },
+  "sg:genblock_lime_stained_glass": {
+    "sound": "glass"
+  },
+  "sg:genblock_lime_stained_glass_pane": {
+    "sound": "glass"
+  },
+  "sg:genblock_pink_concrete": {
+    "sound": "stone"
+  },
+  "sg:genblock_pink_stained_glass": {
+    "sound": "glass"
+  },
+  "sg:genblock_pink_stained_glass_pane": {
+    "sound": "glass"
+  },
+  "sg:genblock_daylight_detector_inverted": {
+    "sound": "wood"
+  },
+  "sg:genblock_gray_concrete": {
+    "sound": "stone"
+  },
+  "sg:genblock_gray_stained_glass": {
+    "sound": "glass"
+  },
+  "sg:genblock_gray_stained_glass_pane": {
+    "sound": "glass"
+  },
+  "sg:genblock_light_gray_concrete": {
+    "sound": "stone"
+  },
+  "sg:genblock_light_gray_stained_glass": {
+    "sound": "glass"
+  },
+  "sg:genblock_light_gray_stained_glass_pane": {
+    "sound": "glass"
+  },
+  "sg:genblock_cyan_concrete": {
+    "sound": "stone"
+  },
+  "sg:genblock_cyan_stained_glass": {
+    "sound": "glass"
+  },
+  "sg:genblock_cyan_stained_glass_pane": {
+    "sound": "glass"
+  },
+  "sg:genblock_purple_concrete": {
+    "sound": "stone"
+  },
+  "sg:genblock_purple_stained_glass": {
+    "sound": "glass"
+  },
+  "sg:genblock_purple_stained_glass_pane": {
+    "sound": "glass"
+  },
+  "sg:genblock_blue_concrete": {
+    "sound": "stone"
+  },
+  "sg:genblock_blue_stained_glass": {
+    "sound": "glass"
+  },
+  "sg:genblock_blue_stained_glass_pane": {
+    "sound": "glass"
+  },
+  "sg:genblock_brown_concrete": {
+    "sound": "stone"
+  },
+  "sg:genblock_brown_stained_glass": {
+    "sound": "glass"
+  },
+  "sg:genblock_brown_stained_glass_pane": {
+    "sound": "glass"
+  },
+  "sg:genblock_green_concrete": {
+    "sound": "stone"
+  },
+  "sg:genblock_green_stained_glass": {
+    "sound": "glass"
+  },
+  "sg:genblock_green_stained_glass_pane": {
+    "sound": "glass"
+  },
+  "sg:genblock_red_concrete": {
+    "sound": "stone"
+  },
+  "sg:genblock_red_stained_glass": {
+    "sound": "glass"
+  },
+  "sg:genblock_red_stained_glass_pane": {
+    "sound": "glass"
+  },
+  "sg:genblock_black_concrete": {
+    "sound": "stone"
+  },
+  "sg:genblock_black_stained_glass": {
+    "sound": "glass"
+  },
+  "sg:genblock_black_stained_glass_pane": {
+    "sound": "glass"
+  },
+  "sg:genblock_quartz_block": {
+    "sound": "stone"
+  },
+  "sg:genblock_chiseled_quartz": {
+    "sound": "stone"
+  },
+  "sg:genblock_quartz_pillar": {
+    "sound": "stone"
+  },
+  "sg:genblock_quartz_slab": {
+    "sound": "stone"
+  },
+  "sg:genblock_quartz_stairs": {
+    "sound": "metal"
+  },
+  "sg:genblock_iron_dropper": {
+    "sound": "iron"
+  },
+  "sg:genblock_iron_bars": {
+    "sound": "iron"
+  },
+  "sg:genblock_iron_door": {
+    "sound": "iron"
+  },
+  "sg:genblock_iron_trapdoor": {
+    "sound": "iron"
+  },
+  "sg:genblock_heavy_weighted_pressure_plate": {
+    "sound": "iron"
+  },
+  "sg:genblock_cauldron": {
+    "sound": "metal"
+  },
+  "sg:genblock_prismarine": {
+    "sound": "stone"
+  },
+  "sg:genblock_prismarine_bricks": {
+    "sound": "stone"
+  },
+  "sg:genblock_dark_prismarine": {
+    "sound": "stone"
+  },
+  "sg:genblock_sea_lantern": {
+    "sound": "metal"
+  },
+  "sg:genblock_mycelium": {
+    "sound": "grass"
+  },
+  "sg:genblock_podzol": {
+    "sound": "gravel"
+  },
+  "sg:genblock_packed_ice": {
+    "sound": "glass"
+  },
+  "sg:genblock_slime": {
+    "sound": "slime"
+  },
+  "sg:genblock_white_glazed_terracotta": {
+    "sound": "stone"
+  },
+  "sg:genblock_orange_glazed_terracotta": {
+    "sound": "stone"
+  },
+  "sg:genblock_magenta_glazed_terracotta": {
+    "sound": "stone"
+  },
+  "sg:genblock_light_blue_glazed_terracotta": {
+    "sound": "stone"
+  },
+  "sg:genblock_yellow_glazed_terracotta": {
+    "sound": "stone"
+  },
+  "sg:genblock_lime_glazed_terracotta": {
+    "sound": "stone"
+  },
+  "sg:genblock_pink_glazed_terracotta": {
+    "sound": "stone"
+  },
+  "sg:genblock_gray_glazed_terracotta": {
+    "sound": "stone"
+  },
+  "sg:genblock_silver_glazed_terracotta": {
+    "sound": "stone"
+  },
+  "sg:genblock_cyan_glazed_terracotta": {
+    "sound": "stone"
+  },
+  "sg:genblock_purple_glazed_terracotta": {
+    "sound": "stone"
+  },
+  "sg:genblock_blue_glazed_terracotta": {
+    "sound": "stone"
+  },
+  "sg:genblock_brown_glazed_terracotta": {
+    "sound": "stone"
+  },
+  "sg:genblock_quartz_double_slab": {
+    "sound": "stone"
+  },
+  "sg:genblock_green_glazed_terracotta": {
+    "sound": "stone"
+  },
+  "sg:genblock_red_glazed_terracotta": {
+    "sound": "stone"
+  },
+  "sg:genblock_black_glazed_terracotta": {
+    "sound": "stone"
+  },
+  "sg:genblock_gold_dropper": {
+    "sound": "metal"
+  },
+  "sg:genblock_lapis_block": {
+    "sound": "stone"
+  },
+  "sg:genblock_redstone_block": {
+    "sound": "stone"
+  },
+  "sg:genblock_diamond": {
+    "sound": "stone"
+  },
+  "sg:genblock_emerald": {
+    "sound": "stone"
+  },
+  "sg:genblock_end_stone": {
+    "sound": "stone"
+  },
+  "sg:genblock_end_bricks": {
+    "sound": "stone"
+  },
+  "sg:genblock_purpur": {
+    "sound": "stone"
+  },
+  "sg:genblock_purpur_pillar": {
+    "sound": "stone"
+  },
+  "sg:genblock_purpur_slab": {
+    "sound": "stone"
+  },
+  "sg:genblock_purpur_stairs": {
+    "sound": "metal"
+  },
+  "sg:genblock_end_rod": {
+    "sound": "wood"
+  },
+  "sg:genblock_chorus_flower": {
+    "sound": "stone"
+  },
+  "sg:genblock_tnt": {
+    "sound": "grass"
+  },
+  "sg:genblock_anvil": {
+    "sound": "anvil"
+  },
+  "sg:genblock_brewing_stand": {
+    "sound": "stone"
+  },
+  "sg:genblock_enchanting_table": {
+    "sound": "metal"
+  },
+  "sg:genblock_flower_pot": {
+    "sound": "metal"
+  },
+  "sg:genblock_skeleton_skull": {
+    "sound": "stone"
+  },
+  "sg:genblock_cake": {
+    "sound": "cloth"
+  },
+  "sg:genblock_standing_banner": {
+    "sound": "wood"
+  },
+  "sg:genblock_trapped_chest": {
+    "sound": "wood"
+  },
+  "sg:genblock_frosted_ice": {
+    "sound": "glass"
+  },
+  "sg:genblock_infested_stone": {
+    "sound": "stone"
+  },
+  "sg:genblock_infested_cobblestone": {
+    "sound": "stone"
+  },
+  "sg:genblock_infested_stone_bricks": {
+    "sound": "stone"
+  },
+  "sg:genblock_infested_mossy_stone_bricks": {
+    "sound": "stone"
+  },
+  "sg:genblock_infested_cracked_stone_bricks": {
+    "sound": "stone"
+  },
+  "sg:genblock_infested_chiseled_stone_bricks": {
+    "sound": "stone"
+  },
+  "sg:genblock_white_shulker_box": {
+    "sound": "stone"
+  },
+  "sg:genblock_orange_shulker_box": {
+    "sound": "stone"
+  },
+  "sg:genblock_magenta_shulker_box": {
+    "sound": "stone"
+  },
+  "sg:genblock_light_blue_shulker_box": {
+    "sound": "stone"
+  },
+  "sg:genblock_yellow_shulker_box": {
+    "sound": "stone"
+  },
+  "sg:genblock_lime_shulker_box": {
+    "sound": "stone"
+  },
+  "sg:genblock_pink_shulker_box": {
+    "sound": "stone"
+  },
+  "sg:genblock_gray_shulker_box": {
+    "sound": "stone"
+  },
+  "sg:genblock_light_gray_shulker_box": {
+    "sound": "stone"
+  },
+  "sg:genblock_purpur_double_slab": {
+    "sound": "stone"
+  },
+  "sg:genblock_cyan_shulker_box": {
+    "sound": "stone"
+  },
+  "sg:genblock_purple_shulker_box": {
+    "sound": "stone"
+  },
+  "sg:genblock_blue_shulker_box": {
+    "sound": "stone"
+  },
+  "sg:genblock_brown_shulker_box": {
+    "sound": "stone"
+  },
+  "sg:genblock_green_shulker_box": {
+    "sound": "stone"
+  },
+  "sg:genblock_red_shulker_box": {
+    "sound": "stone"
+  },
+  "sg:genblock_black_shulker_box": {
+    "sound": "stone"
+  },
+  "sg:genblock_diamond_dropper": {
+    "sound": "metal"
+  },
+  "sg:genblock_emerald_dropper": {
+    "sound": "metal"
+  },
+  "sg:genblock_air": {
+    "sound": "metal"
+  },
+  "sg:genblock_wall_banner": {
+    "sound": "wood"
+  },
+  "sg:genblock_fire": {
+    "sound": "wood"
+  },
+  "sg:genblock_structure_void": {
+    "sound": "metal"
+  },
+  "sg:genblock_mob_spawner": {
+    "sound": "mob_spawner"
+  },
+  "sg:genblock_dragon_egg": {
+    "sound": "stone"
+  },
+  "sg:genblock_beacon": {
+    "sound": "glass"
+  },
+  "sg:genblock_ender_chest": {
+    "sound": "metal"
+  },
+  "sg:genblock_flowing_water": {
+    "sound": "stone"
+  },
+  "sg:genblock_flowing_lava": {
+    "sound": "stone"
+  },
+  "sg:genblock_obsidian": {
+    "sound": "stone"
+  },
+  "sg:genblock_bedrock": {
+    "sound": "stone"
+  },
+  "sg:genblock_barrier": {
+    "sound": "metal"
+  },
+  "sg:genblock_end_portal_frame": {
+    "sound": "glass"
+  },
+  "sg:genblock_command_block": {
+    "sound": "metal"
+  },
+  "sg:genblock_chain_command_block": {
+    "sound": "metal"
+  },
+  "sg:genblock_repeating_command_block": {
+    "sound": "metal"
+  },
+  "sg:genblock_structure_block": {
+    "sound": "metal"
+  },
+  "sg:genblock_portal": {
+    "sound": "glass"
+  },
+  "sg:genblock_end_portal": {
+    "sound": "metal"
+  },
+  "sg:genblock_end_gateway": {
+    "sound": "glass"
+  },
+  "sg:genblock_water": {
+    "sound": "stone"
+  },
+  "sg:genblock_lava": {
+    "sound": "stone"
+  },
+  "sg:genblock_smooth_stone": {
+    "sound": "stone"
+  },
+  "sg:genblock_oak_log": {
+    "sound": "wood"
+  },
+  "sg:genblock_birch_log": {
+    "sound": "wood"
+  },
+  "sg:genblock_dried_kelp": {
+    "sound": "grass"
+  },
+  "sg:genblock_spruce_log": {
+    "sound": "wood"
+  },
+  "sg:genblock_tuff": {
+    "sound": "tuff"
+  },
+  "sg:genblock_calcite": {
+    "sound": "calcite"
+  },
+  "sg:genblock_copper": {
+    "sound": "stone"
+  },
+  "sg:genblock_dripstone": {
+    "sound": "dripstone_block"
+  },
+  "sg:genblock_moss_block": {
+    "sound": "moss_block"
+  },
+  "sg:genblock_deepslate": {
+    "sound": "deepslate"
+  },
+  "sg:genblock_jungle_log": {
+    "sound": "wood"
+  },
+  "sg:genblock_dark_oak_log": {
+    "sound": "wood"
+  },
+  "sg:genblock_acacia_log": {
+    "sound": "wood"
+  },
+  "sg:genblock_cut_sandstone": {
+    "sound": "stone"
+  },
+  "sg:genblock_cherry_log": {
+    "sound": "cherry_wood"
+  },
+  "sg:genblock_mangrove_log": {
+    "sound": "wood"
+  },
+  "sg:genblock_bamboo_block": {
+    "sound": "bamboo_wood"
+  },
+  "sg:genblock_mud_bricks": {
+    "sound": "mud_bricks"
+  },
+  "sg:genblock_packed_mud": {
+    "sound": "packed_mud"
+  },
+  "sg:genblock_nether_gold": {
+    "sound": "nether_gold_ore"
+  },
+  "sg:genblock_polished_tuff": {
+    "sound": "polished_tuff"
+  },
+  "sg:genblock_basalt": {
+    "sound": "basalt"
+  },
+  "sg:genblock_tuff_bricks": {
+    "sound": "tuff_bricks"
+  },
+  "sg:genblock_blackstone": {
+    "sound": "stone"
+  },
+  "sg:genblock_soul_soil": {
+    "sound": "soul_soil"
+  },
+  "sg:genblock_crimson_stem": {
+    "sound": "stem"
+  },
+  "sg:genblock_polished_deepslate": {
+    "sound": "deepslate"
+  },
+  "sg:genblock_warped_stem": {
+    "sound": "stem"
+  },
+  "sg:genblock_polished_basalt": {
+    "sound": "basalt"
+  },
+  "sg:genblock_deepslate_bricks": {
+    "sound": "deepslate_bricks"
+  },
+  "sg:genblock_smooth_basalt": {
+    "sound": "basalt"
+  },
+  "sg:genblock_amethyst": {
+    "sound": "amethyst_block"
+  },
+  "sg:genblock_deepslate_tiles": {
+    "sound": "deepslate_bricks"
+  },
+  "sg:genblock_polished_blackstone": {
+    "sound": "stone"
+  },
+  "sg:genblock_raw_copper_block": {
+    "sound": "stone"
+  },
+  "sg:genblock_blackstone_bricks": {
+    "sound": "stone"
+  },
+  "sg:genblock_warped_wart_block": {
+    "sound": "nether_wart"
+  },
+  "sg:genblock_raw_iron_block": {
+    "sound": "stone"
+  },
+  "sg:genblock_honeycomb_block": {
+    "sound": "coral"
+  },
+  "sg:genblock_waxed_copper": {
+    "sound": "copper"
+  },
+  "sg:genblock_lodestone": {
+    "sound": "lodestone"
+  },
+  "sg:genblock_quartz_bricks": {
+    "sound": "stone"
+  },
+  "sg:genblock_raw_gold_block": {
+    "sound": "stone"
+  },
+  "sg:genblock_exposed_copper": {
+    "sound": "copper"
+  },
+  "sg:genblock_smooth_quartz": {
+    "sound": "stone"
+  },
+  "sg:genblock_crying_obsidian": {
+    "sound": "stone"
+  },
+  "sg:genblock_weathered_copper": {
+    "sound": "copper"
+  },
+  "sg:genblock_netherite": {
+    "sound": "ancient_debris"
+  },
+  "sg:genblock_oxidized_copper": {
+    "sound": "copper"
+  },
+  "sg:genblock_oxidized_cut_copper": {
+    "sound": "copper"
+  },
+  "sg:genblock_copper_grate": {
+    "sound": "copper_grate"
+  },
+  "sg:genblock_crimson_hyphae": {
+    "sound": "stem"
+  },
+  "sg:genblock_warped_hyphae": {
+    "sound": "stem"
+  },
+  "sg:genblock_tinted_glass": {
+    "sound": "glass"
+  },
+  "sg:genblock_resin": {
+    "sound": "resin"
+  },
+  "sg:genblock_resin_bricks": {
+    "sound": "resin_brick"
+  },
+  "sg:genblock_chiseled_copper": {
+    "sound": "copper"
+  },
+  "sg:genblock_conduit": {
+    "sound": "stone"
+  },
+  "sg:genblock_heavy_core": {
+    "sound": "heavy_core"
+  },
+  "sg:genblock_netherite_block": {
+    "sound": "netherite"
+  }
+}

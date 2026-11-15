@@ -1,0 +1,23 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.sg_sorc_blade.first_person_hold": {
+			"loop": true,
+			"bones": {
+				"sorc_blade": {
+					"rotation": [69.5663, -60.89061, 117.7068],
+					"position": [-6.93577, 29.03704, 0.32248]
+				}
+			}
+		},
+		"animation.sg_sorc_blade.third_person_hold": {
+			"loop": true,
+			"bones": {
+				"sorc_blade": {
+					"rotation": [92.5, 0, -180],
+					"position": [0, 22.65493, -0.06577]
+				}
+			}
+		}
+	}
+}

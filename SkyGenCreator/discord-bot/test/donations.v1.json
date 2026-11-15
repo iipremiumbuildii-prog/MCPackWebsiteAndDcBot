@@ -1,0 +1,121 @@
+{
+  "_help": [
+    "PREMIUM SKYGEN donation items: the bot posts one message per item in the donation items channel (/setup donations-channel).",
+    "Edit this file and save it. The bot picks the change up within a minute, or at once with /setup donations-refresh. It edits its own posts and never posts them twice.",
+    "PRICES ARE SUGGESTED PLACEHOLDERS - change them to your own. While pricesConfirmed is false every price shows '(not final)'. Set it to true when the prices are yours.",
+    "Minecraft Usage Guidelines: things sold for real money must be cosmetic or supporter perks. Never sell in-game money, gens, crate keys or other random rewards, gear, boosts or anything else that changes gameplay. The bot does not post an item that mentions those.",
+    "Item fields: id (a-z, 0-9 and -, buyers quote it in their ticket), name, emoji, price, color (#RRGGBB), about, perks (extra lines), discordRole (the role's exact name, or null), chatRank (the in-game chat rank: name, color 0-9 or a-f, bold, nick) or null, staffNote (only staff see it), enabled.",
+    "Chat ranks are made once in game: Admin > Players & Staff > Chat Ranks > + New rank, with the same name, colour, bold and /nick setting as here. Staff deliver with /give rank. In-game packages (/give package) can't be sold here: they can hold money, crate keys and items, and the bot can't see inside them. Staff titles (Owner, Admin, Mod, Staff...) and staff or ticket roles can't be sold either.",
+    "In the header text, {tickets} {report} and {bots} become links to those channels."
+  ],
+  "pricesConfirmed": false,
+  "header": {
+    "title": "💎 Support PREMIUM SKYGEN",
+    "color": "#F5B301",
+    "intro": "Every purchase helps keep the server online and the updates coming. Thank you! 💜",
+    "steps": [
+      "Link your Minecraft account: **/connect** in {bots}, then `/link CODE` in game.",
+      "Open a ticket in {tickets} (or {report}) with the **💲 Purchase / Donation** button and write the item's name or **ref**, e.g. `donator-2`.",
+      "Staff tell you how to pay, then give your perks: the Discord role right away, the in-game rank the next time you're online."
+    ],
+    "notes": [
+      "🔞 Under 18? Ask a parent or guardian first."
+    ]
+  },
+  "items": [
+    {
+      "id": "donator-1",
+      "name": "1st Level Donator",
+      "emoji": "💰",
+      "price": "$4.99",
+      "color": "#55FF55",
+      "about": "The first step - say thanks and stand out in chat.",
+      "discordRole": "💰・1ST LEVEL DONATOR",
+      "chatRank": {
+        "name": "Donator I",
+        "color": "a",
+        "bold": false,
+        "nick": false
+      },
+      "perks": [
+        "Our thanks - you help pay for the server and new updates 💜"
+      ],
+      "staffNote": "Chat rank Donator I: colour Green, not bold, /nick off, priority 20.",
+      "enabled": true
+    },
+    {
+      "id": "donator-2",
+      "name": "2nd Level Donator",
+      "emoji": "💰",
+      "price": "$9.99",
+      "color": "#55FFFF",
+      "about": "A brighter tag and your own nickname.",
+      "discordRole": "💰・2ND LEVEL DONATOR",
+      "chatRank": {
+        "name": "Donator II",
+        "color": "b",
+        "bold": false,
+        "nick": true
+      },
+      "perks": [
+        "Our thanks - you help pay for the server and new updates 💜"
+      ],
+      "staffNote": "Chat rank Donator II: colour Aqua, not bold, /nick on, priority 25.",
+      "enabled": true
+    },
+    {
+      "id": "donator-3",
+      "name": "3rd Level Donator",
+      "emoji": "💰",
+      "price": "$19.99",
+      "color": "#FFAA00",
+      "about": "The top supporter tier - a bold gold tag and your own nickname.",
+      "discordRole": "💰・3RD LEVEL DONATOR",
+      "chatRank": {
+        "name": "Donator III",
+        "color": "6",
+        "bold": true,
+        "nick": true
+      },
+      "perks": [
+        "Our biggest thanks - you keep PREMIUM SKYGEN going 💜"
+      ],
+      "staffNote": "Chat rank Donator III: colour Gold, bold, /nick on, priority 30.",
+      "enabled": true
+    },
+    {
+      "id": "custom-tag",
+      "name": "Custom Chat Tag",
+      "emoji": "🏷️",
+      "price": "$7.99",
+      "color": "#FF55FF",
+      "about": "A chat tag made just for you.",
+      "discordRole": null,
+      "chatRank": null,
+      "perks": [
+        "Your own **[Tag]** in chat and above your head: up to 16 letters, numbers, spaces or _ + ! -",
+        "Any of the 16 Minecraft colours, bold or not",
+        "Staff check the text first: no staff titles, nothing rude",
+        "One tag shows at a time: this one wins over a donator tag"
+      ],
+      "staffNote": "Make a chat rank with their text and colour (Chat Ranks > + New rank, priority 40, /nick off), then /give rank (leave any ! out there). Never a staff title like Owner or Admin: those tags unlock staff commands in game.",
+      "enabled": true
+    },
+    {
+      "id": "tag-change",
+      "name": "Custom Tag Change",
+      "emoji": "🎨",
+      "price": "$1.99",
+      "color": "#FFFF55",
+      "about": "Already have a custom chat tag? Give it new text or a new colour.",
+      "discordRole": null,
+      "chatRank": null,
+      "perks": [
+        "New text and/or colour for your custom chat tag",
+        "Same rules as a new tag"
+      ],
+      "staffNote": "Edit their custom chat rank in game (Chat Ranks > their rank > Edit): their tag keeps working.",
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"format_version":"1.21.60","minecraft:item":{"description":{"identifier":"tnt:cristal_renacimento","menu_category":{"category":"items"}},"components":{"minecraft:icon":{"textures":{"default":"tnt_cristal_renacimento"}},"minecraft:display_name":{"value":"§dRebirth Crystal"},"minecraft:max_stack_size":1,"minecraft:durability":{"max_durability":1500}}}}

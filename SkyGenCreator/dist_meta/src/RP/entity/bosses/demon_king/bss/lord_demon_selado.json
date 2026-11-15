@@ -1,0 +1,44 @@
+{
+	"format_version": "1.16.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "tnt:lord_demon_selado",
+			"materials": {
+				"default": "enderman",
+				"default2": "enderman"
+			},
+			"textures": {
+				"default": "textures/bosses/tudo/lord_demon_selado",
+				"default2": "textures/bosses/tudo/katana"
+			},
+			"geometry": {
+				"default": "geometry.lord_demon",
+				"default2": "geometry.katana"
+			},
+			"particle_effects": {
+				"desperta_1": "tnt:desperta_1",
+				"desperta_2": "tnt:desperta_2"
+			},
+			"scripts": {
+				"pre_animation": [
+					"variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;"
+				],
+				"animate": [
+					"resp_lua_4"
+				]
+			},
+			"animations": {
+				"resp_lua_4": "animation.lord_demon_selado"
+			},
+			"spawn_egg": {
+				"texture": "spawn_egg",
+				"texture_index": 7
+			},
+			"render_controllers": [
+				"controller.render.true_zombie",
+				"controller.render.segundo"
+			],
+			"enable_attachables": true
+		}
+	}
+}

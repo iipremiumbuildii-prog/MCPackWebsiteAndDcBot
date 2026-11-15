@@ -1,0 +1,219 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.pe_end",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [
+					0,
+					1.25,
+					0
+				]
+			},
+			"bones": [
+				{
+					"name": "root",
+					"pivot": [
+						0,
+						0,
+						0
+					]
+				},
+				{
+					"name": "waist",
+					"parent": "root",
+					"pivot": [
+						0,
+						12,
+						0
+					]
+				},
+				{
+					"name": "body",
+					"parent": "waist",
+					"pivot": [
+						0,
+						24,
+						0
+					]
+				},
+				{
+					"name": "leftLeg",
+					"parent": "waist",
+					"pivot": [
+						1.9,
+						12,
+						0
+					],
+					"cubes": [
+						{
+							"origin": [
+								-0.225,
+								-0.125,
+								-2.125
+							],
+							"size": [
+								4.375,
+								12.25,
+								4.25
+							],
+							"inflate": 0.5,
+							"uv": {
+								"north": {
+									"uv": [
+										37,
+										13
+									],
+									"uv_size": [
+										4.5,
+										12.5
+									]
+								},
+								"east": {
+									"uv": [
+										37,
+										26
+									],
+									"uv_size": [
+										4.5,
+										12.5
+									]
+								},
+								"south": {
+									"uv": [
+										37,
+										39
+									],
+									"uv_size": [
+										4.5,
+										12.5
+									]
+								},
+								"west": {
+									"uv": [
+										41,
+										0
+									],
+									"uv_size": [
+										4.5,
+										12.5
+									]
+								},
+								"up": {
+									"uv": [
+										10,
+										53
+									],
+									"uv_size": [
+										4.5,
+										4.5
+									]
+								},
+								"down": {
+									"uv": [
+										53,
+										18.5
+									],
+									"uv_size": [
+										4.5,
+										-4.5
+									]
+								}
+							}
+						}
+					]
+				},
+				{
+					"name": "rightLeg",
+					"parent": "waist",
+					"pivot": [
+						-1.9,
+						12,
+						0
+					],
+					"cubes": [
+						{
+							"origin": [
+								-4.15,
+								-0.125,
+								-2.125
+							],
+							"size": [
+								4.375,
+								12.25,
+								4.25
+							],
+							"inflate": 0.5,
+							"uv": {
+								"north": {
+									"uv": [
+										42,
+										13
+									],
+									"uv_size": [
+										4.5,
+										12.5
+									]
+								},
+								"east": {
+									"uv": [
+										42,
+										26
+									],
+									"uv_size": [
+										4.5,
+										12.5
+									]
+								},
+								"south": {
+									"uv": [
+										42,
+										39
+									],
+									"uv_size": [
+										4.5,
+										12.5
+									]
+								},
+								"west": {
+									"uv": [
+										0,
+										44
+									],
+									"uv_size": [
+										4.5,
+										12.5
+									]
+								},
+								"up": {
+									"uv": [
+										15,
+										53
+									],
+									"uv_size": [
+										4.5,
+										4.5
+									]
+								},
+								"down": {
+									"uv": [
+										53,
+										23.5
+									],
+									"uv_size": [
+										4.5,
+										-4.5
+									]
+								}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

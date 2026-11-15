@@ -1,0 +1,72 @@
+{
+	"format_version": "1.10.0",
+	"particle_effect": {
+		"description": {
+			"identifier": "sg:gate_colossus_swirl",
+			"basic_render_parameters": {
+				"material": "particles_blend",
+				"texture": "textures/boss_gates/colossus_fx"
+			}
+		},
+		"components": {
+			"minecraft:emitter_local_space": {
+				"position": true,
+				"rotation": true
+			},
+			"minecraft:emitter_rate_steady": {
+				"spawn_rate": 7,
+				"max_particles": 12
+			},
+			"minecraft:emitter_lifetime_once": {
+				"active_time": 2.4
+			},
+			"minecraft:emitter_shape_point": {
+				"offset": [
+					0,
+					0,
+					0
+				]
+			},
+			"minecraft:particle_lifetime_expression": {
+				"max_lifetime": "1.1 + v.particle_random_1 * 0.4"
+			},
+			"minecraft:particle_initial_speed": 0,
+			"minecraft:particle_motion_parametric": {
+				"relative_position": [
+					"math.cos((v.particle_random_3 * 360 + v.particle_age * 240)) * (0.85 + v.particle_random_2 * 0.3) * (1 - v.particle_age / v.particle_lifetime)",
+					"math.sin((v.particle_random_3 * 360 + v.particle_age * 240)) * (0.85 + v.particle_random_2 * 0.3) * (1 - v.particle_age / v.particle_lifetime)",
+					0
+				]
+			},
+			"minecraft:particle_appearance_billboard": {
+				"size": [
+					"0.125 * (0.8 + v.particle_random_4 * 0.4) * math.sin(180 * (v.particle_age / v.particle_lifetime))",
+					"0.125 * (0.8 + v.particle_random_4 * 0.4) * math.sin(180 * (v.particle_age / v.particle_lifetime))"
+				],
+				"facing_camera_mode": "lookat_xyz",
+				"uv": {
+					"texture_width": 64,
+					"texture_height": 32,
+					"uv": [
+						12,
+						0
+					],
+					"uv_size": [
+						5,
+						5
+					]
+				}
+			},
+			"minecraft:particle_appearance_tinting": {
+				"color": {
+					"interpolant": "v.particle_age / v.particle_lifetime",
+					"gradient": {
+						"0.00": "#FFFFFFF0",
+						"0.40": "#FFFFD878",
+						"1.00": "#00FF7A1C"
+					}
+				}
+			}
+		}
+	}
+}

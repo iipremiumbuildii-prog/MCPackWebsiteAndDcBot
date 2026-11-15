@@ -1,0 +1,1468 @@
+[
+ {
+  "id": "redstone_torch",
+  "ok": true,
+  "problems": [],
+  "note": "Light 7 correct (vanilla redstone torch).",
+  "checked": {
+   "name": "Redstone Torch",
+   "product": "minecraft:redstone_torch 1-1",
+   "tool": "any",
+   "hardness": 0,
+   "light": 7,
+   "rarity": "rare #196",
+   "price": 12800
+  }
+ },
+ {
+  "id": "tripwire_hook",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Tripwire Hook",
+   "product": "minecraft:tripwire_hook 1-1",
+   "tool": "any",
+   "hardness": 0,
+   "light": 0,
+   "rarity": "rare #197",
+   "price": 13100
+  }
+ },
+ {
+  "id": "trip_wire",
+  "ok": true,
+  "problems": [],
+  "note": "Product string = what vanilla tripwire drops (tripwire has no item). Name 'Tripwire' = tile.tripWire.name.",
+  "checked": {
+   "name": "Tripwire",
+   "product": "minecraft:string 1-1",
+   "tool": "any",
+   "hardness": 0,
+   "light": 0,
+   "rarity": "epic #198",
+   "price": 13500
+  }
+ },
+ {
+  "id": "web",
+  "ok": true,
+  "problems": [],
+  "note": "Top matches vanilla cobweb pixel for pixel (checked in ASCII) - it is the vanilla texture's own density that makes it busy. Shears-only matches vanilla (sword/fist gives string, which this gen does not make).",
+  "checked": {
+   "name": "Cobweb",
+   "product": "minecraft:web 1-1",
+   "tool": "shears (needed)",
+   "hardness": 4,
+   "light": 0,
+   "rarity": "epic #199",
+   "price": 13800
+  }
+ },
+ {
+  "id": "activator_rail",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Activator Rail",
+   "product": "minecraft:activator_rail 1-1",
+   "tool": "pickaxe (fastest, drops by hand)",
+   "hardness": 0.7,
+   "light": 0,
+   "rarity": "epic #200",
+   "price": 14200
+  }
+ },
+ {
+  "id": "detector_rail",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Detector Rail",
+   "product": "minecraft:detector_rail 1-1",
+   "tool": "pickaxe (fastest, drops by hand)",
+   "hardness": 0.7,
+   "light": 0,
+   "rarity": "epic #201",
+   "price": 14600
+  }
+ },
+ {
+  "id": "golden_rail",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Powered Rail",
+   "product": "minecraft:golden_rail 1-1",
+   "tool": "pickaxe (fastest, drops by hand)",
+   "hardness": 0.7,
+   "light": 0,
+   "rarity": "epic #202",
+   "price": 15000
+  }
+ },
+ {
+  "id": "redstone_wire",
+  "ok": true,
+  "problems": [],
+  "note": "Shares minecraft:redstone with the Redstone (ore) gen - redstone dust is the only item a redstone_wire block has, so no unique product exists; count 1 here vs the ore's 4-5 keeps the ladder in order.",
+  "checked": {
+   "name": "Redstone Dust",
+   "product": "minecraft:redstone 1-1",
+   "tool": "any",
+   "hardness": 0,
+   "light": 0,
+   "rarity": "epic #203",
+   "price": 15400
+  }
+ },
+ {
+  "id": "noteblock",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Note Block",
+   "product": "minecraft:noteblock 1-1",
+   "tool": "axe (fastest, drops by hand)",
+   "hardness": 0.8,
+   "light": 0,
+   "rarity": "epic #204",
+   "price": 15800
+  }
+ },
+ {
+  "id": "jukebox",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Jukebox",
+   "product": "minecraft:jukebox 1-1",
+   "tool": "axe (fastest, drops by hand)",
+   "hardness": 2,
+   "light": 0,
+   "rarity": "epic #205",
+   "price": 16200
+  }
+ },
+ {
+  "id": "bone_block",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Bone Block",
+   "product": "minecraft:bone_block 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 2,
+   "light": 0,
+   "rarity": "epic #206",
+   "price": 16600
+  }
+ },
+ {
+  "id": "sponge",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Sponge",
+   "product": "minecraft:sponge 1-1",
+   "tool": "hoe (fastest, drops by hand)",
+   "hardness": 0.6,
+   "light": 0,
+   "rarity": "epic #207",
+   "price": 17100
+  }
+ },
+ {
+  "id": "wet_sponge",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Wet Sponge",
+   "product": "minecraft:wet_sponge 1-1",
+   "tool": "hoe (fastest, drops by hand)",
+   "hardness": 0.6,
+   "light": 0,
+   "rarity": "epic #208",
+   "price": 17500
+  }
+ },
+ {
+  "id": "hardened_clay",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Terracotta",
+   "product": "minecraft:hardened_clay 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.25,
+   "light": 0,
+   "rarity": "epic #209",
+   "price": 18000
+  }
+ },
+ {
+  "id": "white_terracotta",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "White Terracotta",
+   "product": "minecraft:white_terracotta 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.25,
+   "light": 0,
+   "rarity": "epic #210",
+   "price": 18500
+  }
+ },
+ {
+  "id": "white_concrete_powder",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "White Concrete Powder",
+   "product": "minecraft:white_concrete_powder 1-1",
+   "tool": "shovel (fastest, drops by hand)",
+   "hardness": 0.5,
+   "light": 0,
+   "rarity": "epic #211",
+   "price": 19000
+  }
+ },
+ {
+  "id": "orange_terracotta",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Orange Terracotta",
+   "product": "minecraft:orange_terracotta 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.25,
+   "light": 0,
+   "rarity": "epic #212",
+   "price": 19500
+  }
+ },
+ {
+  "id": "orange_concrete_powder",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Orange Concrete Powder",
+   "product": "minecraft:orange_concrete_powder 1-1",
+   "tool": "shovel (fastest, drops by hand)",
+   "hardness": 0.5,
+   "light": 0,
+   "rarity": "epic #213",
+   "price": 20000
+  }
+ },
+ {
+  "id": "magenta_terracotta",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Magenta Terracotta",
+   "product": "minecraft:magenta_terracotta 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.25,
+   "light": 0,
+   "rarity": "epic #214",
+   "price": 20500
+  }
+ },
+ {
+  "id": "magenta_concrete_powder",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Magenta Concrete Powder",
+   "product": "minecraft:magenta_concrete_powder 1-1",
+   "tool": "shovel (fastest, drops by hand)",
+   "hardness": 0.5,
+   "light": 0,
+   "rarity": "epic #215",
+   "price": 21000
+  }
+ },
+ {
+  "id": "light_blue_terracotta",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Light Blue Terracotta",
+   "product": "minecraft:light_blue_terracotta 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.25,
+   "light": 0,
+   "rarity": "epic #216",
+   "price": 21600
+  }
+ },
+ {
+  "id": "light_blue_concrete_powder",
+  "ok": true,
+  "problems": [],
+  "note": "'Lt Blue Concrete Powder' is forced: vanilla 'Light Blue Concrete Powder' is 26 chars, over the 24-char lore cap.",
+  "checked": {
+   "name": "Lt Blue Concrete Powder",
+   "product": "minecraft:light_blue_concrete_powder 1-1",
+   "tool": "shovel (fastest, drops by hand)",
+   "hardness": 0.5,
+   "light": 0,
+   "rarity": "epic #217",
+   "price": 22200
+  }
+ },
+ {
+  "id": "yellow_terracotta",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Yellow Terracotta",
+   "product": "minecraft:yellow_terracotta 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.25,
+   "light": 0,
+   "rarity": "epic #218",
+   "price": 22800
+  }
+ },
+ {
+  "id": "yellow_concrete_powder",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Yellow Concrete Powder",
+   "product": "minecraft:yellow_concrete_powder 1-1",
+   "tool": "shovel (fastest, drops by hand)",
+   "hardness": 0.5,
+   "light": 0,
+   "rarity": "epic #219",
+   "price": 23400
+  }
+ },
+ {
+  "id": "lime_terracotta",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Lime Terracotta",
+   "product": "minecraft:lime_terracotta 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.25,
+   "light": 0,
+   "rarity": "epic #220",
+   "price": 24000
+  }
+ },
+ {
+  "id": "lime_concrete_powder",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Lime Concrete Powder",
+   "product": "minecraft:lime_concrete_powder 1-1",
+   "tool": "shovel (fastest, drops by hand)",
+   "hardness": 0.5,
+   "light": 0,
+   "rarity": "epic #221",
+   "price": 24600
+  }
+ },
+ {
+  "id": "pink_terracotta",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Pink Terracotta",
+   "product": "minecraft:pink_terracotta 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.25,
+   "light": 0,
+   "rarity": "epic #222",
+   "price": 25300
+  }
+ },
+ {
+  "id": "pink_concrete_powder",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Pink Concrete Powder",
+   "product": "minecraft:pink_concrete_powder 1-1",
+   "tool": "shovel (fastest, drops by hand)",
+   "hardness": 0.5,
+   "light": 0,
+   "rarity": "epic #223",
+   "price": 26000
+  }
+ },
+ {
+  "id": "gray_terracotta",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Gray Terracotta",
+   "product": "minecraft:gray_terracotta 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.25,
+   "light": 0,
+   "rarity": "epic #224",
+   "price": 26700
+  }
+ },
+ {
+  "id": "gray_concrete_powder",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Gray Concrete Powder",
+   "product": "minecraft:gray_concrete_powder 1-1",
+   "tool": "shovel (fastest, drops by hand)",
+   "hardness": 0.5,
+   "light": 0,
+   "rarity": "epic #225",
+   "price": 27400
+  }
+ },
+ {
+  "id": "light_gray_terracotta",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Light Gray Terracotta",
+   "product": "minecraft:light_gray_terracotta 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.25,
+   "light": 0,
+   "rarity": "epic #226",
+   "price": 28100
+  }
+ },
+ {
+  "id": "light_gray_concrete_powder",
+  "ok": true,
+  "problems": [],
+  "note": "'Lt Gray Concrete Powder' is forced: vanilla 'Light Gray Concrete Powder' is 26 chars.",
+  "checked": {
+   "name": "Lt Gray Concrete Powder",
+   "product": "minecraft:light_gray_concrete_powder 1-1",
+   "tool": "shovel (fastest, drops by hand)",
+   "hardness": 0.5,
+   "light": 0,
+   "rarity": "epic #227",
+   "price": 28900
+  }
+ },
+ {
+  "id": "cyan_terracotta",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Cyan Terracotta",
+   "product": "minecraft:cyan_terracotta 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.25,
+   "light": 0,
+   "rarity": "epic #228",
+   "price": 29600
+  }
+ },
+ {
+  "id": "cyan_concrete_powder",
+  "ok": true,
+  "problems": [],
+  "note": "Original pack used data 8 (light gray); mapped by name to cyan - correct.",
+  "checked": {
+   "name": "Cyan Concrete Powder",
+   "product": "minecraft:cyan_concrete_powder 1-1",
+   "tool": "shovel (fastest, drops by hand)",
+   "hardness": 0.5,
+   "light": 0,
+   "rarity": "epic #229",
+   "price": 30400
+  }
+ },
+ {
+  "id": "purple_terracotta",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Purple Terracotta",
+   "product": "minecraft:purple_terracotta 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.25,
+   "light": 0,
+   "rarity": "epic #230",
+   "price": 31200
+  }
+ },
+ {
+  "id": "purple_concrete_powder",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Purple Concrete Powder",
+   "product": "minecraft:purple_concrete_powder 1-1",
+   "tool": "shovel (fastest, drops by hand)",
+   "hardness": 0.5,
+   "light": 0,
+   "rarity": "epic #231",
+   "price": 32100
+  }
+ },
+ {
+  "id": "blue_terracotta",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Blue Terracotta",
+   "product": "minecraft:blue_terracotta 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.25,
+   "light": 0,
+   "rarity": "epic #232",
+   "price": 32900
+  }
+ },
+ {
+  "id": "blue_concrete_powder",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Blue Concrete Powder",
+   "product": "minecraft:blue_concrete_powder 1-1",
+   "tool": "shovel (fastest, drops by hand)",
+   "hardness": 0.5,
+   "light": 0,
+   "rarity": "epic #233",
+   "price": 33800
+  }
+ },
+ {
+  "id": "brown_terracotta",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Brown Terracotta",
+   "product": "minecraft:brown_terracotta 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.25,
+   "light": 0,
+   "rarity": "epic #234",
+   "price": 34700
+  }
+ },
+ {
+  "id": "brown_concrete_powder",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Brown Concrete Powder",
+   "product": "minecraft:brown_concrete_powder 1-1",
+   "tool": "shovel (fastest, drops by hand)",
+   "hardness": 0.5,
+   "light": 0,
+   "rarity": "epic #235",
+   "price": 35600
+  }
+ },
+ {
+  "id": "green_terracotta",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Green Terracotta",
+   "product": "minecraft:green_terracotta 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.25,
+   "light": 0,
+   "rarity": "epic #236",
+   "price": 36600
+  }
+ },
+ {
+  "id": "green_concrete_powder",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Green Concrete Powder",
+   "product": "minecraft:green_concrete_powder 1-1",
+   "tool": "shovel (fastest, drops by hand)",
+   "hardness": 0.5,
+   "light": 0,
+   "rarity": "epic #237",
+   "price": 37600
+  }
+ },
+ {
+  "id": "red_terracotta",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Red Terracotta",
+   "product": "minecraft:red_terracotta 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.25,
+   "light": 0,
+   "rarity": "epic #238",
+   "price": 38600
+  }
+ },
+ {
+  "id": "red_concrete_powder",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Red Concrete Powder",
+   "product": "minecraft:red_concrete_powder 1-1",
+   "tool": "shovel (fastest, drops by hand)",
+   "hardness": 0.5,
+   "light": 0,
+   "rarity": "epic #239",
+   "price": 39600
+  }
+ },
+ {
+  "id": "black_terracotta",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Black Terracotta",
+   "product": "minecraft:black_terracotta 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.25,
+   "light": 0,
+   "rarity": "epic #240",
+   "price": 40600
+  }
+ },
+ {
+  "id": "black_concrete_powder",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Black Concrete Powder",
+   "product": "minecraft:black_concrete_powder 1-1",
+   "tool": "shovel (fastest, drops by hand)",
+   "hardness": 0.5,
+   "light": 0,
+   "rarity": "epic #241",
+   "price": 41700
+  }
+ },
+ {
+  "id": "gold",
+  "ok": false,
+  "problems": [
+   "[name/minor] legacy name 'Gold' is neither the block ('Gold Ore', vanilla tile.gold_ore.name and the USG catalog name) nor the drop ('Raw Gold'); it also reads like the Gold Block gen (gold_dropper). NAME_OVERRIDE wins over the legacy name, so it can change without touching the id."
+  ],
+  "fix": {
+   "name": "Gold Ore",
+   "how": "NAME_OVERRIDE.GoldOre = 'Gold Ore' in tools/roster_data.mjs, regenerate (lang: 'Gold Ore Generator')."
+  },
+  "note": "Top shows the ore block (like every ore gen), product raw gold 1 + ore Fortune, iron pickaxe, hardness 3 - all vanilla.",
+  "checked": {
+   "name": "Gold",
+   "product": "minecraft:raw_gold 1-1 fortune:ore",
+   "tool": "pickaxe/3 (needed)",
+   "hardness": 3,
+   "light": 0,
+   "rarity": "epic #242",
+   "price": 42800
+  }
+ },
+ {
+  "id": "lapis",
+  "ok": false,
+  "problems": [
+   "[name/minor] legacy name 'Lapis' - vanilla block is 'Lapis Lazuli Ore' (tile.lapis_ore.name, USG catalog name), the drop 'Lapis Lazuli'.",
+   "[economy/minor] productAmount 6 = floor(6.5): the Auto Miner (gens/levels.js productOf -> accrual) banks 6 per break while a hand break averages 6.5 (4-9) and valuePerBreak/genshop price it at 6.5 - the Auto Miner earns 7.7% less than the gen is priced at."
+  ],
+  "fix": {
+   "name": "Lapis Lazuli Ore",
+   "how": "NAME_OVERRIDE.LapisLazuliOre = 'Lapis Lazuli Ore' (16 chars). Auto Miner: bank the drop rule's mean ((min+max)/2 from gens/drops.js, as eco/genshop.js already does) with a fractional carry instead of floor(productAmount); do not just round productAmount up (7 would overpay)."
+  },
+  "checked": {
+   "name": "Lapis",
+   "product": "minecraft:lapis_lazuli 4-9 fortune:ore",
+   "tool": "pickaxe/2 (needed)",
+   "hardness": 3,
+   "light": 0,
+   "rarity": "epic #243",
+   "price": 44000
+  }
+ },
+ {
+  "id": "coal_dropper",
+  "ok": true,
+  "problems": [],
+  "note": "'Coal Block' vs vanilla 'Block of Coal': deliberate gen_roster rule ('Block of X' -> 'X Block') and the legacy name; 'Block of Coal' (13 chars) would fit if the owner wants the vanilla wording.",
+  "checked": {
+   "name": "Coal Block",
+   "product": "minecraft:coal_block 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 5,
+   "light": 0,
+   "rarity": "epic #244",
+   "price": 45100
+  }
+ },
+ {
+  "id": "netherrack",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Netherrack",
+   "product": "minecraft:netherrack 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 0.4,
+   "light": 0,
+   "rarity": "epic #245",
+   "price": 46400
+  }
+ },
+ {
+  "id": "soul_sand",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Soul Sand",
+   "product": "minecraft:soul_sand 1-1",
+   "tool": "shovel (fastest, drops by hand)",
+   "hardness": 0.5,
+   "light": 0,
+   "rarity": "epic #246",
+   "price": 47600
+  }
+ },
+ {
+  "id": "nether_wart",
+  "ok": true,
+  "problems": [],
+  "note": "Gives 1 nether wart per break like the other crop gens (vanilla ripe wart gives 2-4); counts are only held to vanilla for ores.",
+  "checked": {
+   "name": "Nether Wart",
+   "product": "minecraft:nether_wart 1-1",
+   "tool": "any",
+   "hardness": 0,
+   "light": 0,
+   "rarity": "epic #247",
+   "price": 48800
+  }
+ },
+ {
+  "id": "glowstone",
+  "ok": true,
+  "problems": [],
+  "note": "Gives the Glowstone block (the catalog item), not 2-4 dust - by the one-product rule. Light 15 correct.",
+  "checked": {
+   "name": "Glowstone",
+   "product": "minecraft:glowstone 1-1",
+   "tool": "any",
+   "hardness": 0.3,
+   "light": 15,
+   "rarity": "epic #248",
+   "price": 50200
+  }
+ },
+ {
+  "id": "magma",
+  "ok": true,
+  "problems": [],
+  "note": "Light 3 correct (vanilla magma block).",
+  "checked": {
+   "name": "Magma Block",
+   "product": "minecraft:magma 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 0.5,
+   "light": 3,
+   "rarity": "epic #249",
+   "price": 51500
+  }
+ },
+ {
+  "id": "nether_bricks",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Nether Bricks",
+   "product": "minecraft:nether_brick 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 2,
+   "light": 0,
+   "rarity": "epic #250",
+   "price": 52900
+  }
+ },
+ {
+  "id": "nether_brick_fence",
+  "ok": false,
+  "problems": [
+   "[art/minor] the fence silhouette fills nearly the whole 14x14 window and nether brick is almost as dark as the shape outline (#1c1919), so at real 16x16 size the top reads as a plain dark square with 4-5 grey dots, not a fence (same template as oak_fence, which reads fine because oak is light). Same weakness for dark_oak_fence (slice 1)."
+  ],
+  "fix": "tools/genblock_lib.mjs shape 'fence': for dark materials (mean luminance < ~0.25) outline the silhouette in a light tone (e.g. #8b8b8b slot grey lightened, or the material's lightest pixel x1.6) instead of OUTLINE, or thin the rails/posts so more slot grey shows; regenerate nether_brick_fence (and dark_oak_fence) with tools/make_genblocks.mjs.",
+  "checked": {
+   "name": "Nether Brick Fence",
+   "product": "minecraft:nether_brick_fence 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 2,
+   "light": 0,
+   "rarity": "epic #251",
+   "price": 54300
+  }
+ },
+ {
+  "id": "nether_brick_slab",
+  "ok": true,
+  "problems": [],
+  "note": "Catalog command placed a quartz slab in the original pack (Java data value); mapped by name to the nether brick slab - correct.",
+  "checked": {
+   "name": "Nether Brick Slab",
+   "product": "minecraft:nether_brick_slab 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 2,
+   "light": 0,
+   "rarity": "epic #252",
+   "price": 55700
+  }
+ },
+ {
+  "id": "nether_brick_stairs",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Nether Brick Stairs",
+   "product": "minecraft:nether_brick_stairs 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 2,
+   "light": 0,
+   "rarity": "epic #253",
+   "price": 57200
+  }
+ },
+ {
+  "id": "nether_wart_block",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Nether Wart Block",
+   "product": "minecraft:nether_wart_block 1-1",
+   "tool": "hoe (fastest, drops by hand)",
+   "hardness": 1,
+   "light": 0,
+   "rarity": "epic #254",
+   "price": 58800
+  }
+ },
+ {
+  "id": "red_nether_bricks",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Red Nether Bricks",
+   "product": "minecraft:red_nether_brick 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 2,
+   "light": 0,
+   "rarity": "epic #255",
+   "price": 60300
+  }
+ },
+ {
+  "id": "quartz",
+  "ok": false,
+  "problems": [
+   "[name/minor] legacy name 'Quartz' - vanilla block is 'Nether Quartz Ore' (tile.quartz_ore.name, USG catalog name), the drop 'Nether Quartz' (item.quartz.name); 'Quartz' also reads like the Quartz Block gen."
+  ],
+  "fix": {
+   "name": "Nether Quartz Ore",
+   "how": "NAME_OVERRIDE.NetherQuartzOre = 'Nether Quartz Ore' (17 chars), regenerate."
+  },
+  "checked": {
+   "name": "Quartz",
+   "product": "minecraft:quartz 1-1 fortune:ore",
+   "tool": "pickaxe (needed)",
+   "hardness": 3,
+   "light": 0,
+   "rarity": "epic #256",
+   "price": 61900
+  }
+ },
+ {
+  "id": "redstone_lamp",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Redstone Lamp",
+   "product": "minecraft:redstone_lamp 1-1",
+   "tool": "any",
+   "hardness": 0.3,
+   "light": 0,
+   "rarity": "epic #257",
+   "price": 63500
+  }
+ },
+ {
+  "id": "unpowered_repeater",
+  "ok": true,
+  "problems": [],
+  "note": "'Redstone Repeater' = item.repeater.name.",
+  "checked": {
+   "name": "Redstone Repeater",
+   "product": "minecraft:repeater 1-1",
+   "tool": "any",
+   "hardness": 0,
+   "light": 0,
+   "rarity": "epic #258",
+   "price": 65200
+  }
+ },
+ {
+  "id": "unpowered_comparator",
+  "ok": false,
+  "problems": [
+   "[name/minor] Bedrock 1.26 calls the item 'Comparator' (vanilla en_US.lang item.comparator.name=Comparator; minecraft.wiki: renamed from 'Redstone Comparator' in the 26.x previews). Java and the USG pack say 'Redstone Comparator', so this is an owner's-choice item, not a bug."
+  ],
+  "fix": {
+   "name": "Comparator",
+   "how": "only if the owner wants the current Bedrock wording: NAME_OVERRIDE.RedstoneComparator = 'Comparator' + regenerate. Otherwise keep 'Redstone Comparator' and mark as intended."
+  },
+  "checked": {
+   "name": "Redstone Comparator",
+   "product": "minecraft:comparator 1-1",
+   "tool": "any",
+   "hardness": 0,
+   "light": 0,
+   "rarity": "legendary #259",
+   "price": 67000
+  }
+ },
+ {
+  "id": "daylight_detector",
+  "ok": false,
+  "problems": [
+   "[name/minor] 'Daylight Sensor' is the old Bedrock name: Bedrock renamed it 'Daylight Detector' in 1.21.30 (Preview 1.21.30.22, to match Java). The installed 1.26.51 vanilla en_US.lang says tile.daylight_detector.name=Daylight Detector, and the USG catalog name is 'Daylight Detector' too. It comes from NAME_OVERRIDE.DaylightSensor in tools/roster_data.mjs."
+  ],
+  "fix": {
+   "name": "Daylight Detector",
+   "RP/texts/en_US.lang tile.sg:genblock_daylight_detector.name": "Daylight Detector Generator",
+   "how": "NAME_OVERRIDE.DaylightSensor = 'Daylight Detector' (or drop the entry: the catalog name already is that), regenerate roster + genblocks lang. 17 chars, within the 24-char lore cap."
+  },
+  "checked": {
+   "name": "Daylight Sensor",
+   "product": "minecraft:daylight_detector 1-1",
+   "tool": "axe (fastest, drops by hand)",
+   "hardness": 0.2,
+   "light": 0,
+   "rarity": "legendary #260",
+   "price": 68800
+  }
+ },
+ {
+  "id": "dropper",
+  "ok": true,
+  "problems": [],
+  "note": "Top = dropper front face; differs from the dispenser top only by the mouth, exactly as in vanilla.",
+  "checked": {
+   "name": "Dropper",
+   "product": "minecraft:dropper 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 3.5,
+   "light": 0,
+   "rarity": "legendary #261",
+   "price": 70600
+  }
+ },
+ {
+  "id": "dispenser",
+  "ok": true,
+  "problems": [],
+  "note": "Top = dispenser front face (see dropper).",
+  "checked": {
+   "name": "Dispenser",
+   "product": "minecraft:dispenser 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 3.5,
+   "light": 0,
+   "rarity": "legendary #262",
+   "price": 72500
+  }
+ },
+ {
+  "id": "observer",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Observer",
+   "product": "minecraft:observer 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 3,
+   "light": 0,
+   "rarity": "legendary #263",
+   "price": 74400
+  }
+ },
+ {
+  "id": "redstone",
+  "ok": false,
+  "problems": [
+   "[name/minor] legacy name 'Redstone' - vanilla block is 'Redstone Ore' (tile.redstone_ore.name, USG catalog name). With the 'Redstone Dust' gen (redstone_wire) giving the very same item, 'Redstone Generator' vs 'Redstone Dust Generator' is confusing.",
+   "[economy/minor] productAmount 4 = floor(4.5): the Auto Miner banks 4 per break while a hand break gives 4-5 (avg 4.5, what valuePerBreak 84.825 = 4.5 x 18.85 prices) - 11% short."
+  ],
+  "fix": {
+   "name": "Redstone Ore",
+   "how": "NAME_OVERRIDE.RedstoneOre = 'Redstone Ore'; Auto Miner fix as for lapis (bank the mean 4.5 with a fractional carry)."
+  },
+  "checked": {
+   "name": "Redstone",
+   "product": "minecraft:redstone 4-5 fortune:add",
+   "tool": "pickaxe/3 (needed)",
+   "hardness": 3,
+   "light": 0,
+   "rarity": "legendary #264",
+   "price": 76400
+  }
+ },
+ {
+  "id": "piston",
+  "ok": false,
+  "problems": [
+   "[hardness] hardness / seconds_to_destroy is 0.5, vanilla Bedrock is 1.5: Bedrock 1.20.30 (Preview 1.20.20.21) raised piston hardness and blast resistance from 0.5 to 1.5 (minecraft.wiki Piston history; Java did the same in 1.16). The game here is 1.26.51, so roster_data.mjs's 'Bedrock where it differs from Java, e.g. piston 0.5' is out of date."
+  ],
+  "fix": {
+   "tools/roster_data.mjs H.piston": 1.5,
+   "defaults_usg.js hardness": 1.5,
+   "BP/blocks/genblocks/piston.json minecraft:destructible_by_mining.seconds_to_destroy": 1.5,
+   "how": "set H.piston = 1.5 (and fix the comment above STAND_IN_HARDNESS), rerun tools/gen_roster.mjs --write and tools/make_genblocks.mjs. hf = max(1, 0.11 x 1.5) stays 1, so valuePerBreak, price and sell price do not move."
+  },
+  "checked": {
+   "name": "Piston",
+   "product": "minecraft:piston 1-1",
+   "tool": "pickaxe (fastest, drops by hand)",
+   "hardness": 0.5,
+   "light": 0,
+   "rarity": "legendary #265",
+   "price": 78300
+  }
+ },
+ {
+  "id": "sticky_piston",
+  "ok": false,
+  "problems": [
+   "[hardness] hardness / seconds_to_destroy is 0.5, vanilla Bedrock is 1.5 (same 1.20.30 change as the piston; the sticky piston shares the piston's values)."
+  ],
+  "fix": {
+   "tools/roster_data.mjs H.sticky_piston": 1.5,
+   "defaults_usg.js hardness": 1.5,
+   "BP/blocks/genblocks/sticky_piston.json minecraft:destructible_by_mining.seconds_to_destroy": 1.5,
+   "how": "same regeneration as piston; economy unchanged (hf stays 1)."
+  },
+  "checked": {
+   "name": "Sticky Piston",
+   "product": "minecraft:sticky_piston 1-1",
+   "tool": "pickaxe (fastest, drops by hand)",
+   "hardness": 0.5,
+   "light": 0,
+   "rarity": "legendary #266",
+   "price": 78600
+  }
+ },
+ {
+  "id": "light_weighted_pressure_plate",
+  "ok": true,
+  "problems": [],
+  "note": "'Light Pressure Plate' is forced: vanilla 'Light Weighted Pressure Plate' is 29 chars.",
+  "checked": {
+   "name": "Light Pressure Plate",
+   "product": "minecraft:light_weighted_pressure_plate 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 0.5,
+   "light": 0,
+   "rarity": "legendary #267",
+   "price": 80700
+  }
+ },
+ {
+  "id": "white_concrete",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "White Concrete",
+   "product": "minecraft:white_concrete 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.8,
+   "light": 0,
+   "rarity": "legendary #268",
+   "price": 82800
+  }
+ },
+ {
+  "id": "white_stained_glass",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "White Stained Glass",
+   "product": "minecraft:white_stained_glass 1-1",
+   "tool": "any",
+   "hardness": 0.3,
+   "light": 0,
+   "rarity": "legendary #269",
+   "price": 85100
+  }
+ },
+ {
+  "id": "white_stained_glass_pane",
+  "ok": true,
+  "problems": [],
+  "note": "Name uses the roster's ' Stained Glass Pane' -> ' Glass Pane' rule; vanilla is 'White Stained Glass Pane' (24 chars - would fit the 24-char cap).",
+  "checked": {
+   "name": "White Glass Pane",
+   "product": "minecraft:white_stained_glass_pane 1-1",
+   "tool": "any",
+   "hardness": 0.3,
+   "light": 0,
+   "rarity": "legendary #270",
+   "price": 87300
+  }
+ },
+ {
+  "id": "orange_concrete",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Orange Concrete",
+   "product": "minecraft:orange_concrete 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.8,
+   "light": 0,
+   "rarity": "legendary #271",
+   "price": 89600
+  }
+ },
+ {
+  "id": "orange_stained_glass",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Orange Stained Glass",
+   "product": "minecraft:orange_stained_glass 1-1",
+   "tool": "any",
+   "hardness": 0.3,
+   "light": 0,
+   "rarity": "legendary #272",
+   "price": 92000
+  }
+ },
+ {
+  "id": "orange_stained_glass_pane",
+  "ok": true,
+  "problems": [],
+  "note": "Name uses the roster's ' Stained Glass Pane' -> ' Glass Pane' rule; vanilla is 'Orange Stained Glass Pane' (25 chars, over the cap).",
+  "checked": {
+   "name": "Orange Glass Pane",
+   "product": "minecraft:orange_stained_glass_pane 1-1",
+   "tool": "any",
+   "hardness": 0.3,
+   "light": 0,
+   "rarity": "legendary #273",
+   "price": 94500
+  }
+ },
+ {
+  "id": "magenta_concrete",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Magenta Concrete",
+   "product": "minecraft:magenta_concrete 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.8,
+   "light": 0,
+   "rarity": "legendary #274",
+   "price": 96500
+  }
+ },
+ {
+  "id": "magenta_stained_glass",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Magenta Stained Glass",
+   "product": "minecraft:magenta_stained_glass 1-1",
+   "tool": "any",
+   "hardness": 0.3,
+   "light": 0,
+   "rarity": "legendary #275",
+   "price": 99500
+  }
+ },
+ {
+  "id": "magenta_stained_glass_pane",
+  "ok": true,
+  "problems": [],
+  "note": "Name uses the roster's ' Stained Glass Pane' -> ' Glass Pane' rule; vanilla is 'Magenta Stained Glass Pane' (26 chars, over the cap).",
+  "checked": {
+   "name": "Magenta Glass Pane",
+   "product": "minecraft:magenta_stained_glass_pane 1-1",
+   "tool": "any",
+   "hardness": 0.3,
+   "light": 0,
+   "rarity": "legendary #276",
+   "price": 102000
+  }
+ },
+ {
+  "id": "light_blue_concrete",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Light Blue Concrete",
+   "product": "minecraft:light_blue_concrete 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.8,
+   "light": 0,
+   "rarity": "legendary #277",
+   "price": 105000
+  }
+ },
+ {
+  "id": "light_blue_stained_glass",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Light Blue Stained Glass",
+   "product": "minecraft:light_blue_stained_glass 1-1",
+   "tool": "any",
+   "hardness": 0.3,
+   "light": 0,
+   "rarity": "legendary #278",
+   "price": 108000
+  }
+ },
+ {
+  "id": "light_blue_stained_glass_pane",
+  "ok": true,
+  "problems": [],
+  "note": "Name uses the roster's ' Stained Glass Pane' -> ' Glass Pane' rule; vanilla is 'Light Blue Stained Glass Pane' (29 chars, over the cap).",
+  "checked": {
+   "name": "Light Blue Glass Pane",
+   "product": "minecraft:light_blue_stained_glass_pane 1-1",
+   "tool": "any",
+   "hardness": 0.3,
+   "light": 0,
+   "rarity": "legendary #279",
+   "price": 111000
+  }
+ },
+ {
+  "id": "yellow_concrete",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Yellow Concrete",
+   "product": "minecraft:yellow_concrete 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.8,
+   "light": 0,
+   "rarity": "legendary #280",
+   "price": 114000
+  }
+ },
+ {
+  "id": "yellow_stained_glass",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Yellow Stained Glass",
+   "product": "minecraft:yellow_stained_glass 1-1",
+   "tool": "any",
+   "hardness": 0.3,
+   "light": 0,
+   "rarity": "legendary #281",
+   "price": 117000
+  }
+ },
+ {
+  "id": "nether_brick_double_slab",
+  "ok": false,
+  "problems": [
+   "[art/minor] the top is the nether_bricks top plus a 1px seam that is dark-on-dark: mean per-pixel difference to nether_bricks is only 2.0/255 (the least-different pair in the slice), so the two gens look identical at 16x16. The oak/dark oak double slabs show their seam fine because the wood is light."
+  ],
+  "fix": "tools/genblock_lib.mjs 'double_slab': draw the seam as a contrasting pair (dark line + a 1px highlight under it, e.g. the material's lightest colour) or lighten it for dark materials, then regenerate nether_brick_double_slab (check purpur/quartz/other dark double slabs in slices 4-5 the same way).",
+  "checked": {
+   "name": "Nether Brick Double Slab",
+   "product": "minecraft:nether_brick_slab 2-2",
+   "tool": "pickaxe (needed)",
+   "hardness": 2,
+   "light": 0,
+   "rarity": "legendary #282",
+   "price": 120000
+  }
+ },
+ {
+  "id": "yellow_stained_glass_pane",
+  "ok": true,
+  "problems": [],
+  "note": "Name uses the roster's ' Stained Glass Pane' -> ' Glass Pane' rule; vanilla is 'Yellow Stained Glass Pane' (25 chars, over the cap).",
+  "checked": {
+   "name": "Yellow Glass Pane",
+   "product": "minecraft:yellow_stained_glass_pane 1-1",
+   "tool": "any",
+   "hardness": 0.3,
+   "light": 0,
+   "rarity": "legendary #283",
+   "price": 120000
+  }
+ },
+ {
+  "id": "lime_concrete",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Lime Concrete",
+   "product": "minecraft:lime_concrete 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.8,
+   "light": 0,
+   "rarity": "legendary #284",
+   "price": 123000
+  }
+ },
+ {
+  "id": "lime_stained_glass",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Lime Stained Glass",
+   "product": "minecraft:lime_stained_glass 1-1",
+   "tool": "any",
+   "hardness": 0.3,
+   "light": 0,
+   "rarity": "legendary #285",
+   "price": 126000
+  }
+ },
+ {
+  "id": "lime_stained_glass_pane",
+  "ok": true,
+  "problems": [],
+  "note": "Name uses the roster's ' Stained Glass Pane' -> ' Glass Pane' rule; vanilla is 'Lime Stained Glass Pane' (23 chars - would fit the 24-char cap).",
+  "checked": {
+   "name": "Lime Glass Pane",
+   "product": "minecraft:lime_stained_glass_pane 1-1",
+   "tool": "any",
+   "hardness": 0.3,
+   "light": 0,
+   "rarity": "legendary #286",
+   "price": 130000
+  }
+ },
+ {
+  "id": "pink_concrete",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Pink Concrete",
+   "product": "minecraft:pink_concrete 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.8,
+   "light": 0,
+   "rarity": "legendary #287",
+   "price": 133000
+  }
+ },
+ {
+  "id": "pink_stained_glass",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Pink Stained Glass",
+   "product": "minecraft:pink_stained_glass 1-1",
+   "tool": "any",
+   "hardness": 0.3,
+   "light": 0,
+   "rarity": "legendary #288",
+   "price": 137000
+  }
+ },
+ {
+  "id": "pink_stained_glass_pane",
+  "ok": true,
+  "problems": [],
+  "note": "Name uses the roster's ' Stained Glass Pane' -> ' Glass Pane' rule; vanilla is 'Pink Stained Glass Pane' (23 chars - would fit the 24-char cap).",
+  "checked": {
+   "name": "Pink Glass Pane",
+   "product": "minecraft:pink_stained_glass_pane 1-1",
+   "tool": "any",
+   "hardness": 0.3,
+   "light": 0,
+   "rarity": "legendary #289",
+   "price": 140000
+  }
+ },
+ {
+  "id": "daylight_detector_inverted",
+  "ok": false,
+  "problems": [
+   "[name/minor] 'Inverted Daylight Sensor' keeps the old word 'Sensor'; vanilla 1.26.51 is 'Daylight Detector Inverted' (26 chars, over the 24-char cap that core/genitem.js's lore line forces: 16 chars of prefix + name + ' Generator' must fit 50). If daylight_detector becomes 'Daylight Detector', this one should follow."
+  ],
+  "fix": {
+   "name": "Inv. Daylight Detector",
+   "RP/texts/en_US.lang tile.sg:genblock_daylight_detector_inverted.name": "Inv. Daylight Detector Generator",
+   "how": "NAME_OVERRIDE.InvertedDaylightSensor = 'Inv. Daylight Detector' (22 chars). Owner's call - only needed if the non-inverted one is renamed."
+  },
+  "note": "Gives 2 daylight detectors: the inverted block has no item of its own (vanilla drops a normal daylight detector), and a gen that can only make another gen's item gives x2 by the roster rule. Top uses the inverted (blue) texture, distinct from daylight_detector.",
+  "checked": {
+   "name": "Inverted Daylight Sensor",
+   "product": "minecraft:daylight_detector 2-2",
+   "tool": "axe (fastest, drops by hand)",
+   "hardness": 0.2,
+   "light": 0,
+   "rarity": "legendary #290",
+   "price": 144000
+  }
+ },
+ {
+  "id": "gray_concrete",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Gray Concrete",
+   "product": "minecraft:gray_concrete 1-1",
+   "tool": "pickaxe (needed)",
+   "hardness": 1.8,
+   "light": 0,
+   "rarity": "legendary #291",
+   "price": 148000
+  }
+ },
+ {
+  "id": "gray_stained_glass",
+  "ok": true,
+  "problems": [],
+  "checked": {
+   "name": "Gray Stained Glass",
+   "product": "minecraft:gray_stained_glass 1-1",
+   "tool": "any",
+   "hardness": 0.3,
+   "light": 0,
+   "rarity": "legendary #292",
+   "price": 149000
+  }
+ },
+ {
+  "id": "gray_stained_glass_pane",
+  "ok": true,
+  "problems": [],
+  "note": "Name uses the roster's ' Stained Glass Pane' -> ' Glass Pane' rule; vanilla is 'Gray Stained Glass Pane' (23 chars - would fit the 24-char cap).",
+  "checked": {
+   "name": "Gray Glass Pane",
+   "product": "minecraft:gray_stained_glass_pane 1-1",
+   "tool": "any",
+   "hardness": 0.3,
+   "light": 0,
+   "rarity": "legendary #293",
+   "price": 152000
+  }
+ }
+]

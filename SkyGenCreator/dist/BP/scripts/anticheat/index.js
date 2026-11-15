@@ -1,0 +1,10 @@
+import{registerModule as e}from"../core/modules.js"
+import{addResetPart as t}from"../core/reset.js"
+import{BYPASS_TAG as r,forgetPlayer as o,startAntiCheat as i}from"./core.js"
+import{clearFlags as m}from"./core_log.js"
+import"./checks.js"
+import{clearKeptItems as s}from"./items_permit.js"
+import{forgetTaken as a}from"./items_taken.js"
+import{openAntiCheat as c}from"./menu.js"
+import"./menu_cmd.js"
+e({id:"anticheat",init(){i()},adminMenu:{id:"anticheat",text:"Anti-Cheat\n§8checks, alerts, flags",icon:"textures/items/empty_armor_slot_shield",category:"players",open:(e,t)=>c(e,t)}}),t({id:"anticheat",label:"Anti-Cheat record (VL, flags, bypass)",world:e=>{o(e.id),m(e.id),a(e.id)},player:e=>{e.removeTag(r),s(e)}})

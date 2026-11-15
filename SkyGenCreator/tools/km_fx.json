@@ -1,0 +1,24 @@
+{
+  "particles": {
+    "sg:km_fire_mote": "brief fire sprite",
+    "sg:km_fire_spread": "spreading flame disc",
+    "sg:km_fire_burst": "large fire burst",
+    "sg:km_fire_flare": "small fire flare",
+    "sg:km_ember_sparks": "rising orange embers",
+    "sg:km_rune_circle": "ember ground rune",
+    "sg:km_rune_glyph": "glowing floating glyph",
+    "sg:km_ritual_cast": "inward arcane swirl",
+    "sg:km_spell_ready": "spell ready flash",
+    "sg:km_ember_smoke": "orange smoke puff"
+  },
+  "sounds": {
+    "km.cast_spell": "spell cast whoosh",
+    "km.spell_attack": "spell attack blast",
+    "km.spell_big": "big spell impact",
+    "km.spell_channel": "channeling spell hum",
+    "km.spell_blink": "teleport blink pop",
+    "km.circle_small": "small rune chime",
+    "km.circle_big": "big rune chime"
+  },
+  "note": "Particles spawn with dimension.spawnParticle(id, loc). sg:km_rune_glyph takes optional molang variable.psize (default 1). Sounds play with playSound(name)."
+}

@@ -1,0 +1,1617 @@
+V_0x309158: x=10 | y=90 | z=10
+V_0x103829: dim='minecraft:overworld' | delay=10
+V_0xc1110d: x=-10000 | z=-10000
+V_0x1f1100: x=10000 | z=10000
+V_0x462b98: delay=5 | noMovement=true | cooldown=60
+V_0x241956: x=179 | y=0 | z=220
+V_0xf72db8: x=100 | y=200 | z=315
+V_0x1763dd: name='Zone 1' | dimension='minecraft:overworld' | canInteract=false | canDestroy=false | canPlaceBlocks=false | useItems=false | useItemsOn=false | mobSpawning=true | tntExplodes=false | pvpOn=false
+V_0x4d602c: x=25096 | y=13 | z=25163
+V_0x118c4e: x=24843 | y=196 | z=24883
+V_0x150faf: name='Zone 2' | dimension='minecraft:nether' | canInteract=false | canDestroy=false | canPlaceBlocks=false | useItems=false | useItemsOn=false | mobSpawning=true | tntExplodes=false | pvpOn=false
+V_0x5a3cff: x=25096 | y=13 | z=25163
+V_0x4c5910: x=24843 | y=196 | z=24883
+V_0x19ef1c: name='Zone 3' | dimension='minecraft:the_end' | canInteract=false | canDestroy=false | canPlaceBlocks=false | useItems=false | useItemsOn=false | mobSpawning=true | tntExplodes=false | pvpOn=false
+V_0x5e1a86: words=['Horion','toolbox','IP'] | action='cancel'
+V_0x431fd4: enabled=false | format='§c§l-$dmg'
+V_0x363b39: enabled=false | format='§₹§b$name\n§₹§7§l-=[§b$amount§7]=-'
+V_0x2be19a: enabled=false | welcomeMsg='Welcome back $player! have a good time.' | newPlayerWelcomeMsg='$player is a new user! Let\x27s give him a warm welcome.'
+V_0x1f51cc: enabled=false | title='My Server' | message='Welcome $player to my new server\nFollow the rules!\nUse /help in chat!' | button='Accept' | commands=[]
+V_0x464443: Desktop='PC' | Mobile='Mobile' | Console='Console'
+V_0x4917ba: Windows='' | Android='' | iOS='' | Nintendo Switch='' | Xbox Series S='' | Xbox Series X='' | PS4 Pro='' | PS5=''
+V_0x2ef939: overworld='Overworld' | nether='Nether' | the_end='The End'
+V_0x51c692: config=true | version=true | maintenance=false | database=false | script=true | clearchat=false | dimension=false | broadcast=false | enchant=false | punish=false | leaderboards=false | members=false | itemUse=false | name=false | lore=false | text=false | admin=false | echest=false | test=false | devtool=true | discord=false | ui=false | menu=false | sidebar=false | spawn=false | warp=false | bank=false | homes=false | jobs=false | redeem=false | stats=false | repair=false | suicide=false | bounty=false | fly=false | rtp=false | smelt=true | tpa=true | rickroll=false | hangman=false | kiss=false | emojis=false | lastseen=false | tps=false | help=true
+V_0x4fdcc7: id='minecraft:ender_eye' | nameTag='§l§dVEX UI' | lore=['Entry date:','$date'] | lockMode=true | keepOnDeath=true | slot=8
+V_0x28e096: enabled=true | display='§l§bWARPS§r\n§i[ Click to View ]' | icon='textures/ui/world_glyph_color' | commands=['scriptevent vex:warps true'] | tags=[]
+V_0x3df492: enabled=true | display='§l§bTPA§r\n§i[ Click to View ]' | icon='textures/ui/multiplayer_glyph_color' | commands=['scriptevent vex:tpa true'] | tags=[]
+V_0x424fb3: enabled=false | display='§l§bCLAIMS§r\n§i[ Click to View ]' | icon='textures/ui/icon_recipe_item' | commands=['scriptevent vex:landclaims true'] | tags=[]
+V_0xf9bef5: enabled=false | display='§l§bFACTIONS§r\n§i[ Click to View ]' | icon='textures/ui/icon_recipe_equipment' | commands=['scriptevent vex:factions true'] | tags=[]
+V_0x1a62d2: enabled=true | display='§l§bJOBS§r\n§i[ Click to View ]' | icon='textures/ui/smithing_icon' | commands=['scriptevent vex:jobs true'] | tags=[]
+V_0x3a5e17: enabled=true | display='§l§bBANK§r\n§i[ Click to View ]' | icon='textures/ui/village_hero_effect' | commands=['scriptevent vex:bank true'] | tags=[]
+V_0x3b666f: enabled=true | display='§l§bSTATS§r\n§i[ Click to View ]' | icon='textures/ui/recipe_book_icon' | commands=['scriptevent vex:stats true'] | tags=[]
+V_0x4d31e9: enabled=true | display='§l§bCODE REDEEM§r\n§i[ Click to View ]' | icon='textures/ui/promo_holiday_gift_small' | commands=['scriptevent vex:redeem true'] | tags=[]
+V_0x33fa0f: enabled=false | display='§l§bGRAVES§r\n§i[ Click to View ]' | icon='textures/ui/graveIcon' | commands=['scriptevent vex:graves true'] | tags=[]
+V_0x1245a7: enabled=false | display='§l§bAuction House§r\n§i[ Click to View ]' | icon='textures/shops/market' | commands=['scriptevent vex:auctions true'] | tags=[]
+V_0x52c348: banMenu=['Admin','helper'] | utilities=['Admin','helper'] | ranks=['Admin','helper'] | members=['Admin','helper'] | vanish=['Admin','helper'] | mute=['Admin','helper'] | freeze=['Admin','helper'] | settings=['Admin','Owner']
+V_0x45f9a1: code='VEX-ESSENTIALS' | commands=['scoreboard players add @s money 1000','function reward'] | sound='random.orb' | message='You got $1000 in cash :D' | uniqueTag='claimed1' | oneUse=true
+V_0x48f6c5: code='GAMEZAJS' | commands=['give @s diamond 5','give @s iron_ingot 8'] | sound='random.orb' | message='You got 5 diamonds :D' | uniqueTag='claimed2' | oneUse=true
+V_0x27c7b6: code='GHXTSD' | commands=['structure load KIT ~ ~ ~','tag @s add rank:§dHero'] | sound='random.orb' | message='You got a kit! and Hero rank. :D' | uniqueTag='claimed3' | oneUse=true
+V_0x399f96: x=80 | y=100 | z=20
+V_0x115407: dimension='overworld' | icon='textures/ui/icon_best3' | display='§lSpawn§r\n§8[§b§oClick to go§r§8]§r' | delay=0 | name='Spawn' | cmds=[]
+V_0x161c31: x=80 | y=100 | z=20
+V_0x468c8e: dimension='nether' | icon='textures/ui/haste_effect' | display='§lMines§r\n§8[§b§oClick to go§r§8]§r' | delay=0 | name='Mines' | cmds=[]
+V_0x4b172f: x=80 | y=100 | z=20
+V_0x2eae59: dimension='overworld' | icon='textures/ui/icon_deals' | display='§lShop§r\n§8[§b§oClick to go§r§8]§r' | delay=0 | name='Shop' | cmds=[]
+V_0x59e702: x=80 | y=100 | z=20
+V_0x72a130: dimension='the_end' | icon='textures/ui/icon_blackfriday' | display='§lCrates§r\n§8[§b§oClick to go§r§8]§r' | delay=0 | name='Crates' | cmds=[]
+V_0xc40931: x=80 | y=100 | z=20
+V_0x214103: dimension='overworld' | icon='textures/ui/icon_recipe_nature' | display='§lSurvival§r\n§8[§b§oClick to go§r§8]§r' | delay=0 | name='Survival' | cmds=[]
+V_0x1fcdab: enabled=false | menuTitle='Server Menu' | menuBody='Hello $player, What would you like to do?\n\n' | statsInfo='\n§b* §7Name:§b $name\n§b* §7Rank: $rank\n§b* §7Money:§b $$money\n§b* §7Bank:§b $$bank\n§b* §7Gems:§b %gemas%\n§b* §7Job:§b $job\n§b* §7Level:§b $level\n§b* §7XP:§b $xp §7/§3 $maxxp\n§b* §7Kills:§b $kills\n§b* §7Deaths:§b $deaths\n§b* §7KDR:§b $kdr\n§b* §7Joined:\n  §b$time\n  ' | warpsTitle='§lWARPS' | warpsBody='Hey $player where would you like to go?'
+V_0x237db5: leaderboard=true | scoreboard=false
+V_0x49fb4d: enabled=false | delay=180
+V_0x187a2a: AdminMenu=true | BanSystem=true
+V_0x44c728: title='VEX SERVER' | animation='wave' | titleColors=['§b','§e','§6'] | sidebar='\n§b§l   $title§r\n§7      $date §r\n\nCPS: $cps    TPS: $tps\n$bars\n§b* §rName: §b$name\n§b* §rOnline: §b$online\n§b* §rRank: $rank\n§b* §rFaction: §b$facname\n\n§b* §rMoney: §a$$money\n§b* §rLevel: §b$level\n§b* §rXP: §b$xp §7/§3 $maxxp\n  §rKills: §b$kills   §rKDR: §b$kdr\n§b* §rCombat: §c$clog§7s\n\n§b* §rMembers: §b$members§r\n$bars\n'
+V_0x47261e: enabled=false | entry='main' | MaxStack=50 | stackRadius=5 | Hologram='§e§o[ §6x$amount §6$mob §o§e]'
+V_0xd60b11: textures='textures/blocks/grass_top' | name='grass' | currency='money' | icon='$' | maxStack=64 | minStack=1 | cost=100 | sell=50 | data=0 | xp=20 | commands=['give @s diamond 1'] | item='minecraft:grass'
+V_0x22777c: name='Blocks' | texture='textures/blocks/brick' | id='randomlettersandnumbers'
+V_0x5899a2: enabled=true | entry='main' | chestUI=false
+V_0x3d7f51: enabled=false | entry='main' | unemployed='§7Unemployed' | moneyPerLevel=1000 | minerTag='Miner' | hunterTag='Hunter' | lumberjackTag='Lumberjack' | farmerTag='Farmer' | fishermanTag='Fisherman' | message='§l§6LEVEL UP!§r§7 [§6§l$lvldown§r§7] -> [§c§l$lvlup§r§7] §a+$$money' | cmdsPerLevel=[]
+V_0x3f53b0: Lightning=true | Poison=true | Wither=true | Explosion=true | Levitation=true | Absorption=true | Lifesteal=true | Blindness=true | Pyro=true | Speed=true | rocketescape=true | implants=true | tank=true | angelic=true | lifesteal=true | execute=true | enlightened=true | drunk=true | bleeding=true | dodge=true | dash=true | fat=true | silence=true | ghost=true | revival=true | springs=true | radioactive=true | valiant=true | dizzy=true | freeze=true | savior=true | gears=true | zomboid=true | hunger=true | balloon=true | vampire=true | tornado=true | experienced=true | immortality=true | sweepingedge=true | frostblast=true | firethorns=true | stealer=true | directimpact=true | windcharged=true | evocator=true | evocation=true | creeper=true | honeycomb=true | earthquake=true
+V_0x21f17d: enabled=false | entry='mainUS' | autoEnchant=true | bookEnchanting=true | upgradeEnchantments=true | enchantModeMsg='[Enchant Mode] §7Right click an item to use: §b$enchant' | loreFormat=['§r§9Owner: §o§c$player','§r§9Rarity:§o$rarity','§7---------------']
+V_0x57d7e1: enabled=false | hp=5
+V_0x4683ea: enabled=false | cpsMax=15 | weakness=4
+V_0x72f194: enabled=false | cooldown=30 | inCombatMSG='§cYou have entered combat, if you leave the realm you die.' | notInCombatMSG='§aYou have come out of combat!' | sound='random.orb' | exitSound='random.fizz' | onlyWithPlayers=false | noElytraFlight=false
+V_0xc8b9b5: enabled=false | cooldown=15
+V_0x85bcd1: enabled=false | cooldown=10
+V_0x1bac78: enabled=false | cooldown=25
+V_0x555769: enabled=false | minXP=2 | maxXP=15
+V_0x41e213: enabled=false | minMoney=500 | maxMoney=1000
+V_0x1dc9fd: enabled=false | minMoneyPercent=2 | maxMoneyPercent=45
+V_0x13eeec: enabled=false | entry='main' | fastTotems=true
+V_0x2bd7ee: name='Small Stone' | texture='textures/items/dye_powder_cyan' | blockID='vex:tierone' | ratio=8 | tier=1 | upgradeCost=10000
+V_0x4f5b1d: name='Medium Stone' | texture='textures/items/dye_powder_lime' | blockID='vex:tiertwo' | ratio=16 | tier=2 | upgradeCost=20000
+V_0x2b4b88: name='Big Stone' | texture='textures/items/dye_powder_yellow' | blockID='vex:tierthree' | ratio=32 | tier=3 | upgradeCost=40000
+V_0x3121c3: name='Mega Stone' | texture='textures/items/dye_powder_purple' | blockID='vex:tierfour' | ratio=64 | tier=4 | upgradeCost=80000
+V_0x2c3d2f: name='Jumbo Stone' | texture='textures/items/dye_powder_red' | blockID='vex:tierfive' | ratio=128 | tier=5 | upgradeCost=160000
+V_0x2c2110: name='King Stone' | texture='textures/items/dye_powder_silver' | blockID='vex:tiersix' | ratio=256 | tier=6 | upgradeCost=320000
+V_0xc61ff9: name='Emperor Stone' | texture='textures/items/dye_powder_gray' | blockID='vex:tierseven' | ratio=512 | tier=7 | upgradeCost=640000
+V_0x54aae0: enabled=false | entry='main' | autoClear=true | validWorlds=['minecraft:overworld','minecraft:nether','minecraft:the_end'] | upgradeParticle=['minecraft:sonic_explosion','minecraft:totem_particle'] | upgradeSound='beacon.activate' | hologram=true | stoneHologram='§6Owner: §e$name\n§6Stone: §e$stone\n§6Tier: §e$tier\n§6Ratio: §e$ratio\n§6$date' | particleBorders=false | upgradeButton=true
+V_0x378126: enabled=false | entry='main' | maxVeinBlocks=100 | maxCapitatorBlocks=64 | linkJobs=true | OresIds=['minecraft:coal_ore','minecraft:deepslate_coal_ore','minecraft:copper_ore','minecraft:deepslate_copper_ore','minecraft:iron_ore','minecraft:deepslate_iron_ore','minecraft:gold_ore','minecraft:deepslate_gold_ore','minecraft:redstone_ore','minecraft:deepslate_redstone_ore','minecraft:lit_redstone_ore','minecraft:lit_deepslate_redstone_ore','minecraft:lapis_ore','minecraft:deepslate_lapis_ore','minecraft:diamond_ore','minecraft:deepslate_diamond_ore','minecraft:emerald_ore','minecraft:deepslate_emerald_ore','minecraft:nether_gold_ore','minecraft:quartz_ore'] | LogsIds=['minecraft:oak_log','minecraft:spruce_log','minecraft:acacia_log','minecraft:jungle_log','minecraft:dark_oak_log','minecraft:cherry_log','minecraft:birch_log','minecraft:mangrove_log']
+V_0x35bc80: x=10 | z=10
+V_0x91da5: enabled=false | entry='main' | syncDimensionCoords=false | byPassTags=['Admin','helper','safezone'] | radius=9600 | maxRadius=1000 | worldBorderMessage='§7You are §ctoo close §7to the §cworld border§7.'
+V_0x56290f: enabled=true | entry='main'
+V_0x226f90: enabled=true | entry='main'
+V_0x57fd4e: enabled=false | entry='mainUS' | item='minecraft:heart_of_the_sea' | tags=['Admin','support']
+V_0x32fa2e: enabled=false | entry='main' | currency='money' | claimCost=1000 | maxClaims=16 | tpSeconds=9 | onlyAdjacentClaims=true
+V_0x2059d1: name='Reward 1' | commands=['scoreboard players add @s money 1000','function Recompensa'] | message='You got $1000 of money :D'
+V_0x4719e2: name='Reward 2' | commands=['give @s diamond 5','give @s iron_ingot 8'] | message='You got 5 diamonds :D'
+V_0x338ec2: name='Reward 3' | commands=['structure load KIT ~ ~ ~','tag @s add rank:§dHero'] | message='You got a kit! and the Hero rank :D'
+V_0x438c53: name='Reward 1' | commands=['scoreboard players add @s money 1000','function Recompensa'] | message='You got $1000 of money :D'
+V_0x528576: name='Reward 2' | commands=['give @s diamond 5','give @s iron_ingot 8'] | message='You got 5 diamonds :D'
+V_0x26c5b7: name='Reward 3' | commands=['structure load KIT ~ ~ ~','tag @s add rank:§dHero'] | message='You got a kit! and the Hero rank :D'
+V_0x4e8218: enabled=false | entry='main' | claimHour=18 | resetDayOfWeek=0 | npcID='src:reward' | npcName='§bDaily Reward\n§eTime left:\n§a$hrs§7h §e: §a$mins§7m §e: §a$seconds§7s' | formTitle='Daily Reward' | formBody='Log in every day and get your daily reward!' | dailyRewards=true | weeklyRewards=false
+V_0x408d8d: enabled=false | entry='main' | npcID='src:auction' | npcName='AUCTION HOUSE' | npcSubName='\n§7> Left Click <' | animatedName=true | nameColors=['§6','§f','§f'] | minPrice=100 | maxPrice=1000000000 | commission=16 | excludeItems=['minecraft:bedrock','minecraft:ender_eye','minecraft:barrier'] | maxAuctionTime=168 | defaultAuctionTime=24 | auctionsPerPlayer=3 | maxAuctions=30 | enableBids=true | maxBidAmount=1000000000 | randomIcons=true | showItemName=false
+V_0x345224: enabled=false | entry='main' | crateNameTag='§6$amount§rx §e$reward§r' | openingParticle='minecraft:totem_particle' | globalMsg=true | playerMsg=true
+V_0x144535: enabled=false | entry='mainUS' | objective='money' | maxGraves=9 | graveExpireTime=180 | graveBlocks=['vex:grave','vex:grave2'] | protectionTime=5 | quickLoot=true | graveTP=true | costTP=100 | blockIncrease=10 | costDifferentWorld=50 | spawnMonster=true | mobID='minecraft:zombie' | mobName='$player\'s Zombie\n$hp' | deathLightning=true | graveHologram=true | graveHoloText='§c$player\'s §fGrave\n§f$items§a#§c/§f$levels§e♦ §c| $hr§fh §c$min§fm\n§cDeath: §f$cause §c§₹' | graveOwner=['owner','all'] | validWorlds=['minecraft:overworld','minecraft:nether','minecraft:the_end'] | loreWhiteList=['Premium','VIP'] | deathMessage=true | deathMMSGFormat='§l§c §8>> §r§fYou died in X:§c$x§f, Y:§c$y§f, Z:§c$z§f, a tomb was created to last for §c3 §fhours' | itemsWhiteList=[] | keepLoot=true | obituary=true | spawnInZones=false | obituaryName='§r§c-=[ Obituary ]=-' | obituaryFormat=['§7---------------','§7Name: $player','§7Cause: $cause','§7Date: $date','§7Items: $items','§7Levels: $levels','§7World: $world','§7---------------']
+V_0x1bfb0c: name='Money' | symbol='$' | score='money'
+V_0x21497a: name='Gems' | symbol='$' | score='gems'
+V_0x4df496: enabled=true | slot=17
+V_0x495e3a: enabled=true | slot=26
+V_0x32041a: enabled=true | slot=35
+V_0x2c4872: enabled=true | slot=44
+V_0x5f46db: enabled=false | entry='mainUS' | minBet=1000 | maxBet=10000000 | maxMines=8 | npcID='src:crupier1' | npcName='MINES' | npcSubName='\n§7> Left Click <' | animatedName=true | nameColors=['§d','§d','§f']
+V_0xde8409: name='Money' | symbol='$' | score='money'
+V_0x5bec05: name='Gems' | symbol='$' | score='gems'
+V_0x1283ac: enabled=false | entry='mainUS' | minBet=100 | maxBet=1000000 | npcID='src:crupier2' | npcName='BLACKJACK' | npcSubName='\n§7> Left Click <' | animatedName=true | nameColors=['§c','§f','§f'] | victorySound='beacon.activate' | defeatSound='beacon.deactivate' | tieSound='beacon.power'
+V_0x562c78: name='Money' | symbol='$' | score='money'
+V_0x303c77: name='Gems' | symbol='$' | score='gems'
+V_0x5c745a: enabled=false | entry='mainUS' | minBet=100 | maxBet=100000000 | npcID='src:crupier3' | npcName='TOWERS' | npcSubName='\n§7> Left Click <' | animatedName=true | nameColors=['§b','§b','§f'] | victorySound='random.levelup' | defeatSound='random.explode'
+V_0x3d5f06: iconPath='textures/items/diamond' | name='§eRick Astley\n§6Never Gonna Give You Up' | song='src.rickroll'
+V_0x4f53e3: iconPath='' | name='§eRick Astley\n§6Never Gonna Give You Up' | song='src.rickroll'
+V_0x265878: iconPath='' | name='§eRick Astley\n§6Never Gonna Give You Up' | song='src.rickroll'
+V_0x41a4b2: enabled=false | entry='main' | itemMenu='minecraft:music_disc_pigstep' | formTitle='§bMusic Box' | formBody='§aPlay the song of your choice!' | stopButton='§c§lStop Music'
+V_0x4db47b: manage=true | claim=true | remove=true | home=true | members=true | bank=true | top=true | map=true | info=true | leave=true | create=true | join=true | setup=true | allies=false | setbase=true | delClaims=true
+V_0x26f6b8: enabled=false | entry='main' | moneyScore='money' | safezoneTag='safezone' | defaultMemberRole='Rookie' | defaultLeaderRole='Leader' | tpDelayToBase=10 | maxRoles=10 | losePowerRole=true | minNameLength=3 | maxNameLength=12 | minDescriptionLength=0 | maxDescriptionLength=100 | minRoleNameLength=1 | maxRoleNameLength=12 | onlyPlayersPower=false | allPlayersGivePower=false | allPlayersTakeOutPower=true | bankExperience=false | destroyFaction=false | safeHealth=5000 | safeBlockId='src:safe' | safeOpenBlockId='src:safeopen' | safeHologram=false | safeHologramDisplay='§l§6FACTION SAFE\n§l$faction§r\n§r§7[ §3$hp§7/§b5000§7 ]\n§7Power: §c$power\n§f$§2$bank' | globalBank=true | entityBorder=true | particleBorder=true | onlyAdjacentClaims=false | maxPlayers=10 | maxClaims=100 | maxPower=100 | mostPowerClaims=true | powerDanger=50 | factionWeakening=1 | powerKill=1 | powerDeath=2 | powerHour=3 | createPrice=5000 | keepMoneyAfterBuying=true | preferencesPrice=5 | enableChatMessages=true | claimCheckRadius=2 | minPowerForClaimLand=3 | powerPerClaim=1 | moneyPerClaim=10000 | minDeposit=100 | maxDeposit=10000000 | maxWithdraw=1000000 | bankLimit=2000000000 | maxAllies=3 | enableRent=true | removeUnpaidClaims=true | powerRent=false | rentDays=1 | rentPrice=100 | containers=['minecraft:barrel','vex:grave','vex:grave2'] | permList=['§aWilderness','§2Faction Claim','§cEnemy Claim','§6War Claim','§7Hub']
+V_0x2d7f70: enabled=false | entry='mainUS' | itemsWhiteList=['minecraft:bedrock','minecraft:black_shulker_box','minecraft:blue_shulker_box','minecraft:brown_shulker_box','minecraft:cyan_shulker_box','minecraft:gray_shulker_box','minecraft:green_shulker_box','minecraft:light_blue_shulker_box','minecraft:lime_shulker_box','minecraft:magenta_shulker_box','minecraft:orange_shulker_box','minecraft:pink_shulker_box','minecraft:purple_shulker_box','minecraft:red_shulker_box','minecraft:undyed_shulker_box','minecraft:white_shulker_box','minecraft:yellow_shulker_box','minecraft:potion','minecraft:splash_potion','minecraft:lingering_potion','minecraft:enchanted_book'] | backpacks=['src:backpack'] | bpLore=['Items: $amount/45']
+V_0x48d38a: enabled=false | entry='main' | chestUI=true | itemsWhiteList=['minecraft:nether_star','minecraft:ender_eye']
+V_0x5388f9: enabled=false | entry='main'
+V_0x23f107: enabled=true | entry='main'
+V_0x59de3b: enabled=true | entry='main'
+V_0x566b24: enabled=false | serverURL='http://localhost:5056'
+V_0x50742c: Identificador='§l§bVEX >>§r' | prefix='-' | endstone=false | pingFeature=false | customItems=11 | otherPrefixes=[] | discord='https://discord.gg/tECQYc3C7E' | timeZone=-6 | serverName='VEX - SMP' | chatBot=false | maxHomes=5 | homeDims=['minecraft:overworld','minecraft:the_end','minecraft:nether'] | instaCollect=false | doubleDoors=false | snowballBounce=false | censorshipBypass=false | spawnTP=false | blockedDimensions=['minecraft:the_end'] | chatRanks=false | chatEmojis=true | chatFormat='§7$rank §7| $player $hour: §7$msg' | defaultRank='§bMember' | antiASCII=false | itemStacker=false | customNameTag=true | nameTagFormat='$player' | defaultNameColor='§7' | adminMenu='minecraft:nether_star' | AdminTag='Admin' | antiAfk=false | antiAfkTime=600 | antiAfkMessage='AFK for too long' | currency='money' | currencySymbol='$' | farewells=false | leaveMsg='$player has left the server. The void he has left will be filled by a chicken!' | JavaBowDing=false | JavaCriticalHit=false | rudeMode=false | TPA_Delay=6 | tpDelayParticle1='minecraft:critical_hit_emitter' | tpDelayParticle2='minecraft:end_chest' | homeTP_Delay=6 | repairCost=1000 | smeltCost=1000 | BanMSG='Hey $player, You are banned from the server | \nBy: $admin | \nDate of ban: $date | \nReason: $reason | \nExpires: $time' | hangmanRewards=['give @s diamond 5','scoreboard players add @s money 100'] | joinstart=['plrStart'] | animationFrames=['§b§f>§b--------------§f<§b','§b-§f>§b------------§f<§b-','§b--§f>§b----------§f<§b--','§b---§f>§b--------§f<§b---','§b----§f>§b------§f<§b----','§b-----§f>§b----§f<§b-----','§b------§f>§b--§f<§b------','§b-------§f>§b§f<§b-------','§b------§f<§b--§f>§b------','§b-----§f<§b----§f>§b-----','§b----§f<§b------§f>§b----','§b---§f<§b--------§f>§b---','§b--§f<§b----------§f>§b--','§b-§f<§b------------§f>§b-','§b§f<§b--------------§f>§b']
+V_0x556a96: typeId='minecraft:cow' | displayName='Cow'
+V_0x36bb1b: typeId='minecraft:sheep' | displayName='Sheep'
+V_0x28981c: typeId='minecraft:pig' | displayName='Pig'
+V_0x20163d: typeId='minecraft:bee' | displayName='Bee'
+V_0x28fc3c: typeId='minecraft:endermite' | displayName='Endermite'
+V_0x2c2a49: typeId='minecraft:chicken' | displayName='Chicken'
+V_0x39d3bc: typeId='minecraft:rabbit' | displayName='Rabbit'
+V_0x5baf86: typeId='minecraft:llama' | displayName='Llama'
+V_0x89479c: typeId='minecraft:trader_llama' | displayName='Llama'
+V_0x47440c: typeId='minecraft:ocelot' | displayName='Ocelot'
+V_0x26fe58: typeId='minecraft:bat' | displayName='Bat'
+V_0xf8a550: typeId='minecraft:mooshroom' | displayName='Mooshroom'
+V_0x1c40ea: typeId='minecraft:turtle' | displayName='Turtle'
+V_0xc30f57: typeId='minecraft:cod' | displayName='Cod'
+V_0x57514c: typeId='minecraft:salmon' | displayName='Salmon'
+V_0x3da19e: typeId='minecraft:tropicalfish' | displayName='Tropicalfish'
+V_0x4d2ae1: typeId='minecraft:frog' | displayName='Frog'
+V_0x31adff: typeId='minecraft:goat' | displayName='Goat'
+V_0x59adb6: typeId='minecraft:phantom' | displayName='Phantom'
+V_0xa3d30: typeId='minecraft:squid' | displayName='Squid'
+V_0x40ba4f: typeId='minecraft:glow_squid' | displayName='Glow Squid'
+V_0x192dde: typeId='minecraft:pufferfish' | displayName='Pufferfish'
+V_0x19841a: typeId='minecraft:tadpole' | displayName='Tadpole'
+V_0x596682: typeId='minecraft:wither' | displayName='Wither'
+V_0x34a646: typeId='minecraft:polar_bear' | displayName='Polar Bear'
+V_0x394072: typeId='minecraft:cow' | displayName='Vaca'
+V_0x44b9f0: typeId='minecraft:sheep' | displayName='Oveja'
+V_0x1f82ac: typeId='minecraft:pig' | displayName='Cerdo'
+V_0x772245: typeId='minecraft:bee' | displayName='Abeja'
+V_0xf77f6b: typeId='minecraft:endermite' | displayName='Endermita'
+V_0x20948e: typeId='minecraft:chicken' | displayName='Pollo'
+V_0x5e2626: typeId='minecraft:rabbit' | displayName='Conejo'
+V_0x9835f8: typeId='minecraft:llama' | displayName='Llama'
+V_0x286973: typeId='minecraft:trader_llama' | displayName='Llama'
+V_0x1bb751: typeId='minecraft:ocelot' | displayName='Ocelote'
+V_0x2c7d22: typeId='minecraft:bat' | displayName='Murcielago'
+V_0x23d758: typeId='minecraft:mooshroom' | displayName='Champiñaca'
+V_0x517628: typeId='minecraft:turtle' | displayName='Tortuga'
+V_0x1d281f: typeId='minecraft:cod' | displayName='Bacalao'
+V_0x45da1b: typeId='minecraft:salmon' | displayName='Salmon'
+V_0x13a590: typeId='minecraft:tropicalfish' | displayName='Pez Tropical'
+V_0x49ec1e: typeId='minecraft:frog' | displayName='Rana'
+V_0x554f38: typeId='minecraft:goat' | displayName='Cabra'
+V_0x5d822a: typeId='minecraft:phantom' | displayName='Fantasma'
+V_0x55f19a: typeId='minecraft:squid' | displayName='Calamar'
+V_0x133027: typeId='minecraft:glow_squid' | displayName='Calamar Brillante'
+V_0x2cd6e7: typeId='minecraft:pufferfish' | displayName='Pez Globo'
+V_0x61470e: typeId='minecraft:tadpole' | displayName='Renacuajo'
+V_0x424f65: typeId='minecraft:wither' | displayName='Wither'
+V_0x269218: typeId='minecraft:polar_bear' | displayName='Oso Polar'
+V_0x9bd98e: set1_name='Reward 1' | set2_name='Reward 2' | set3_name='Reward 3' | set4_name='Reward 4' | set5_name='Reward 5' | set6_name='Reward 6' | set7_name='Reward 7' | set8_name='Reward 8' | set9_name='Reward 9' | set10_name='Reward 10'
+V_0x43f7a7: key1_name='Common Crate Key' | key2_name='Rare Crate Key' | key3_name='Legendary Crate Key' | key4_name='Crate Key 4' | key5_name='Crate Key 5' | key6_name='Crate Key 6' | key7_name='Crate Key 7' | key8_name='Crate Key 8' | key9_name='Crate Key 9' | key10_name='Crate Key 10'
+V_0x344732: name='§fIron Ore§r' | id='minecraft:iron_ore' | lore=['line 1 of lore','line 2 of lore','and so on'] | chance=80
+V_0x45bc91: name='Dirt' | message='Better Luck next time!' | item='minecraft:dirt' | foil=false
+V_0x25a321: commands=['give @s dirt 64','say I got Dirts!','summon fireworks_rocket'] | chance=100
+V_0x1a1e40: name='§fCoal§r' | id='minecraft:coal' | lore=['Good coal for a BBQ!'] | includeCommands=['summon chicken','playsound random.levelup @s'] | chance=100
+V_0x3dc9de: name='§fGold Ore§r' | id='minecraft:gold_ore' | chance=60
+V_0x2b00e2: name='Crate Key' | message='§fCONGRATS! YOU GOT A KEY!§r' | item='je:key1'
+V_0x4b5a21: chance=100 | commands=['give @s je:key1']
+V_0x53de9c: name='§fRedstone Dust§r' | id='minecraft:redstone' | chance=50
+V_0xb44215: name='§fLapis Lazuli§r' | id='minecraft:lapis_lazuli' | chance=40
+V_0x24eb84: name='§fIron Ingot§r' | id='minecraft:iron_ingot' | chance=30
+V_0x17e2aa: name='§fGold Ingot§r' | id='minecraft:gold_ingot' | chance=20
+V_0x1f4f23: name='§fBucket§r' | id='minecraft:bucket' | amount=1 | chance=10
+V_0x383b8a: name='§fBread§r' | id='minecraft:bread' | chance=5
+V_0x361057: name='§fLeather§r' | id='minecraft:leather' | chance=5
+V_0x380c71: name='§7Coal§r' | id='minecraft:coal' | chance=30
+V_0x4f8c34: name='§eGolden Apple§r' | id='minecraft:golden_apple' | amount=1 | chance=5
+V_0x284399: name='§eGold Ingot§r' | id='minecraft:gold_ingot' | chance=27
+V_0x3e8953: name='§bDiamond§r' | id='minecraft:diamond' | chance=20
+V_0x9208d7: name='§fIron Ingot§r' | id='minecraft:iron_ingot' | chance=25
+V_0x579f2d: name='§bEmerald§r' | id='minecraft:emerald' | chance=15
+V_0x141add: name='§6Netherite Ingot§r' | id='minecraft:netherite_ingot' | amount=1 | chance=4
+V_0x5851cb: name='§6Dirty Wooden Axe' | id='minecraft:wooden_axe' | chance=1
+V_0x34d727: name='§6Weak Wooden Sword' | id='minecraft:wooden_sword' | chance=1
+V_0x4fe3e2: name='§dSuperior Netherite Sword' | id='minecraft:netherite_sword' | amount=1 | chance=1
+V_0x5dfc2d: name='§bOP Diamond Sword' | id='minecraft:diamond_sword' | amount=1 | chance=1
+V_0x8dbc64: enchantment='fire aspect' | enchantAmount=20 | level=5
+V_0x462a1b: name='§cFlaming Iron Sword' | id='minecraft:iron_sword' | amount=1 | chance=1
+V_0x3ed9f4: enchantment='armor' | enchantAmount=5 | level=1
+V_0x35773e: name='§3Enchanted Book' | id='minecraft:enchanted_book' | amount=1 | chance=1
+V_0x4fea05: enchantment='armor' | enchantAmount=5 | level=1
+V_0x24325e: name='§eLucky Chestplate' | id='minecraft:diamond_chestplate' | amount=1 | chance=1
+V_0x2b8039: name='§9Block Of Diamond' | id='minecraft:diamond_block' | chance=1
+V_0x2155bd: enchantment='sharpness' | enchantAmount=2 | level='5'
+V_0x2ec269: name='§bOP Diamond Sword' | id='minecraft:diamond_sword' | amount=1 | chance=1
+V_0x5c1219: enchantment='fire aspect' | enchantAmount=2 | level='2'
+V_0x19b051: name='§cFlaming Iron Sword' | id='minecraft:iron_sword' | amount=1 | chance=1
+V_0x434a27: name='Proteccion 4' | message='§fFelicidades! Conseguiste libro protección 4!§r' | item='minecraft:enchanted_book' | foil=true
+V_0x9f445c: chance=10 | commands=['structure load prote4 ~~1~']
+V_0x230ce5: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x492a2c: chance=15 | commands=['structure load espinas3 ~ ~ ~']
+V_0x724a6e: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x3732e7: chance=40 | commands=['structure load respiracion3 ~ ~ ~']
+V_0x2017a0: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x298b95: chance=40 | commands=['structure load agilidad3 ~ ~ ~']
+V_0x2e54cb: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x5c2edc: chance=40 | commands=['structure load afinidad1 ~ ~ ~']
+V_0x1497cc: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x2ecdc5: chance=10 | commands=['structure load afilado5 ~ ~ ~']
+V_0x3be5be: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x20d95b: chance=20 | commands=['structure load derribar2 ~ ~ ~']
+V_0xf7167b: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x51616d: chance=5 | commands=['structure load reparacion1 ~ ~ ~']
+V_0x37eb9b: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0xb5ca00: chance=20 | commands=['structure load igneo2 ~ ~ ~']
+V_0x1f8b85: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x5ce76e: chance=20 | commands=['structure load infinidad1 ~ ~ ~']
+V_0x3c8e8b: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x42150d: chance=10 | commands=['structure load saqueo3 ~ ~ ~']
+V_0x20ce9e: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x324d19: chance=10 | commands=['structure load eficiencia5 ~ ~ ~']
+V_0xfb628b: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x73b326: chance=15 | commands=['structure load irrompible3 ~ ~ ~']
+V_0x2cf2cf: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x57caf5: chance=20 | commands=['structure load sedoso1 ~ ~ ~']
+V_0x449a22: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x2befd5: chance=10 | commands=['structure load fortuna3 ~ ~ ~']
+V_0x1c7817: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x40ba03: chance=20 | commands=['structure load puñetazo ~ ~ ~']
+V_0x19c52e: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x3e785d: chance=20 | commands=['structure load llama1 ~ ~ ~']
+V_0x2c745f: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x22437f: chance=10 | commands=['structure load poder5 ~ ~ ~']
+V_0x57cea6: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x2cf6d4: chance=5 | commands=['give @s je:key6']
+V_0x18b899: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x17c2c0: chance=15 | commands=['structure load totem1 ~ ~ ~']
+V_0x311c: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x4ebed9: chance=25 | commands=['structure load manzanaoro8 ~ ~ ~']
+V_0x17b066: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x11e19b: chance=15 | commands=['structure load manzanaop1 ~ ~ ~']
+V_0x56ab64: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x5f4bc1: chance=30 | commands=['structure load xp16 ~ ~ ~']
+V_0x8dd079: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x13f045: chance=30 | commands=['structure load enderpearl8 ~ ~ ~']
+V_0xb16794: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x9ed2b3: chance=10 | commands=['structure load plantilla1 ~ ~ ~']
+V_0xaa1d9a: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x53b151: chance=20 | commands=['structure load cohetes16 ~ ~ ~']
+V_0x3fa925: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x4cb5be: chance=10 | commands=['structure load netherite1 ~ ~ ~']
+V_0x3be94b: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0xd3f2fc: chance=3 | commands=['structure load spawner1 ~ ~ ~']
+V_0x20cf48: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x40965f: chance=3 | commands=['structure load head1 ~ ~ ~']
+V_0x2d8e64: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x35c552: chance=15 | commands=['structure load shulker2 ~ ~ ~']
+V_0x400eb7: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x3cbbdf: chance=30 | commands=['structure load zanahoria16 ~ ~ ~']
+V_0x25e3c0: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x41043a: chance=3 | commands=['structure load palo5 ~ ~ ~']
+V_0xe9df89: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x47caf1: chance=5 | commands=['give @s je:key7 ']
+V_0x536995: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0xad1aa1: chance=10 | commands=['structure load casco1 ~ ~ ~']
+V_0x52017c: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x35a19e: chance=10 | commands=['structure load pechera1 ~ ~ ~']
+V_0x417dde: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x33a8e1: chance=10 | commands=['structure load pantalones1 ~ ~ ~']
+V_0x497943: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x2da62a: chance=10 | commands=['structure load botas1 ~ ~ ~']
+V_0x4a87c9: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x3513f6: chance=5 | commands=['structure load espada1 ~ ~ ~']
+V_0x1773a6: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x365b2d: chance=5 | commands=['structure load acha1 ~ ~ ~']
+V_0x2885cc: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x31c753: chance=5 | commands=['structure load pico1 ~ ~ ~']
+V_0x1936e4: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0xb97233: chance=5 | commands=['structure load pala1 ~ ~ ~']
+V_0x3f55eb: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x5b6cb7: chance=5 | commands=['structure load arco1 ~ ~ ~']
+V_0x4d2c9e: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x805705: chance=15 | commands=['structure load escudo1 ~ ~ ~']
+V_0x1a4dbe: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x19741a: chance=1 | commands=['structure load elitras1 ~ ~ ~']
+V_0x1de2a0: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x4acfbb: chance=5 | commands=['give @s je:key8']
+V_0x217132: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x874706: chance=10 | commands=['structure load prote8 ~ ~ ~']
+V_0x4c95f6: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x5ca7dc: chance=5 | commands=['structure load filo8 ~ ~ ~']
+V_0x5da2fa: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x40bacd: chance=40 | commands=['structure load caidapluma8 ~ ~ ~']
+V_0x2cd74a: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x36cd47: chance=10 | commands=['structure load saqueo5 ~ ~ ~']
+V_0x231c70: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x4fac4a: chance=15 | commands=['structure load eficiencia8 ~ ~ ~']
+V_0x5d5f09: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x13e455: chance=15 | commands=['structure load irrompible8 ~ ~ ~']
+V_0x5879ca: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x33f243: chance=1 | commands=['structure load fortuna8 ~ ~ ~']
+V_0x2eb818: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x38c468: chance=3 | commands=['give @s je:key9']
+V_0x43ddd6: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x3cd834: chance=40 | commands=['structure load kit1 ~ ~ ~']
+V_0x3dabec: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x577256: chance=20 | commands=['structure load kit2 ~ ~ ~']
+V_0x21abb5: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x170b72: chance=10 | commands=['structure load kit3 ~ ~ ~']
+V_0x5301a7: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x51ba72: chance=3 | commands=['structure load kit4 ~ ~ ~']
+V_0x1cbca7: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0xeef768: chance=40 | commands=['structure load kit1 ~ ~ ~']
+V_0x4c6da1: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x1df3f9: chance=20 | commands=['structure load kit2 ~ ~ ~']
+V_0x1f5bc5: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0xb766c1: chance=10 | commands=['structure load kit3 ~ ~ ~']
+V_0xab760d: name='Diamond Boots' | message='§fCONGRATS! YOU GOT Diamond Boots!§r' | item='minecraft:diamond_boots' | foil=true
+V_0x10999d: chance=3 | commands=['structure load kit4 ~ ~ ~']
+V_0x4fcb5: name='Quick' | event='je:animation0'
+V_0x1d01bc: name='Vortex' | event='je:animation1'
+V_0x551f13: name='Showcase' | event='je:animation2'
+V_0x49c7d8: name='No Halo' | event='je:halo0'
+V_0xfbc1ca: name='Flame' | event='je:halo1'
+V_0x2ca27e: name='Blue Flame' | event='je:halo2'
+V_0x363a9e: name='Happy Green' | event='je:halo3'
+V_0x48eea7: name='Snow' | event='je:halo4'
+V_0x12c57d: name='Enchant Characters' | event='je:halo5'
+V_0x42d80c: name='Stars' | event='je:halo6'
+V_0x5d7d83: name='RBG' | event='je:halo7'
+V_0x113c17: name='Green Spiral' | event='je:halo8'
+V_0x4912b5: name='Blue Spiral' | event='je:halo9'
+V_0x54e36f: name='Red Spiral' | event='je:halo10'
+V_0x3c10f0: name='Yellow Spiral' | event='je:halo11'
+V_0x2feade: name='Purple Spiral' | event='je:halo12'
+V_0x27451a: name='Orange Spiral' | event='je:halo13'
+V_0x5226e5: name='Cyan Spiral' | event='je:halo14'
+V_0x3ce573: name='Magenta Spiral' | event='je:halo15'
+V_0x1ae3ff: name='Discord Spiral' | event='je:halo16'
+V_0x3432f3: name='Pink Spiral' | event='je:halo17'
+V_0x1848f6: name='Snow Storm' | event='je:halo18'
+V_0xf6c1f6: id='minecraft:stone' | xp=1
+V_0x5d3814: id='minecraft:deepslate' | xp=2
+V_0x2e5417: id='minecraft:iron_ore' | xp=2
+V_0x4731dd: id='minecraft:deepslate_iron_ore' | xp=1
+V_0x26ed30: id='minecraft:cobblestone' | xp=1
+V_0x44ef69: id='minecraft:gold_ore' | xp=3
+V_0x10b10a: id='minecraft:deepslate_gold_ore' | xp=3
+V_0x38f050: id='minecraft:coal_ore' | xp=1
+V_0x30de0a: id='minecraft:deepslate_coal_ore' | xp=1
+V_0x471099: id='minecraft:diamond_ore' | xp=8
+V_0x2aa898: id='minecraft:deepslate_diamond_ore' | xp=8
+V_0x23004c: id='minecraft:redstone_ore' | xp=3
+V_0x44571f: id='minecraft:lit_redstone_ore' | xp=3
+V_0xf9f651: id='minecraft:deepslate_redstone_ore' | xp=3
+V_0x32cb15: id='minecraft:lit_deepslate_redstone_ore' | xp=3
+V_0x331115: id='minecraft:emerald_ore' | xp=5
+V_0x5f38f8: id='minecraft:deepslate_emerald_ore' | xp=5
+V_0x51b36c: id='minecraft:copper_ore' | xp=2
+V_0x2aa2cf: id='minecraft:deepslate_copper_ore' | xp=2
+V_0x38bae6: id='minecraft:lapis_ore' | xp=3
+V_0x3d0dd0: id='minecraft:deepslate_lapis_ore' | xp=3
+V_0x26753a: id='minecraft:quartz_ore' | xp=5
+V_0x546cc3: id='minecraft:nether_gold_ore' | xp=2
+V_0x3dcad9: id='minecraft:ancient_debris' | xp=30
+V_0x55ad6d: id='minecraft:creaking' | xp=20
+V_0x451f61: id='minecraft:breeze' | xp=40
+V_0x7b8b4d: id='minecraft:bogged' | xp=20
+V_0x5b0cea: id='minecraft:panda' | xp=5
+V_0x5bb2f1: id='minecraft:polar_bear' | xp=8
+V_0x5350a2: id='minecraft:parrot' | xp=2
+V_0x2b3549: id='minecraft:cod' | xp=2
+V_0x5b6221: id='minecraft:ocelot' | xp=5
+V_0x367eda: id='minecraft:cat' | xp=4
+V_0xf444e5: id='minecraft:mooshroom' | xp=6
+V_0x13ea95: id='minecraft:salmon' | xp=2
+V_0x5a09e8: id='minecraft:pufferfish' | xp=5
+V_0x52f1cb: id='minecraft:frog' | xp=3
+V_0x76770c: id='minecraft:bee' | xp=5
+V_0x3869b7: id='minecraft:bat' | xp=3
+V_0x1d9ecb: id='minecraft:turtle' | xp=5
+V_0x174ad9: id='minecraft:axolotl' | xp=2
+V_0x5dd043: id='minecraft:dolphin' | xp=6
+V_0x5e9ec3: id='minecraft:fox' | xp=5
+V_0x25b7a: id='minecraft:goat' | xp=5
+V_0x1c0eba: id='minecraft:rabbit' | xp=2
+V_0xd456c7: id='minecraft:llama' | xp=2
+V_0x57cbd3: id='minecraft:wolf' | xp=5
+V_0x4e3b3c: id='minecraft:sheep' | xp=5
+V_0x3e05ca: id='minecraft:chicken' | xp=2
+V_0x250592: id='minecraft:pig' | xp=5
+V_0x467069: id='minecraft:cow' | xp=5
+V_0x3c7c39: id='minecraft:zombie' | xp=14
+V_0x103af9: id='minecraft:creeper' | xp=35
+V_0xef7f07: id='minecraft:warden' | xp=400
+V_0x5404c8: id='minecraft:skeleton' | xp=17
+V_0x4cb193: id='minecraft:stray' | xp=20
+V_0x86ad0a: id='minecraft:zombie_villager' | xp=15
+V_0x51e096: id='minecraft:wither_skeleton' | xp=22
+V_0x47ab6d: id='minecraft:spider' | xp=12
+V_0x2d9d6d: id='minecraft:witch' | xp=22
+V_0x48d068: id='minecraft:enderman' | xp=35
+V_0x31cb1c: id='minecraft:piglin' | xp=20
+V_0x4ab0e5: id='minecraft:piglin_brute' | xp=22
+V_0xd16d3e: id='minecraft:zoglin' | xp=22
+V_0x557ed1: id='minecraft:zombie_pigman' | xp=22
+V_0xa52ce5: id='minecraft:magma_cube' | xp=16
+V_0x1ca4e5: id='minecraft:blaze' | xp=35
+V_0x4a9f8b: id='minecraft:guardian' | xp=35
+V_0x2b6342: id='minecraft:elder_guardian' | xp=50
+V_0xabcac8: id='minecraft:drowned' | xp=16
+V_0x57fed0: id='minecraft:husk' | xp=16
+V_0x22c13f: id='minecraft:ghast' | xp=30
+V_0x290e09: id='minecraft:shulker' | xp=38
+V_0x507956: id='minecraft:vindicator' | xp=27
+V_0x23cb04: id='minecraft:evocation_illager' | xp=30
+V_0x562694: id='minecraft:ravager' | xp=50
+V_0x5177a6: id='minecraft:wither' | xp=80
+V_0x5088dd: id='minecraft:ender_dragon' | xp=500
+V_0xae92c4: id='minecraft:hoglin' | xp=20
+V_0x24056e: id='minecraft:phantom' | xp=25
+V_0x196a33: id='minecraft:cave_spider' | xp=16
+V_0x5a8e5e: id='minecraft:slime' | xp=12
+V_0x56b710: id='minecraft:vex' | xp=18
+V_0x19eccd: id='minecraft:allay' | xp=10
+V_0x8a17ac: id='minecraft:silverfish' | xp=10
+V_0x372263: id='minecraft:wood' | xp=30
+V_0x37f854: id='minecraft:oak_log' | xp=2
+V_0x764d60: id='minecraft:birch_log' | xp=2
+V_0x2be603: id='minecraft:acacia_log' | xp=2
+V_0x122204: id='minecraft:cherry_log' | xp=2
+V_0x4d6895: id='minecraft:jungle_log' | xp=2
+V_0x33fbf0: id='minecraft:spruce_log' | xp=2
+V_0x5f5590: id='minecraft:dark_oak_log' | xp=2
+V_0x53bf13: id='minecraft:mangrove_log' | xp=2
+V_0x24728c: id='minecraft:warped_stem' | xp=4
+V_0x8a514f: id='minecraft:crimson_stem' | xp=4
+V_0x4b3316: id='minecraft:planks' | xp=1
+V_0x4e2d89: id='minecraft:carrots' | xp=2 | maxState=7
+V_0x3ec593: id='minecraft:wheat' | xp=2 | maxState=7
+V_0x953c19: id='minecraft:potatoes' | xp=2 | maxState=7
+V_0x3ec003: id='minecraft:beetroot' | xp=2 | maxState=7
+V_0x30a0d0: id='minecraft:salmon' | xp=2
+V_0x4e5fa8: id='minecraft:cod' | xp=2
+V_0x3a3002: id='minecraft:pufferfish' | xp=2
+V_0x95f1a3: id='minecraft:tropical_fish' | xp=2
+V_0x4125ac: x=10 | y=90 | z=10
+V_0x311dd1: dim='minecraft:overworld' | delay=10
+V_0x2f6ad6: x=-10000 | z=-10000
+V_0x5cc232: x=10000 | z=10000
+V_0x579af0: delay=5 | noMovement=true | cooldown=60
+V_0x2e7512: x=179 | y=0 | z=220
+V_0x20059a: x=100 | y=200 | z=315
+V_0xb76528: name='Zone 1' | dimension='minecraft:overworld' | canInteract=false | canDestroy=false | canPlaceBlocks=false | useItems=false | useItemsOn=false | mobSpawning=true | tntExplodes=false | pvpOn=false
+V_0x337467: x=25096 | y=13 | z=25163
+V_0x394f74: x=24843 | y=196 | z=24883
+V_0x541bee: name='Zone 2' | dimension='minecraft:nether' | canInteract=false | canDestroy=false | canPlaceBlocks=false | useItems=false | useItemsOn=false | mobSpawning=true | tntExplodes=false | pvpOn=false
+V_0x39c2ca: x=25096 | y=13 | z=25163
+V_0x5793d9: x=24843 | y=196 | z=24883
+V_0x4cb130: name='Zone 3' | dimension='minecraft:the_end' | canInteract=false | canDestroy=false | canPlaceBlocks=false | useItems=false | useItemsOn=false | mobSpawning=true | tntExplodes=false | pvpOn=false
+V_0xde15c1: words=['Horion','toolbox','IP'] | action='cancel'
+V_0x518f4a: enabled=false | format='§c§l-$dmg'
+V_0x2cc33a: enabled=false | format='§₹§b$nombre\n§₹§7§l-=[§b$cantidad§7]=-'
+V_0x279cf6: enabled=false | welcomeMsg='Bienvenido de vuelta $player! pasala bien.' | newPlayerWelcomeMsg='$player es un nuevo usuario! Demosle una calida bienvenida.'
+V_0x547693: enabled=false | title='Mi Servidor' | message='\nBienvenido $player a mi nuevo servidor\nSigue las reglas!\n\nReglas:\n1- No Hacks...\n\nDiviertete!\n\n\n' | button='Aceptar' | commands=[]
+V_0x51213: Desktop='PC' | Mobile='Mobile' | Console='Consola'
+V_0x48de8f: Windows='' | Android='' | iOS='' | Nintendo Switch='' | Xbox Series S='' | Xbox Series X='' | PS4 Pro='' | PS5=''
+V_0x4484bf: overworld='Overworld' | nether='Nether' | the_end='The End'
+V_0x2a6ee9: config=true | version=true | maintenance=false | database=false | script=true | clearchat=false | dimension=false | broadcast=false | enchant=false | punish=false | leaderboards=false | members=false | itemUse=false | name=false | lore=false | text=false | admin=false | echest=false | devtool=true | test=false | discord=false | ui=false | menu=false | sidebar=false | spawn=false | warp=false | bank=false | homes=false | jobs=false | redeem=false | stats=false | repair=false | suicide=false | bounty=false | fly=false | rtp=false | smelt=true | tpa=true | rickroll=false | hangman=false | kiss=false | emojis=false | lastseen=false | tps=false | help=true
+V_0x140cda: id='minecraft:ender_eye' | nameTag='§l§dVEX UI' | lore=['Fecha de entrada:','$fecha'] | lockMode=true | keepOnDeath=true | slot=8
+V_0x5da46f: enabled=true | display='§l§bWARPS§r\n§i[ Click to View ]' | icon='textures/ui/world_glyph_color' | commands=['scriptevent vex:warps true'] | tags=[]
+V_0x4330e5: enabled=true | display='§l§bTPA§r\n§i[ Click to View ]' | icon='textures/ui/multiplayer_glyph_color' | commands=['scriptevent vex:tpa true'] | tags=[]
+V_0x17a697: enabled=false | display='§l§bCLAIMS§r\n§i[ Click to View ]' | icon='textures/ui/icon_recipe_item' | commands=['scriptevent vex:landclaims true'] | tags=[]
+V_0x48deb3: enabled=false | display='§l§bFACTIONS§r\n§i[ Click to View ]' | icon='textures/ui/icon_recipe_equipment' | commands=['scriptevent vex:factions true'] | tags=[]
+V_0x388a82: enabled=true | display='§l§bJOBS§r\n§i[ Click to View ]' | icon='textures/ui/smithing_icon' | commands=['scriptevent vex:jobs true'] | tags=[]
+V_0x3dba20: enabled=true | display='§l§bBANK§r\n§i[ Click to View ]' | icon='textures/ui/village_hero_effect' | commands=['scriptevent vex:bank true'] | tags=[]
+V_0x10bb3d: enabled=true | display='§l§bSTATS§r\n§i[ Click to View ]' | icon='textures/ui/recipe_book_icon' | commands=['scriptevent vex:stats true'] | tags=[]
+V_0x3a26dc: enabled=true | display='§l§bCODE REDEEM§r\n§i[ Click to View ]' | icon='textures/ui/promo_holiday_gift_small' | commands=['scriptevent vex:redeem true'] | tags=[]
+V_0xfec350: enabled=false | display='§l§bGRAVES§r\n§i[ Click to View ]' | icon='textures/ui/graveIcon' | commands=['scriptevent vex:graves true']
+V_0x4daed9: enabled=false | display='§l§bSubastas§r\n§i[ Clic para ver ]' | icon='textures/shops/market' | commands=['scriptevent vex:auctions true'] | tags=[]
+V_0x216123: banMenu=['Admin','helper'] | utilities=['Admin','helper'] | ranks=['Admin','helper'] | members=['Admin','helper'] | vanish=['Admin','helper'] | mute=['Admin','helper'] | freeze=['Admin','helper'] | settings=['Admin','Owner']
+V_0x25be31: code='VEX-ESSENTIALS' | commands=['scoreboard players add @s money 1000','function Recompensa'] | sound='random.orb' | message='Obtuviste $1000 de dinero :D' | uniqueTag='claimed1'
+V_0x181ed7: code='GAMEZAJS' | commands=['give @s diamond 5','give @s iron_ingot 8'] | sound='random.orb' | message='Obtuviste 5 diamantes :D' | uniqueTag='claimed2'
+V_0x19e6ab: code='GHXTSD' | commands=['structure load KIT ~ ~ ~','tag @s add rank:Heroe'] | sound='random.orb' | message='Obtuviste un kit! y el rango Heroe :D' | uniqueTag='claimed3'
+V_0x54422c: x=80 | y=100 | z=20
+V_0x4074a5: dimension='overworld' | icon='textures/ui/icon_best3' | display='§lSpawn§r\n§8[§b§oClic para ir§r§8]§r' | delay=0 | name='Spawn' | cmds=[]
+V_0x29670d: x=80 | y=100 | z=20
+V_0x40b343: dimension='nether' | icon='textures/ui/haste_effect' | display='§lMinas§r\n§8[§b§oClic para ir§r§8]§r' | delay=0 | name='Minas' | cmds=[]
+V_0x1c4210: x=80 | y=100 | z=20
+V_0x85636d: dimension='overworld' | icon='textures/ui/icon_deals' | display='§lTienda§r\n§8[§b§oClic para ir§r§8]§r' | delay=0 | name='Tienda' | cmds=[]
+V_0x417273: x=80 | y=100 | z=20
+V_0x16ac6c: dimension='the_end' | icon='textures/ui/icon_blackfriday' | display='§lCrates§r\n§8[§b§oClic para ir§r§8]§r' | delay=0 | name='Crates' | cmds=[]
+V_0xafb0ab: x=80 | y=100 | z=20
+V_0x14b1a9: dimension='overworld' | icon='textures/ui/icon_recipe_nature' | display='§lSurvival§r\n§8[§b§oClic para ir§r§8]§r' | delay=0 | name='Survival' | cmds=[]
+V_0x3dc96c: enabled=false | menuTitle='Server Menu' | menuBody=' Hola $player, Que te gustaria hacer?\n\n' | statsInfo='\n§b* §7Nombre:§b $nombre\n§b* §7Rango: $rank\n§b* §7Dinero:§b $$dinero\n§b* §7Banco:§b $$banco\n§b* §7Trabajo:§b $trabajo\n§b* §7Nivel:§b $nivel\n§b* §7XP:§b $xp §7/§3 $maxxp\n§b* §7Kills:§b $kills\n§b* §7Muertes:§b $muertes\n§b* §7KDR:§b $kdr\n§b* §7Se unio:\n  §b$tiempo\n\n' | warpsTitle='§lWARPS' | warpsBody=' Hey $player a donde te gustaria ir?'
+V_0x46aa20: leaderboard=true | scoreboard=false
+V_0x182b28: enabled=false | delay=180
+V_0x1eb2e7: AdminMenu=true | BanSystem=true
+V_0x5015a5: title='VEX KIT-PVP' | animation='wave' | titleColors=['§b','§e','§6'] | sidebar='\n§b§l   $titulo§r\n§7      $fecha §r\n\nCPS: $cps    TPS: $tps\n$barra\n§b* §rNombre: §b$nombre\n§b* §rEn linea: §b$online\n§b* §rRango: $rank\n§b* §rFaccion: §b$facname\n\n§b* §rDinero: §a$$dinero\n§b* §rNivel: §b$nivel\n§b* §rXP: §b$xp §7/§3 $maxxp\n  §rKills: §b$kills   §rKDR: §b$kdr\n§b* §rCombate: §c$clog§7s\n\n§b* §rMiembros: §b$miembros§r\n$barra\n'
+V_0x293255: enabled=false | entry='main' | MaxStack=50 | stackRadius=5 | Hologram='§e§o[ §6x$cantidad §6$mob §o§e]'
+V_0x54fc8f: enabled=false | entry='main' | chestUI=false | categories=[]
+V_0x46ce8a: enabled=false | entry='main' | unemployed='§7Desempleado' | moneyPerLevel=1000 | minerTag='Minero' | hunterTag='Cazador' | lumberjackTag='Leñador' | farmerTag='Granjero' | fishermanTag='Pescador' | message='§l§6SUBISTE DE NIVEL!§r§7 [§6§l$lvldown§r§7] -> [§c§l$lvlup§r§7] §a+$$dinero' | cmdsPerLevel=[]
+V_0x4ef3ac: Lightning=true | Poison=true | Wither=true | Explosion=true | Levitation=true | Absorption=true | Lifesteal=true | Blindness=true | Pyro=true | Speed=true | rocketescape=true | implants=true | tank=true | angelic=true | lifesteal=true | execute=true | godstrike=true | enlightened=true | drunk=true | bleeding=true | dodge=true | dash=true | fat=true | silence=true | petrify=true | clarity=true | revival=true | springs=true | radioactive=true | valiant=true | dizzy=true | freeze=true | savior=true | gears=true | zomboid=true | hunger=true | balloon=true | vampire=true | tornado=true | experienced=true | immortality=true | sweepingedge=true | frostblast=true | firethorns=true | stealer=true | directimpact=true | windcharged=true | evocator=true | evocation=true | creeper=true | honeycomb=true | earthquake=true
+V_0x16e5a7: enabled=false | entry='mainES' | autoEnchant=true | bookEnchanting=true | upgradeEnchantments=true | enchantModeMsg='[Modo Encantamiento] §7Clic derecho en un item para usar: §b$enchant' | loreFormat=['§r§9Dueño: §o§c$player','§r§9Rareza:§o$rarity','§7---------------']
+V_0x511a41: enable=false | hp=5
+V_0xf091f6: enabled=false | cpsMax=15 | weakness=4
+V_0x9524d0: enabled=false | cooldown=30 | inCombatMSG='§cHas entrado en combate, si sales del realm mueres.' | notInCombatMSG='§aHas salido de combate!' | sound='random.orb' | exitSound='random.fizz' | onlyWithPlayers=false | noElytraFlight=false
+V_0x443ae7: enabled=false | cooldown=15
+V_0x109f4c: enabled=false | cooldown=10
+V_0x7e93b2: enabled=false | cooldown=25
+V_0x599262: enabled=false | minXP=2 | maxXP=15
+V_0x430ee3: enabled=false | minMoney=500 | maxMoney=1000
+V_0x14841f: enabled=false | minMoneyPercent=2 | maxMoneyPercent=45
+V_0x7f4153: enabled=false | entry='main' | fastTotems=false
+V_0x11897f: name='Piedra Pequeña' | texture='textures/items/dye_powder_cyan' | blockID='vex:tierone' | ratio=8 | tier=1 | upgradeCost=10000
+V_0x5e2bea: name='Piedra Mediana' | texture='textures/items/dye_powder_lime' | blockID='vex:tiertwo' | ratio=16 | tier=2 | upgradeCost=20000
+V_0x292547: name='Piedra Grande' | texture='textures/items/dye_powder_yellow' | blockID='vex:tierthree' | ratio=32 | tier=3 | upgradeCost=40000
+V_0x4e5e8b: name='Mega Piedra' | texture='textures/items/dye_powder_purple' | blockID='vex:tierfour' | ratio=64 | tier=4 | upgradeCost=80000
+V_0x44c64f: name='Piedra Jumbo' | texture='textures/items/dye_powder_red' | blockID='vex:tierfive' | ratio=128 | tier=5 | upgradeCost=160000
+V_0x30398b: name='Piedra Rey' | texture='textures/items/dye_powder_silver' | blockID='vex:tiersix' | ratio=256 | tier=6 | upgradeCost=320000
+V_0x503737: name='Piedra Emperador' | texture='textures/items/dye_powder_gray' | blockID='vex:tierseven' | ratio=512 | tier=7 | upgradeCost=640000
+V_0x595226: enabled=false | entry='main' | autoClear=true | validWorlds=['minecraft:overworld','minecraft:nether','minecraft:the_end'] | upgradeParticle=['minecraft:sonic_explosion','minecraft:totem_particle'] | upgradeSound='beacon.activate' | hologram=true | stoneHologram='§6Dueño: §e$name\n§6Piedra: §e$stone\n§6Nivel: §e$tier\n§6Radio: §e$ratio\n§6$date' | particleBorders=false | upgradeButton=true
+V_0x33db8c: enabled=false | entry='main' | maxVeinBlocks=100 | maxCapitatorBlocks=64 | linkJobs=true | OresIds=['minecraft:coal_ore','minecraft:deepslate_coal_ore','minecraft:copper_ore','minecraft:deepslate_copper_ore','minecraft:iron_ore','minecraft:deepslate_iron_ore','minecraft:gold_ore','minecraft:deepslate_gold_ore','minecraft:redstone_ore','minecraft:deepslate_redstone_ore','minecraft:lit_redstone_ore','minecraft:lit_deepslate_redstone_ore','minecraft:lapis_ore','minecraft:deepslate_lapis_ore','minecraft:diamond_ore','minecraft:deepslate_diamond_ore','minecraft:emerald_ore','minecraft:deepslate_emerald_ore','minecraft:nether_gold_ore','minecraft:quartz_ore'] | LogsIds=['minecraft:oak_log','minecraft:spruce_log','minecraft:acacia_log','minecraft:jungle_log','minecraft:dark_oak_log','minecraft:cherry_log','minecraft:birch_log','minecraft:mangrove_log']
+V_0x4eb0f3: x=10 | z=10
+V_0x5e5fe3: enabled=false | entry='main' | syncDimensionCoords=false | byPassTags=['Admin','helper','safezone'] | radius=9600 | maxRadius=1000 | worldBorderMessage='§7Estas muy §ccerca §7del §cborde del mundo§7.'
+V_0x2d64a4: enabled=true | entry='main'
+V_0xa6d4b0: enabled=true | entry='main'
+V_0x1525db: enabled=false | entry='mainES' | item='minecraft:heart_of_the_sea'
+V_0x21978a: enabled=false | entry='main' | currency='money' | claimCost=1000 | maxClaims=16 | tpSeconds=9 | onlyAdjacentClaims=true
+V_0x1ec967: name='Reward 1' | commands=['scoreboard players add @s money 1000','function Recompensa'] | message='Obtuviste $1000 de dinero :D'
+V_0x30b2e3: name='Reward 2' | commands=['give @s diamond 5','give @s iron_ingot 8'] | message='Obtuviste 5 diamantes :D'
+V_0x357f1e: name='Reward 3' | commands=['structure load KIT ~ ~ ~','tag @s add rank:Heroe'] | message='Obtuviste un kit! y el rango Heroe :D'
+V_0x5bfcc5: name='Reward 1' | commands=['scoreboard players add @s money 1000','function Recompensa'] | message='Obtuviste $1000 de dinero :D'
+V_0x2056a7: name='Reward 2' | commands=['give @s diamond 5','give @s iron_ingot 8'] | message='Obtuviste 5 diamantes :D'
+V_0x32ee07: name='Reward 3' | commands=['structure load KIT ~ ~ ~','tag @s add rank:Heroe'] | message='Obtuviste un kit! y el rango Heroe :D'
+V_0x4d1846: enabled=false | entry='main' | claimHour=18 | resetDayOfWeek=0 | npcID='src:reward' | npcName='§bRecompensa Diaria\n§eTiempo restante:\n§a$hrs§7h §e: §a$mins§7m §e: §a$seconds§7s' | formTitle='Recompensa Diaria' | formBody='Conéctese todos los días y obtenga su recompensa diaria!' | dailyRewards=true | weeklyRewards=true
+V_0x537541: enabled=false | entry='main' | npcID='src:auction' | npcName='CASA DE SUBASTAS' | npcSubName='\n§7> Abrir <' | animatedName=true | nameColors=['§6','§f','§f'] | minPrice=100 | maxPrice=1000000000 | commission=16 | excludeItems=['minecraft:bedrock','minecraft:ender_eye','minecraft:barrier'] | maxAuctionTime=168 | defaultAuctionTime=24 | auctionsPerPlayer=3 | maxAuctions=30 | enableBids=true | maxBidAmount=1000000000 | randomIcons=true | showItemName=false
+V_0xf058c: enabled=false | entry='main' | crateNameTag='§6$cantidad§rx §e$recompensa§r' | openingParticle='minecraft:totem_particle'
+V_0x542d15: enabled=false | entry='mainES' | objective='money' | maxGraves=9 | graveExpireTime=180 | graveBlocks=['vex:grave','vex:grave2'] | protectionTime=5 | quickLoot=true | graveTP=true | costTP=100 | blockIncrease=10 | costDifferentWorld=50 | spawnMonster=true | mobID='minecraft:zombie' | mobName='$player\'s Zombie\n$hp' | deathLightning=true | graveHologram=true | graveHoloText='§c$player\'s §fGrave\n§f$items§a#§c/§f$levels§e♦ §c| $hr§fh §c$min§fm\n§cDeath: §f$cause §c§₹' | graveOwner=['owner','all'] | validWorlds=['minecraft:overworld','minecraft:nether','minecraft:the_end'] | loreWhiteList=['Premium','VIP'] | deathMessage=true | deathMMSGFormat='§l§c §8>> §r§fMoriste en X:§c$x§f, Y:§c$y§f, Z:§c$z§f, se creó una tumba que durara §c3 §fhoras' | itemsWhiteList=[] | keepLoot=true | obituaryName='§r§c-=[ Obituario ]=-' | obituaryFormat=['§7---------------','§7Nombre: $player','§7Causa: $cause','§7Fecha: $date','§7Objetos: $items','§7Niveles: $levels','§7Mundo: $world','§7---------------'] | obituary=true | spawnInZones=false
+V_0x2c7b90: name='Money' | symbol='$' | score='money'
+V_0xcee829: name='Gems' | symbol='$' | score='gems'
+V_0x2e9583: enabled=true | slot=17
+V_0x4b834b: enabled=true | slot=26
+V_0x1498ed: enabled=true | slot=35
+V_0x2bc88d: enabled=true | slot=44
+V_0x1bbb19: enabled=false | entry='mainUS' | minBet=1000 | maxBet=10000000 | maxMines=8 | npcID='src:crupier1' | npcName='MINAS' | npcSubName='\n§7> Abrir <' | animatedName=true | nameColors=['§d','§d','§f']
+V_0x4cb269: name='Money' | symbol='$' | score='money'
+V_0x50faf5: name='Gems' | symbol='$' | score='gems'
+V_0x310c54: enabled=false | entry='mainES' | minBet=100 | maxBet=1000000 | npcID='src:crupier2' | npcName='BLACKJACK' | npcSubName='\n§7> Abrir <' | animatedName=true | nameColors=['§c','§f','§f'] | victorySound='beacon.activate' | defeatSound='beacon.deactivate' | tieSound='beacon.power'
+V_0x583102: name='Money' | symbol='$' | score='money'
+V_0x4211c7: name='Gems' | symbol='$' | score='gems'
+V_0xef81f2: enabled=false | entry='mainES' | minBet=100 | maxBet=100000000 | npcID='src:crupier3' | npcName='TORRES' | npcSubName='\n§7> Abrir <' | animatedName=true | nameColors=['§b','§b','§f'] | victorySound='beacon.activate' | defeatSound='beacon.deactivate'
+V_0x5d479e: iconPath='textures/items/diamond' | name='§eRick Astley\n§6Never Gonna Give You Up' | song='src.rickroll'
+V_0x227ce4: iconPath='' | name='§eRick Astley\n§6Never Gonna Give You Up' | song='src.rickroll'
+V_0x424087: iconPath='' | name='§eRick Astley\n§6Never Gonna Give You Up' | song='src.rickroll'
+V_0x386e26: enabled=false | entry='main' | itemMenu='minecraft:music_disc_pigstep' | formTitle='§bMusic Box' | formBody='§aReproduce la canción que quieras!' | stopButton='§c§lStop Music'
+V_0xd5ff02: manage=true | claim=true | remove=true | home=true | members=true | bank=true | top=true | map=true | info=true | leave=true | create=true | join=true
+V_0x29adc2: enabled=false | entry='main' | moneyScore='money' | safezoneTag='safezone' | defaultMemberRole='Rookie' | defaultLeaderRole='Leader' | tpDelayToBase=10 | maxRoles=10 | losePowerRole=true | minNameLength=3 | maxNameLength=12 | minDescriptionLength=0 | maxDescriptionLength=100 | minRoleNameLength=1 | maxRoleNameLength=12 | onlyPlayersPower=false | allPlayersGivePower=false | allPlayersTakeOutPower=true | bankExperience=false | destroyFaction=false | safeHealth=5000 | safeBlockId='src:safe' | safeOpenBlockId='src:safeopen' | safeHologram=false | safeHologramDisplay='§l§6FACTION SAFE\n§l$faction§r\n§r§7[ §3$hp§7/§b5000§7 ]\n§7Power: §c$power\n§f$§2$bank' | globalBank=true | chunkBorder=true | onlyAdjacentClaims=true | maxPlayers=10 | maxClaims=100 | maxPower=100 | mostPowerClaims=true | powerDanger=50 | factionWeakening=1 | powerKill=1 | powerDeath=2 | powerHour=3 | createPrice=5000 | keepMoneyAfterBuying=true | preferencesPrice=5 | enableChatMessages=true | claimCheckRadius=2 | minPowerForClaimLand=3 | powerPerClaim=1 | moneyPerClaim=10000 | minDeposit=100 | maxDeposit=10000000 | maxWithdraw=1000000 | bankLimit=2000000000 | maxAllies=3 | enableRent=true | removeUnpaidClaims=true | powerRent=false | rentDays=1 | rentPrice=100 | containers=['minecraft:barrel'] | permList=['§aWilderness','§2Faction Claim','§cEnemy Claim','§6War Claim','§7Hub']
+V_0x4da89d: enabled=false | entry='mainES' | itemsWhiteList=['minecraft:bedrock','minecraft:black_shulker_box','minecraft:blue_shulker_box','minecraft:brown_shulker_box','minecraft:cyan_shulker_box','minecraft:gray_shulker_box','minecraft:green_shulker_box','minecraft:light_blue_shulker_box','minecraft:lime_shulker_box','minecraft:magenta_shulker_box','minecraft:orange_shulker_box','minecraft:pink_shulker_box','minecraft:purple_shulker_box','minecraft:red_shulker_box','minecraft:undyed_shulker_box','minecraft:white_shulker_box','minecraft:yellow_shulker_box','minecraft:potion','minecraft:splash_potion','minecraft:lingering_potion','minecraft:enchanted_book'] | backpacks=['src:backpack'] | bpLore=['Objetos: $amount/45']
+V_0x48d8dc: enabled=true | entry='main' | chestUI=true | itemsWhiteList=['minecraft:nether_star','minecraft:ender_eye']
+V_0x1cebae: enabled=false | entry='main'
+V_0x574c3f: enabled=true | entry='main'
+V_0x13b075: enabled=false | entry='main'
+V_0x23ca4c: enabled=false | serverURL='http://localhost:5056'
+V_0x18fd67: errors=[] | joinLogs=[] | Plugins=[] | commands=[] | commandLogs=[]
+V_0x44090b: Identificador='§l§bVEX >>§r' | prefix='-' | endstone=false | pingFeature=false | customItems=11 | otherPrefixes=[] | discord='https://discord.gg/tECQYc3C7E' | timeZone=-6 | serverName='VEX ES - SMP' | chatBot=false | maxHomes=5 | homeDims=['minecraft:overworld','minecraft:the_end','minecraft:nether'] | instaCollect=false | doubleDoors=false | censorshipBypass=false | snowballBounce=false | spawnTP=false | blockedDimensions=[] | chatRanks=false | chatEmojis=true | chatFormat='§7$rank §7| $player $hora: §7$msg' | defaultRank='§bMiembro' | itemStacker=false | customNameTag=true | nameTagFormat='$player' | defaultNameColor='§7' | adminMenu='minecraft:nether_star' | AdminTag='Admin' | antiAfk=false | antiAfkTime=600 | antiAfkMessage='Expulsado por inactividad' | currency='money' | currencySymbol='$' | farewells=false | leaveMsg='$player ha dejado el servidor. ¡El vacío que ha dejado será llenado por un pollo!' | JavaBowDing=false | JavaCriticalHit=false | rudeMode=false | TPA_Delay=6 | tpDelayParticle1='minecraft:critical_hit_emitter' | tpDelayParticle2='minecraft:end_chest' | homeTP_Delay=6 | repairCost=1000 | smeltCost=1000 | BanMSG='Hey $player, Estas baneado del server | \nPor: $admin | \nFecha del baneo: $fecha | \nRazon: $razon | \nExpira: $tiempo' | hangmanRewards=['give @s diamond 5','scoreboard players add @s money 100'] | joinstart=['plrStart'] | animationFrames=['§b§f>§b--------------§f<§b','§b-§f>§b------------§f<§b-','§b--§f>§b----------§f<§b--','§b---§f>§b--------§f<§b---','§b----§f>§b------§f<§b----','§b-----§f>§b----§f<§b-----','§b------§f>§b--§f<§b------','§b-------§f>§b§f<§b-------','§b------§f<§b--§f>§b------','§b-----§f<§b----§f>§b-----','§b----§f<§b------§f>§b----','§b---§f<§b--------§f>§b---','§b--§f<§b----------§f>§b--','§b-§f<§b------------§f>§b-','§b§f<§b--------------§f>§b']
+_0x369227: unit='week' | long='%vex.time.week' | long_plural='%vex.time.week_plural' | duration=604800000
+_0x29d144: unit='day' | long='%vex.time.day' | long_plural='%vex.time.day_plural' | duration=86400000
+_0x3028bd: unit='hour' | long='%vex.time.hour' | long_plural='%vex.time.hour_plural' | duration=3600000
+_0x228233: unit='minute' | long='%vex.time.minute' | long_plural='%vex.time.minute_plural' | duration=60000
+_0x17d855: unit='second' | long='%vex.time.second' | long_plural='%vex.time.second_plural' | duration=1000
+_0x140568: unit='ms' | long='%vex.time.ms' | long_plural='%vex.time.ms_plural' | duration=1
+V_0x1d8200: $ip=['$ip','$hostname'] | $ping=['$ping','$latency'] | $device=['$device','$dispositivo'] | $platform=['$platform','$plataforma'] | $level=['$level','$nivel'] | $hour=['$hour','$hora'] | $rank=['$rank','$rango'] | $player=['$player','$jugador'] | $job=['$job','$trabajo'] | $faction=['$faction','$faccion'] | $kstreak=['$kstreak','$racha'] | $deaths=['$deaths','$muertes'] | $bank=['$bank','$banco'] | $time=['$time','$tiempo'] | $date=['$date','$fecha'] | $name=['$name','$nombre'] | $money=['$money','$dinero'] | $members=['$members','$miembros'] | $title=['$title','$titulo'] | $bars=['$bars','$barra'] | $amount=['$amount','$cantidad'] | $reason=['$reason','$razon'] | $reward=['$reward','$recompensa'] | $hp=['$hp','$salud'] | $stone=['$stone','$piedra'] | $ratio=['$ratio','$radio'] | $safe=['$safe','$seguro'] | $maxxp=['$maxxp','$xpmaxima']
+_0x2338b4: propertyId='minecraft:is_tamed' | exclude=true
+_0x1069b9: display='' | chance=0
+_0x5a255f: display='' | chance=0
+_0x2ebc4e: display='' | chance=0
+_0x57924b: display='' | chance=0
+_0x2cacc9: display='' | chance=0
+_0x164f0d: display='' | chance=0
+_0x55a4db: display='' | chance=0
+V_0x4f6cf6: Top='textures/ui/backup_noline' | Set='textures/ui/icon_book_writable' | Refresh='textures/ui/refresh_light' | Back='textures/ui/icon_import'
+V_0x2ae9ca: SendRequest='textures/ui/backup_noline' | RequestSent='textures/ui/icon_book_writable' | RequestReceived='textures/ui/invite_base'
+V_0x44efa5: SetHome='textures/ui/color_plus' | RemoveHome='textures/ui/icon_trash' | TPHome='textures/ui/sidebar_icons/realms'
+V_0x2296a6: CreateClaim='' | RemoveClaim='' | TPclaim='' | ManageClaim='' | ManageMembers='' | Preferences='' | SetSpawn='' | DeleteAllClaims='' | ClaimBackButton='' | AddMembers='' | RemoveMember='' | RemoveAllMembers='' | ClaimBackButton2='' | ClaimMap='' | ClaimBorder='' | ClaimBackButton3=''
+V_0x3d1a69: CreateFaction='textures/ui/bad_omen_effect' | JoinFaction='textures/ui/absorption_effect' | EditFaction='textures/ui/icon_book_writable' | ClaimFactionChunk='textures/ui/resistance_effect' | RemoveFactionChunk='textures/ui/icon_new' | TPFaction='textures/ui/backup_noline' | Members='textures/ui/icon_multiplayer' | FactionBank='textures/ui/village_hero_effect' | FactionBank2='textures/ui/village_hero_effect' | TOPfactions='textures/ui/subscription_glyph_color' | ViewChunks='textures/ui/cartography_table_empty' | FactionInfo='textures/ui/creative_icon' | LeaveFaction='textures/ui/icon_import' | DepositFac='' | WithdrawFac='' | BackButtonInfo='textures/ui/icon_import' | DeleteFaction='' | FactionSetBase='textures/ui/icon_recipe_item' | FactionSettings='textures/ui/icon_setting' | FactionRoles='textures/ui/icon_saleribbon' | FactionsInvite='textures/ui/invite_base' | FactionsKick='' | FacDeleteAllClaims='textures/ui/icon_spring' | FacAlliesManager='textures/ui/absorption_effect'
+V_0x3a15e4: QuitJob='textures/ui/permissions_visitor_hand' | JobInfo='textures/items/book_written' | GetJob='textures/items/book_writable' | JobMiner='textures/items/iron_pickaxe' | JobLumberjack='textures/items/iron_axe' | JobHunter='textures/items/iron_sword' | JobFarmer='textures/items/iron_hoe' | JobFisherman='textures/items/fishing_rod_uncast' | JobBackbutton='textures/ui/icon_import' | SignWeiver='textures/items/paper' | JobBackbutton2='textures/ui/icon_import'
+V_0x4fad4b: Deposit='textures/ui/icon_book_writable' | Withdraw='textures/ui/icon_map' | Transfer='textures/ui/FriendsIcon' | BankLogs='textures/ui/lock_color'
+V_0x158efd: OtherStats='textures/ui/dressing_room_skins' | BackButton='textures/ui/icon_import'
+V_0x317583: Sidebar='textures/ui/feedIcon' | Particle='textures/ui/RTX_Sparkle' | Backbutton2='textures/ui/icon_import'
+V_0x5a532b: DailyIcon='textures/ui/gift_square' | WeeklyIcon='textures/ui/gift_square'
+V_0x3609cc: Market='textures/shops/market' | NewAuction='textures/shops/smithing_icon' | MySells='textures/shops/misventas' | Sell='textures/shops/vender' | PlayerMarkets='textures/ui/icon_deals' | BackMarketButton='textures/ui/icon_import' | BackButtonPS='textures/ui/icon_import' | BackButtonVaults='textures/ui/icon_import' | VaultMoney='textures/shops/vault' | VaultItems='textures/shops/storageIconColor' | VaultBids='textures/shops/coin' | ItemRecover='textures/items/minecart_chest' | MiniGold='textures/shops/minig' | LittleGold='textures/shops/littleg' | MediumGold='textures/shops/mediumg' | BigGold='textures/shops/bigg' | JumboGold='textures/shops/jumbog' | CompletedSales='' | FailedSales='' | ShopEdit='textures/shops/accessibility_glyph_color' | EndAuction='textures/shops/anvil_icon' | EditBack='textures/ui/icon_import' | EditRecover='textures/shops/storageIconColor' | UpdateShops='' | ShopBuy='' | ShopBack='textures/ui/icon_import' | ShopBid='' | YourBidsBack='textures/ui/icon_import' | RemoveAuction='textures/blocks/barrier' | items=''
+V_0x4a4c71: PstoneAdmin='' | PstoneMembers='' | PstoneUpgrade='' | PstoneAddMembers='' | PstoneRemoveMembers='' | PstoneBack=''
+V_0x43c100: Grave='minecraft:skull' | GraveRemove='textures/blocks/barrier' | GraveTP='textures/items/ender_pearl' | GraveInfo='textures/items/paper'
+V_0x3bd57d: clown='' | bruh='' | lmao='' | hot='' | serious='' | inlove='' | love='' | sob='' | angel='' | perv='' | detective='' | sus='' | nerd='' | pro='' | stars='' | cry='' | rich='' | vomit='' | z='' | freeze='' | sweet='' | shy='' | angry='' | badword='' | demon='' | dumb='' | mute='' | nasty='' | wow='' | wow2='' | fear='' | fear2='' | fear3='' | egg='' | shh='' | lier='' | tasty='' | sleep='' | dead='' | annoyed='' | hit='' | hug='' | clap='' | doubt='' | explosion='' | sick='' | stress='' | chinese='' | simple='' | silence='' | sad='' | sad2='' | sad3='' | tears='' | reason='' | birthday='' | angry2='' | laugh='' | jealous='' | happy2='' | happy='' | happy3='' | kiss='' | XD='' | lol='' | duolingo='' | vex='' | skull=''
+_0x2034f1: value='src:builder' | text='%vex.utility.npc.builder'
+_0x374577: value='src:builder2' | text='%vex.utility.npc.builder 2'
+_0x54e315: value='src:builder3' | text='%vex.utility.npc.builder 3'
+_0x2b2c24: value='src:butcher' | text='%vex.utility.npc.butcher'
+_0x35248e: value='src:butcher2' | text='%vex.utility.npc.butcher 2'
+_0x3e714f: value='src:butcher3' | text='%vex.utility.npc.butcher 3'
+_0x2a9340: value='src:fisher' | text='%vex.utility.npc.farmer'
+_0x2650e9: value='src:fisher2' | text='%vex.utility.npc.farmer 2'
+_0x58bd6c: value='src:fisher3' | text='%vex.utility.npc.farmer 3'
+_0x2df1fc: value='src:random5' | text='%vex.utility.npc.alchemist'
+_0xa6e8b1: value='src:random6' | text='%vex.utility.npc.alchemist 2'
+_0x1b4180: value='src:random4' | text='%vex.utility.npc.warrior'
+_0x5851eb: value='src:random3' | text='%vex.utility.npc.warrio2'
+_0x70fb0b: value='src:miner' | text='%vex.utility.npc.miner'
+_0x1223cb: value='src:miner2' | text='%vex.utility.npc.miner2'
+_0x1ae398: value='src:random2' | text='%vex.utility.npc.engineer'
+_0x1873ff: value='src:random1' | text='%vex.utility.npc.engineer2'
+_0x8ace7f: value='src:blacksmith' | text='%vex.utility.npc.blacksmith'
+_0x4eb9e0: value='src:blacksmith2' | text='%vex.utility.npc.blacksmith 2'
+_0x281f10: value='src:blacksmith3' | text='%vex.utility.npc.blacksmith 3'
+V_0x3520f1: A='' | B='' | C='' | D='' | E='' | F='' | G='' | H='' | I='' | J='' | K='' | L='' | M='' | N='' | O='' | P='' | Q='' | R='' | S='' | T='' | U='' | V='' | W='' | X='' | Y='' | Z='' | a='' | b='' | c='' | d='' | e='' | f='' | g='' | h='' | i='' | j='' | k='' | l='' | m='' | n='' | o='' | p='' | q='' | r='' | s='' | t='' | u='' | v='' | w='' | x='' | y='' | z=''
+_0x46e132: cancel=false | cancel=true | cancel=true | cancel=false | cancel=true | cancel=true | cancel=true | cancel=true | cancel=false
+V_0x2ea5c9: pbox=[] | sbox=[]
+V_0x44c653: 0=8421888 | 268435456=32768 | 536870912=8421378 | 805306368=2 | 1073741824=512 | 1342177280=8421890 | 1610612736=8389122 | 1879048192=8388608 | 2147483648=514 | 2415919104=8389120 | 2684354560=33280 | 2952790016=8421376 | 3221225472=32770 | 3489660928=8388610 | 3758096384=0 | 4026531840=33282 | 134217728=0 | 402653184=8421890 | 671088640=33282 | 939524096=32768 | 1207959552=8421888 | 1476395008=512 | 1744830464=8421378 | 2013265920=2 | 2281701376=8389120 | 2550136832=33280 | 2818572288=8421376 | 3087007744=8389122 | 3355443200=8388610 | 3623878656=32770 | 3892314112=514 | 4160749568=8388608 | 1=32768 | 268435457=2 | 536870913=8421888 | 805306369=8388608 | 1073741825=8421378 | 1342177281=33280 | 1610612737=512 | 1879048193=8389122 | 2147483649=8421890 | 2415919105=8421376 | 2684354561=8388610 | 2952790017=33282 | 3221225473=514 | 3489660929=8389120 | 3758096385=32770 | 4026531841=0 | 134217729=8421890 | 402653185=8421376 | 671088641=8388608 | 939524097=512 | 1207959553=32768 | 1476395009=8388610 | 1744830465=2 | 2013265921=33282 | 2281701377=32770 | 2550136833=8389122 | 2818572289=514 | 3087007745=8421888 | 3355443201=8389120 | 3623878657=0 | 3892314113=33280 | 4160749569=8421378
+V_0x4c58bc: 0=1074282512 | 16777216=16384 | 33554432=524288 | 50331648=1074266128 | 67108864=1073741840 | 83886080=1074282496 | 100663296=1073758208 | 117440512=16 | 134217728=540672 | 150994944=1073758224 | 167772160=1073741824 | 184549376=540688 | 201326592=524304 | 218103808=0 | 234881024=16400 | 251658240=1074266112 | 8388608=1073758208 | 25165824=540688 | 41943040=16 | 58720256=1073758224 | 75497472=1074282512 | 92274688=1073741824 | 109051904=524288 | 125829120=1074266128 | 142606336=524304 | 159383552=0 | 176160768=16384 | 192937984=1074266112 | 209715200=1073741840 | 226492416=540672 | 243269632=1074282496 | 260046848=16400 | 268435456=0 | 285212672=1074266128 | 301989888=1073758224 | 318767104=1074282496 | 335544320=1074266112 | 352321536=16 | 369098752=540688 | 385875968=16384 | 402653184=16400 | 419430400=524288 | 436207616=524304 | 452984832=1073741840 | 469762048=540672 | 486539264=1073758208 | 503316480=1073741824 | 520093696=1074282512 | 276824064=540688 | 293601280=524288 | 310378496=1074266112 | 327155712=16384 | 343932928=1073758208 | 360710144=1074282512 | 377487360=16 | 394264576=1073741824 | 411041792=1074282496 | 427819008=1073741840 | 444596224=1073758224 | 461373440=524304 | 478150656=0 | 494927872=16400 | 511705088=1074266128 | 528482304=540672
+V_0x4f3fc6: 0=260 | 1048576=0 | 2097152=67109120 | 3145728=65796 | 4194304=65540 | 5242880=67108868 | 6291456=67174660 | 7340032=67174400 | 8388608=67108864 | 9437184=67174656 | 10485760=65792 | 11534336=67174404 | 12582912=67109124 | 13631488=65536 | 14680064=4 | 15728640=256 | 524288=67174656 | 1572864=67174404 | 2621440=0 | 3670016=67109120 | 4718592=67108868 | 5767168=65536 | 6815744=65540 | 7864320=260 | 8912896=4 | 9961472=256 | 11010048=67174400 | 12058624=65796 | 13107200=65792 | 14155776=67109124 | 15204352=67174660 | 16252928=67108864 | 16777216=67174656 | 17825792=65540 | 18874368=65536 | 19922944=67109120 | 20971520=256 | 22020096=67174660 | 23068672=67108868 | 24117248=0 | 25165824=67109124 | 26214400=67108864 | 27262976=4 | 28311552=65792 | 29360128=67174400 | 30408704=260 | 31457280=65796 | 32505856=67174404 | 17301504=67108864 | 18350080=260 | 19398656=67174656 | 20447232=0 | 21495808=65540 | 22544384=67109120 | 23592960=256 | 24641536=67174404 | 25690112=65536 | 26738688=67174660 | 27787264=65796 | 28835840=67108868 | 29884416=67109124 | 30932992=67174400 | 31981568=4 | 33030144=65792
+V_0x54ed8e: 0=2151682048 | 65536=2147487808 | 131072=4198464 | 196608=2151677952 | 262144=0 | 327680=4198400 | 393216=2147483712 | 458752=4194368 | 524288=2147483648 | 589824=4194304 | 655360=64 | 720896=2147487744 | 786432=2151678016 | 851968=4160 | 917504=4096 | 983040=2151682112 | 32768=2147487808 | 98304=64 | 163840=2151678016 | 229376=2147487744 | 294912=4198400 | 360448=2151682112 | 425984=0 | 491520=2151677952 | 557056=4096 | 622592=2151682048 | 688128=4194304 | 753664=4160 | 819200=2147483648 | 884736=4194368 | 950272=4198464 | 1015808=2147483712 | 1048576=4194368 | 1114112=4198400 | 1179648=2147483712 | 1245184=0 | 1310720=4160 | 1376256=2151678016 | 1441792=2151682048 | 1507328=2147487808 | 1572864=2151682112 | 1638400=2147483648 | 1703936=2151677952 | 1769472=4198464 | 1835008=2147487744 | 1900544=4194304 | 1966080=64 | 2031616=4096 | 1081344=2151677952 | 1146880=2151682112 | 1212416=0 | 1277952=4198400 | 1343488=4194368 | 1409024=2147483648 | 1474560=2147487808 | 1540096=64 | 1605632=2147483712 | 1671168=4096 | 1736704=2147487744 | 1802240=2151678016 | 1867776=4160 | 1933312=2151682048 | 1998848=4194304 | 2064384=4198464
+V_0x1efa2b: 0=128 | 4096=17039360 | 8192=262144 | 12288=536870912 | 16384=537133184 | 20480=16777344 | 24576=553648256 | 28672=262272 | 32768=16777216 | 36864=537133056 | 40960=536871040 | 45056=553910400 | 49152=553910272 | 53248=0 | 57344=17039488 | 61440=553648128 | 2048=17039488 | 6144=553648256 | 10240=128 | 14336=17039360 | 18432=262144 | 22528=537133184 | 26624=553910272 | 30720=536870912 | 34816=537133056 | 38912=0 | 43008=553910400 | 47104=16777344 | 51200=536871040 | 55296=553648128 | 59392=16777216 | 63488=262272 | 65536=262144 | 69632=128 | 73728=536870912 | 77824=553648256 | 81920=16777344 | 86016=553910272 | 90112=537133184 | 94208=16777216 | 98304=553910400 | 102400=553648128 | 106496=17039360 | 110592=537133056 | 114688=262272 | 118784=536871040 | 122880=0 | 126976=17039488 | 67584=553648256 | 71680=16777216 | 75776=17039360 | 79872=537133184 | 83968=536870912 | 88064=17039488 | 92160=128 | 96256=553910272 | 100352=262272 | 104448=553910400 | 108544=0 | 112640=553648128 | 116736=16777344 | 120832=262144 | 124928=537133056 | 129024=536871040
+V_0x19e880: 0=268435464 | 256=8192 | 512=270532608 | 768=270540808 | 1024=268443648 | 1280=2097152 | 1536=2097160 | 1792=268435456 | 2048=0 | 2304=268443656 | 2560=2105344 | 2816=8 | 3072=270532616 | 3328=2105352 | 3584=8200 | 3840=270540800 | 128=270532608 | 384=270540808 | 640=8 | 896=2097152 | 1152=2105352 | 1408=268435464 | 1664=268443648 | 1920=8200 | 2176=2097160 | 2432=8192 | 2688=268443656 | 2944=270532616 | 3200=0 | 3456=270540800 | 3712=2105344 | 3968=268435456 | 4096=268443648 | 4352=270532616 | 4608=270540808 | 4864=8200 | 5120=2097152 | 5376=268435456 | 5632=268435464 | 5888=2105344 | 6144=2105352 | 6400=0 | 6656=8 | 6912=270532608 | 7168=8192 | 7424=268443656 | 7680=270540800 | 7936=2097160 | 4224=8 | 4480=2105344 | 4736=2097152 | 4992=268435464 | 5248=268443648 | 5504=8200 | 5760=270540808 | 6016=270532608 | 6272=270540800 | 6528=270532616 | 6784=8192 | 7040=2105352 | 7296=2097160 | 7552=0 | 7808=268435456 | 8064=268443656
+V_0x4b750a: 0=1048576 | 16=33555457 | 32=1024 | 48=1049601 | 64=34604033 | 80=0 | 96=1 | 112=34603009 | 128=33555456 | 144=1048577 | 160=33554433 | 176=34604032 | 192=34603008 | 208=1025 | 224=1049600 | 240=33554432 | 8=34603009 | 24=0 | 40=33555457 | 56=34604032 | 72=1048576 | 88=33554433 | 104=33554432 | 120=1025 | 136=1049601 | 152=33555456 | 168=34603008 | 184=1048577 | 200=1024 | 216=34604033 | 232=1 | 248=1049600 | 256=33554432 | 272=1048576 | 288=33555457 | 304=34603009 | 320=1048577 | 336=33555456 | 352=34604032 | 368=1049601 | 384=1025 | 400=34604033 | 416=1049600 | 432=1 | 448=0 | 464=34603008 | 480=33554433 | 496=1024 | 264=1049600 | 280=33555457 | 296=34603009 | 312=1 | 328=33554432 | 344=1048576 | 360=1025 | 376=34604032 | 392=33554433 | 408=34603008 | 424=0 | 440=34604033 | 456=1049601 | 472=1024 | 488=33555456 | 504=1048577
+V_0x46bfaf: 0=134219808 | 1=131072 | 2=134217728 | 3=32 | 4=131104 | 5=134350880 | 6=134350848 | 7=2048 | 8=134348800 | 9=134219776 | 10=133120 | 11=134348832 | 12=2080 | 13=0 | 14=134217760 | 15=133152 | 2147483648=2048 | 2147483649=134350880 | 2147483650=134219808 | 2147483651=134217728 | 2147483652=134348800 | 2147483653=133120 | 2147483654=133152 | 2147483655=32 | 2147483656=134217760 | 2147483657=2080 | 2147483658=131104 | 2147483659=134350848 | 2147483660=0 | 2147483661=134348832 | 2147483662=134219776 | 2147483663=131072 | 16=133152 | 17=134350848 | 18=32 | 19=2048 | 20=134219776 | 21=134217760 | 22=134348832 | 23=131072 | 24=0 | 25=131104 | 26=134348800 | 27=134219808 | 28=134350880 | 29=133120 | 30=2080 | 31=134217728 | 2147483664=131072 | 2147483665=2048 | 2147483666=134348832 | 2147483667=133152 | 2147483668=32 | 2147483669=134348800 | 2147483670=134217728 | 2147483671=134219808 | 2147483672=134350880 | 2147483673=134217760 | 2147483674=134219776 | 2147483675=0 | 2147483676=133120 | 2147483677=2080 | 2147483678=131104 | 2147483679=134350848
+_0xe45a8c: maxDistance=2 | type='minecraft:item'
+_0x1e2af7: type='vex:holo' | maxDistance=5
+_0x13643e: success=false | code=429 | result=['Too many pending requests']
+_0x525896: success=false | code=408 | result=['Request timeout']
+_0xeb2610: id='ban' | text='%vex.adminmenu.button1\n%vex.adminmenu.subbutton1' | icon='textures/ui/anvil_icon'
+_0x13b35e: id='utilities' | text='%vex.adminmenu.button2\n%vex.adminmenu.subbutton2' | icon='textures/ui/icon_blackfriday'
+_0x5656c5: id='ranks' | text='%vex.adminmenu.button3\n%vex.adminmenu.subbutton3' | icon='textures/ui/icon_book_writable'
+_0x6147ab: id='members' | text='%vex.adminmenu.button4\n%vex.adminmenu.subbutton4' | icon='textures/ui/multiplayer_glyph_color'
+_0x173ce8: id='vanish' | text='%vex.adminmenu.button5\n%vex.adminmenu.subbutton5' | icon='textures/ui/invisibility_effect'
+_0x3fd5ab: id='mute' | text='%vex.adminmenu.button6\n%vex.adminmenu.subbutton6' | icon='textures/ui/mute_on'
+_0x3c574f: id='freeze' | text='%vex.adminmenu.button7\n%vex.adminmenu.subbutton7' | icon='textures/ui/icon_winter'
+_0x23595a: id='config' | text='§lVEX CONFIGURATION\n%vex.adminmenu.subbutton9' | icon='textures/ui/automation_glyph_color'
+_0x31b04a: id='credits' | text='%vex.adminmenu.button9\n%vex.adminmenu.subbutton9' | icon='textures/ui/icon_agent'
+_0x3bbb75: showParticles=false | amplifier=255
+_0x5df5eb: showParticles=false | amplifier=255
+_0x2394c9: showParticles=false | amplifier=255
+V_0x34b8ee: Displayname='%vex.addrank.colorlist.nocolor' | Color=''
+V_0x12e80b: Displayname='%vex.addrank.colorlist.lime' | Color='§a'
+V_0x5d4faf: Displayname='%vex.addrank.colorlist.green' | Color='§2'
+V_0x43f8af: Displayname='%vex.addrank.colorlist.aqua' | Color='§s'
+V_0x3baf93: Displayname='%vex.addrank.colorlist.blue' | Color='§b'
+V_0x2828bc: Displayname='%vex.addrank.colorlist.red' | Color='§c'
+V_0x49cbdd: Displayname='%vex.addrank.colorlist.cherry' | Color='§m'
+V_0x4cff15: Displayname='%vex.addrank.colorlist.yellow' | Color='§e'
+V_0x5e5c22: Displayname='%vex.addrank.colorlist.orange' | Color='§6'
+V_0x1e6e49: Displayname='%vex.addrank.colorlist.lila' | Color='§d'
+V_0x311bb1: Displayname='%vex.addrank.colorlist.lightpurple' | Color='§u'
+V_0x1dfb66: Displayname='%vex.addrank.colorlist.purple' | Color='§5'
+V_0xcfa1e: Displayname='%vex.addrank.colorlist.gold' | Color='§g'
+V_0x1e947a: Displayname='%vex.addrank.colorlist.gray' | Color='§7'
+V_0x1cdb26: Displayname='%vex.addrank.colorlist.black' | Color='§0'
+V_0x309f3c: Displayname='%vex.addrank.colorlist.white' | Color='§f'
+V_0x2b0b61: Displayname='%vex.addrank.colorlist.brown' | Color='§n'
+_0xc7fcd9: Displayname='%vex.lb.colorlist.lime' | Color='§a'
+_0x51afd6: Displayname='%vex.lb.colorlist.green' | Color='§2'
+_0x5bc939: Displayname='%vex.lb.colorlist.aqua' | Color='§s'
+_0xcca9c5: Displayname='%vex.lb.colorlist.blue' | Color='§b'
+_0x369775: Displayname='%vex.lb.colorlist.red' | Color='§c'
+_0x57e2b3: Displayname='%vex.lb.colorlist.cherry' | Color='§m'
+_0x4bd549: Displayname='%vex.lb.colorlist.yellow' | Color='§e'
+_0x17ac62: Displayname='%vex.lb.colorlist.orange' | Color='§6'
+_0x4b1d32: Displayname='%vex.lb.colorlist.lilac' | Color='§d'
+_0x2cbcbf: Displayname='%vex.lb.colorlist.lightpurple' | Color='§u'
+_0x991465: Displayname='%vex.lb.colorlist.purple' | Color='§5'
+_0x112407: Displayname='%vex.lb.colorlist.gold' | Color='§g'
+_0xb929ee: Displayname='%vex.lb.colorlist.gray' | Color='§7'
+_0x4f37dd: Displayname='%vex.lb.colorlist.black' | Color='§0'
+_0x52788c: Displayname='%vex.lb.colorlist.white' | Color='§f'
+_0x54d7db: Displayname='%vex.lb.colorlist.brown' | Color='§n'
+_0x3dea99: 0='lba:def' | 1='lba:blink' | 2='lba:wave' | 3='lba:shine'
+_0x456d2b: amplifier=255 | showParticles=false
+_0x4a6d6a: amplifier=255 | showParticles=false
+_0x179830: amplifier=255 | showParticles=false
+V_0x407ace: hostname='playtropical.net' | port=19134
+_0x81758b: amplifier=255 | showParticles=false
+_0x4eee90: Displayname='%vex.lb.colorlist.lime' | Color='§a'
+_0x100f4d: Displayname='%vex.lb.colorlist.green' | Color='§2'
+_0x2c4ef0: Displayname='%vex.lb.colorlist.aqua' | Color='§s'
+_0x19089d: Displayname='%vex.lb.colorlist.blue' | Color='§b'
+_0x3f99ca: Displayname='%vex.lb.colorlist.red' | Color='§c'
+_0x2bb6e1: Displayname='%vex.lb.colorlist.cherry' | Color='§m'
+_0x17456e: Displayname='%vex.lb.colorlist.yellow' | Color='§e'
+_0x3a323b: Displayname='%vex.lb.colorlist.orange' | Color='§6'
+_0x39dae6: Displayname='%vex.lb.colorlist.lilac' | Color='§d'
+_0x2138ae: Displayname='%vex.lb.colorlist.lightpurple' | Color='§u'
+_0xe5ccd2: Displayname='%vex.lb.colorlist.purple' | Color='§5'
+_0x2865dd: Displayname='%vex.lb.colorlist.gold' | Color='§g'
+_0x3d7ded: Displayname='%vex.lb.colorlist.gray' | Color='§7'
+_0x30bafd: Displayname='%vex.lb.colorlist.black' | Color='§0'
+_0x3dde35: Displayname='%vex.lb.colorlist.white' | Color='§f'
+_0x45527c: Displayname='%vex.lb.colorlist.brown' | Color='§n'
+_0x55ff05: 0='lba:def' | 1='lba:blink' | 2='lba:wave' | 3='lba:shine'
+_0xe83b10: id='minecraft:stick' | nameTag='§r§l§bDebug Stick' | lore=['§r§7Interact with a container','§r§7to get the block with its §r§5+Data','','Debug Stick']
+V_0x56708c: blue=0 | green=1 | pink=2 | purple=3 | rebecca_purple=4 | red=5 | white=6 | yellow=7
+V_0x4bc3f8: melee=['sword','mace','scythe','axe','trident','hammer','bow','lightsaber','katana','spear','dagger','crossbow','trident','enchanted_book'] | bow=['bow','crossbow','trident','enchanted_book'] | helmet=['helmet','enchanted_book'] | chestplate=['chestplate','enchanted_book'] | leggings=['leggings','enchanted_book'] | boots=['boots','enchanted_book']
+_0x436948: id='earthquake' | probability=30 | level=6 | itemCategory='melee'
+_0xa9fe10: id='honeycomb' | probability=40 | level=6 | itemCategory='melee'
+_0x76dac4: id='evocator' | probability=60 | level=6 | itemCategory='boots'
+_0x2aeb4d: id='evocation' | probability=60 | level=6 | itemCategory='melee'
+_0x580cfb: id='directimpact' | probability=30 | level=3 | itemCategory='melee'
+_0x2ea2b0: id='stealer' | probability=20 | level=3 | itemCategory='melee'
+_0x1db505: id='firethorns' | probability=50 | level=6 | itemCategory='leggings'
+_0x3cba0e: id='frostblast' | probability=40 | level=5 | itemCategory='helmet'
+_0x48fb51: id='sweepingedge' | probability=50 | level=3 | itemCategory='melee'
+_0x2f0cf0: id='immortality' | probability=20 | level=3 | itemCategory='chestplate'
+_0x24f80d: id='experienced' | probability=50 | level=5 | itemCategory='melee'
+_0x2b7a8e: id='vampire' | probability=30 | level=5 | itemCategory='melee'
+_0x4ec6e3: id='speed' | probability=60 | level=1 | itemCategory='melee'
+_0x1a1b3f: id='pyro' | probability=50 | level=1 | itemCategory='melee'
+_0x24cf07: id='tornado' | probability=30 | level=3 | itemCategory='bow'
+_0x33306c: id='lightning' | probability=40 | level=1 | itemCategory='melee'
+_0x3abdf1: id='blindness' | probability=50 | level=2 | itemCategory='melee'
+_0x3f7c5c: id='explosion' | probability=10 | level=1 | itemCategory='melee'
+_0x115268: id='absorption' | probability=30 | level=1 | itemCategory='melee'
+_0x3cd646: id='levitation' | probability=30 | level=1 | itemCategory='melee'
+_0x4bf79c: id='wither' | probability=10 | level=3 | itemCategory='melee'
+_0x5cabba: id='rocketescape' | probability=10 | level=4 | itemCategory='boots'
+_0x375780: id='implants' | probability=50 | level=9 | itemCategory='boots'
+_0x28b370: id='tank' | probability=30 | level=4 | itemCategory='leggings'
+_0x59de73: id='angelic' | probability=30 | level=2 | itemCategory='leggings'
+_0x10c5e6: id='hunger' | probability=30 | level=5 | itemCategory='chestplate'
+_0xb141ff: id='execute' | probability=10 | level=5 | itemCategory='melee'
+_0x5a8108: id='zomboid' | probability=10 | level=5 | itemCategory='melee'
+_0x412241: id='balloon' | probability=10 | level=5 | itemCategory='helmet'
+_0x2057d3: id='enlightened' | probability=10 | level=1 | itemCategory='helmet'
+_0x32cdb8: id='drunk' | probability=5 | level=4 | itemCategory='helmet'
+_0xdd121d: id='bleeding' | probability=5 | level=7 | itemCategory='melee'
+_0x1e473e: id='dodge' | probability=30 | level=4 | itemCategory='chestplate'
+_0x46e6ca: id='earthquake' | probability=20 | level=6 | itemCategory='melee'
+_0x451d15: id='honeycomb' | probability=30 | level=5 | itemCategory='melee'
+_0xb2f9a3: id='evocator' | probability=50 | level=6 | itemCategory='boots'
+_0x1f0da0: id='evocation' | probability=50 | level=6 | itemCategory='melee'
+_0x3ad59c: id='directimpact' | probability=20 | level=3 | itemCategory='melee'
+_0x526720: id='stealer' | probability=10 | level=3 | itemCategory='melee'
+_0x15aa46: id='firethorns' | probability=50 | level=6 | itemCategory='leggings'
+_0x28eeed: id='frostblast' | probability=30 | level=4 | itemCategory='helmet'
+_0x2fb9f5: id='sweepingedge' | probability=40 | level=3 | itemCategory='melee'
+_0x2867a8: id='immortality' | probability=20 | level=3 | itemCategory='chestplate'
+_0x2f82dc: id='experienced' | probability=50 | level=4 | itemCategory='melee'
+_0x56b23c: id='vampire' | probability=40 | level=4 | itemCategory='melee'
+_0x239b11: id='tornado' | probability=30 | level=3 | itemCategory='bow'
+_0x12c71b: id='hunger' | probability=30 | level=4 | itemCategory='chestplate'
+_0x497f27: id='speed' | probability=10 | level=1 | itemCategory='melee'
+_0xa70244: id='pyro' | probability=10 | level=1 | itemCategory='melee'
+_0x54942e: id='blindness' | probability=10 | level=2 | itemCategory='melee'
+_0x9d0a9: id='explosion' | probability=20 | level=1 | itemCategory='melee'
+_0x2986bd: id='levitation' | probability=25 | level=1 | itemCategory='melee'
+_0x484081: id='wither' | probability=20 | level=3 | itemCategory='melee'
+_0x1f2ab5: id='dash' | probability=60 | level=1 | itemCategory='boots'
+_0x4e6ccf: id='rocketescape' | probability=10 | level=3 | itemCategory='boots'
+_0xed3845: id='implants' | probability=50 | level=8 | itemCategory='boots'
+_0x52e7a1: id='tank' | probability=30 | level=3 | itemCategory='leggings'
+_0x473220: id='angelic' | probability=30 | level=1 | itemCategory='leggings'
+_0x2ef18f: id='fat' | probability=10 | level=6 | itemCategory='chestplate'
+_0x111b43: id='execute' | probability=10 | level=4 | itemCategory='melee'
+_0x3fd87f: id='zomboid' | probability=10 | level=4 | itemCategory='melee'
+_0x46fd90: id='balloon' | probability=10 | level=4 | itemCategory='helmet'
+_0x36c00d: id='silence' | probability=40 | level=3 | itemCategory='melee'
+_0x4f77cf: id='bleeding' | probability=5 | level=6 | itemCategory='melee'
+_0x4bb2fa: id='ghost' | probability=40 | level=6 | itemCategory='helmet'
+_0x1ce3f0: id='revival' | probability=10 | level=5 | itemCategory='helmet'
+_0x40e898: id='drunk' | probability=5 | level=3 | itemCategory='helmet'
+_0x84261c: id='dodge' | probability=30 | level=3 | itemCategory='chestplate'
+_0x3d744a: id='earthquake' | probability=30 | level=5 | itemCategory='melee'
+_0x163ab4: id='honeycomb' | probability=40 | level=5 | itemCategory='melee'
+_0x190246: id='evocator' | probability=60 | level=5 | itemCategory='boots'
+_0x5d473b: id='evocation' | probability=60 | level=5 | itemCategory='melee'
+_0x4f9225: id='directimpact' | probability=10 | level=3 | itemCategory='melee'
+_0x671d6c: id='stealer' | probability=10 | level=2 | itemCategory='melee'
+_0xa82d43: id='firethorns' | probability=40 | level=5 | itemCategory='leggings'
+_0x220925: id='frostblast' | probability=40 | level=3 | itemCategory='helmet'
+_0x1b3f2a: id='sweepingedge' | probability=30 | level=3 | itemCategory='melee'
+_0x338c08: id='immortality' | probability=20 | level=2 | itemCategory='chestplate'
+_0x2e7d6c: id='experienced' | probability=50 | level=3 | itemCategory='melee'
+_0x1fb8f4: id='vampire' | probability=30 | level=3 | itemCategory='melee'
+_0x17ef58: id='tornado' | probability=30 | level=2 | itemCategory='bow'
+_0x138cdb: id='hunger' | probability=30 | level=3 | itemCategory='chestplate'
+_0x2dfc79: id='speed' | probability=10 | level=1 | itemCategory='melee'
+_0x32679c: id='pyro' | probability=20 | level=1 | itemCategory='melee'
+_0x5e5e1e: id='absorption' | probability=10 | level=1 | itemCategory='melee'
+_0x1be13b: id='explosion' | probability=20 | level=1 | itemCategory='melee'
+_0x35c85f: id='balloon' | probability=10 | level=3 | itemCategory='helmet'
+_0x188093: id='lifesteal' | probability=30 | level=2 | itemCategory='melee'
+_0x22d2b9: id='wither' | probability=20 | level=2 | itemCategory='melee'
+_0x562b11: id='springs' | probability=50 | level=3 | itemCategory='boots'
+_0x9cf6b: id='dash' | probability=20 | level=1 | itemCategory='boots'
+_0x29c23e: id='rocketescape' | probability=10 | level=2 | itemCategory='boots'
+_0xdb5d2f: id='implants' | probability=50 | level=7 | itemCategory='boots'
+_0x340806: id='tank' | probability=30 | level=2 | itemCategory='leggings'
+_0x5e0d7e: id='fat' | probability=10 | level=5 | itemCategory='chestplate'
+_0x31bc12: id='dodge' | probability=30 | level=2 | itemCategory='chestplate'
+_0x4283c7: id='radioactive' | probability=30 | level=1 | itemCategory='chestplate'
+_0x25235e: id='valiant' | probability=30 | level=2 | itemCategory='chestplate'
+_0x511167: id='execute' | probability=10 | level=3 | itemCategory='melee'
+_0x1424c4: id='zomboid' | probability=10 | level=3 | itemCategory='melee'
+_0x283c82: id='silence' | probability=40 | level=2 | itemCategory='melee'
+_0x2e84de: id='bleeding' | probability=5 | level=5 | itemCategory='melee'
+_0x345f24: id='dizzy' | probability=10 | level=3 | itemCategory='melee'
+_0x28d7dd: id='freeze' | probability=5 | level=2 | itemCategory='melee'
+_0x49aea2: id='ghost' | probability=40 | level=5 | itemCategory='helmet'
+_0x3dcb4d: id='revival' | probability=10 | level=4 | itemCategory='helmet'
+_0x4f1c6e: id='drunk' | probability=5 | level=2 | itemCategory='helmet'
+_0x54d14a: id='savior' | probability=5 | level=4 | itemCategory='leggings'
+_0x366160: id='earthquake' | probability=20 | level=4 | itemCategory='melee'
+_0x435055: id='honeycomb' | probability=30 | level=4 | itemCategory='melee'
+_0x2e52b7: id='evocator' | probability=50 | level=4 | itemCategory='boots'
+_0x42402f: id='evocation' | probability=50 | level=4 | itemCategory='melee'
+_0x48e60c: id='directimpact' | probability=30 | level=2 | itemCategory='melee'
+_0x51aef3: id='stealer' | probability=10 | level=1 | itemCategory='melee'
+_0x6f818a: id='firethorns' | probability=30 | level=4 | itemCategory='leggings'
+_0x3c21a5: id='frostblast' | probability=30 | level=2 | itemCategory='helmet'
+_0x256314: id='sweepingedge' | probability=30 | level=2 | itemCategory='melee'
+_0x259dc: id='immortality' | probability=10 | level=2 | itemCategory='chestplate'
+_0x56e4e9: id='experienced' | probability=30 | level=2 | itemCategory='melee'
+_0x53f665: id='vampire' | probability=20 | level=2 | itemCategory='melee'
+_0x5c83bf: id='tornado' | probability=20 | level=2 | itemCategory='bow'
+_0x37bb86: id='hunger' | probability=30 | level=2 | itemCategory='chestplate'
+_0x36742d: id='speed' | probability=10 | level=1 | itemCategory='melee'
+_0x198e77: id='pyro' | probability=20 | level=1 | itemCategory='melee'
+_0x3baaad: id='levitation' | probability=20 | level=1 | itemCategory='melee'
+_0x1226d4: id='lifesteal' | probability=10 | level=1 | itemCategory='melee'
+_0x27627a: id='poison' | probability=50 | level=2 | itemCategory='melee'
+_0xf5d486: id='balloon' | probability=10 | level=2 | itemCategory='helmet'
+_0xfe1a87: id='wither' | probability=30 | level=1 | itemCategory='melee'
+_0x5765a9: id='springs' | probability=50 | level=3 | itemCategory='boots'
+_0x257ef0: id='rocketescape' | probability=10 | level=1 | itemCategory='boots'
+_0xcdd266: id='implants' | probability=50 | level=6 | itemCategory='boots'
+_0x48fb01: id='tank' | probability=30 | level=1 | itemCategory='leggings'
+_0x34ead1: id='fat' | probability=10 | level=4 | itemCategory='chestplate'
+_0x3eb686: id='valiant' | probability=30 | level=1 | itemCategory='chestplate'
+_0x40cc59: id='dodge' | probability=30 | level=1 | itemCategory='chestplate'
+_0x46cf08: id='execute' | probability=10 | level=2 | itemCategory='melee'
+_0x35e7f2: id='zomboid' | probability=10 | level=2 | itemCategory='melee'
+_0x2498b6: id='silence' | probability=40 | level=1 | itemCategory='melee'
+_0x5a4f0a: id='bleeding' | probability=5 | level=4 | itemCategory='melee'
+_0x4d79b7: id='dizzy' | probability=10 | level=2 | itemCategory='melee'
+_0x5054af: id='freeze' | probability=5 | level=1 | itemCategory='melee'
+_0x1e2c5c: id='ghost' | probability=40 | level=4 | itemCategory='helmet'
+_0x24d346: id='revival' | probability=10 | level=3 | itemCategory='helmet'
+_0x3db9f1: id='drunk' | probability=5 | level=1 | itemCategory='helmet'
+_0x516eaa: id='savior' | probability=3 | level=1 | itemCategory='leggings'
+_0x3132fc: id='dash' | probability=20 | level=1 | itemCategory='boots'
+_0x5e0b31: id='earthquake' | probability=10 | level=3 | itemCategory='melee'
+_0xbba7bc: id='honeycomb' | probability=20 | level=3 | itemCategory='melee'
+_0x42833f: id='evocator' | probability=40 | level=3 | itemCategory='boots'
+_0x3a5fc8: id='evocation' | probability=40 | level=3 | itemCategory='melee'
+_0x53af88: id='directimpact' | probability=20 | level=2 | itemCategory='melee'
+_0x362552: id='stealer' | probability=10 | level=1 | itemCategory='melee'
+_0x4124f5: id='firethorns' | probability=30 | level=3 | itemCategory='leggings'
+_0x49c7ba: id='frostblast' | probability=30 | level=1 | itemCategory='helmet'
+_0x45b28e: id='sweepingedge' | probability=20 | level=2 | itemCategory='melee'
+_0x1fa3e3: id='immortality' | probability=10 | level=1 | itemCategory='chestplate'
+_0x4d0885: id='experienced' | probability=30 | level=1 | itemCategory='melee'
+_0x3677d6: id='vampire' | probability=20 | level=1 | itemCategory='melee'
+_0x211de7: id='tornado' | probability=20 | level=1 | itemCategory='bow'
+_0x5cc8af: id='hunger' | probability=30 | level=1 | itemCategory='chestplate'
+_0x212fae: id='balloon' | probability=10 | level=1 | itemCategory='helmet'
+_0xa84ba9: id='speed' | probability=5 | level=1 | itemCategory='melee'
+_0x4d896a: id='poison' | probability=60 | level=1 | itemCategory='melee'
+_0x7f2f28: id='wither' | probability=30 | level=1 | itemCategory='melee'
+_0x246444: id='lifesteal' | probability=10 | level=1 | itemCategory='melee'
+_0x15c26a: id='springs' | probability=50 | level=2 | itemCategory='boots'
+_0x5abf1a: id='implants' | probability=50 | level=4 | itemCategory='boots'
+_0x3ade80: id='dash' | probability=20 | level=1 | itemCategory='boots'
+_0x14a351: id='implants' | probability=20 | level=5 | itemCategory='boots'
+_0x5c9c5b: id='fat' | probability=10 | level=3 | itemCategory='chestplate'
+_0x3e3228: id='execute' | probability=10 | level=1 | itemCategory='melee'
+_0x50c1aa: id='zomboid' | probability=10 | level=1 | itemCategory='melee'
+_0x4f6be3: id='bleeding' | probability=5 | level=3 | itemCategory='melee'
+_0x9ed1cb: id='dizzy' | probability=10 | level=1 | itemCategory='melee'
+_0x5cccfb: id='ghost' | probability=40 | level=3 | itemCategory='helmet'
+_0x41f120: id='revival' | probability=10 | level=2 | itemCategory='helmet'
+_0x2633f0: id='savior' | probability=5 | level=2 | itemCategory='leggings'
+_0x2bdfde: id='earthquake' | probability=5 | level=2 | itemCategory='melee'
+_0x318f2f: id='honeycomb' | probability=10 | level=2 | itemCategory='melee'
+_0x3150ab: id='evocator' | probability=30 | level=2 | itemCategory='boots'
+_0x209b73: id='evocation' | probability=30 | level=2 | itemCategory='melee'
+_0x33e61b: id='directimpact' | probability=20 | level=1 | itemCategory='melee'
+_0x2663ee: id='firethorns' | probability=20 | level=2 | itemCategory='leggings'
+_0x31605d: id='sweepingedge' | probability=20 | level=1 | itemCategory='melee'
+_0x28fd66: id='immortality' | probability=5 | level=1 | itemCategory='chestplate'
+_0x3bae43: id='experienced' | probability=20 | level=1 | itemCategory='melee'
+_0x5278a9: id='tornado' | probability=5 | level=1 | itemCategory='bow'
+_0x227950: id='hunger' | probability=30 | level=1 | itemCategory='chestplate'
+_0x398694: id='balloon' | probability=10 | level=1 | itemCategory='helmet'
+_0x4b5293: id='speed' | probability=10 | level=1 | itemCategory='melee'
+_0x3fe142: id='poison' | probability=50 | level=1 | itemCategory='melee'
+_0x4a7fdc: id='springs' | probability=50 | level=1 | itemCategory='boots'
+_0x3f6fd2: id='implants' | probability=50 | level=2 | itemCategory='boots'
+_0x7f0365: id='implants' | probability=20 | level=3 | itemCategory='boots'
+_0x1c4002: id='fat' | probability=10 | level=2 | itemCategory='chestplate'
+_0x4737db: id='bleeding' | probability=5 | level=2 | itemCategory='melee'
+_0x5a4c8f: id='ghost' | probability=40 | level=2 | itemCategory='helmet'
+_0x5a2684: id='revival' | probability=10 | level=1 | itemCategory='helmet'
+_0x300e25: id='savior' | probability=5 | level=1 | itemCategory='leggings'
+_0x3343b5: id='gears' | probability=5 | level=1 | itemCategory='leggings'
+_0x3ab6c6: id='earthquake' | probability=1 | level=1 | itemCategory='melee'
+_0x2b3358: id='honeycomb' | probability=1 | level=1 | itemCategory='melee'
+_0x162480: id='evocator' | probability=20 | level=1 | itemCategory='boots'
+_0x5cffdc: id='evocation' | probability=20 | level=1 | itemCategory='melee'
+_0x2bc7ae: id='directimpact' | probability=10 | level=1 | itemCategory='melee'
+_0x55aa92: id='firethorns' | probability=10 | level=1 | itemCategory='leggings'
+_0x558113: id='sweepingedge' | probability=10 | level=1 | itemCategory='melee'
+_0x29e982: id='hunger' | probability=20 | level=1 | itemCategory='chestplate'
+_0x372fee: id='experienced' | probability=20 | level=1 | itemCategory='melee'
+_0x3c3378: id='implants' | probability=50 | level=1 | itemCategory='boots'
+_0x5f0f7e: id='fat' | probability=10 | level=1 | itemCategory='chestplate'
+_0x5daea0: id='ghost' | probability=40 | level=1 | itemCategory='helmet'
+_0x4f4eec: id='bleeding' | probability=5 | level=1 | itemCategory='melee'
+V_0x30bb39: display=' §r§6Silencio' | maxLevel=3 | itemCategory='melee'
+V_0x249bd7: display=' §r§cEjecucion' | maxLevel=5 | itemCategory='melee'
+V_0x2fb115: display=' §r§bHelado' | maxLevel=2 | itemCategory='melee'
+V_0x5121ba: display=' §r§eMareo' | maxLevel=3 | itemCategory='melee'
+V_0x14119d: display=' §r§cSangrado' | maxLevel=7 | itemCategory='melee'
+V_0x38a1d9: display=' §r§aVeneno' | maxLevel=5 | itemCategory='melee'
+V_0x151aa6: display=' §r§8Wither' | maxLevel=5 | itemCategory='melee'
+V_0x1723b4: display=' §r§dLevitación' | maxLevel=5 | itemCategory='melee'
+V_0x50381c: display=' §r§gAbsorción' | maxLevel=5 | itemCategory='melee'
+V_0x2e1226: display=' §r§7Cegera' | maxLevel=5 | itemCategory='melee'
+V_0x316e4d: display=' §r§cExplosión' | maxLevel=5 | itemCategory='melee'
+V_0x55e405: display=' §r§5Lifesteal' | maxLevel=5 | itemCategory='melee'
+V_0x44f859: display=' §r§eTrueno' | maxLevel=5 | itemCategory='melee'
+V_0x47c108: display=' §r§6Pyro' | maxLevel=5 | itemCategory='melee'
+V_0x142ea2: display=' §r§sVelocidad' | maxLevel=5 | itemCategory='melee'
+V_0x2c9adf: display=' §r§aZomboid' | maxLevel=5 | itemCategory='melee'
+V_0x461d24: display=' §r§cVampiro' | maxLevel=5 | itemCategory='melee'
+V_0x5f100f: display=' §r§bTornado' | maxLevel=3 | itemCategory='bow'
+V_0x4751ff: display=' §r§aExperimentado' | maxLevel=5 | itemCategory='melee'
+V_0x29b90a: display=' §r§6Barrido' | maxLevel=3 | itemCategory='melee'
+V_0x4f0c42: display=' §r§dLadron' | maxLevel=3 | itemCategory='melee'
+V_0x420bd3: display=' §r§cImpacto Directo' | maxLevel=3 | itemCategory='melee'
+V_0x278e1e: display=' §r§dEvocacion' | maxLevel=6 | itemCategory='melee'
+V_0x2135cf: display=' §r§6Colmena' | maxLevel=6 | itemCategory='melee'
+V_0x5d3440: display=' §r§6Earthquake' | maxLevel=6 | itemCategory='melee'
+_0x1c893b: force=1 | time=8
+_0x19bb83: force=2 | time=12
+_0x2c4104: amplifier=3 | level=1
+_0x1e5824: amplifier=4 | level=2
+_0x502720: amplifier=5 | level=3
+_0x1f6438: duration=(0x106*0x1b+0x3d*-0x6+-0x1a2f | amplifier=0
+_0x130b34: duration=(-0x1209+0x1*0x1423+-0x213 | amplifier=0
+_0x4e2c00: duration=(-0x1c68+-0x3ad*0xa+0x1*0x4133 | amplifier=1
+_0xca1fb8: duration=(-0xfa*0x4+0x14b5+-0x10c2 | amplifier=1
+_0x44e4b6: duration=(-0x1eaa+-0x9cd+0xa21*0x4 | amplifier=2
+_0x1517d0: duration=(-0x38b*-0x2+-0x8*0x40f+0x1963 | amplifier=15
+_0x18f356: duration=(0x1*0x497+0x876+0x2*-0x686 | amplifier=20
+_0x3c90d1: duration=(0xaf*-0x13+0x17e4+-0xae6 | amplifier=25
+_0x3bd410: duration=(0x2569+0xad*-0x11+0x19e7*-0x1 | amplifier=255
+_0x37e730: duration=(-0x1d40+-0x19bd+-0x2*-0x1b82 | amplifier=255
+_0x3f1079: duration=(0x1e85+0x173a+0x6e*-0x7d | amplifier=255
+_0x18fd7a: duration=(0x106a+-0xf16+0x153*-0x1 | amplifier=255
+_0x121a7c: duration=(-0x14eb+0x1fad+-0xac0 | amplifier=255
+_0x598333: duration=(0x1f37+-0x229d*0x1+-0x3*-0x123 | amplifier=1
+_0x48b786: duration=(0x5cb*0x1+-0x185b+0x1295 | amplifier=1
+_0xa4342c: duration=(0x1027*0x1+0x125*0x1a+-0x1*0x2de2 | amplifier=1
+_0x539e6e: duration=(0x1*-0x1a38+0x1e*-0x11f+0xbf9*0x5 | amplifier=0
+_0x13d114: duration=(-0x16c5+-0x256b+0x3c34 | amplifier=1
+_0x574869: duration=(0x370*-0x4+0xb0d+0x15c*0x2 | amplifier=2
+_0x504a04: duration=(-0x2140+0x204*-0x13+0x4792 | amplifier=3
+_0x4271d8: duration=(-0x242+0x88+0x1c1 | amplifier=4
+_0x20c16a: duration=(0x2e9+-0x1*0xa43+0x1d7*0x4 | amplifier=0
+_0x4f536d: duration=(0x11fb+0xd*-0x6+-0x10a*0x11 | amplifier=0
+_0x3bad2d: duration=(0x243*0xb+0x12*0xd+-0x19c7*0x1 | amplifier=0
+_0x2e068d: duration=(0x1ade*-0x1+-0x110e+0x2bf1 | amplifier=0
+_0x336843: duration=(-0xc86+-0x21a1*-0x1+-0x1515 | amplifier=0
+_0x2327f6: duration=(0x2174+-0xc3b+-0x1534 | amplifier=0
+_0x3d019e: duration=(-0x1ad*-0x9+0x12*-0xf1+0x1e4 | amplifier=1
+_0x3c0b3f: duration=(-0x1c42+-0x41d*-0x5+0x2b*0x2e | amplifier=2
+_0xa38a46: duration=(-0x3*-0xbe9+-0x19d*0x4+0x74f*-0x4 | amplifier=3
+_0x458af1: duration=(0x1dc3+-0x5*0x3+-0x1da7 | amplifier=4
+_0xf8f4e2: duration=(0x93a*-0x1+-0xcdd*-0x1+-0x39d | amplifier=0
+_0x42557c: duration=(-0x1*-0x1bb8+-0xb55+-0x1*0x105b | amplifier=1
+_0x48b0fd: duration=(0x203c+-0x21f2+0x1c0 | amplifier=2
+_0x2695b1: duration=(0x20d5+0x2143*-0x1+0x1*0x7a | amplifier=3
+_0x51832a: duration=(-0xf8f+0xd*0x2a3+-0x12a8 | amplifier=4
+_0x502297: duration=(-0x2485+-0x139d+0x7d*0x73 | amplifier=0
+_0x245c25: duration=(0xe9*-0x19+-0x2092+-0xd*-0x442 | amplifier=1
+_0x777b32: duration=(-0x1e49*-0x1+-0x176e+-0x1*0x6d2 | amplifier=2
+_0xc9e5a9: duration=(-0x2*-0x2b9+-0x1*-0x24ad+-0x2a14*0x1 | amplifier=3
+_0x40c4bb: duration=(0x1*-0xe5+0x2623+-0x2531 | amplifier=4
+_0x49bb4a: duration=(-0x5*-0x491+-0x1*0xac1+-0xc12 | amplifier=3
+_0x180a73: duration=(0x6e2+-0x2*-0x8ce+0x3*-0x829 | amplifier=4
+_0x3bcc51: duration=(0x71*0xf+-0x26b*0x2+0x1*-0x1c5 | amplifier=5
+_0x3a11ee: duration=(0x3*-0x129+0x16d7+-0x1357 | amplifier=6
+_0x4b0f57: duration=(-0x1a4f+0x4*-0x3a7+0x28f1 | amplifier=7
+_0x1d3297: duration=(-0x1d92+0x15d2+0x7c3 | amplifier=0
+_0x29cdcf: duration=(0x1ab5+-0x3*-0xcff+0x1*-0x41ae | amplifier=1
+_0x1de544: duration=(-0x16ca+-0xa11+0x8*0x41c | amplifier=2
+_0x78c245: duration=(-0x192a+0x3*-0xa3f+-0x8b*-0x67 | amplifier=3
+_0x2ba3d5: duration=(0x2f2*-0x5+0x61b*0x3+-0x1*0x390 | amplifier=4
+_0x58cfbb: probability=1 | duration=(-0x140b*-0x1+-0x1ee2+0xae1 | amplifier=1
+_0x254281: probability=2 | duration=(-0x3*0x778+-0x1996+0xd*0x3b2 | amplifier=2
+_0xa87912: probability=3 | duration=(-0x352*-0x7+-0x1*0x22e1+0xbb1 | amplifier=3
+_0x143ce1: probability=4 | duration=(-0xe7f+0xcc8+0x1c7 | amplifier=4
+_0x53c38d: probability=5 | duration=(-0x1b18+0xd5e+0xdcc | amplifier=5
+_0xd22087: probability=1 | duration=(0xb23+0x1772*-0x1+0x4d*0x29 | amplifier=0
+_0x22df07: probability=2 | duration=(-0x34*-0x59+-0x1*-0x75c+0x10f*-0x18 | amplifier=1
+_0x54ec74: probability=3 | duration=(0x2609*-0x1+-0x1462+0x3a75 | amplifier=2
+_0xd35d19: probability=4 | duration=(0x1f27+0xec0+-0x2ddb | amplifier=3
+_0x24b43c: probability=5 | duration=(0xed+-0x1d81+0x1ca2 | amplifier=4
+_0x510bae: duration=(-0x1f*0xfe+-0xeb3+0x1*0x2d7b | amplifier=0
+_0x49d847: duration=(-0xaf2+-0x2655+0x314f | amplifier=1
+_0x2d925a: duration=(0x1cb4*0x1+0x1f94+-0x3c3e | amplifier=2
+_0x3398eb: duration=(0xfc4+-0x1b14+0x4*0x2d7 | amplifier=3
+_0x48defa: duration=(0x7*0x45b+0x13d0+-0x323f | amplifier=4
+_0x19df3d: amplifier=255 | showParticles=false
+_0x5a150b: propertyId='minecraft:is_tamed' | exclude=true
+_0x5533d8: time=120 | bees=3 | strength=3
+_0x14b70c: time=100 | bees=4 | strength=4
+_0x458256: time=80 | bees=5 | strength=5
+_0x434422: time=60 | bees=6 | strength=6
+_0xf1e5e3: time=40 | bees=7 | strength=7
+_0x74b905: time=30 | bees=8 | strength=8
+_0x4a8fc4: red=1 | blue=0
+_0x5e7164: amplifier=5 | showParticles=false
+V_0x520b29: display=' §r§fFantasma' | maxLevel=6 | itemCategory='helmet'
+V_0x4cbec9: display=' §r§aEbriedad' | maxLevel=4 | itemCategory='helmet'
+V_0x31fbde: display=' §r§bIluminado' | maxLevel=1 | itemCategory='helmet'
+V_0x2dac77: display=' §r§6Renacido' | maxLevel=5 | itemCategory='helmet'
+V_0x49609c: display=' §r§cGlobo' | maxLevel=5 | itemCategory='helmet'
+V_0x4e27db: display=' §r§bExplosion Helada' | maxLevel=5 | itemCategory='helmet'
+V_0x53dfb0: display=' §r§eInmortalidad' | maxLevel=3 | itemCategory='chestplate'
+V_0x4fcc01: display=' §r§eObesidad' | maxLevel=6 | itemCategory='chestplate'
+V_0xefafc6: display=' §r§cEvación' | maxLevel=4 | itemCategory='chestplate'
+V_0x54cee5: display=' §r§aRadioactivo' | maxLevel=1 | itemCategory='chestplate'
+V_0x184211: display=' §r§6Valiente' | maxLevel=2 | itemCategory='chestplate'
+V_0x4b4f32: display=' §r§aHambrón' | maxLevel=5 | itemCategory='chestplate'
+V_0x42aaab: display=' §r§bAngelical' | maxLevel=2 | itemCategory='leggings'
+V_0x57516b: display=' §r§eSalvador' | maxLevel=4 | itemCategory='leggings'
+V_0x2b3d00: display=' §r§eEquipo' | maxLevel=1 | itemCategory='leggings'
+V_0x25613d: display=' §r§cTanque' | maxLevel=4 | itemCategory='leggings'
+V_0x1d3cbd: display=' §r§6Espinas Ardientes' | maxLevel=6 | itemCategory='leggings'
+V_0x44d79b: display=' §r§2Creeper' | maxLevel=6 | itemCategory='leggings'
+V_0x1eac1c: display=' §r§cCohete' | maxLevel=4 | itemCategory='boots'
+V_0x5488be: display=' §r§eResorte' | maxLevel=3 | itemCategory='boots'
+V_0x596070: display=' §r§6Impulso' | maxLevel=1 | itemCategory='boots'
+V_0x504ab0: display=' §r§eImplante' | maxLevel=9 | itemCategory='boots'
+V_0x32fae9: display=' §r§fVentisca' | maxLevel=7 | itemCategory='boots'
+V_0x50897a: display=' §r§dEvocador' | maxLevel=6 | itemCategory='boots'
+_0x50c61e: radio=3 | force=3
+_0x109391: radio=4 | force=4
+_0x41967f: radio=5 | force=5
+_0x3502cf: radio=6 | force=6
+_0x4c0dbb: radio=7 | force=7
+_0x20c186: radio=8 | force=8
+_0x341fb3: amplifier=255 | showParticles=false
+_0x45f887: allowUnderwater=true | breaksBlocks=false | causesFire=false
+_0x1452e0: amplifier=1 | showParticles=false
+_0x5f0763: duration=(0x1049+-0x557*0x1+0xaf1*-0x1 | amplifier=255
+_0x4ee8a2: duration=(0x229a+0x1ed9+0x1*-0x4171 | amplifier=255
+_0x5d9b70: duration=(0xcaf+-0x1*-0x1ef1+-0x15cf*0x2 | amplifier=255
+_0x3ab197: duration=(-0x39e+-0xa4c+0xded | amplifier=255
+_0x3e6295: duration=(-0x361*0x3+0x17fb+0x1*-0xdd5 | amplifier=255
+_0x572fe2: amplifier=255 | showParticles=false
+_0x59bf77: duration=(0x246c+-0x2*0x64b+-0x17d1 | amplifier=0
+_0x50a8b1: duration=(-0x17d1*-0x1+0x241d+-0x3be8 | amplifier=0
+_0x44036b: duration=(-0x60*0x2e+-0xd9b+0x1ee2 | amplifier=0
+_0x40dfe3: duration=(-0xfe*-0x4+0x1*0xb74+0xa*-0x18a | amplifier=0
+_0x102265: duration=(-0x87e*-0x2+0x568*-0x2+-0x623 | amplifier=0
+_0x30e3f3: duration=(-0x9*-0x14b+-0x10a2*-0x2+-0x5*0x8f9 | amplifier=0
+_0x5a48ea: duration=(-0x321*-0x1+-0x19d9+-0x16bd*-0x1 | amplifier=0
+_0x4e9a13: duration=(0xaf5+0x328*-0x7+0xb29 | amplifier=0
+_0x29efad: duration=(-0x2*-0xb57+0x2590+-0x1*0x3c37 | amplifier=0
+_0x32944b: duration=(-0x80f*-0x4+-0x2440+-0xe*-0x4a | amplifier=0
+_0x29637e: duration=(-0x20b9+-0x1a9f+0x356*0x12 | amplifier=0
+_0x1b6b00: duration=(0x11*0xdd+-0x230a+-0x10*-0x146 | amplifier=1
+_0x508cdd: duration=(-0x1573+-0x1c4f+0x31c7 | amplifier=1
+_0xb8fa4e: duration=(0xd*0x43+0x1f51+-0x53*0x6b | amplifier=1
+_0x5dc762: duration=(0x1047*0x2+0x23bc+-0x4441 | amplifier=1
+_0x45c162: duration=(0x7bc+-0x1b51+0x4*0x4e8 | amplifier=1
+_0x4ea414: duration=(0x1*0x539+-0x42*-0x8e+-0x65*0x6a | amplifier=0
+_0x2491c5: duration=(-0x1*0x2188+0x1*0x125c+-0xf31*-0x1 | amplifier=0
+_0x5b13d9: duration=(0xed8+0x1*0xc3e+0x3*-0x905 | amplifier=1
+_0x50ceca: duration=(-0x155b+0xd37+0x82d | amplifier=1
+_0x1679e5: duration=(-0x9a4+0x2*0xc15+-0xe7b | amplifier=2
+_0x59bc28: duration=(-0x1*-0x22df+-0x1*0xc02+0x16d9*-0x1 | amplifier=255
+_0x3df5b8: duration=(0x2005+0x1*0x55f+-0x2560 | amplifier=255
+_0x191b92: duration=(-0x5fe*-0x5+-0x1689+-0x769 | amplifier=255
+_0x460bfc: amplifier=0 | showParticles=false
+_0x1f4a5f: duration=(-0x245*-0x7+0x87f+-0x16f*0x11 | amplifier=1
+_0x3bd2c6: duration=(-0x897+-0x361*-0xa+0x1*-0x192f | amplifier=1
+_0x517de8: duration=(0x1*-0x5fd+-0x1*-0xa75+-0x43*0x11 | amplifier=1
+_0x5762cc: duration=(0x8*0x4ae+-0x235f+-0x20b | amplifier=1
+_0x5cc091: duration=(0x1*-0x12f9+0x4b3+0xe4d | amplifier=1
+_0x30cbb1: duration=(0x2a5*-0x2+-0x1a*0x4f+0xd58 | amplifier=1
+_0x5b7b55: duration=(0xdab+0xcbc*0x3+0x6*-0x8a5 | amplifier=255
+_0xa3b498: duration=(-0x15b*-0x2+0x8b*-0x29+-0x1*-0x138e | amplifier=255
+_0x2b5152: duration=(0x2*0x456+-0x1ba3+0x12f9 | amplifier=255
+_0x215895: duration=(0x1*0x2353+-0x114a+-0x1207 | amplifier=255
+_0x17582c: duration=(-0x20d5+-0x1d8a+-0x16b*-0x2c | amplifier=0
+_0x11450d: amplifier=1 | showParticles=false
+_0x386263: duration=(-0x1d1e+-0x5*0x23b+-0x509*-0x8 | amplifier=0
+_0x1c4c6e: duration=(-0xbac+-0x5*0x122+-0x1*-0x115b | amplifier=0
+_0x52b96c: duration=(-0x1*0x121d+-0xb2*-0xc+0x9c8 | amplifier=0
+_0x561f3d: duration=(0xc05+0x3*0x8c9+-0xcc9*0x3 | amplifier=1
+_0x49585c: duration=(0x1a*-0x9c+0x149a+-0x4bc | amplifier=2
+_0x1d5e23: duration=(-0x58*-0x12+-0xfea+0x9c2 | amplifier=3
+_0x524d2e: duration=(0x65*-0x1f+-0x1449+0x39e*0x9 | amplifier=4
+_0x1355e9: duration=(-0x227+-0x89b+0xac5 | amplifier=1
+_0xdd27e1: duration=(0x112d+-0x158*0x18+-0x1*-0xf17 | amplifier=1
+_0x75603d: duration=(-0x8*0x20f+0x212d+-0x10b4 | amplifier=6
+_0x56f46d: duration=(-0x117*0x17+0xeb6+0xa5c | amplifier=9
+_0xb3886c: duration=(0x19f2+-0x1*-0x15df+-0x2fd0 | amplifier=12
+_0x57b6ff: duration=(0x1e4c+-0xbbf*0x1+-0x128c | amplifier=16
+_0x226c02: duration=(-0x11f7+-0x2330+0x352c | amplifier=0
+_0xcbe3d4: duration=(-0xc49*-0x3+-0x205*0x11+-0x283 | amplifier=0
+_0x301548: duration=(0x1*0xe9+-0x17f3+0x170e*0x1 | amplifier=0
+_0x437a26: duration=(0x37*0x1+-0x150d+0x14db | amplifier=1
+_0x4232a2: duration=(0x6*0x4ea+0x1*-0x20b0+0x3b*0xe | amplifier=1
+_0x20d2e5: duration=(0x11*0xa7+-0x3*-0xb73+0xb*-0x421 | amplifier=255
+_0x2fc242: duration=(0x1e76+0x48f*-0x8+0x607 | amplifier=255
+_0x4b0619: duration=(0x2*0xee6+0x556+-0x231d | amplifier=255
+_0x4becd3: duration=(-0x787+-0x2*0x12b9+0x2cfe | amplifier=255
+_0x36a2c2: duration=(0x5*-0x305+-0x1cab+0x2bc7 | amplifier=255
+_0x51a546: duration=(-0x474+-0x20*0x9e+0x75*0x35 | amplifier=255
+_0x2ef5cb: duration=(0x122+-0x1686+0x105*0x15 | amplifier=255
+_0x1bd834: duration=(-0x1ccb+-0xa6e+-0x1*-0x273e | amplifier=255
+_0x91bea6: duration=(-0xff7*0x1+0x1*0x1ac0+0x6a*-0x1a | amplifier=255
+_0x1830fa: x=0 | z=0
+_0x1882a9: amplifier=255 | showParticles=false
+_0x55cdae: duration=(-0x1*0x23b3+-0x2*-0xf95+0x48c | amplifier=7
+_0x12995a: duration=(0x13c3+0x94d+0x43*-0x6f | amplifier=1
+_0xa8a626: duration=(-0x210a+0x2088+0x86 | amplifier=2
+_0x3fa29c: duration=(0x24ed+0x2355+-0x483d | amplifier=3
+_0x5a7c92: lockMode=false | keepOnDeath=false | lockMode=true | keepOnDeath=true
+V_0x5bb29d: melee=['sword','mace','scythe','axe','trident','hammer','bow','crossbow','trident','lightsaber','katana','spear','dagger','enchanted_book'] | bow=['bow','crossbow','trident','enchanted_book'] | helmet=['helmet','enchanted_book'] | chestplate=['chestplate','enchanted_book'] | leggings=['leggings','enchanted_book'] | boots=['boots','enchanted_book']
+_0x1328e2: id='earthquake' | probability=30 | level=6 | itemCategory='melee'
+_0x2eb5a5: id='honeycomb' | probability=40 | level=6 | itemCategory='melee'
+_0x191fda: id='evocator' | probability=60 | level=6 | itemCategory='boots'
+_0x1af0fc: id='evocation' | probability=60 | level=6 | itemCategory='melee'
+_0x1693d6: id='directimpact' | probability=30 | level=3 | itemCategory='melee'
+_0xef1681: id='stealer' | probability=20 | level=3 | itemCategory='melee'
+_0x2291d5: id='firethorns' | probability=50 | level=6 | itemCategory='leggings'
+_0x933d6e: id='frostblast' | probability=40 | level=5 | itemCategory='helmet'
+_0x4baf12: id='sweepingedge' | probability=50 | level=3 | itemCategory='melee'
+_0x444361: id='immortality' | probability=20 | level=3 | itemCategory='chestplate'
+_0x34d2aa: id='experienced' | probability=50 | level=5 | itemCategory='melee'
+_0x3ad555: id='vampire' | probability=30 | level=5 | itemCategory='melee'
+_0x1e3463: id='speed' | probability=60 | level=1 | itemCategory='melee'
+_0x4dcb52: id='pyro' | probability=50 | level=1 | itemCategory='melee'
+_0x530f34: id='tornado' | probability=30 | level=3 | itemCategory='bow'
+_0xaae10d: id='lightning' | probability=40 | level=1 | itemCategory='melee'
+_0x24f3d1: id='blindness' | probability=50 | level=2 | itemCategory='melee'
+_0x4ca208: id='explosion' | probability=10 | level=1 | itemCategory='melee'
+_0x5dcb7a: id='absorption' | probability=30 | level=1 | itemCategory='melee'
+_0x39fa27: id='levitation' | probability=30 | level=1 | itemCategory='melee'
+_0x45f906: id='wither' | probability=10 | level=3 | itemCategory='melee'
+_0x248ff7: id='rocketescape' | probability=10 | level=4 | itemCategory='boots'
+_0x1df75d: id='implants' | probability=50 | level=9 | itemCategory='boots'
+_0xf758e5: id='tank' | probability=30 | level=4 | itemCategory='leggings'
+_0x22f15a: id='angelic' | probability=30 | level=2 | itemCategory='leggings'
+_0x219057: id='hunger' | probability=30 | level=5 | itemCategory='chestplate'
+_0x1bb719: id='execute' | probability=10 | level=5 | itemCategory='melee'
+_0x16d383: id='zomboid' | probability=10 | level=5 | itemCategory='melee'
+_0x174926: id='balloon' | probability=10 | level=5 | itemCategory='helmet'
+_0x2ddd0b: id='enlightened' | probability=10 | level=1 | itemCategory='helmet'
+_0x3f77ec: id='drunk' | probability=5 | level=4 | itemCategory='helmet'
+_0xee7907: id='bleeding' | probability=5 | level=7 | itemCategory='melee'
+_0x1992e4: id='dodge' | probability=30 | level=4 | itemCategory='chestplate'
+_0xa1538a: id='earthquake' | probability=20 | level=6 | itemCategory='melee'
+_0x11a7dc: id='honeycomb' | probability=30 | level=5 | itemCategory='melee'
+_0x10d76b: id='evocator' | probability=50 | level=6 | itemCategory='boots'
+_0x2289cb: id='evocation' | probability=50 | level=6 | itemCategory='melee'
+_0x53e202: id='directimpact' | probability=20 | level=3 | itemCategory='melee'
+_0x248196: id='stealer' | probability=10 | level=3 | itemCategory='melee'
+_0x285d14: id='firethorns' | probability=50 | level=6 | itemCategory='leggings'
+_0x2d0b14: id='frostblast' | probability=30 | level=4 | itemCategory='helmet'
+_0x2707ce: id='sweepingedge' | probability=40 | level=3 | itemCategory='melee'
+_0x2a55e8: id='immortality' | probability=20 | level=3 | itemCategory='chestplate'
+_0x94b51: id='experienced' | probability=50 | level=4 | itemCategory='melee'
+_0x34cc48: id='vampire' | probability=40 | level=4 | itemCategory='melee'
+_0x29dc28: id='tornado' | probability=30 | level=3 | itemCategory='bow'
+_0x236306: id='hunger' | probability=30 | level=4 | itemCategory='chestplate'
+_0x18b342: id='speed' | probability=10 | level=1 | itemCategory='melee'
+_0xda309a: id='pyro' | probability=10 | level=1 | itemCategory='melee'
+_0x2a4a97: id='blindness' | probability=10 | level=2 | itemCategory='melee'
+_0x218320: id='explosion' | probability=20 | level=1 | itemCategory='melee'
+_0x817c48: id='levitation' | probability=25 | level=1 | itemCategory='melee'
+_0x3493ea: id='wither' | probability=20 | level=3 | itemCategory='melee'
+_0x1f178a: id='dash' | probability=60 | level=1 | itemCategory='boots'
+_0x65446d: id='rocketescape' | probability=10 | level=3 | itemCategory='boots'
+_0xe7ef97: id='implants' | probability=50 | level=8 | itemCategory='boots'
+_0x234766: id='tank' | probability=30 | level=3 | itemCategory='leggings'
+_0x385f96: id='angelic' | probability=30 | level=1 | itemCategory='leggings'
+_0x467b11: id='fat' | probability=10 | level=6 | itemCategory='chestplate'
+_0x30a604: id='execute' | probability=10 | level=4 | itemCategory='melee'
+_0x597596: id='zomboid' | probability=10 | level=4 | itemCategory='melee'
+_0x4688bd: id='balloon' | probability=10 | level=4 | itemCategory='helmet'
+_0x4c6515: id='silence' | probability=40 | level=3 | itemCategory='melee'
+_0x844b71: id='bleeding' | probability=5 | level=6 | itemCategory='melee'
+_0x549383: id='ghost' | probability=40 | level=6 | itemCategory='helmet'
+_0x5ec3dc: id='revival' | probability=10 | level=5 | itemCategory='helmet'
+_0x2a1712: id='drunk' | probability=5 | level=3 | itemCategory='helmet'
+_0x254da4: id='dodge' | probability=30 | level=3 | itemCategory='chestplate'
+_0x25ef1b: id='earthquake' | probability=30 | level=5 | itemCategory='melee'
+_0x2ffc87: id='honeycomb' | probability=40 | level=5 | itemCategory='melee'
+_0x4b86d6: id='evocator' | probability=60 | level=5 | itemCategory='boots'
+_0xe43eea: id='evocation' | probability=60 | level=5 | itemCategory='melee'
+_0x3f9496: id='directimpact' | probability=10 | level=3 | itemCategory='melee'
+_0x195ce5: id='stealer' | probability=10 | level=2 | itemCategory='melee'
+_0x239ddd: id='firethorns' | probability=40 | level=5 | itemCategory='leggings'
+_0x4617cc: id='frostblast' | probability=40 | level=3 | itemCategory='helmet'
+_0x20748e: id='sweepingedge' | probability=30 | level=3 | itemCategory='melee'
+_0xcdd669: id='immortality' | probability=20 | level=2 | itemCategory='chestplate'
+_0x1f023e: id='experienced' | probability=50 | level=3 | itemCategory='melee'
+_0x10a2dd: id='vampire' | probability=30 | level=3 | itemCategory='melee'
+_0x2cf649: id='tornado' | probability=30 | level=2 | itemCategory='bow'
+_0x3d87e7: id='hunger' | probability=30 | level=3 | itemCategory='chestplate'
+_0x35ce61: id='speed' | probability=10 | level=1 | itemCategory='melee'
+_0x191788: id='pyro' | probability=20 | level=1 | itemCategory='melee'
+_0x1b4dbb: id='absorption' | probability=10 | level=1 | itemCategory='melee'
+_0x5925ea: id='explosion' | probability=20 | level=1 | itemCategory='melee'
+_0x35f1e3: id='balloon' | probability=10 | level=3 | itemCategory='helmet'
+_0x17b257: id='lifesteal' | probability=30 | level=2 | itemCategory='melee'
+_0x336939: id='wither' | probability=20 | level=2 | itemCategory='melee'
+_0x3134ba: id='springs' | probability=50 | level=3 | itemCategory='boots'
+_0x1a0000: id='dash' | probability=20 | level=1 | itemCategory='boots'
+_0x1b2b79: id='rocketescape' | probability=10 | level=2 | itemCategory='boots'
+_0x12ea9a: id='implants' | probability=50 | level=7 | itemCategory='boots'
+_0x23df9f: id='tank' | probability=30 | level=2 | itemCategory='leggings'
+_0x2a9c81: id='fat' | probability=10 | level=5 | itemCategory='chestplate'
+_0xc6793c: id='dodge' | probability=30 | level=2 | itemCategory='chestplate'
+_0x5f4509: id='radioactive' | probability=30 | level=1 | itemCategory='chestplate'
+_0xdc0522: id='valiant' | probability=30 | level=2 | itemCategory='chestplate'
+_0x2cd6f4: id='execute' | probability=10 | level=3 | itemCategory='melee'
+_0x3f3510: id='zomboid' | probability=10 | level=3 | itemCategory='melee'
+_0x8b66df: id='silence' | probability=40 | level=2 | itemCategory='melee'
+_0x507f3e: id='bleeding' | probability=5 | level=5 | itemCategory='melee'
+_0x2d7e69: id='dizzy' | probability=10 | level=3 | itemCategory='melee'
+_0x13c482: id='freeze' | probability=5 | level=2 | itemCategory='melee'
+_0x34ab1d: id='ghost' | probability=40 | level=5 | itemCategory='helmet'
+_0x3e016e: id='revival' | probability=10 | level=4 | itemCategory='helmet'
+_0x4c9ed3: id='drunk' | probability=5 | level=2 | itemCategory='helmet'
+_0x4216c0: id='savior' | probability=5 | level=4 | itemCategory='leggings'
+_0x2812b5: id='earthquake' | probability=20 | level=4 | itemCategory='melee'
+_0x25b861: id='honeycomb' | probability=30 | level=4 | itemCategory='melee'
+_0x594b56: id='evocator' | probability=50 | level=4 | itemCategory='boots'
+_0x57cd2d: id='evocation' | probability=50 | level=4 | itemCategory='melee'
+_0x4e7269: id='directimpact' | probability=30 | level=2 | itemCategory='melee'
+_0x4b82c0: id='stealer' | probability=10 | level=1 | itemCategory='melee'
+_0x5d4098: id='firethorns' | probability=30 | level=4 | itemCategory='leggings'
+_0x20f27d: id='frostblast' | probability=30 | level=2 | itemCategory='helmet'
+_0x2c0916: id='sweepingedge' | probability=30 | level=2 | itemCategory='melee'
+_0x1dab21: id='immortality' | probability=10 | level=2 | itemCategory='chestplate'
+_0x4f151e: id='experienced' | probability=30 | level=2 | itemCategory='melee'
+_0x388da3: id='vampire' | probability=20 | level=2 | itemCategory='melee'
+_0x991a74: id='tornado' | probability=20 | level=2 | itemCategory='bow'
+_0x340297: id='hunger' | probability=30 | level=2 | itemCategory='chestplate'
+_0x389150: id='speed' | probability=10 | level=1 | itemCategory='melee'
+_0x9c9d81: id='pyro' | probability=20 | level=1 | itemCategory='melee'
+_0x38fb75: id='levitation' | probability=20 | level=1 | itemCategory='melee'
+_0x2925bb: id='lifesteal' | probability=10 | level=1 | itemCategory='melee'
+_0x3e31ee: id='poison' | probability=50 | level=2 | itemCategory='melee'
+_0x127225: id='balloon' | probability=10 | level=2 | itemCategory='helmet'
+_0x19920e: id='wither' | probability=30 | level=1 | itemCategory='melee'
+_0x59b17c: id='springs' | probability=50 | level=3 | itemCategory='boots'
+_0xad52a8: id='rocketescape' | probability=10 | level=1 | itemCategory='boots'
+_0x2b1e01: id='implants' | probability=50 | level=6 | itemCategory='boots'
+_0x11f3ba: id='tank' | probability=30 | level=1 | itemCategory='leggings'
+_0x428402: id='fat' | probability=10 | level=4 | itemCategory='chestplate'
+_0x168862: id='valiant' | probability=30 | level=1 | itemCategory='chestplate'
+_0x5d9db5: id='dodge' | probability=30 | level=1 | itemCategory='chestplate'
+_0x3770f1: id='execute' | probability=10 | level=2 | itemCategory='melee'
+_0x273ec6: id='zomboid' | probability=10 | level=2 | itemCategory='melee'
+_0x2c354e: id='silence' | probability=40 | level=1 | itemCategory='melee'
+_0x57f468: id='bleeding' | probability=5 | level=4 | itemCategory='melee'
+_0x5388d0: id='dizzy' | probability=10 | level=2 | itemCategory='melee'
+_0x3d251c: id='freeze' | probability=5 | level=1 | itemCategory='melee'
+_0x3fb865: id='ghost' | probability=40 | level=4 | itemCategory='helmet'
+_0x9ba7fb: id='revival' | probability=10 | level=3 | itemCategory='helmet'
+_0x56c889: id='drunk' | probability=5 | level=1 | itemCategory='helmet'
+_0x39bb8d: id='savior' | probability=3 | level=1 | itemCategory='leggings'
+_0x4dc475: id='dash' | probability=20 | level=1 | itemCategory='boots'
+_0x2772e1: id='earthquake' | probability=10 | level=3 | itemCategory='melee'
+_0x59148e: id='honeycomb' | probability=20 | level=3 | itemCategory='melee'
+_0x2aa607: id='evocator' | probability=40 | level=3 | itemCategory='boots'
+_0x2580f2: id='evocation' | probability=40 | level=3 | itemCategory='melee'
+_0x1bd03a: id='directimpact' | probability=20 | level=2 | itemCategory='melee'
+_0x5f5220: id='stealer' | probability=10 | level=1 | itemCategory='melee'
+_0x1a3a00: id='firethorns' | probability=30 | level=3 | itemCategory='leggings'
+_0xfd6288: id='frostblast' | probability=30 | level=1 | itemCategory='helmet'
+_0x3ec552: id='sweepingedge' | probability=20 | level=2 | itemCategory='melee'
+_0x2335d9: id='immortality' | probability=10 | level=1 | itemCategory='chestplate'
+_0x416e1d: id='experienced' | probability=30 | level=1 | itemCategory='melee'
+_0x55ddc5: id='vampire' | probability=20 | level=1 | itemCategory='melee'
+_0x3456a7: id='tornado' | probability=20 | level=1 | itemCategory='bow'
+_0x5956f5: id='hunger' | probability=30 | level=1 | itemCategory='chestplate'
+_0x588f38: id='balloon' | probability=10 | level=1 | itemCategory='helmet'
+_0x3319b0: id='speed' | probability=5 | level=1 | itemCategory='melee'
+_0x5a3d9f: id='poison' | probability=60 | level=1 | itemCategory='melee'
+_0x57a4ad: id='wither' | probability=30 | level=1 | itemCategory='melee'
+_0x5a45cd: id='lifesteal' | probability=10 | level=1 | itemCategory='melee'
+_0x384c4d: id='springs' | probability=50 | level=2 | itemCategory='boots'
+_0xbe8ae1: id='implants' | probability=50 | level=4 | itemCategory='boots'
+_0x41aadb: id='dash' | probability=20 | level=1 | itemCategory='boots'
+_0x15af71: id='implants' | probability=20 | level=5 | itemCategory='boots'
+_0x387a7f: id='fat' | probability=10 | level=3 | itemCategory='chestplate'
+_0x2abac3: id='execute' | probability=10 | level=1 | itemCategory='melee'
+_0x302125: id='zomboid' | probability=10 | level=1 | itemCategory='melee'
+_0xe7c3bb: id='bleeding' | probability=5 | level=3 | itemCategory='melee'
+_0xc6c3a4: id='dizzy' | probability=10 | level=1 | itemCategory='melee'
+_0x21c29f: id='ghost' | probability=40 | level=3 | itemCategory='helmet'
+_0x288680: id='revival' | probability=10 | level=2 | itemCategory='helmet'
+_0xc5c45d: id='savior' | probability=5 | level=2 | itemCategory='leggings'
+_0xe928da: id='earthquake' | probability=5 | level=2 | itemCategory='melee'
+_0x370942: id='honeycomb' | probability=10 | level=2 | itemCategory='melee'
+_0x558af6: id='evocator' | probability=30 | level=2 | itemCategory='boots'
+_0x4acda5: id='evocation' | probability=30 | level=2 | itemCategory='melee'
+_0x2e11f7: id='directimpact' | probability=20 | level=1 | itemCategory='melee'
+_0x487c67: id='firethorns' | probability=20 | level=2 | itemCategory='leggings'
+_0x220f91: id='sweepingedge' | probability=20 | level=1 | itemCategory='melee'
+_0x462ed5: id='immortality' | probability=5 | level=1 | itemCategory='chestplate'
+_0x12ac92: id='experienced' | probability=20 | level=1 | itemCategory='melee'
+_0x2fceae: id='tornado' | probability=5 | level=1 | itemCategory='bow'
+_0x5d8fc1: id='hunger' | probability=30 | level=1 | itemCategory='chestplate'
+_0x123c2b: id='balloon' | probability=10 | level=1 | itemCategory='helmet'
+_0x58606a: id='speed' | probability=10 | level=1 | itemCategory='melee'
+_0xed9a51: id='poison' | probability=50 | level=1 | itemCategory='melee'
+_0x53335e: id='springs' | probability=50 | level=1 | itemCategory='boots'
+_0x4aa428: id='implants' | probability=50 | level=2 | itemCategory='boots'
+_0x351057: id='implants' | probability=20 | level=3 | itemCategory='boots'
+_0x2f2849: id='fat' | probability=10 | level=2 | itemCategory='chestplate'
+_0x13955b: id='bleeding' | probability=5 | level=2 | itemCategory='melee'
+_0x54c08c: id='ghost' | probability=40 | level=2 | itemCategory='helmet'
+_0x3d5adc: id='revival' | probability=10 | level=1 | itemCategory='helmet'
+_0x523ded: id='savior' | probability=5 | level=1 | itemCategory='leggings'
+_0xbe291b: id='gears' | probability=5 | level=1 | itemCategory='leggings'
+_0x501eb2: id='earthquake' | probability=1 | level=1 | itemCategory='melee'
+_0x4cd82b: id='honeycomb' | probability=1 | level=1 | itemCategory='melee'
+_0x29dd32: id='evocator' | probability=20 | level=1 | itemCategory='boots'
+_0x2f61f8: id='evocation' | probability=20 | level=1 | itemCategory='melee'
+_0x4a8b6c: id='directimpact' | probability=10 | level=1 | itemCategory='melee'
+_0x10878a: id='firethorns' | probability=10 | level=1 | itemCategory='leggings'
+_0x1c093a: id='sweepingedge' | probability=10 | level=1 | itemCategory='melee'
+_0x2650f5: id='hunger' | probability=20 | level=1 | itemCategory='chestplate'
+_0x1271f0: id='experienced' | probability=20 | level=1 | itemCategory='melee'
+_0x5e23ef: id='implants' | probability=50 | level=1 | itemCategory='boots'
+_0xca58a5: id='fat' | probability=10 | level=1 | itemCategory='chestplate'
+_0x5f5587: id='ghost' | probability=40 | level=1 | itemCategory='helmet'
+_0x451458: id='bleeding' | probability=5 | level=1 | itemCategory='melee'
+V_0x20be5b: display=' §r§aPoison' | maxLevel=5 | itemCategory='melee'
+V_0x555de4: display=' §r§8Wither' | maxLevel=5 | itemCategory='melee'
+V_0x39f4e3: display=' §r§dLevitation' | maxLevel=5 | itemCategory='melee'
+V_0x2ca58f: display=' §r§gAbsorption' | maxLevel=5 | itemCategory='melee'
+V_0xe464cd: display=' §r§7Blindness' | maxLevel=5 | itemCategory='melee'
+V_0x754bf2: display=' §r§cExplosion' | maxLevel=5 | itemCategory='melee'
+V_0x177058: display=' §r§eLightning' | maxLevel=5 | itemCategory='melee'
+V_0x345796: display=' §r§6Pyro' | maxLevel=5 | itemCategory='melee'
+V_0x15f051: display=' §r§sSpeed' | maxLevel=5 | itemCategory='melee'
+V_0x1c2eca: display=' §r§5Lifesteal' | maxLevel=5 | itemCategory='melee'
+V_0x500333: display=' §r§6Silence' | maxLevel=3 | itemCategory='melee'
+V_0x1994a5: display=' §r§cExecute' | maxLevel=5 | itemCategory='melee'
+V_0x406c54: display=' §r§bFreeze' | maxLevel=2 | itemCategory='melee'
+V_0x32a93d: display=' §r§eDizzy' | maxLevel=3 | itemCategory='melee'
+V_0x4ad398: display=' §r§cBleeding' | maxLevel=7 | itemCategory='melee'
+V_0x2964f8: display=' §r§aZomboid' | maxLevel=5 | itemCategory='melee'
+V_0x1d694b: display=' §r§cVampire' | maxLevel=5 | itemCategory='melee'
+V_0x34594d: display=' §r§bTornado' | maxLevel=3 | itemCategory='bow'
+V_0x560017: display=' §r§aExperienced' | maxLevel=5 | itemCategory='melee'
+V_0x242459: display=' §r§6Sweeping Edge' | maxLevel=3 | itemCategory='melee'
+V_0x4a26fe: display=' §r§dStealer' | maxLevel=3 | itemCategory='melee'
+V_0x25af9e: display=' §r§cDirect Impact' | maxLevel=3 | itemCategory='melee'
+V_0x484320: display=' §r§dEvocation' | maxLevel=6 | itemCategory='melee'
+V_0x2d2cab: display=' §r§6Honeycomb' | maxLevel=6 | itemCategory='melee'
+V_0xbad144: display=' §r§6Earthquake' | maxLevel=6 | itemCategory='melee'
+_0x33d661: force=1 | time=12
+_0x126919: amplifier=3 | level=1
+_0x411948: amplifier=4 | level=2
+_0x4e7293: amplifier=5 | level=3
+_0x383c81: duration=(-0x1196+-0x2191+0x1996*0x2 | amplifier=0
+_0x4a68b3: duration=(-0x2473+-0x1904+-0x39e*-0x11 | amplifier=0
+_0x31fce7: duration=(-0x1*-0x1e90+-0x2b9*-0x8+-0x344f | amplifier=1
+_0x2ed7d6: duration=(0x1c8e+-0x1*0xdfd+-0xe86 | amplifier=1
+_0x2caff6: duration=(0x1744*0x1+0xde4+-0x251b | amplifier=2
+_0xe86522: duration=(-0x2488+-0x193*-0xd+0x2*0x809 | amplifier=15
+_0x3d15e4: duration=(-0x4*0x3fb+0x63b+-0x1*-0x9b2 | amplifier=20
+_0x121bcf: duration=(0x44*0x8f+0x213*0x5+-0x305a | amplifier=25
+_0x2499cc: duration=(0x1652+0x2547*0x1+-0x3b94 | amplifier=255
+_0x2cd08c: duration=(0x14*-0x1a8+0x1766+0x9c1*0x1 | amplifier=255
+_0x590ff1: duration=(-0xc4c*-0x2+-0x102f+-0x860 | amplifier=255
+_0x2f2c0d: duration=(0x1*0x1904+-0xae*0x1d+-0x54d*0x1 | amplifier=255
+_0xe16dc3: duration=(-0x4b*-0x24+-0x1ee+-0x89c | amplifier=255
+_0x106af6: duration=(-0xaef+-0xf16+0x1a08 | amplifier=1
+_0x9ddd7b: duration=(0x20ff+0xf*-0x265+0x1*0x2f1 | amplifier=1
+_0x37de84: duration=(0x3*0x8fd+-0x14eb+-0x1*0x605 | amplifier=1
+_0x2a320d: duration=(-0x7f6+0x15*-0x1ab+0x2b00 | amplifier=0
+_0x2e0cb3: duration=(0xbf*0x13+0x6fe+-0x70d*0x3 | amplifier=1
+_0x3b307f: duration=(0x1*-0xd43+-0xa0f+0x1757 | amplifier=2
+_0x27d148: duration=(0x1a2f+-0x1a66+-0x1*-0x3d | amplifier=3
+_0x12f999: duration=(-0x5a+-0x1*0x1b9e+0x1bff | amplifier=4
+_0x42c993: duration=(-0xab*0x22+-0xea+0x17a2 | amplifier=0
+_0x20cb19: duration=(-0x2*-0x82+0x22f2+-0x23f3 | amplifier=0
+_0x565c6: duration=(-0x362*0x1+0x3d1*-0x8+0x21ee | amplifier=0
+_0x15ccc9: duration=(-0x113b+0xa22+0x2*0x38f | amplifier=0
+_0x146476: duration=(-0x1fa9+0x1*0x1b4+0x1dfb | amplifier=0
+_0xe7ac61: duration=(-0x1*-0x17e3+-0xc63+-0x1*0xb7b | amplifier=0
+_0x5cafe9: duration=(-0x258b+0xe*0x189+0x62*0x2a | amplifier=1
+_0xccfdea: duration=(0x73b+0xc50+0x9c1*-0x2 | amplifier=2
+_0x197173: duration=(0x6f*0x1+0x221+-0xd7*0x3 | amplifier=3
+_0x50c30d: duration=(0x166*-0xb+-0x9*0x3+-0x11*-0xea | amplifier=4
+_0x31f299: duration=(-0x350*-0xb+-0xe7e+-0x17*0xf4 | amplifier=0
+_0x13d04c: duration=(0x266+-0x2*-0xabf+-0x17dc | amplifier=1
+_0x3b2b7d: duration=(-0x2450+-0x3b0+0x280a | amplifier=2
+_0x236a0b: duration=(0x2503+-0xb83+-0x1974 | amplifier=3
+_0x338d52: duration=(0x1*0x100f+0x2*-0xdbd+0xb7b | amplifier=4
+_0x41cd5f: duration=(-0x1c0d+-0x3*0x87e+0x1ac6*0x2 | amplifier=0
+_0x18cdae: duration=(-0x29*0x2d+-0x5*0x72f+0x1*0x2b27 | amplifier=1
+_0x552421: duration=(-0xdb8+-0x1e8+0xfa9 | amplifier=2
+_0x50c0fa: duration=(-0x3fe+-0xed3+0x44*0x47 | amplifier=3
+_0x27f370: duration=(-0x1320+-0x4ef+0x181c | amplifier=4
+_0x34b660: duration=(0x131*-0x8+-0xd85*-0x1+0x1*-0x3fb | amplifier=3
+_0x210a6a: duration=(0x713+0x4*-0x78b+0x171c | amplifier=4
+_0xd981a: duration=(-0x1722+0x73b+-0xfeb*-0x1 | amplifier=5
+_0x5055ad: duration=(0x68*0x1a+-0x7c+-0xa0f | amplifier=6
+_0x3ad3f4: duration=(0x1b3*0x10+0x2*-0x94a+-0x896 | amplifier=7
+_0x54dfb0: duration=(-0xc11*-0x2+-0x110b*0x1+-0x714 | amplifier=0
+_0x440610: duration=(-0x26*0x5d+-0x186a+0x1*0x263c | amplifier=1
+_0x1fe044: duration=(0xddf+0xea3+0x1*-0x1c7d | amplifier=2
+_0x269ca0: duration=(0x13d7+0x2005+0x33d6*-0x1 | amplifier=3
+_0x5722cd: duration=(0xb5*-0x2e+-0xcd*-0x17+0xe22 | amplifier=4
+_0xd11b68: probability=1 | duration=(-0x7f8*0x4+0x10*-0x200+-0x38d*-0x12 | amplifier=1
+_0x3f86bd: probability=2 | duration=(-0x5*0x115+-0x216a+0x26df | amplifier=2
+_0x401a78: probability=3 | duration=(-0x1a22+0xd60+0xcd0 | amplifier=3
+_0x50bab5: probability=4 | duration=(-0x1695+0x1*0x61f+0x1086 | amplifier=4
+_0x24c245: probability=5 | duration=(-0x1e63+-0x1472+-0x1*-0x32e7 | amplifier=5
+_0xf543ba: probability=1 | duration=(-0x221e+-0xe18+-0x1014*-0x3 | amplifier=0
+_0x191bd4: probability=2 | duration=(-0xf1*0x6+0x221*-0x1+-0x1*-0x7cf | amplifier=1
+_0x377ce1: probability=3 | duration=(-0x161*0xb+-0x11ad*0x1+0x8a*0x3d | amplifier=2
+_0x5b2541: probability=4 | duration=(-0x1723+0x1e66+-0x737 | amplifier=3
+_0x575eba: probability=5 | duration=(0x122b+-0x17*-0x7a+-0x1d13 | amplifier=4
+_0x15167e: duration=(0x31d+-0x5*-0x3+-0x1a*0x1f | amplifier=0
+_0x215031: duration=(-0x640+0x1125+0x39f*-0x3 | amplifier=1
+_0x5a35ec: duration=(-0xc7+0x2553+-0x2482 | amplifier=2
+_0x39f86e: duration=(-0x16*0x3d+-0x1bb0+-0xc9*-0x2a | amplifier=3
+_0x1e535f: duration=(0xb27*0x1+-0x1c33*-0x1+0x5*-0x7dc | amplifier=4
+_0x167d28: propertyId='minecraft:is_tamed' | exclude=true
+_0x581093: amplifier=255 | showParticles=false
+_0x59dace: time=120 | bees=3 | strength=3
+_0x2b6844: time=100 | bees=4 | strength=4
+_0x5c988d: time=80 | bees=5 | strength=5
+_0x548b67: time=60 | bees=6 | strength=6
+_0x156688: time=40 | bees=7 | strength=7
+_0xf17574: time=30 | bees=8 | strength=8
+_0x4b1b72: amplifier=5 | showParticles=false
+_0x26fe6e: red=1 | blue=0
+V_0x280b1b: display=' §r§fGhost' | maxLevel=6 | itemCategory='helmet'
+V_0x1922ff: display=' §r§aDrunk' | maxLevel=4 | itemCategory='helmet'
+V_0x11be2d: display=' §r§bEnlightened' | maxLevel=1 | itemCategory='helmet'
+V_0x3f88be: display=' §r§6Revival' | maxLevel=5 | itemCategory='helmet'
+V_0x50f46a: display=' §r§cBalloon' | maxLevel=5 | itemCategory='helmet'
+V_0x2555c5: display=' §r§bFrost Blast' | maxLevel=5 | itemCategory='helmet'
+V_0x546fe5: display=' §r§eImmortality' | maxLevel=3 | itemCategory='chestplate'
+V_0x478d52: display=' §r§eFat' | maxLevel=6 | itemCategory='chestplate'
+V_0x510bd6: display=' §r§cDodge' | maxLevel=4 | itemCategory='chestplate'
+V_0x21ff52: display=' §r§aRadioactive' | maxLevel=1 | itemCategory='chestplate'
+V_0xfa57b5: display=' §r§6Valiant' | maxLevel=2 | itemCategory='chestplate'
+V_0x3312a7: display=' §r§aHunger' | maxLevel=5 | itemCategory='chestplate'
+V_0x4bc21d: display=' §r§bAngelic' | maxLevel=2 | itemCategory='leggings'
+V_0x4b10fb: display=' §r§eSavior' | maxLevel=4 | itemCategory='leggings'
+V_0x11641c: display=' §r§eGears' | maxLevel=1 | itemCategory='leggings'
+V_0x3159ef: display=' §r§cTank' | maxLevel=4 | itemCategory='leggings'
+V_0x52da79: display=' §r§6Fire-Thorns' | maxLevel=6 | itemCategory='leggings'
+V_0x27e0d6: display=' §r§2Creeper' | maxLevel=6 | itemCategory='leggings'
+V_0x318c70: display=' §r§cRocket' | maxLevel=4 | itemCategory='boots'
+V_0x5489d7: display=' §r§eSprings' | maxLevel=3 | itemCategory='boots'
+V_0x373379: display=' §r§6Dash' | maxLevel=1 | itemCategory='boots'
+V_0x712f1b: display=' §r§eImplants' | maxLevel=9 | itemCategory='boots'
+V_0x5cc0ea: display=' §r§fWind Charged' | maxLevel=7 | itemCategory='boots'
+V_0x2740df: display=' §r§dEvocator' | maxLevel=6 | itemCategory='boots'
+_0x34a721: radio=3 | force=3
+_0x83aec0: radio=4 | force=4
+_0x4f80d0: radio=5 | force=5
+_0x4c255b: radio=6 | force=6
+_0x3d0e9e: radio=7 | force=7
+_0x5a4128: radio=8 | force=8
+_0x281597: amplifier=255 | showParticles=false
+_0x396120: allowUnderwater=true | breaksBlocks=false | causesFire=false
+_0x2f0d6a: amplifier=1 | showParticles=false
+_0x2b0966: duration=(0x11c2*-0x1+-0xce9*0x1+0x1*0x1eac | amplifier=255
+_0x55c97f: duration=(0x1108+-0x101*-0x25+-0x11b*0x31 | amplifier=255
+_0x3b8e2d: duration=(0x455+-0x2*0x1195+0x1ed7 | amplifier=255
+_0x236dcf: duration=(0x1*0x1e65+0x1c55*-0x1+0x3*-0xaf | amplifier=255
+_0x140492: duration=(-0x5*-0x1d8+-0xfe+0x3*-0x2bd | amplifier=255
+_0x148b48: amplifier=255 | showParticles=false
+_0x1edad2: duration=(0xc74+0x1*-0xe54+0x1e5*0x1 | amplifier=0
+_0x97b9c2: duration=(-0xe49+-0x5c*-0x49+0xbed*-0x1 | amplifier=0
+_0x136c09: duration=(0x2*-0x104b+0x17ba+-0x1c7*-0x5 | amplifier=0
+_0x20f4be: duration=(-0x2*-0xa6a+0x7*-0x5d+-0x1241 | amplifier=0
+_0x1d4667: duration=(0x18f1+0x1*0xc2f+-0x2517 | amplifier=0
+_0x56bc1f: duration=(-0x1914+0x211d+-0x59*0x17 | amplifier=0
+_0x37a9a7: duration=(-0x2266+0x1abb+0x30*0x29 | amplifier=0
+_0x51db4e: duration=(0x11b6*-0x2+-0x212a+0x449c | amplifier=0
+_0x1b85ba: duration=(-0x1*-0x10f+-0x3e4+0x2dc | amplifier=0
+_0x24394d: duration=(0xd65+-0x5c*-0x2b+-0x1cd1 | amplifier=0
+_0x2ca563: duration=(-0x692+0x22f9*-0x1+0x2a3f | amplifier=0
+_0x315213: duration=(-0x5c0+-0x1ee*0x8+-0x9*-0x25b | amplifier=1
+_0x4cf805: duration=(-0xaf8*0x3+-0x55f*0x7+0x426*0x11 | amplifier=1
+_0x183564: duration=(-0x5*0x1be+0x16a3+0x3*-0x4a2 | amplifier=1
+_0x33427a: duration=(0x15*-0x119+0x3*-0x726+0x2c88 | amplifier=1
+_0x589f65: duration=(0x20cb+-0x25ab*0x1+0x4eb*0x1 | amplifier=1
+_0x587648: duration=(0x12a9*0x2+-0x443*0x9+0x10c | amplifier=0
+_0x520b36: duration=(-0x19*-0x180+0x8*0x23d+-0x3763 | amplifier=0
+_0x23e9e9: duration=(0xe64+-0x17*0xcb+0x3e0 | amplifier=1
+_0x474545: duration=(-0x2141+-0x1*-0x2519+-0x3cf | amplifier=1
+_0x455da4: duration=(0x7*-0xbb+0x4ae+0x7a | amplifier=2
+_0x4c85db: duration=(0x726+0x142c+-0x1b4e | amplifier=255
+_0x5789e6: duration=(-0x12d9+-0x1f0c+0x3*0x10a3 | amplifier=255
+_0x889510: duration=(-0x1de0+-0x2*0x653+0x2a8a | amplifier=255
+_0x3dbfd0: amplifier=0 | showParticles=false
+_0xade813: duration=(-0x219+-0x253+0x46f | amplifier=1
+_0x139d5d: duration=(-0x1bcd+-0x2606*0x1+0x41d7 | amplifier=1
+_0xd167a8: duration=(-0x9e*-0x3a+-0xd66+-0x1661 | amplifier=1
+_0xc6acea: duration=(-0x3d1*0x1+0xd*-0x49+0x78c | amplifier=1
+_0x4081dd: duration=(-0x17db+-0x453+0x1c35 | amplifier=1
+_0x148859: duration=(0x151c+-0x1fec+-0x1*-0xad8 | amplifier=1
+_0x406ac5: duration=(0x237*-0x9+-0xc00+0x3fe*0x8 | amplifier=255
+_0x52ae52: duration=(-0x1c40+0x1*0x1279+0x4*0x272 | amplifier=255
+_0x305128: duration=(0x1f21*-0x1+-0x259+-0x2*-0x10be | amplifier=255
+_0x39bff8: duration=(-0xfaf*0x2+-0x362*0x7+-0x105*-0x36 | amplifier=255
+_0x553c3: duration=(0x1e2c+-0x24f0+-0xc1*-0x9 | amplifier=0
+_0x534fe5: amplifier=1 | showParticles=false
+_0x937922: duration=(0x4*0x47d+-0xf15+-0x16e*0x2 | amplifier=0
+_0x34435f: duration=(-0x1d93+0x2202+-0xa*0x71 | amplifier=0
+_0x372151: duration=(-0x1949*0x1+-0x1*0x24c2+0x3e0e | amplifier=0
+_0x5efa18: duration=(-0x1a29+-0x1330*0x1+0x2d5e | amplifier=1
+_0xaf3dbb: duration=(-0x2*0x4b2+0xcfa+-0x390 | amplifier=2
+_0x11c2df: duration=(-0x1e8b+0x10*-0xdd+0x2c63 | amplifier=3
+_0x48f58c: duration=(0x3b*-0x92+-0x1f7*0x4+-0xa63*-0x4 | amplifier=4
+_0x2bc347: duration=(0x2b*0x38+0x152+-0xd3*0xd | amplifier=1
+_0x50ecbe: duration=(0xfcb+0xc*0x8+-0x1*0x1027 | amplifier=1
+_0x27a932: duration=(-0x2f9*-0x9+-0x10a+-0x19b6 | amplifier=6
+_0x5401e6: duration=(0x1f19+0xa*0x83+-0x2436 | amplifier=9
+_0x1200fe: duration=(0x3a6*0xa+0x1037+-0x34b2 | amplifier=12
+_0x65731a: duration=(-0xf73+-0x27f*0x3+0x16f1 | amplifier=16
+_0xfde1df: duration=(0xa5d+-0x9*-0x21a+-0x1d42 | amplifier=0
+_0x16cbaa: duration=(-0x950+0x25*-0x97+0x1f26 | amplifier=0
+_0x3d8422: duration=(-0x22a5+-0x1daa+-0xb*-0x5d9 | amplifier=0
+_0x422c97: duration=(0x204*-0xd+-0x109+0x1b42*0x1 | amplifier=1
+_0xa2be56: duration=(0x17e5+0x1*-0x1e7+-0x98*0x25 | amplifier=1
+_0x43ccaa: duration=(-0x4*0x5fb+-0x211*-0x12+-0xd41 | amplifier=255
+_0x200cd9: duration=(-0x323*-0x3+-0x1d8c+-0x4*-0x50a | amplifier=255
+_0x4f25f5: duration=(-0x13*-0x112+-0x15c5+0x174*0x1 | amplifier=255
+_0x57999c: duration=(-0x1539+-0x1*-0x2065+-0xb27 | amplifier=255
+_0xd1c13e: duration=(0xefc+0x1126+-0x201f | amplifier=255
+_0x5b7dcd: duration=(0x33b+0x3*0xb83+-0x25bf | amplifier=255
+_0x3b68a6: duration=(0x7*0xe5+-0x25d6+-0x18*-0x151 | amplifier=255
+_0x1bb195: duration=(-0x40*0x21+-0x6*0x5e5+0x2ba3*0x1 | amplifier=255
+_0x7a5341: duration=(0x1*-0x322+0x1*0x1e01+-0x1ada | amplifier=255
+_0x46f235: x=0 | z=0
+_0xdca9b8: amplifier=255 | showParticles=false
+_0x1e3d03: duration=(-0x1c12+0x117a+0xa9b | amplifier=7
+_0x153791: duration=(-0x91c+0x2b*0xb1+0xa4e*-0x2 | amplifier=1
+_0x3d07ae: duration=(0xa32+-0xa0e+0x20*-0x1 | amplifier=2
+_0x5d1c1e: duration=(-0x54c*-0x7+0x78e+-0x2c9d | amplifier=3
+_0x58d584: lockMode=false | keepOnDeath=false | lockMode=true | keepOnDeath=true
+_0x1e836a: amplifier=255 | showParticles=false
+_0xda4ab4: translate='vex.item.cooldown.done' | with=['%vex.pvpessentials.enderp']
+_0x4b9ea4: text='%vex.shop.buy.button' | value='buy'
+_0x9766d6: text='%vex.shop.sell.button' | value='sell'
+_0x4bc55c: volume=1 | pitch=2
+_0x492d04: excludeFamilies=['npc','player','crate','sfx','item'] | excludeTags=['arenaMob','elite','pet','minion']
+_0x2c7aef: excludeFamilies=['npc','player','crate','sfx','item'] | excludeTags=['arenaMob','elite','pet','minion']
+_0x28ab24: excludeFamilies=['npc','player','crate','sfx','item'] | excludeTags=['arenaMob','elite','pet','minion']
+V_0x55ae61: id='minecraft:coal_ore' | level=1 | item='minecraft:coal' | itemPerLevel=1
+V_0x1bc343: id='minecraft:deepslate_coal_ore' | level=1 | item='minecraft:coal' | itemPerLevel=1
+V_0x213b7b: id='minecraft:copper_ore' | level=1 | item='minecraft:raw_copper' | itemPerLevel=5
+V_0x580749: id='minecraft:deepslate_copper_ore' | level=1 | item='minecraft:raw_copper' | itemPerLevel=5
+V_0xec261: id='minecraft:iron_ore' | level=2 | item='minecraft:raw_iron' | itemPerLevel=1
+V_0x1f259c: id='minecraft:deepslate_iron_ore' | level=2 | item='minecraft:raw_iron' | itemPerLevel=1
+V_0x23987c: id='minecraft:gold_ore' | level=3 | item='minecraft:raw_gold' | itemPerLevel=1
+V_0x38c27c: id='minecraft:deepslate_gold_ore' | level=3 | item='minecraft:raw_gold' | itemPerLevel=1
+V_0x2dd829: id='minecraft:redstone_ore' | level=3 | item='minecraft:redstone' | itemPerLevel=1
+V_0x1c6541: id='minecraft:deepslate_redstone_ore' | level=3 | item='minecraft:redstone' | itemPerLevel=1
+V_0x73a227: id='minecraft:lit_redstone_ore' | level=3 | item='minecraft:redstone' | itemPerLevel=1
+V_0xdac42f: id='minecraft:lit_deepslate_redstone_ore' | level=3 | item='minecraft:redstone' | itemPerLevel=1
+V_0x19cb02: id='minecraft:lapis_ore' | level=3 | item='minecraft:lapis_lazuli' | itemPerLevel=4
+V_0x154b76: id='minecraft:deepslate_lapis_ore' | level=3 | item='minecraft:lapis_lazuli' | itemPerLevel=4
+V_0x356c92: id='minecraft:diamond_ore' | level=3 | item='minecraft:diamond' | itemPerLevel=1
+V_0x22e170: id='minecraft:deepslate_diamond_ore' | level=3 | item='minecraft:diamond' | itemPerLevel=1
+V_0x4de8a3: id='minecraft:emerald_ore' | level=3 | item='minecraft:emerald' | itemPerLevel=1
+V_0xbd61ae: id='minecraft:deepslate_emerald_ore' | level=3 | item='minecraft:emerald' | itemPerLevel=1
+V_0x5a2d99: id='minecraft:nether_gold_ore' | level=3 | item='minecraft:gold_nugget' | itemPerLevel=4
+V_0x32d4ed: id='minecraft:quartz_ore' | level=3 | item='minecraft:quartz' | itemPerLevel=1
+_0xbb8ade: x=16 | y=256 | z=16
+_0x1a23d7: x=(0x1ffa+0xb*0x9b+-0x2693 | z=(-0xa7c*0x1+-0x294+-0x15*-0xa0
+_0x2eb507: id='minecraft:iron_golem' | name='QUESTS' | subName='\n§7> Click to Open <' | animatedName=true | colors=['§b','§s','§f']
+V_0x1d1cb3: KILL='kill' | DESTROY='destroy' | BUILD='build' | CONSUME='consume' | USE='use' | INTERACT='interact' | EMOTE='emote' | SHOOT='shoot' | DIMENSION='dimension' | CHAT='chat' | EFFECT='effect'
+V_0x123909: PENDING_ACCEPTANCE='pending_acceptance' | PENDING='pending' | COMPLETED='completed' | CLAIMED='claimed'
+V_0x123da1: enabled=false | logLevel='all' | showTimestamps=true | showCallerInfo=true
+V_0x1e07d8: id='minecraft:iron_golem' | name='QUESTS' | subName='\n§7> Click to Open <' | animatedName=true | colors=['§b','§s','§f']
+V_0x498264: newQuestAfterCompletion=true | autoReset=true | resetHour=18 | timeZone=-6 | questsPerDay=5 | questLimitPerDay=10
+V_0x33e4df: QUEST_STARTED='quest:started' | QUEST_COMPLETED='quest:completed' | QUEST_FAILED='quest:failed' | QUEST_CLAIMED='quest:claimed' | QUEST_RESET='quest:reset' | OBJECTIVE_PROGRESS='objective:progress' | OBJECTIVE_COMPLETED='objective:completed' | PLAYER_QUESTS_CLEARED='player:quests_cleared' | PLAYER_QUESTS_RESET='player:quests_reset' | PLAYER_QUEST_LOAD='player:quest_load' | ARGUMENT_VALIDATED='argument:validated' | ARGUMENT_FAILED='argument:failed'
+_0x23fd40: error=0 | warn=1 | info=2 | debug=3
+_0x5211a5: translate='vex.quests.config.quest.createdSuccess' | with=['%vex.quests.messages.newQuests']
+_0x18c859: translate='vex.quests.commands.invalidUsage' | with=['progress <id>']
+_0x31fb11: translate='vex.quests.commands.error' | with=['Quest is not completed']
+_0x5deebd: translate='vex.quests.commands.invalidUsage' | with=['claim <id>']
+_0x519f42: translate='vex.quests.commands.invalidUsage' | with=['give <id>']
+_0x58d1e7: pending='§bPending' | completed='§aCompleted' | claimed='§eClaimed'

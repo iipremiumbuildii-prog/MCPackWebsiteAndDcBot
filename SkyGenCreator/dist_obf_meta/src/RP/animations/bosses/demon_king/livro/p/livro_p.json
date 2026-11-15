@@ -1,0 +1,23 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.livro_p": {
+			"loop": true,
+			"override_previous_animation": true,
+			"bones": {
+				"livro": {
+					"rotation": [
+						-50.82672,
+						76.21141,
+						-72.30836
+					],
+					"position": [
+						-6.429,
+						1.00274,
+						-2.9432
+					]
+				}
+			}
+		}
+	}
+}

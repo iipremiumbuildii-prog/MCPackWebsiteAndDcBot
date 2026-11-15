@@ -1,0 +1,88 @@
+{
+  "format_version": "1.16.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "tnt:escudo",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "component_groups": {
+      "tnt:despawn": {
+        "minecraft:instant_despawn": {}
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "empty",
+          "attack"
+        ]
+      },
+      "minecraft:collision_box": {
+        "width": 0,
+        "height": 0
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "all",
+            "deals_damage": false
+          }
+        ]
+      },
+      "minecraft:behavior.knockback_roar": {
+        "priority": 1,
+        "duration": 0.2,
+        "attack_time": 0.1,
+        "knockback_damage": 0,
+        "knockback_strength": 1,
+        "knockback_horizontal_strength": 1,
+        "knockback_vertical_strength": 1,
+        "knockback_range": 2,
+        "knockback_filters": {
+          "all_of": [
+            {
+              "test": "has_equipment",
+              "domain": "hand",
+              "subject": "other",
+              "operator": "!=",
+              "value": "tnt:escudo"
+            }
+          ]
+        },
+        "damage_filters": {
+          "test": "has_tag",
+          "subject": "other",
+          "operator": "==",
+          "value": "sla"
+        },
+        "on_roar_end": {
+          "event": "tnt:despawn"
+        },
+        "cooldown_time": 0.1
+      },
+      "minecraft:timer": {
+        "time": 0.2,
+        "looping": true,
+        "time_down_event": {
+          "event": "tnt:despawn"
+        }
+      },
+      "minecraft:physics": {},
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      }
+    },
+    "events": {
+      "tnt:despawn": {
+        "add": {
+          "component_groups": [
+            "tnt:despawn"
+          ]
+        }
+      }
+    }
+  }
+}

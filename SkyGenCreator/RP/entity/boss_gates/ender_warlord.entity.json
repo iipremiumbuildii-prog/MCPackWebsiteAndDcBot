@@ -1,0 +1,32 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "sg:gate_ender_warlord",
+			"materials": { "default": "entity_emissive_alpha", "portal": "entity_emissive_alpha" },
+			"textures": {
+				"default": "textures/boss_gates/ender_warlord",
+				"portal": "textures/boss_gates/ender_warlord_portal"
+			},
+			"geometry": {
+				"default": "geometry.sg_gate_ender_warlord",
+				"portal": "geometry.sg_gate_ender_warlord_portal"
+			},
+			"render_controllers": ["controller.render.sg_gate_ender_warlord", "controller.render.sg_gate_ender_warlord_portal"],
+			"animations": {
+				"idle": "animation.sg_gate_ender_warlord.idle",
+				"fx": "controller.animation.sg_gate_ender_warlord.fx"
+			},
+			"scripts": {
+				"animate": ["idle", "fx"]
+			},
+			"particle_effects": {
+				"motes": "sg:ender_warlord_motes",
+				"fall": "sg:ender_warlord_fall",
+				"wisps": "sg:ender_warlord_wisps",
+				"crown": "sg:ender_warlord_crown",
+				"rods": "sg:ender_warlord_rods"
+			}
+		}
+	}
+}

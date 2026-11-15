@@ -1,0 +1,27 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "SkyGen Discord Link",
+    "description": "Connects a SkyGen Creator server to its Discord bot: account links, deliveries, bans and chat. Bedrock Dedicated Server only - install next to SkyGen Creator, allow @minecraft/server-net and @minecraft/server-admin in config/, set bridge_url / bridge_secret / server_id in variables.json. Needs the Beta APIs experiment. Created by l0oJ0RDANo0l",
+    "uuid": "ed60e736-3bbd-41ef-8f39-13bc7893459a",
+    "version": [1, 0, 3],
+    "min_engine_version": [1, 21, 100]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "6b12ed4f-e0c2-481c-ba53-7aac9eb9c346",
+      "version": [1, 0, 3],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    { "module_name": "@minecraft/server", "version": "2.11.0-beta" },
+    { "module_name": "@minecraft/server-net", "version": "1.0.0-beta" },
+    { "module_name": "@minecraft/server-admin", "version": "1.0.0-beta" }
+  ],
+  "metadata": {
+    "authors": ["l0oJ0RDANo0l (Xbox)", "j0rdan.4949 (Discord)"]
+  }
+}

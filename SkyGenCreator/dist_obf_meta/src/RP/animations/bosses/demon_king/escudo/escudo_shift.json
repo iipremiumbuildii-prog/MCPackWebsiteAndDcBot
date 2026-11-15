@@ -1,0 +1,28 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.escudo_shift": {
+			"loop": true,
+			"override_previous_animation": true,
+			"bones": {
+				"esculdo": {
+					"rotation": [
+						103.37773,
+						-2.18443,
+						270.3673
+					],
+					"position": [
+						-5.81612,
+						1.36322,
+						6.37826
+					],
+					"scale": [
+						1,
+						1.1,
+						1
+					]
+				}
+			}
+		}
+	}
+}

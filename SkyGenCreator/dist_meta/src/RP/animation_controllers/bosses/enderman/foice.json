@@ -1,0 +1,85 @@
+{
+	"format_version": "1.10.0",
+	"animation_controllers": {
+		"controller.animation.attack_foice": {
+			"states": {
+				"default": {
+					"transitions": [
+						{
+							"attack": "variable.attack_time>0"
+						}
+					],
+					"blend_transition": 0
+				},
+				"attack": {
+					"animations": [
+						"ataque_foice_1"
+					],
+					"transitions": [
+						{
+							"attackcombo2": "query.all_animations_finished"
+						}
+					],
+					"blend_transition": 0
+				},
+				"attackcombo2": {
+					"transitions": [
+						{
+							"attack2": "variable.attack_time>0"
+						}
+					],
+					"blend_transition": 0
+				},
+				"attack2": {
+					"animations": [
+						"ataque_foice_2"
+					],
+					"transitions": [
+						{
+							"attackcombo3": "query.all_animations_finished"
+						}
+					],
+					"blend_transition": 0
+				},
+				"attackcombo3": {
+					"transitions": [
+						{
+							"attack3": "variable.attack_time>0"
+						}
+					],
+					"blend_transition": 0
+				},
+				"attack3": {
+					"animations": [
+						"ataque_foice_3"
+					],
+					"transitions": [
+						{
+							"attackcombo4": "query.all_animations_finished"
+						}
+					],
+					"blend_transition": 0
+				},
+				"attackcombo4": {
+					"transitions": [
+						{
+							"attack4": "variable.attack_time>0"
+						}
+					],
+					"blend_transition": 0
+				},
+				"attack4": {
+					"animations": [
+						"ataque_foice_4"
+					],
+					"transitions": [
+						{
+							"default": "query.all_animations_finished"
+						}
+					],
+					"blend_transition": 0
+				}
+			}
+		}
+	}
+}

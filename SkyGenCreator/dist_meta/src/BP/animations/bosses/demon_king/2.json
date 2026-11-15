@@ -1,0 +1,23 @@
+{
+  "format_version": "1.10.0",
+  "animations": {
+    "animation.anmt_troca_arma_2": {
+      "loop": false,
+      "animation_length": 2.8,
+      "timeline": {
+        "0.0": [
+          "/event entity @s minecraft:evol"
+        ]
+      }
+    },
+    "animation.morte": {
+      "loop": false,
+      "animation_length": 2.7,
+      "timeline": {
+        "0.0": [
+          "/event entity @s minecraft:evol"
+        ]
+      }
+    }
+  }
+}

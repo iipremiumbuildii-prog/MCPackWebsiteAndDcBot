@@ -1,0 +1,59 @@
+{
+  "format_version": "1.10.0",
+  "animations": {
+    "animation.ataque_golem_shadow_1": {
+      "loop": false,
+      "animation_length": 1.6,
+      "timeline": {
+        "0.0": [
+          "/playanimation @s animation.ataque_1_golem_shadow",
+          "/effect @s slowness 2 100 true"
+        ],
+        "0.5": [
+          "/damage @a[r=4] 8",
+          "/summon tnt:impulso_golem_shadow"
+        ],
+        "0.8": [
+          "/damage @a[r=4] 4"
+        ],
+        "0.9": [
+          "/damage @a[r=4] 4"
+        ],
+        "1.1": [
+          "/damage @a[r=4] 4"
+        ],
+        "1.3": [
+          "/damage @a[r=4] 4"
+        ],
+        "1.5": [
+          "/damage @a[r=4] 4"
+        ]
+      }
+    },
+    "animation.ataque_golem_shadow_2": {
+      "loop": false,
+      "animation_length": 0.92,
+      "timeline": {
+        "0.0": [
+          "/playanimation @s animation.ataque_2_golem_shadow"
+        ],
+        "0.4": [
+          "/summon tnt:impulso_golem_shadow_soco"
+        ]
+      }
+    },
+    "animation.ataque_golem_shadow_3": {
+      "loop": false,
+      "animation_length": 1.17,
+      "timeline": {
+        "0.0": [
+          "/playanimation @s animation.ataque_3_golem_shadow"
+        ],
+        "0.5": [
+          "/damage @a[r=5] 10",
+          "/summon tnt:impulso_golem_shadow"
+        ]
+      }
+    }
+  }
+}

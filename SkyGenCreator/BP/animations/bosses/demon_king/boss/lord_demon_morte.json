@@ -1,0 +1,18 @@
+{
+  "format_version": "1.10.0",
+  "animations": {
+    "animation.lord_demon_morte": {
+      "loop": false,
+      "animation_length": 4,
+      "timeline": {
+        "0.0": [
+          "/event entity @s minecraft:evol"
+        ],
+        "4.0": [
+          "/particle tnt:morte_golem_shadow_final",
+          "/particle tnt:morte_golem_shadow_final_fumasa"
+        ]
+      }
+    }
+  }
+}

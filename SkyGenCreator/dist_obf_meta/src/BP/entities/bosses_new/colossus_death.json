@@ -1,0 +1,31 @@
+{
+	"format_version": "1.26.0",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "sg:colossus_death",
+			"is_spawnable": false,
+			"is_summonable": true,
+			"is_experimental": false
+		},
+		"component_groups": {
+			"sg:vanish": {
+				"minecraft:instant_despawn": {}
+			}
+		},
+		"components": {
+			"minecraft:type_family": { "family": ["sg_colossus_prop", "inanimate"] },
+			"minecraft:health": { "value": 1000, "max": 1000 },
+			"minecraft:damage_sensor": { "triggers": [{ "cause": "all", "deals_damage": "no" }] },
+			"minecraft:collision_box": { "width": 1, "height": 1 },
+			"minecraft:knockback_resistance": { "value": 1 },
+			"minecraft:pushable": { "is_pushable": false, "is_pushable_by_piston": false },
+			"minecraft:physics": {},
+			"minecraft:fire_immune": {},
+			"minecraft:loot": { "table": "loot_tables/empty.json" },
+			"minecraft:timer": { "looping": false, "time": 4.2, "time_down_event": { "event": "sg:vanish", "target": "self" } }
+		},
+		"events": {
+			"sg:vanish": { "add": { "component_groups": ["sg:vanish"] } }
+		}
+	}
+}

@@ -1,0 +1,2 @@
+/* SkyGen Creator BP - made by l0oJORDANo0l (Xbox), j0rdan.4949 (Discord) */
+let t=()=>!0x1,e=()=>{};export function setTesters(_0x45a76e,_0x3696ae){t=_0x45a76e,e=_0x3696ae;}export function isTester(_0x3bc2d8){try{return!!_0x3bc2d8&&!!t(_0x3bc2d8);}catch{return!0x1;}}export function testerClassOf(_0x3c6563,_0x2fb503,_0x2c5dd4){const _0x498ca4=_0x2fb503?e(_0x2fb503):void 0x0;return _0x498ca4&&_0x498ca4!==_0x2c5dd4&&isTester(_0x3c6563)?_0x498ca4:void 0x0;}

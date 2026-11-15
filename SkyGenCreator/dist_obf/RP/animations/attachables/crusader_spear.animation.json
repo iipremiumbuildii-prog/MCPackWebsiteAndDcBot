@@ -1,0 +1,1 @@
+{"format_version":"1.8.0","animations":{"animation.crusader_spear.first_person_hold":{"loop":true,"bones":{"blade":{"rotation":[73.44938,55.44743,-86.62405],"position":[0.17157,25.81766,4.24651]}}},"animation.crusader_spear.third_person_hold":{"loop":true,"bones":{"blade":{"rotation":[90,0,0],"position":[0.5,22.5,-0.5],"scale":1},"face":{"rotation":[0,0,0]}}}}}

@@ -1,0 +1,140 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.sg_gate_shadow_golem.idle": {
+			"loop": true,
+			"bones": {
+				"swirl_a": {
+					"rotation": [
+						0,
+						0,
+						"q.life_time * 38"
+					],
+					"scale": "1 + math.sin(q.life_time * 95) * 0.035"
+				},
+				"swirl_b": {
+					"rotation": [
+						0,
+						0,
+						"-q.life_time * 62"
+					],
+					"scale": "1 + math.sin(q.life_time * 70 + 90) * 0.05"
+				},
+				"core": {
+					"rotation": [
+						0,
+						0,
+						"q.life_time * -20"
+					],
+					"scale": "1 + math.sin(q.life_time * 160) * 0.14"
+				},
+				"rune_ring": {
+					"rotation": [
+						0,
+						0,
+						"q.life_time * 11"
+					]
+				},
+				"portal": {
+					"scale": "1 + math.sin(q.life_time * 45) * 0.012"
+				},
+				"eye_l": {
+					"scale": "1 + math.sin(q.life_time * 120) * 0.07"
+				},
+				"eye_r": {
+					"scale": "1 + math.sin(q.life_time * 120 + 50) * 0.07"
+				},
+				"chain_l": {
+					"rotation": [
+						"math.sin(q.life_time * 47) * 1.4",
+						0,
+						"math.sin(q.life_time * 36) * 2.2"
+					]
+				},
+				"chain_r": {
+					"rotation": [
+						"math.sin(q.life_time * 53 + 40) * 2.2",
+						0,
+						"math.sin(q.life_time * 41 + 60) * 5"
+					]
+				},
+				"vine_1": {
+					"rotation": [
+						"math.sin(q.life_time * 40) * 4",
+						0,
+						"math.sin(q.life_time * 31) * 2"
+					]
+				},
+				"vine_2": {
+					"rotation": [
+						"math.sin(q.life_time * 44 + 30) * 4",
+						0,
+						0
+					]
+				},
+				"vine_3": {
+					"rotation": [
+						"math.sin(q.life_time * 50 + 70) * 5",
+						0,
+						0
+					]
+				},
+				"crystal": {
+					"position": [
+						0,
+						"math.sin(q.life_time * 70) * 1.0",
+						0
+					],
+					"rotation": [
+						0,
+						"q.life_time * 24",
+						0
+					]
+				},
+				"crystal_orbit": {
+					"rotation": [
+						0,
+						"q.life_time * 55",
+						0
+					]
+				},
+				"pebble_a": {
+					"position": [
+						0,
+						"math.sin(q.life_time * 80) * 1.2",
+						0
+					],
+					"rotation": [
+						"q.life_time * 20",
+						"q.life_time * 14",
+						0
+					]
+				},
+				"pebble_b": {
+					"position": [
+						0,
+						"math.sin(q.life_time * 65 + 120) * 1.4",
+						0
+					],
+					"rotation": [
+						0,
+						"q.life_time * -18",
+						"q.life_time * 12"
+					]
+				},
+				"pebble_c": {
+					"position": [
+						0,
+						"math.sin(q.life_time * 90 + 200) * 0.9",
+						0
+					],
+					"rotation": [
+						"q.life_time * -25",
+						0,
+						"q.life_time * 16"
+					]
+				}
+			}
+		}
+	}
+}

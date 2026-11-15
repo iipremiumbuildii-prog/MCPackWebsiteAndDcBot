@@ -1,0 +1,90 @@
+{
+	"format_version": "1.26.0",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "sg:gate_wraith",
+			"is_spawnable": false,
+			"is_summonable": true,
+			"is_experimental": false
+		},
+		"components": {
+			"minecraft:type_family": {
+				"family": [
+					"sg_boss_gate",
+					"inanimate"
+				]
+			},
+			"minecraft:collision_box": {
+				"width": 3.5,
+				"height": 5.5
+			},
+			"minecraft:is_collidable": {},
+			"minecraft:custom_hit_test": {
+				"hitboxes": [
+					{
+						"width": 4,
+						"height": 6.5,
+						"pivot": [
+							0,
+							3.25,
+							0
+						]
+					}
+				]
+			},
+			"minecraft:health": {
+				"value": 100,
+				"max": 100
+			},
+			"minecraft:damage_sensor": {
+				"triggers": [
+					{
+						"cause": "all",
+						"deals_damage": "no"
+					}
+				]
+			},
+			"minecraft:knockback_resistance": {
+				"value": 1
+			},
+			"minecraft:pushable": {
+				"is_pushable": false,
+				"is_pushable_by_piston": false
+			},
+			"minecraft:physics": {
+				"has_gravity": false,
+				"has_collision": true
+			},
+			"minecraft:fire_immune": {},
+			"minecraft:persistent": {},
+			"minecraft:breathable": {
+				"breathes_air": true,
+				"breathes_water": true,
+				"breathes_lava": true,
+				"suffocate_time": 0,
+				"total_supply": 15
+			},
+			"minecraft:conditional_bandwidth_optimization": {},
+			"minecraft:interact": {
+				"interactions": [
+					{
+						"on_interact": {
+							"filters": {
+								"all_of": [
+									{
+										"test": "is_family",
+										"subject": "other",
+										"value": "player"
+									}
+								]
+							}
+						},
+						"interact_text": "Open the Gate",
+						"swing": true
+					}
+				]
+			}
+		},
+		"events": {}
+	}
+}

@@ -1,0 +1,7622 @@
+331174LBeRWY
+2ytphXH
+45MZJVTO
+15724GykonY
+543765XWoRzn
+396grJrgp
+20797HyOkgp
+8oeUCpH
+1591776DQqwHn
+3007960tzhLMm
+1610785vJWghh
+84NxHJDa
+push
+shift
+@minecraft/server
+x
+y
+z
+ubi
+dim
+minecraft:overworld
+delay
+noMovement
+cooldown
+corner1
+corner2
+name
+Zone 1
+min
+max
+dimension
+canInteract
+canDestroy
+canPlaceBlocks
+useItems
+useItemsOn
+mobSpawning
+tntExplodes
+pvpOn
+Zone 2
+minecraft:nether
+Zone 3
+minecraft:the_end
+enabled
+zones
+words
+Horion
+toolbox
+IP
+action
+cancel
+format
+§c§l-$dmg
+§₹§b$name\n§₹§7§l-=[§b$amount§7]=-
+welcomeMsg
+Welcome back $player! have a good time.
+newPlayerWelcomeMsg
+$player is a new user! Let\x27s give him a warm welcome.
+title
+My Server
+message
+Welcome $player to my new server\nFollow the rules!\nUse /help in chat!
+button
+Accept
+commands
+Desktop
+PC
+Mobile
+Console
+Windows
+
+Android
+
+iOS
+
+Nintendo Switch
+
+Xbox Series S
+
+Xbox Series X
+PS4 / PS4 Slim
+
+Xbox One / PS4
+
+PS4 Pro
+PS5
+overworld
+Overworld
+nether
+Nether
+the_end
+The End
+config
+version
+maintenance
+database
+script
+clearchat
+broadcast
+enchant
+punish
+leaderboards
+members
+itemUse
+lore
+text
+admin
+echest
+test
+devtool
+discord
+ui
+menu
+sidebar
+spawn
+warp
+bank
+homes
+jobs
+redeem
+stats
+repair
+suicide
+bounty
+fly
+rtp
+smelt
+tpa
+rickroll
+hangman
+kiss
+emojis
+lastseen
+tps
+help
+id
+minecraft:ender_eye
+nameTag
+§l§dVEX UI
+Entry date:
+$date
+lockMode
+keepOnDeath
+slot
+Settings
+display
+§l§bWARPS§r\n§i[ Click to View ]
+icon
+textures/ui/world_glyph_color
+scriptevent vex:warps true
+tags
+§l§bTPA§r\n§i[ Click to View ]
+textures/ui/multiplayer_glyph_color
+scriptevent vex:tpa true
+§l§bCLAIMS§r\n§i[ Click to View ]
+textures/ui/icon_recipe_item
+scriptevent vex:landclaims true
+§l§bFACTIONS§r\n§i[ Click to View ]
+textures/ui/icon_recipe_equipment
+scriptevent vex:factions true
+§l§bJOBS§r\n§i[ Click to View ]
+textures/ui/smithing_icon
+scriptevent vex:jobs true
+§l§bBANK§r\n§i[ Click to View ]
+textures/ui/village_hero_effect
+scriptevent vex:bank true
+§l§bSTATS§r\n§i[ Click to View ]
+textures/ui/recipe_book_icon
+scriptevent vex:stats true
+§l§bCODE REDEEM§r\n§i[ Click to View ]
+textures/ui/promo_holiday_gift_small
+scriptevent vex:redeem true
+§l§bGRAVES§r\n§i[ Click to View ]
+textures/ui/graveIcon
+scriptevent vex:graves true
+§l§bAuction House§r\n§i[ Click to View ]
+textures/shops/market
+scriptevent vex:auctions true
+banMenu
+Admin
+helper
+utilities
+ranks
+vanish
+mute
+freeze
+settings
+Owner
+code
+VEX-ESSENTIALS
+scoreboard players add @s money 1000
+function reward
+sound
+random.orb
+You got $1000 in cash :D
+uniqueTag
+claimed1
+oneUse
+GAMEZAJS
+give @s diamond 5
+give @s iron_ingot 8
+You got 5 diamonds :D
+claimed2
+GHXTSD
+structure load KIT ~ ~ ~
+tag @s add rank:§dHero
+You got a kit! and Hero rank. :D
+claimed3
+loc
+textures/ui/icon_best3
+§lSpawn§r\n§8[§b§oClick to go§r§8]§r
+Spawn
+cmds
+textures/ui/haste_effect
+§lMines§r\n§8[§b§oClick to go§r§8]§r
+Mines
+textures/ui/icon_deals
+§lShop§r\n§8[§b§oClick to go§r§8]§r
+Shop
+textures/ui/icon_blackfriday
+§lCrates§r\n§8[§b§oClick to go§r§8]§r
+Crates
+textures/ui/icon_recipe_nature
+§lSurvival§r\n§8[§b§oClick to go§r§8]§r
+Survival
+Item
+menuTitle
+Server Menu
+menuBody
+Hello $player, What would you like to do?\n\n
+Buttons
+customButtons
+adminButtons
+statsInfo
+\n§b* §7Name:§b $name\n§b* §7Rank: $rank\n§b* §7Money:§b $$money\n§b* §7Bank:§b $$bank\n§b* §7Gems:§b %gemas%\n§b* §7Job:§b $job\n§b* §7Level:§b $level\n§b* §7XP:§b $xp §7/§3 $maxxp\n§b* §7Kills:§b $kills\n§b* §7Deaths:§b $deaths\n§b* §7KDR:§b $kdr\n§b* §7Joined:\n  §b$time\n  
+codeList
+warpsTitle
+§lWARPS
+warpsBody
+Hey $player where would you like to go?
+Warps
+MenuUI
+leaderboard
+scoreboard
+AdminMenu
+BanSystem
+ClearLag
+Server
+titleColors
+§b
+§e
+§6
+VEX SERVER
+animation
+wave
+\n§b§l   $title§r\n§7      $date §r\n\nCPS: $cps    TPS: $tps\n$bars\n§b* §rName: §b$name\n§b* §rOnline: §b$online\n§b* §rRank: $rank\n§b* §rFaction: §b$facname\n\n§b* §rMoney: §a$$money\n§b* §rLevel: §b$level\n§b* §rXP: §b$xp §7/§3 $maxxp\n  §rKills: §b$kills   §rKDR: §b$kdr\n§b* §rCombat: §c$clog§7s\n\n§b* §rMembers: §b$members§r\n$bars\n
+entry
+main
+MaxStack
+stackRadius
+Hologram
+§e§o[ §6x$amount §6$mob §o§e]
+textures
+textures/blocks/grass_top
+grass
+currency
+money
+$
+maxStack
+minStack
+cost
+sell
+data
+xp
+give @s diamond 1
+item
+minecraft:grass
+Blocks
+texture
+textures/blocks/brick
+randomlettersandnumbers
+items
+chestUI
+categories
+unemployed
+§7Unemployed
+moneyPerLevel
+multiplyReward
+minerTag
+Miner
+hunterTag
+Hunter
+lumberjackTag
+Lumberjack
+farmerTag
+Farmer
+fishermanTag
+Fisherman
+§l§6LEVEL UP!§r§7 [§6§l$lvldown§r§7] -> [§c§l$lvlup§r§7] §a+$$money
+cmdsPerLevel
+
+chance
+
+
+
+
+
+
+god
+mythic
+legendary
+epic
+rare
+uncommon
+common
+Lightning
+Poison
+Wither
+Explosion
+Levitation
+Absorption
+Lifesteal
+Blindness
+Pyro
+Speed
+rocketescape
+implants
+tank
+angelic
+lifesteal
+execute
+enlightened
+drunk
+bleeding
+dodge
+dash
+fat
+silence
+ghost
+revival
+springs
+radioactive
+valiant
+dizzy
+savior
+gears
+zomboid
+hunger
+balloon
+vampire
+tornado
+experienced
+immortality
+sweepingedge
+frostblast
+firethorns
+stealer
+directimpact
+windcharged
+evocator
+evocation
+creeper
+honeycomb
+earthquake
+mainUS
+autoEnchant
+bookEnchanting
+upgradeEnchantments
+enchantModeMsg
+[Enchant Mode] §7Right click an item to use: §b$enchant
+rarities
+loreFormat
+§r§9Owner: §o§c$player
+§r§9Rarity:§o$rarity
+§7---------------
+enabledEnchants
+hp
+cpsMax
+weakness
+inCombatMSG
+§cYou have entered combat, if you leave the realm you die.
+notInCombatMSG
+§aYou have come out of combat!
+exitSound
+random.fizz
+onlyWithPlayers
+noElytraFlight
+horizontalKB
+verticalKB
+minXP
+maxXP
+minMoney
+maxMoney
+minMoneyPercent
+maxMoneyPercent
+fastTotems
+noFocus
+cps
+antiCombatLog
+customKB
+enderPearl
+gapple
+enchantedGapple
+playersGiveXP
+playerGiveMoney
+playerStealMoney
+Small Stone
+textures/items/dye_powder_cyan
+blockID
+vex:tierone
+ratio
+tier
+upgradeCost
+Medium Stone
+textures/items/dye_powder_lime
+vex:tiertwo
+Big Stone
+textures/items/dye_powder_yellow
+vex:tierthree
+Mega Stone
+textures/items/dye_powder_purple
+vex:tierfour
+Jumbo Stone
+textures/items/dye_powder_red
+vex:tierfive
+King Stone
+textures/items/dye_powder_silver
+vex:tiersix
+Emperor Stone
+textures/items/dye_powder_gray
+vex:tierseven
+Stones
+aliases
+protestones
+safestones
+stone
+pstones
+pstone
+description
+Buy unique stones for protecting your land. Arguments: <§amanage§b | §aclear§b> (Admin)
+category
+Plugins
+autoClear
+validWorlds
+upgradeParticle
+minecraft:sonic_explosion
+minecraft:totem_particle
+upgradeSound
+beacon.activate
+hologram
+stoneHologram
+§6Owner: §e$name\n§6Stone: §e$stone\n§6Tier: §e$tier\n§6Ratio: §e$ratio\n§6$date
+particleBorders
+upgradeButton
+stones
+maxVeinBlocks
+maxCapitatorBlocks
+linkJobs
+OresIds
+minecraft:coal_ore
+minecraft:deepslate_coal_ore
+minecraft:copper_ore
+minecraft:deepslate_copper_ore
+minecraft:iron_ore
+minecraft:deepslate_iron_ore
+minecraft:gold_ore
+minecraft:deepslate_gold_ore
+minecraft:redstone_ore
+minecraft:deepslate_redstone_ore
+minecraft:lit_redstone_ore
+minecraft:lit_deepslate_redstone_ore
+minecraft:lapis_ore
+minecraft:deepslate_lapis_ore
+minecraft:diamond_ore
+minecraft:deepslate_diamond_ore
+minecraft:emerald_ore
+minecraft:deepslate_emerald_ore
+minecraft:nether_gold_ore
+minecraft:quartz_ore
+LogsIds
+minecraft:oak_log
+minecraft:spruce_log
+minecraft:acacia_log
+minecraft:jungle_log
+minecraft:dark_oak_log
+minecraft:cherry_log
+minecraft:birch_log
+minecraft:mangrove_log
+syncDimensionCoords
+byPassTags
+safezone
+radius
+maxRadius
+center
+worldBorderMessage
+§7You are §ctoo close §7to the §cworld border§7.
+Minebuilder
+mineb
+bmine
+miner
+buildermine
+buildm
+mbuild
+Opens the Mine Builder menu.
+Invsee
+inventory
+inv
+Opens the Inventory see menu.
+minecraft:heart_of_the_sea
+support
+Landclaim
+claim
+land
+lc
+Opens the Land Claim menu.
+claimCost
+maxClaims
+tpSeconds
+onlyAdjacentClaims
+Reward 1
+function Recompensa
+You got $1000 of money :D
+probability
+Reward 2
+Reward 3
+You got a kit! and the Hero rank :D
+rewards
+daily
+dailyrewards
+dr
+reward
+weekly
+wr
+Opens the menu for daily rewards.
+claimHour
+resetDayOfWeek
+npcID
+src:reward
+npcName
+§bDaily Reward\n§eTime left:\n§a$hrs§7h §e: §a$mins§7m §e: §a$seconds§7s
+formTitle
+Daily Reward
+formBody
+Log in every day and get your daily reward!
+dailyRewards
+weeklyRewards
+rewardList
+weeklyRewardList
+auction
+ah
+auctionhouse
+Opens the auction house menu.
+src:auction
+AUCTION HOUSE
+npcSubName
+\n§7> Left Click <
+animatedName
+nameColors
+§f
+minPrice
+maxPrice
+commission
+excludeItems
+minecraft:bedrock
+minecraft:barrier
+maxAuctionTime
+defaultAuctionTime
+auctionsPerPlayer
+maxAuctions
+enableBids
+maxBidAmount
+randomIcons
+showItemName
+crateNameTag
+§6$amount§rx §e$reward§r
+openingParticle
+globalMsg
+playerMsg
+Graves
+grave
+tomb
+tumba
+Opens the graves menu.
+objective
+maxGraves
+graveExpireTime
+graveBlocks
+vex:grave
+vex:grave2
+protectionTime
+quickLoot
+graveTP
+costTP
+blockIncrease
+costIncrease
+costDifferentWorld
+spawnMonster
+mobID
+minecraft:zombie
+mobName
+$player\'s Zombie\n$hp
+deathLightning
+graveHologram
+graveHoloText
+§c$player\'s §fGrave\n§f$items§a#§c/§f$levels§e♦ §c| $hr§fh §c$min§fm\n§cDeath: §f$cause §c§₹
+graveOwner
+owner
+all
+loreWhiteList
+Premium
+VIP
+deathMessage
+deathMMSGFormat
+§l§c §8>> §r§fYou died in X:§c$x§f, Y:§c$y§f, Z:§c$z§f, a tomb was created to last for §c3 §fhours
+itemsWhiteList
+keepLoot
+obituary
+spawnInZones
+obituaryName
+§r§c-=[ Obituary ]=-
+obituaryFormat
+§7Name: $player
+§7Cause: $cause
+§7Date: $date
+§7Items: $items
+§7Levels: $levels
+§7World: $world
+Money
+symbol
+score
+Gems
+gems
+costMulti
+bombsuit
+gamblerMan
+doubleMoney
+luckyGlimpse
+mine
+bomb
+mina
+Start a mine game session. Arguments: §b<§aplay §b| §ainfo§b>
+currencies
+minBet
+maxBet
+maxMines
+moneyDivisor
+src:crupier1
+MINES
+§d
+perks
+BlackJack
+jack
+bj
+black
+Start a game of Blackjack. Arguments: §b<§aplay §b| §ainfo§b>
+src:crupier2
+BLACKJACK
+§c
+victorySound
+defeatSound
+beacon.deactivate
+tieSound
+beacon.power
+Towers
+tower
+torres
+torre
+Start a game of Towers. Arguments: §b<§aplay §b| §ainfo§b>
+multiplierPerRound
+src:crupier3
+TOWERS
+random.levelup
+random.explode
+iconPath
+textures/items/diamond
+§eRick Astley\n§6Never Gonna Give You Up
+song
+src.rickroll
+
+Music
+musicbox
+jukebox
+Opens the Music menu.
+itemMenu
+minecraft:music_disc_pigstep
+§bMusic Box
+§aPlay the song of your choice!
+stopButton
+§c§lStop Music
+Songs
+manage
+remove
+home
+top
+map
+info
+leave
+create
+join
+setup
+allies
+setbase
+delClaims
+factions
+faction
+fac
+clan
+faccion
+facciones
+f
+Opens the Factions menu.
+moneyScore
+safezoneTag
+defaultMemberRole
+Rookie
+defaultLeaderRole
+Leader
+tpDelayToBase
+maxRoles
+losePowerRole
+minNameLength
+maxNameLength
+minDescriptionLength
+maxDescriptionLength
+minRoleNameLength
+maxRoleNameLength
+onlyPlayersPower
+allPlayersGivePower
+allPlayersTakeOutPower
+bankExperience
+destroyFaction
+stolenMoneyPercent
+lostMoneyForMembers
+safeHealth
+safeBlockId
+src:safe
+safeOpenBlockId
+src:safeopen
+safeHologram
+safeHologramDisplay
+§l§6FACTION SAFE\n§l$faction§r\n§r§7[ §3$hp§7/§b5000§7 ]\n§7Power: §c$power\n§f$§2$bank
+globalBank
+entityBorder
+particleBorder
+maxPlayers
+maxPower
+mostPowerClaims
+powerDanger
+factionWeakening
+powerKill
+powerDeath
+powerHour
+createPrice
+keepMoneyAfterBuying
+preferencesPrice
+enableChatMessages
+claimCheckRadius
+minPowerForClaimLand
+powerPerClaim
+moneyPerClaim
+minDeposit
+maxDeposit
+maxWithdraw
+bankLimit
+maxAllies
+enableRent
+removeUnpaidClaims
+powerRent
+rentDays
+rentPrice
+menuButtons
+containers
+minecraft:barrel
+permList
+§aWilderness
+§2Faction Claim
+§cEnemy Claim
+§6War Claim
+§7Hub
+minecraft:black_shulker_box
+minecraft:blue_shulker_box
+minecraft:brown_shulker_box
+minecraft:cyan_shulker_box
+minecraft:gray_shulker_box
+minecraft:green_shulker_box
+minecraft:light_blue_shulker_box
+minecraft:lime_shulker_box
+minecraft:magenta_shulker_box
+minecraft:orange_shulker_box
+minecraft:pink_shulker_box
+minecraft:purple_shulker_box
+minecraft:red_shulker_box
+minecraft:undyed_shulker_box
+minecraft:white_shulker_box
+minecraft:yellow_shulker_box
+minecraft:potion
+minecraft:splash_potion
+minecraft:lingering_potion
+minecraft:enchanted_book
+backpacks
+src:backpack
+bpLore
+Items: $amount/45
+kit
+kits
+playerkit
+playerkits
+pk
+Opens the Kits menu.
+minecraft:nether_star
+launchpad
+jumppad
+jp
+lp
+Opens the creator launchpad menu.
+Mob Stacker
+ShopUI
+JobsUI
+CEnchants
+PVPEssentials
+ProtectionStones
+VeinCapitator
+WorldBorder
+FormBuilder
+MineBuilder
+InvSee
+LandClaims
+DailyReward
+AuctionHouse
+MagicCrates
+MinesGame
+MusicBox
+newFactions
+Backpacks
+PlayerKits
+LaunchPads
+ChestBuilder
+Quests
+serverURL
+http://localhost:5056
+errors
+Identificador
+§l§bVEX >>§r
+prefix
+-
+endstone
+pingFeature
+customItems
+otherPrefixes
+https://discord.gg/tECQYc3C7E
+timeZone
+serverName
+VEX - SMP
+chatBot
+maxHomes
+homeDims
+instaCollect
+doubleDoors
+snowballBounce
+censorshipBypass
+protectedZones
+spawnTP
+blockedDimensions
+chatRanks
+chatEmojis
+chatCooldown
+chatFormat
+§7$rank §7| $player $hour: §7$msg
+defaultRank
+§bMember
+antiASCII
+bannedWords
+holoDamage
+holoItems
+itemStacker
+customNameTag
+nameTagFormat
+$player
+defaultNameColor
+§7
+adminMenu
+AdminTag
+antiAfk
+antiAfkTime
+antiAfkMessage
+AFK for too long
+currencySymbol
+Welcomes
+newPlayerForm
+farewells
+leaveMsg
+$player has left the server. The void he has left will be filled by a chicken!
+JavaBowDing
+JavaCriticalHit
+rudeMode
+TPA_Delay
+tpDelayParticle1
+minecraft:critical_hit_emitter
+tpDelayParticle2
+minecraft:end_chest
+homeTP_Delay
+repairCost
+smeltCost
+BanMSG
+Hey $player, You are banned from the server | \nBy: $admin | \nDate of ban: $date | \nReason: $reason | \nExpires: $time
+hangmanRewards
+scoreboard players add @s money 100
+platforms
+devices
+dimensions
+Utility
+plugins
+discordBridge
+joinstart
+plrStart
+logs
+animationFrames
+§b§f>§b--------------§f<§b
+§b-§f>§b------------§f<§b-
+§b--§f>§b----------§f<§b--
+§b---§f>§b--------§f<§b---
+§b----§f>§b------§f<§b----
+§b-----§f>§b----§f<§b-----
+§b------§f>§b--§f<§b------
+§b-------§f>§b§f<§b-------
+§b------§f<§b--§f>§b------
+§b-----§f<§b----§f>§b-----
+§b----§f<§b------§f>§b----
+§b---§f<§b--------§f>§b---
+§b--§f<§b----------§f>§b--
+§b-§f<§b------------§f>§b-
+§b§f<§b--------------§f>§b
+fill
+typeId
+minecraft:cow
+displayName
+Cow
+minecraft:sheep
+Sheep
+minecraft:pig
+Pig
+minecraft:bee
+Bee
+minecraft:endermite
+Endermite
+minecraft:chicken
+Chicken
+minecraft:rabbit
+Rabbit
+minecraft:llama
+Llama
+minecraft:trader_llama
+minecraft:ocelot
+Ocelot
+minecraft:bat
+Bat
+minecraft:mooshroom
+Mooshroom
+minecraft:turtle
+Turtle
+minecraft:cod
+Cod
+minecraft:salmon
+Salmon
+minecraft:tropicalfish
+Tropicalfish
+minecraft:frog
+Frog
+minecraft:goat
+Goat
+minecraft:phantom
+Phantom
+minecraft:squid
+Squid
+minecraft:glow_squid
+Glow Squid
+minecraft:pufferfish
+Pufferfish
+minecraft:tadpole
+Tadpole
+minecraft:wither
+minecraft:polar_bear
+Polar Bear
+Vaca
+Oveja
+Cerdo
+Abeja
+Endermita
+Pollo
+Conejo
+Ocelote
+Murcielago
+Champiñaca
+Tortuga
+Bacalao
+Pez Tropical
+Rana
+Cabra
+Fantasma
+Calamar
+Calamar Brillante
+Pez Globo
+Renacuajo
+Oso Polar
+set1_name
+set2_name
+set3_name
+set4_name
+Reward 4
+set5_name
+Reward 5
+set6_name
+Reward 6
+set7_name
+Reward 7
+set8_name
+Reward 8
+set9_name
+Reward 9
+set10_name
+Reward 10
+key1_name
+Common Crate Key
+key2_name
+Rare Crate Key
+key3_name
+Legendary Crate Key
+key4_name
+Crate Key 4
+key5_name
+Crate Key 5
+key6_name
+Crate Key 6
+key7_name
+Crate Key 7
+key8_name
+Crate Key 8
+key9_name
+Crate Key 9
+key10_name
+Crate Key 10
+§fIron Ore§r
+amount
+line 1 of lore
+line 2 of lore
+and so on
+Dirt
+Better Luck next time!
+minecraft:dirt
+foil
+give @s dirt 64
+say I got Dirts!
+summon fireworks_rocket
+§fCoal§r
+minecraft:coal
+Good coal for a BBQ!
+includeCommands
+summon chicken
+playsound random.levelup @s
+§fGold Ore§r
+Crate Key
+§fCONGRATS! YOU GOT A KEY!§r
+je:key1
+give @s je:key1
+§fRedstone Dust§r
+minecraft:redstone
+§fLapis Lazuli§r
+minecraft:lapis_lazuli
+§fIron Ingot§r
+minecraft:iron_ingot
+§fGold Ingot§r
+minecraft:gold_ingot
+§fBucket§r
+minecraft:bucket
+§fBread§r
+minecraft:bread
+§fLeather§r
+minecraft:leather
+§7Coal§r
+§eGolden Apple§r
+minecraft:golden_apple
+§eGold Ingot§r
+§bDiamond§r
+minecraft:diamond
+§bEmerald§r
+minecraft:emerald
+§6Netherite Ingot§r
+minecraft:netherite_ingot
+§6Dirty Wooden Axe
+minecraft:wooden_axe
+§6Weak Wooden Sword
+minecraft:wooden_sword
+enchantment
+sword
+enchantAmount
+level
+§dSuperior Netherite Sword
+minecraft:netherite_sword
+hasEnchantment
+sharpness
+§bOP Diamond Sword
+minecraft:diamond_sword
+fire aspect
+§cFlaming Iron Sword
+minecraft:iron_sword
+armor
+§3Enchanted Book
+§eLucky Chestplate
+minecraft:diamond_chestplate
+§9Block Of Diamond
+minecraft:diamond_block
+5
+2
+Proteccion 4
+§fFelicidades! Conseguiste libro protección 4!§r
+structure load prote4 ~~1~
+Diamond Boots
+§fCONGRATS! YOU GOT Diamond Boots!§r
+minecraft:diamond_boots
+structure load espinas3 ~ ~ ~
+structure load respiracion3 ~ ~ ~
+structure load agilidad3 ~ ~ ~
+structure load afinidad1 ~ ~ ~
+structure load afilado5 ~ ~ ~
+structure load derribar2 ~ ~ ~
+structure load reparacion1 ~ ~ ~
+structure load igneo2 ~ ~ ~
+structure load infinidad1 ~ ~ ~
+structure load saqueo3 ~ ~ ~
+structure load eficiencia5 ~ ~ ~
+structure load irrompible3 ~ ~ ~
+structure load sedoso1 ~ ~ ~
+structure load fortuna3 ~ ~ ~
+structure load puñetazo ~ ~ ~
+structure load llama1 ~ ~ ~
+structure load poder5 ~ ~ ~
+give @s je:key6
+structure load totem1 ~ ~ ~
+structure load manzanaoro8 ~ ~ ~
+structure load manzanaop1 ~ ~ ~
+structure load xp16 ~ ~ ~
+structure load enderpearl8 ~ ~ ~
+structure load plantilla1 ~ ~ ~
+structure load cohetes16 ~ ~ ~
+structure load netherite1 ~ ~ ~
+structure load spawner1 ~ ~ ~
+structure load head1 ~ ~ ~
+structure load shulker2 ~ ~ ~
+structure load zanahoria16 ~ ~ ~
+structure load palo5 ~ ~ ~
+give @s je:key7 
+structure load casco1 ~ ~ ~
+structure load pechera1 ~ ~ ~
+structure load pantalones1 ~ ~ ~
+structure load botas1 ~ ~ ~
+structure load espada1 ~ ~ ~
+structure load acha1 ~ ~ ~
+structure load pico1 ~ ~ ~
+structure load pala1 ~ ~ ~
+structure load arco1 ~ ~ ~
+structure load escudo1 ~ ~ ~
+structure load elitras1 ~ ~ ~
+give @s je:key8
+structure load prote8 ~ ~ ~
+structure load filo8 ~ ~ ~
+structure load caidapluma8 ~ ~ ~
+structure load saqueo5 ~ ~ ~
+structure load eficiencia8 ~ ~ ~
+structure load irrompible8 ~ ~ ~
+structure load fortuna8 ~ ~ ~
+give @s je:key9
+structure load kit1 ~ ~ ~
+structure load kit2 ~ ~ ~
+structure load kit3 ~ ~ ~
+structure load kit4 ~ ~ ~
+Quick
+event
+je:animation0
+Vortex
+je:animation1
+Showcase
+je:animation2
+No Halo
+je:halo0
+Flame
+je:halo1
+Blue Flame
+je:halo2
+Happy Green
+je:halo3
+Snow
+je:halo4
+Enchant Characters
+je:halo5
+Stars
+je:halo6
+RBG
+je:halo7
+Green Spiral
+je:halo8
+Blue Spiral
+je:halo9
+Red Spiral
+je:halo10
+Yellow Spiral
+je:halo11
+Purple Spiral
+je:halo12
+Orange Spiral
+je:halo13
+Cyan Spiral
+je:halo14
+Magenta Spiral
+je:halo15
+Discord Spiral
+je:halo16
+Pink Spiral
+je:halo17
+Snow Storm
+je:halo18
+rewardnames
+keynames
+set1
+set2
+set3
+set4
+set5
+set6
+set7
+set8
+set9
+set10
+Animations
+Particles
+minecraft:stone
+minecraft:deepslate
+minecraft:cobblestone
+minecraft:ancient_debris
+minecraft:creaking
+minecraft:breeze
+minecraft:bogged
+minecraft:panda
+minecraft:parrot
+minecraft:cat
+minecraft:axolotl
+minecraft:dolphin
+minecraft:fox
+minecraft:wolf
+minecraft:creeper
+minecraft:warden
+minecraft:skeleton
+minecraft:stray
+minecraft:zombie_villager
+minecraft:wither_skeleton
+minecraft:spider
+minecraft:witch
+minecraft:enderman
+minecraft:piglin
+minecraft:piglin_brute
+minecraft:zoglin
+minecraft:zombie_pigman
+minecraft:magma_cube
+minecraft:blaze
+minecraft:guardian
+minecraft:elder_guardian
+minecraft:drowned
+minecraft:husk
+minecraft:ghast
+minecraft:shulker
+minecraft:vindicator
+minecraft:evocation_illager
+minecraft:ravager
+minecraft:ender_dragon
+minecraft:hoglin
+minecraft:cave_spider
+minecraft:slime
+minecraft:vex
+minecraft:allay
+minecraft:silverfish
+minecraft:wood
+minecraft:warped_stem
+minecraft:crimson_stem
+minecraft:planks
+minecraft:carrots
+maxState
+minecraft:wheat
+minecraft:potatoes
+minecraft:beetroot
+minecraft:tropical_fish
+Mobs
+Wood
+tableName
+fetch
+QUEUE
+onLoadCallback
+forEach
+resetStorage
+getDynamicPropertyIds
+filter
+startsWith
+db_
+setDynamicProperty
+getDynamicProperty
+number
+warn
+[DATABASE]: DB: 
+, has improper setup! Resetting data.
+_
+string
+[DATABASE]: When fetching: db_
+, improper data was found.
+parse
+addQueueTask
+saveData
+stringify
+match
+length
+entries
+onLoad
+getDBS
+:
+set
+Data tried to be set before load!
+setMany
+Data not loaded! Consider using `setMany` after loading the data.
+keys
+deleteMany
+Data not loaded! Consider using `deleteMany` after loading the data.
+delete
+collection
+stack
+get
+Data not loaded! Consider using `getAsync` instead!
+getSync
+getMany
+getManySync
+Data not loaded! Consider using `keysSync` instead!
+keysSync
+allKeys
+allKeysF
+\n
+values
+Data not loaded! Consider using `valuesSync` instead!
+valuesSync
+has
+Data not loaded! Consider using `hasSync` instead!
+hasSync
+find
+findMany
+Data not loaded! Consider using `collectionSync` instead!
+collectionSync
+clear
+getKeyByValue
+allTables
+startDB
+MSmobs
+JUxp
+MCcrates
+VEX Database => Stored: 
+getDynamicPropertyTotalByteCount
+toFixed
+kb.
+apply
+toString
+search
+(((.+)+)+)+$
+constructor
+getAllPlayers
+isValid
+from
+setPrototypeOf
+defineProperties
+getOwnPropertyDescriptors
+getPrototypeOf
+afterEvents
+playerSpawn
+subscribe
+playerLeave
+getActivePlayers
+§₹§b$nombre\n§₹§7§l-=[§b$cantidad§7]=-
+Bienvenido de vuelta $player! pasala bien.
+$player es un nuevo usuario! Demosle una calida bienvenida.
+Mi Servidor
+\nBienvenido $player a mi nuevo servidor\nSigue las reglas!\n\nReglas:\n1- No Hacks...\n\nDiviertete!\n\n\n
+Aceptar
+Consola
+Fecha de entrada:
+$fecha
+§l§bSubastas§r\n§i[ Clic para ver ]
+Obtuviste $1000 de dinero :D
+Obtuviste 5 diamantes :D
+tag @s add rank:Heroe
+Obtuviste un kit! y el rango Heroe :D
+§lSpawn§r\n§8[§b§oClic para ir§r§8]§r
+§lMinas§r\n§8[§b§oClic para ir§r§8]§r
+Minas
+§lTienda§r\n§8[§b§oClic para ir§r§8]§r
+Tienda
+§lCrates§r\n§8[§b§oClic para ir§r§8]§r
+§lSurvival§r\n§8[§b§oClic para ir§r§8]§r
+ Hola $player, Que te gustaria hacer?\n\n
+\n§b* §7Nombre:§b $nombre\n§b* §7Rango: $rank\n§b* §7Dinero:§b $$dinero\n§b* §7Banco:§b $$banco\n§b* §7Trabajo:§b $trabajo\n§b* §7Nivel:§b $nivel\n§b* §7XP:§b $xp §7/§3 $maxxp\n§b* §7Kills:§b $kills\n§b* §7Muertes:§b $muertes\n§b* §7KDR:§b $kdr\n§b* §7Se unio:\n  §b$tiempo\n\n
+ Hey $player a donde te gustaria ir?
+VEX KIT-PVP
+\n§b§l   $titulo§r\n§7      $fecha §r\n\nCPS: $cps    TPS: $tps\n$barra\n§b* §rNombre: §b$nombre\n§b* §rEn linea: §b$online\n§b* §rRango: $rank\n§b* §rFaccion: §b$facname\n\n§b* §rDinero: §a$$dinero\n§b* §rNivel: §b$nivel\n§b* §rXP: §b$xp §7/§3 $maxxp\n  §rKills: §b$kills   §rKDR: §b$kdr\n§b* §rCombate: §c$clog§7s\n\n§b* §rMiembros: §b$miembros§r\n$barra\n
+§e§o[ §6x$cantidad §6$mob §o§e]
+§7Desempleado
+Minero
+Cazador
+Leñador
+Granjero
+Pescador
+§l§6SUBISTE DE NIVEL!§r§7 [§6§l$lvldown§r§7] -> [§c§l$lvlup§r§7] §a+$$dinero
+
+
+
+
+
+
+
+godstrike
+petrify
+clarity
+mainES
+[Modo Encantamiento] §7Clic derecho en un item para usar: §b$enchant
+§r§9Dueño: §o§c$player
+§r§9Rareza:§o$rarity
+enable
+§cHas entrado en combate, si sales del realm mueres.
+§aHas salido de combate!
+Piedra Pequeña
+Piedra Mediana
+Piedra Grande
+Mega Piedra
+Piedra Jumbo
+Piedra Rey
+Piedra Emperador
+piedra
+piedras
+Compra piedras únicas para proteger tu tierra. Argumentos: <§amanage§b | §aclear§b> (Admin)
+§6Dueño: §e$name\n§6Piedra: §e$stone\n§6Nivel: §e$tier\n§6Radio: §e$ratio\n§6$date
+§7Estas muy §ccerca §7del §cborde del mundo§7.
+Abre el menu de creacion de minas.
+Abre el menu de Ver Invertarios.
+Abre el menu de Parcelas.
+Abre el menu de Recompensas Diarias.
+§bRecompensa Diaria\n§eTiempo restante:\n§a$hrs§7h §e: §a$mins§7m §e: §a$seconds§7s
+Recompensa Diaria
+Conéctese todos los días y obtenga su recompensa diaria!
+Abre el menu de Subastas.
+CASA DE SUBASTAS
+\n§7> Abrir <
+§6$cantidad§rx §e$recompensa§r
+Abre el menu de Tumbas.
+§l§c §8>> §r§fMoriste en X:§c$x§f, Y:§c$y§f, Z:§c$z§f, se creó una tumba que durara §c3 §fhoras
+§r§c-=[ Obituario ]=-
+§7Nombre: $player
+§7Causa: $cause
+§7Fecha: $date
+§7Objetos: $items
+§7Niveles: $levels
+§7Mundo: $world
+Empieza un juego de Minas. Argumentos: §b<§aplay §b| §ainfo§b>
+MINAS
+Empieza un juego de Blackjack. Argumentos: §b<§aplay §b| §ainfo§b>
+Empieza un juego de Torres. Argumentos: §b<§aplay §b| §ainfo§b>
+TORRES
+§aReproduce la canción que quieras!
+chunkBorder
+Objetos: $amount/45
+Abre el menu de creacion de launchpads.
+joinLogs
+commandLogs
+VEX ES - SMP
+§7$rank §7| $player $hora: §7$msg
+§bMiembro
+Expulsado por inactividad
+$player ha dejado el servidor. ¡El vacío que ha dejado será llenado por un pollo!
+Hey $player, Estas baneado del server | \nPor: $admin | \nFecha del baneo: $fecha | \nRazon: $razon | \nExpira: $tiempo
+@minecraft/server-ui
+form
+setTitle
+setBody
+body
+addHeader
+header
+addDivider
+divider
+addLabel
+label
+addButton
+send
+forceShow
+then
+catch
+show
+UserBusy
+cancelationReason
+addInput
+defaultValue
+textField
+addDropdown
+defaultValueIndex
+dropdown
+addSlider
+[Forms UI Slider] Error: el valor mínimo no puede ser mayor que el valor máximo.
+slider
+valueStep
+addToggle
+toggle
+addSubmit
+submitButton
+Submit
+setButton1
+button2
+setButton2
+button1
+AmbientBasaltDeltasAdditions
+ambient.basalt_deltas.additions
+AmbientBasaltDeltasLoop
+ambient.basalt_deltas.loop
+AmbientBasaltDeltasMood
+ambient.basalt_deltas.mood
+AmbientCandle
+ambient.candle
+AmbientCave
+ambient.cave
+AmbientCrimsonForestAdditions
+ambient.crimson_forest.additions
+AmbientCrimsonForestLoop
+ambient.crimson_forest.loop
+AmbientCrimsonForestMood
+ambient.crimson_forest.mood
+AmbientNetherWastesAdditions
+ambient.nether_wastes.additions
+AmbientNetherWastesLoop
+ambient.nether_wastes.loop
+AmbientNetherWastesMood
+ambient.nether_wastes.mood
+BookPageTurn
+item.book.page_turn
+AmbientSoulSandValleyAdditions
+ambient.soulsand_valley.additions
+AmbientSoulSandValleyLoop
+ambient.soulsand_valley.loop
+AmbientSoulSandValleyMood
+ambient.soulsand_valley.mood
+AmbientWarpedForestAdditions
+ambient.warped_forest.additions
+AmbientWarpedForestLoop
+ambient.warped_forest.loop
+AmbientWarpedForestMood
+ambient.warped_forest.mood
+AmbientWeatherLightningImpact
+ambient.weather.lightning.impact
+AmbientWeatherRain
+ambient.weather.rain
+AmbientWeatherThunder
+ambient.weather.thunder
+ArmorEquipChain
+armor.equip_chain
+ArmorEquipDiamond
+armor.equip_diamond
+ArmorEquipGeneric
+armor.equip_generic
+ArmorEquipGold
+armor.equip_gold
+ArmorEquipIron
+armor.equip_iron
+ArmorEquipLeather
+armor.equip_leather
+ArmorEquipNetherite
+armor.equip_netherite
+BalloonPop
+balloon.pop
+BeaconActivate
+BeaconAmbient
+beacon.ambient
+BeaconDeactivate
+BeaconPower
+BlockBambooBreak
+block.bamboo.break
+BlockBambooFall
+block.bamboo.fall
+BlockBambooHit
+block.bamboo.hit
+BlockBambooPlace
+block.bamboo.place
+BlockBambooStep
+block.bamboo.step
+BlockBambooSaplingBreak
+block.bamboo_sapling.break
+BlockBambooSaplingPlace
+block.bamboo_sapling.place
+BlockBarrelClose
+block.barrel.close
+BlockBarrelOpen
+block.barrel.open
+BlockBeehiveDrip
+block.beehive.drip
+BlockBeehiveEnter
+block.beehive.enter
+BlockBeehiveExit
+block.beehive.exit
+BlockBeehiveShear
+block.beehive.shear
+BlockBeehiveWork
+block.beehive.work
+BlockBellHit
+block.bell.hit
+BlockBlastFurnaceFireCrackle
+block.blastfurnace.fire_crackle
+BlockBowHit
+block.bowhit
+BlockCampfireCrackle
+block.campfire.crackle
+BlockCartographyTableUse
+block.cartography_table.use
+BlockChorusFlowerDeath
+block.chorusflower.death
+BlockChorusFlowerGrow
+block.chorusflower.grow
+BlockClick
+block.click
+BlockComposterEmpty
+block.composter.empty
+BlockComposterFill
+block.composter.fill
+BlockComposterFillSuccess
+block.composter.fill_success
+BlockComposterReady
+block.composter.ready
+BlockEndPortalSpawn
+block.end_portal.spawn
+BlockEndPortalFrameFill
+block.end_portal_frame.fill
+BlockFalsePermissions
+block.false_permissions
+NoteBass
+note.bass
+BlockFurnaceLit
+block.furnace.lit
+BlockGrindstoneUse
+block.grindstone.use
+BlockItemFrameAddItem
+block.itemframe.add_item
+BlockItemFrameBreak
+block.itemframe.break
+BlockItemFramePlace
+block.itemframe.place
+BlockItemFrameRemoveItem
+block.itemframe.remove_item
+BlockItemFrameRotateItem
+block.itemframe.rotate_item
+BlockLanternBreak
+block.lantern.break
+BlockLanternFall
+block.lantern.fall
+BlockLanternHit
+block.lantern.hit
+BlockLanternPlace
+block.lantern.place
+BlockLanternStep
+block.lantern.step
+BlockLoomUse
+block.loom.use
+BlockScaffoldingBreak
+block.scaffolding.break
+BlockScaffoldingClimb
+block.scaffolding.climb
+BlockScaffoldingFall
+block.scaffolding.fall
+BlockScaffoldingHit
+block.scaffolding.hit
+BlockScaffoldingPlace
+block.scaffolding.place
+BlockScaffoldingStep
+block.scaffolding.step
+BlockSmokerSmoke
+block.smoker.smoke
+BlockStonecutterUse
+block.stonecutter.use
+BlockSweetBerryBushBreak
+block.sweet_berry_bush.break
+BlockSweetBerryBushHurt
+block.sweet_berry_bush.hurt
+BlockSweetBerryBushPick
+block.sweet_berry_bush.pick
+BlockSweetBerryBushPlace
+block.sweet_berry_bush.place
+BlockTurtleEggBreak
+block.turtle_egg.break
+BlockTurtleEggCrack
+block.turtle_egg.crack
+BlockTurtleEggDrop
+block.turtle_egg.drop
+BloomSculkCatalyst
+bloom.sculk_catalyst
+BottleDragonBreath
+bottle.dragonbreath
+BreakAmethystBlock
+break.amethyst_block
+BreakAmethystCluster
+break.amethyst_cluster
+BreakAzalea
+break.azalea
+BreakBigDripleaf
+break.big_dripleaf
+BreakCalcite
+break.calcite
+BreakDirtWithRoots
+break.dirt_with_roots
+BreakDripstoneBlock
+break.dripstone_block
+randomAnvilBreak
+random.anvil_break
+randomAnvilLand
+random.anvil_land
+randomAnvilUse
+random.anvil_use
+randomBow
+random.bow
+randomBowHit
+random.bowhit
+randomBreak
+random.break
+randomBurp
+random.burp
+randomChestClosed
+random.chestclosed
+randomChestOpen
+random.chestopen
+randomClick
+random.click
+randomDoorClose
+random.door_close
+randomDoorOpen
+random.door_open
+randomDrink
+random.drink
+randomDrinkHoney
+random.drink_honey
+randomEat
+random.eat
+randomEnderChestClosed
+random.enderchestclosed
+randomEnderChestOpen
+random.enderchestopen
+randomExplode
+randomFizz
+randomFuse
+random.fuse
+randomGlass
+random.glass
+randomHurt
+random.hurt
+randomLevelUp
+randomOrb
+randomPop
+random.pop
+randomPop2
+random.pop2
+randomPotionBrewed
+random.potion.brewed
+randomScreenshot
+random.screenshot
+randomShulkerBoxClosed
+random.shulkerboxclosed
+randomShulkerBoxOpen
+random.shulkerboxopen
+randomSplash
+random.splash
+randomSwim
+random.swim
+randomToast
+random.toast
+randomTotem
+random.totem
+mobEndermenPortal
+mob.endermen.portal
+mobGhastFireball
+mob.ghast.fireball
+§lMOB STACKER
+§lMain\n§r§7[ §o§bClick to Setup§r §7]
+§lAdd Mobs\n§r§7[ §o§bClick to Add§r §7]
+§lEdit Mobs\n§r§7[ §o§bClick to Edit§r §7]
+§lRemove Mobs\n§r§7[ §o§bClick to Remove§r §7]
+canceled
+selection
+§lADD MOBS
+Entity ID:
+Display Name:
+formValues
+replace
+some
+playSound
+sendMessage
+ §r§cEntity ID §e\'
+\'§c already exists in the list.
+pitch
+ §r§dMob successfully added!
+§lEDIT MOBS
+Mobs:
+ §r§dMob successfully updated!
+§lREMOVE MOBS
+splice
+ §r§dMob successfully removed!
+§lMOB STACKER MAIN
+Enabled
+Max Stack
+Stack Radius
+Hologram:\nYou can use these placeholders: $amount and $mob.
+\x5cn
+ §r§dMob Stacker §asettings successfully saved!
+isVec3
+__proto__
+prototype
+magnitude
+sqrt
+normalize
+cross
+dot
+angleBetween
+acos
+subtract
+add
+multiply
+floor
+projection
+rejection
+reflect
+lerp
+distance
+isArray
+sort
+inZone
+up
+down
+right
+left
+forward
+backward
+zero
+normalized
+<
+, 
+>
+TheEnd
+now
+runInterval
+round
+reduce
+3ojoJRHk/f11rzY9bdXxfwMX2OWvf8+rJU6D+bX5m31DhbWmKzcbOs4h77n4tZnEwtvowoK9pln7f80C/qsYjMrMD5lxsjc8L98RAbJR2UQ=
+split
+reverse
+slice
+random
+xxxxxxxxxxxxxxx
+plrOnline
+j
+Online
+joinDate
+levelm
+u
+crypto
+getRandomValues
+mixIn
+assign
+clone
+constructo
+r
+buffer
+byteOffset
+byteLength
+sigBytes
+concat
+clamp
+ceil
+call
+substr
+fromCharCode
+charCodeAt
+Malformed UTF-8 data
+_minBufferSize
+reset
+_data
+_nDataBytes
+_append
+_process
+_doProcessBlock
+blockSize
+cfg
+_createHelper
+finalize
+_createHmacHelper
+_doReset
+update
+_doFinalize
+_hasher
+_oKey
+_iKey
+_map
+charAt
+_reverseMap
+indexOf
+ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=
+abs
+sin
+_hash
+keySize
+hasher
+iterations
+compute
+_xformMode
+_key
+createEncryptor
+_ENC_XFORM_MODE
+createDecryptor
+_DEC_XFORM_MODE
+encrypt
+decrypt
+process
+ivSize
+_cipher
+_iv
+Encryptor
+Decryptor
+_prevBlock
+processBlock
+encryptBlock
+decryptBlock
+pad
+unpad
+mode
+padding
+_mode
+__creator
+formatter
+ciphertext
+salt
+key
+iv
+algorithm
+_parse
+kdf
+_nRounds
+_keyPriorReset
+_keySchedule
+_invKeySchedule
+_doCryptBlock
+compactDuration
+fullDuration
+avoidDuration
+Value is not a string or a number
+. Value = 
+An unknown error has occured.
+FB627AE4462B2469ACD398074CE0F235
+unit
+week
+long
+%vex.time.week
+long_plural
+%vex.time.week_plural
+duration
+day
+%vex.time.day
+%vex.time.day_plural
+hour
+%vex.time.hour
+%vex.time.hour_plural
+minute
+%vex.time.minute
+%vex.time.minute_plural
+second
+%vex.time.second
+%vex.time.second_plural
+ms
+%vex.time.ms
+%vex.time.ms_plural
+toLowerCase
+includes
+sign
+ 
+object
+00000000000000000000000000000000
+toUpperCase
+hU1uZH8Sr/iJu847Gufj9g==
+C
+CC
+CCC
+CD
+D
+DC
+DCC
+DCCC
+CM
+X
+XX
+XXX
+XL
+L
+LX
+LXX
+LXXX
+XC
+I
+II
+III
+IV
+V
+VI
+VII
+VIII
+IX
+pop
+M
+location
+spawnEntity
+vex:holo
+applyImpulse
+69TMtMBMmpb/1DvoQ1keTg==
+§aOnline
+ Ago
+§7No online status.
+getComponent
+componentId
+container
+setLore
+keepOD
+dmg
+hasComponent
+damage
+ce
+maxAmount
+CE
+enchantments
+addEnchantment
+type
+addItem
+none
+getSlot
+setItem
+K
+B
+T
+P
+E
+Z
+Y
+§a
+w8uZbSAKJp84GPKFkDdABw==
+0.0
+,
+$ip
+$hostname
+$ping
+$latency
+$device
+$dispositivo
+$platform
+$plataforma
+$level
+$nivel
+$hour
+$hora
+$rank
+$rango
+$jugador
+$job
+$trabajo
+$faction
+$faccion
+$kstreak
+$racha
+$deaths
+$muertes
+$bank
+$banco
+$time
+$tiempo
+$name
+$nombre
+$money
+$dinero
+$members
+$miembros
+$title
+$titulo
+$bars
+$barra
+$amount
+$cantidad
+$reason
+$razon
+$reward
+$recompensa
+$hp
+$salud
+$stone
+$piedra
+$ratio
+$radio
+$safe
+$seguro
+$maxxp
+$xpmaxima
+*
+/
+(
+)
+\\$&
+|
+gi
+KJ2KFnVzt9lY+5OCGIaqhg==
+getScore
+Objective 
+ not found
+setScore
+scoreboardIdentity
+getParticipants
+getObjective
+addScore
+error
+Y5djJeXpCeaJdBce/jURfQ==
+minecraft:inventory
+size
+getItem
+%vex.ac.ban.perma
+getTimezoneOffset
+getHours
+getMinutes
+PM
+AM
+getMonth
+getDate
+getFullYear
+0
+mrvePYjesIwt7SpiQsflTg==
+]|"[^"]*"|
+]*
+trim
+short
+W
+Week
+Day
+H
+Hour
+Minute
+S
+Second
+MS
+Millisecond
+s
+Title is required
+colors
+Colors must be an array
+Animation type is required
+Index map is required
+toLocaleLowerCase
+animate
+shine
+blink
+§r
+particle
+spawnParticle
+propertyId
+minecraft:is_tamed
+exclude
+getEntities
+excludeTypes
+minecraft:item
+maxDistance
+excludeNames
+propertyOptions
+getTags
+rank:
+clientSystemInfo
+Bot
+§lMINER
+§lAdd Blocks\n§r§7[ §o§bClick to Add§r §7]
+§lEdit Blocks\n§r§7[ §o§bClick to Edit§r §7]
+§lRemove Blocks\n§r§7[ §o§bClick to Remove§r §7]
+§lADD BLOCKS
+Block ID:
+XP Amount:
+1
+$-$
+offlineActor
+4fpoBIeNF25GDusu6RVNjg==
++rSGCHfBGFrtTQziU/t0ng==
+p
+d
+date
+ME2PYrib6O9VQPr9cTR4hQ==
+ §r§cBlock ID §e\'
+ §r§dBlock successfully added!
+§lEDIT BLOCKS
+Blocks:
+ §r§dBlock successfully updated!
+§lREMOVE BLOCKS
+ §r§dBlock successfully removed!
+§lHUNTER
+Mob ID:
+ §r§cMob ID §e\'
+§lWOODS
+§lAdd Woods\n§r§7[ §o§bClick to Add§r §7]
+§lEdit Woods\n§r§7[ §o§bClick to Edit§r §7]
+§lRemove Woods\n§r§7[ §o§bClick to Remove§r §7]
+§lADD WOOD
+Wood Block ID:
+ §r§cBlock ID §e\x27
+ §r§dWood successfully added!
+§lEDIT WOODS
+Wood Blocks:
+ §r§dWood successfully updated!
+§lREMOVE WOOD
+ §r§dWood successfully removed!
+§lFISHERMAN
+§lAdd Fish\n§r§7[ §o§bClick to Add§r §7]
+§lEdit Fish\n§r§7[ §o§bClick to Edit§r §7]
+§lRemove Fishes\n§r§7[ §o§bClick to Remove§r §7]
+§lADD FISH
+Fish ID:
+ §r§cFish ID §e\'
+\x27§c already exists in the list.
+ §r§dFish successfully added!
+§lEDIT FISHES
+FISHES:
+ §r§dFish successfully updated!
+§lREMOVE FISH
+ §r§dFish successfully removed!
+§lFARMER
+§lAdd Crop\n§r§7[ §o§bClick to Add§r §7]
+§lEdit Crop\n§r§7[ §o§bClick to Edit§r §7]
+§lRemove Crops\n§r§7[ §o§bClick to Remove§r §7]
+§lADD CROP
+Crop ID:
+Max Growth State
+ §r§cCrop ID §e\x27
+ §r§dCrop  successfully added!
+§lEDIT CROPS
+CROPS:
+ §r§dCrop successfully updated!
+§lREMOVE CROP
+ §r§dCrop successfully removed!
+§lJOBS UI
+§lMiner\n§r§7[ §o§bClick to View§r §7]
+§lHunter\n§r§7[ §o§bClick to View§r §7]
+§lLumberjack\n§r§7[ §o§bClick to View§r §7]
+§lFarmer\n§r§7[ §o§bClick to View§r §7]
+§lFisherman\n§r§7[ §o§bClick to View§r §7]
+§lJOBS UI MAIN
+Unemployed Tag
+Money per Level
+1000
+Multiplied Reward (percentage)
+Miner Tag
+Hunter Tag
+Lumberjack Tag
+Farmer Tag
+Fisherman Tag
+Level Up Message\nPlaceholders: $lvldown, $lvlup, $money.
+Commands per Level
+give @s diamond 1, say Nicee, -suicide
+ §r§dJobs §asettings successfully saved!
+ §r§cMoney per Level needs to be a valid number.
+§lCEnchants
+§l§dMain Settings
+§l§dEnable/Disable Enchants
+§lCEnchants MAIN
+Language
+§₹§lEnglish
+§₹§lSpanish
+Auto Enchant
+Book Enchanting
+Upgrade Enchantments
+Enchant Mode Message:
+Lore Format:
+§r§9Rarity: §o$rarity\\n §7---------------
+§r§9Rarity: §o$rarity
+Common Rarity Display:
+Common Rarity Chance
+0.9
+Uncommon Rarity Display:
+Uncommon Rarity Chance
+0.4
+Rare Rarity Display:
+Rare Rarity Chance
+0.2
+Epic Rarity Display:
+Epic Rarity Chance
+0.1
+Legendary Rarity Display:
+Legendary Rarity Chance
+0.05
+Mythic Rarity Display:
+Mythic Rarity Chance
+0.02
+God Rarity Display:
+God Rarity Chance
+0.01
+ §r§dCustom Enchantments §asettings successfully saved!
+§lENABLE/DISABLE CEnchants
+Rocket
+Implants
+Tank
+Angelic
+Execute
+Enlightened
+Drunk
+Bleeding
+Dodge
+Dash
+Fat
+Silence
+Ghost
+Revival
+Springs
+Radioactive
+Valiant
+Dizzy
+Freeze
+Savior
+Gears
+Zomboid
+Hunger
+Balloon
+Vampire
+Tornado
+Experienced
+Immortality
+Sweeping Edge
+Frost Blast
+Fire Thorns
+Stealer
+Direct Impact
+Wind Charge
+Evocator
+Evocation
+Creeper
+Honeycomb
+Earthquake
+ §r§dEnchantments §asettings successfully saved!
+§lPVPEssentials MAIN MENU
+§lMain Settings\n§r§7[ §o§bClick to Setup§r §7]
+§lToggle Fast Totems\n§r§7[ §o§bClick to Setup§r §7]
+§lNo Focus\n§r§7[ §o§bClick to Setup§r §7]
+§lCPS\n§r§7[ §o§bClick to Setup§r §7]
+§lAnti Combat Log\n§r§7[ §o§bClick to Setup§r §7]
+§lCustom KB\n§r§7[ §o§bClick to Setup§r §7]
+§lEnder Pearl\n§r§7[ §o§bClick to Setup§r §7]
+§lGapple\n§r§7[ §o§bClick to Setup§r §7]
+§lEnchanted Gapple\n§r§7[ §o§bClick to Setup§r §7]
+§lPlayers Give XP\n§r§7[ §o§bClick to Setup§r §7]
+§lPlayer Give Money\n§r§7[ §o§bClick to Setup§r §7]
+§lPlayer Steal Money\n§r§7[ §o§bClick to Setup§r §7]
+§lPVPEssentials Enabled
+ §r§dPVP Essentials settings successfully saved!
+§lFast Totems Settings
+ §r§dFast Totems settings successfully saved!
+§lNo Focus Settings
+HP Regeneration
+ §r§dNo Focus settings successfully saved!
+§lCPS Settings
+Max CPS
+Weakness Duration (Seconds)
+ §r§dCPS settings successfully saved!
+§lAnti Combat Log Settings
+Cooldown (Seconds)
+In Combat Message:
+Out of Combat Message:
+Sound:
+Exit Sound:
+Only with Players
+No Elytra Flight in combat
+ §r§dAnti Combat Log settings successfully saved!
+§lCustom KB Settings
+Horizontal (Percentage)
+Vertical (Percentage)
+ §r§dCustom KB settings successfully saved!
+§lEnder Pearl Settings
+ §r§dEnder Pearl settings successfully saved!
+§lGapple Settings
+ §r§dGapple settings successfully saved!
+§lEnchanted Gapple Settings
+ §r§dEnchanted Gapple settings successfully saved!
+§lPlayers Give XP Settings
+Min XP
+Max XP
+ §r§dPlayers Give XP settings successfully saved!
+§lPlayer Give Money Settings
+Min Money
+Max Money
+ §r§dPlayer Give Money settings successfully saved!
+§lPlayer Steal Money Settings
+Min Money Percent
+Max Money Percent
+ §r§dPlayer Steal Money settings successfully saved!
+§lProtection Stones
+§lAdd Stones\n§r§7[ §o§bClick to Add§r §7]
+§lEdit Stones\n§r§7[ §o§bClick to Edit§r §7]
+§lRemove Stones\n§r§7[ §o§bClick to Remove§r §7]
+minecraft:
+§lProtectionStones Main Settings
+Auto Clear
+Valid Worlds
+overworld, nether
+Upgrade Particle
+minecraft:totem_particle, minecraft:sonic_explosion
+Upgrade Sound
+Max Stones per Player
+100
+maxStonesPerPlayer
+Stone Hologram\nPlaceholders: $name, $stone, $tier, $ratio, $date and use \\n to skip or break a line.
+Particle Borders (Causes Lag)
+Upgrade Button
+ §r§dProtection Stones§a main settings successfully saved!
+§lAdd Protection Stones
+Name
+Texture
+Block ID
+Ratio
+Tier
+Upgrade Cost
+10000
+ §r§cUpgrade Cost needs to be a valid number.
+ §r§cA stone with the selected block id already exists.
+ §r§cA stone with the selected tier already exists.
+ §r§dStone§a successfully added!
+§lEdit Stones
+Select Stone to Edit
+ §r§dStone§a successfully edited!
+§lRemove Stones
+Select Stone to Remove
+ §r§dStones§a successfully removed!
+§lFACTIONS
+§lEnable Buttons\n§r§7[ §o§bClick to Setup§r §7]
+§lAdd Containers\n§r§7[ §o§bClick to Add§r §7]
+§lRemove Containers\n§r§7[ §o§bClick to Remove§r §7]
+§lFactions Settings
+Money Score:
+Safezone Tag:
+Default Member Role:
+Default Leader Role:
+TP Delay to Base (Seconds):
+10
+Max Roles
+Lose Power by Role
+Min Name Length
+Max Name Length
+Min Description Length
+Max Description Length
+Min Role Name Length
+Max Role Name Length
+Only Players Can Make Others Lose Power
+All Players Can Give Power When Killing
+All Players Can Take Out Power When Killing
+Global Bank
+Entity Border
+Particle Border
+Only Adjacent Claims
+Max Players in a Faction
+Max Claims in a Faction
+Max Power in a Faction
+Most Power Claims
+Power Danger
+Faction Weakening
+Power Per Kill
+Power Per Death
+Power Per Hour
+Create Price (Money)
+Keep Money After Buying
+Preferences Price (Power)
+Enable Chat Messages
+Claim Check Radius
+Min Power for Claim Land
+Power Per Claim (Power)
+Money Per Claim (Money)
+Min Deposit
+Max Deposit
+10000000
+Max Withdraw
+1000000
+Bank Limit
+2000000000
+Enable Rent System
+Delete Unpaid Claims
+Use Power to pay the Rent
+rentPower
+Rent Days
+Rent Price
+ §r§dFactions settings successfully saved!
+§lFaction Buttons
+Manage
+Claim
+Remove
+Home
+Members
+Bank
+Top
+Map
+Info
+Leave
+Create
+Join
+Setup
+Allies
+Set Base
+Delete all Claims
+ §r§dFaction Buttons§a settings successfully saved!
+§lAdd Containers
+These are the containers that would be protected by the faction claims\n\nContainer ID:
+minecraft:chest
+ §r§cContainer already exists!
+ §r§dContainer§a successfully added!
+§lRemove Containers
+Select Container to Remove
+ §r§dContainer§a successfully removed!
+§lINVSEE
+§lMain Settings
+Item ID to Open the Invsee Menu:
+iminecraft:heart_of_the_sea
+Permission Tags:
+Admin, Support, Helper
+ §r§dInvSee§a main settings successfully saved!
+§lCommand Setup
+Name:
+Aliases:
+inventory, inv
+Description:
+Category:
+ §r§dInvSee§a commands configuration successfully saved!
+§lLAND CLAIM
+Currency:
+Cost for Land claim:
+Max claims per player:
+16
+TP to claim delay (Seconds):
+9
+Adjacent Claims
+Claims
+ §r§dLand claim§a main settings successfully saved!
+claim, land, lc
+ §r§dLand claim§a commands configuration successfully saved!
+§lBLACKJACK
+§lCurrencies Configuration\n§r§7[ §o§bClick to Setup§r §7]
+§lBlackJack Configuration
+Entry Language
+Minimum Bet
+Maximum Bet
+NPC ID
+NPC Name
+NPC SubName
+Animated Name
+Name Colors
+§c, §f, §f
+Victory Sound
+Defeat Sound
+Tie Sound
+ §r§dBlackJack§a configuration successfully saved!
+§lCurrencies
+§lAdd Currency\n§r§7[ §o§bClick to Add§r §7]
+§lEdit Currency\n§r§7[ §o§bClick to Edit§r §7]
+§lRemove Currency\n§r§7[ §o§bClick to Remove§r §7]
+§lAdd Currency
+Currency Name
+Currency Symbol
+Currency Objective
+ §r§dCurrency 
+ successfully added!
+ Invalid or missing BlackJack currencies configuration.
+§lEdit Currency
+Select Currency to Edit
+ Invalid selected currency.
+§lEdit 
+ Currency
+ successfully edited!
+§lRemove Currency
+Select Currency to Remove
+ successfully removed!
+§lMinesGame Configuration
+Maximum Mines
+8
+Money Divisor
+2.234
+\\n§7> Left Click <
+§d, §d, §f
+ §r§dMinesGame§a configuration successfully saved!
+Invalid or missing MinesGame perks configuration.
+§lMinesGame Perks Selection
+Select Perk to Edit
+Invalid selected perk name.
+Invalid or missing configuration for MinesGame perk: 
+ Perk
+Perk Enabled
+Cost Multiplier
+1.0
+Slot
+ §r§dMinesGame 
+ perk configuration successfully saved!
+§lMINESGAME
+§lPerks Configuration\n§r§7[ §o§bClick to Setup§r §7]
+ Invalid or missing MinesGame currencies configuration.
+§bMusicBox Configuration
+Item Menu
+Form Title
+Form Body
+Stop Button
+ §r§bMusicBox§a main settings successfully saved!
+§lAdd Song
+Icon Path
+Song Name
+§eRick Astley\\n§6Never Gonna Give You Up
+Song ID
+ §r§dSong added successfully!
+§lEdit Song
+Select Song to Edit
+§eRick Astley\x5cn§6Never Gonna Give You Up
+ §r§dSong edited successfully!
+§lRemove Song
+Select Song to Remove
+ §r§dSong removed successfully!
+§lMUSICBOX
+§lAdd Song\n§r§7[ §o§bClick to Add§r §7]
+§lEdit Song\n§r§7[ §o§bClick to Edit§r §7]
+§lRemove Song\n§r§7[ §o§bClick to Remove§r §7]
+§bDaily Reward Configuration
+Claim Hour
+Reset Day Of Week
+§bDaily Reward\x5cn§eTime left:\\n§a$hrs§7h §e: §a$mins§7m §e: §a$seconds§7s
+Daily Rewards
+Weekly Rewards
+ §r§bDaily Reward§a main settings successfully saved!
+§lAdd Daily Reward
+Commands
+Enter commands separated by commas
+give @s diamond 1, give @s apple 5
+Message
+Probability
+§cError: A reward with the same name already exists. Please choose a different name.
+ §r§dReward added successfully!
+§lSelect Reward to Edit
+Select Reward to Edit
+§lEdit Reward 
+ §r§dReward edited successfully!
+§lRemove Daily Reward
+Select Reward to Remove
+ §r§dReward removed successfully!
+§lDAILY REWARDS
+§lRewards Configuration\n§r§7[ §o§bClick to Setup§r §7]
+§lREWARDS
+§lDaily Rewards\n§r§7[ §o§bClick to Setup§r §7]
+§lWeekly Rewards\n§r§7[ §o§bClick to Setup§r §7]
+§lAdd Reward\n§r§7[ §o§bClick to Add§r §7]
+§lEdit Rewards\n§r§7[ §o§bClick to Edit§r §7]
+§lRemove Rewards\n§r§7[ §o§bClick to Remove§r §7]
+§lAdd Weekly Reward
+§lRemove Weekly Reward
+§lWEEKLY REWARDS
+§6Auction House Configuration
+§6AUCTION HOUSE
+§6,§f,§f
+Minimum Price
+Maximum Price
+1000000000
+Commission (%%)
+Max Auction Time (Hours)
+168
+Default Auction Time (Hours)
+24
+Auctions Per Player
+3
+Max Auctions
+Random Item Icons
+Show Item name instead of the Auction name
+ §r§6Auction House§a configuration successfully saved!
+§lAUCTION HOUSE
+§lCurrencies\n§r§7[ §o§bClick to Setup§r §7]
+§lExclude Items\n§r§7[ §o§bClick to Setup§r §7]
+§lExclude Items
+§lAdd Item
+\n§c§lREMOVE
+§lExclude New Item
+Item ID:
+ §r§cItem \x22
+" is already in the exclusion list!
+ §r§6Item \x22
+\x22 added to exclusion list successfully!
+\x22 removed from exclusion list successfully!
+ §r§7Invalid or missing Auction House currencies configuration.
+§cGraves Configuration
+Objective
+Max Graves per Player
+Grave Expiry Time (minutes)
+180
+Protection Time (minutes)
+Quick Loot
+Grave Teleportation
+TP Cost
+Block Increase Distance (blocks)
+Cost Increase Percentage (%%):
+Cost for Different World TP
+Spawn Monster on Reclaim
+Mob ID
+Mob Name
+$player\x27s Zombie\n$hp
+Death Lightning
+Grave Hologram
+Hologram Text
+Grave Access Permission\nOptions: "owner" or "all"
+Valid Worlds for Graves
+minecraft:overworld, minecraft:nether, minecraft:the_end
+Lore White List
+Premium, VIP
+Keep Loot
+Display Death Message
+Death Message Format
+§l§c §8>> §r§fMoriste en X:§c$x§f, Y:§c$y§f, Z:§c$z§f, se creó una tumba que durará §c3 §fhoras
+Obituary
+Obituary Name
+§c-=[ Obituary ]=-
+Obituary Format
+---------------
+Name: $player
+Cause: $cause
+Date: $date
+Items: $items
+Levels: $levels
+World: $world
+Spawn in Protected Zones
+gameRules
+keepInventory
+ §r§cGraves main settings successfully saved!
+§lGrave WhiteList
+§aAdd Item
+§cRemove Item
+§lGraves Configuration
+§aAdd Grave
+§cRemove Grave
+ §r§aItem added to Graves whitelist successfully!
+§lRemove Item
+Select Item to Remove
+ §r§aItem removed from Graves whitelist successfully!
+§lAdd Grave
+ §r§aEntity added to Graves configuration successfully!
+§lRemove Grave
+Select Grave to Remove
+ §r§cGrave removed from configuration successfully!
+§lGRAVES
+§lEdit Graves\n§r§7[ §o§bClick to Edit§r §7]
+§lEdit Whitelist Items\n§r§7[ §o§bClick to Setup§r §7]
+§lCrates Configuration
+Crate Hologram\nPlaceholders: $amount and $reward.
+Opening Particle
+Global Messages
+Player Messages
+ §r§aMagic Crates main settings successfully saved!
+§lMAGIC CRATES
+§lAdd Rewards\n§r§7[ §o§bClick to Add§r §7]
+§lEdit Keys Name\n§r§7[ §o§bClick to Edit§r §7]
+§lParticles Settings\n§r§7[ §o§bClick to Edit§r §7]
+§lReset\nCrates Config
+§lPARTICLES SETTINGS
+§lAdd Particle\n§r§7[ §o§bClick to Add§r §7]
+§lRemove Particle\n§r§7[ §o§bClick to Remove§r §7]
+§lADD PARTICLE
+Particle Name:
+Particle Event ID:
+ §r§aParticle successfully added!
+§lREMOVE PARTICLE
+Select Particle:
+ §r§cParticle successfully removed!
+SET 
+Select a Set
+List of Sets:
+Reward 
+List of Rewards:
+Edit Reward: 
+Item ID to be displayed:
+Message:
+Enchanted Effect
+Chance:
+Commands:
+Min Amount
+Max Amount
+Lore:
+ §r§aReward edited successfully!
+Remove Reward
+Select Reward:
+ §r§cReward removed successfully!
+OPTIONS
+ADD ITEM REWARD
+ADD COMMAND REWARD
+§lRewards Name
+64
+30
+ §r§aItem Reward successfully added!
+structure load prote4 ~~1~, give @s diamond 1
+ §r§aCommand Reward successfully added!
+ §r§aMagic Crates config reseted successfully applied!
+Error applying reseted config: 
+§lKeys Name
+Key 1
+Key 2
+Key 3
+Key 4
+Key 5
+Key 6
+Key 7
+Key 8
+Key 9
+Key 10
+ §r§aKey names updated successfully!
+§lTowers Configuration
+Multiplier per Round
+0.833, 0.913, 1.113, 1.447, 1.973, 2.8, 4.107, 6.2
+ §r§dTowers§a configuration successfully saved!
+Invalid or missing Tower perks configuration.
+§lTowers Perks Selection
+Invalid or missing configuration for Towers perk: 
+ §r§dTowers 
+§lTOWERS
+ Invalid or missing Towers currencies configuration.
+§cBackpack Configuration
+Backpack Lore
+$player\x27s Backpack, $date
+ §r§aBackpacks main settings successfully saved!
+§lItem WhiteList
+§lBackpack Items Config
+§aAdd a Backpack
+§cRemove a Backpack
+ §r§aItem successfully added to Backpacks whitelist!
+ §r§aItem successfully removed from Backpacks whitelist!
+§lAdd a Backpack
+vex:backpack
+ §r§aItem successfully added to backpacks configuration!
+§lRemove a Backpack
+Select a Backpack to Remove
+ §r§cItem successfully removed from Backpacks configuration!
+§lBACKPACKS
+§lEdit Backpack Items\n§r§7[ §o§bClick to Edit§r §7]
+§lEdit Whitelist Items\n§r§7[ §o§bClick to Edit§r §7]
+textures/ui/icon_setting
+textures/ui/backup_noline
+Set
+textures/ui/icon_book_writable
+Refresh
+textures/ui/refresh_light
+Back
+textures/ui/icon_import
+SendRequest
+RequestSent
+RequestReceived
+textures/ui/invite_base
+SetHome
+textures/ui/color_plus
+RemoveHome
+textures/ui/icon_trash
+TPHome
+textures/ui/sidebar_icons/realms
+CreateClaim
+RemoveClaim
+TPclaim
+ManageClaim
+ManageMembers
+Preferences
+SetSpawn
+DeleteAllClaims
+ClaimBackButton
+AddMembers
+RemoveMember
+RemoveAllMembers
+ClaimBackButton2
+ClaimMap
+ClaimBorder
+ClaimBackButton3
+CreateFaction
+textures/ui/bad_omen_effect
+JoinFaction
+textures/ui/absorption_effect
+EditFaction
+ClaimFactionChunk
+textures/ui/resistance_effect
+RemoveFactionChunk
+textures/ui/icon_new
+TPFaction
+textures/ui/icon_multiplayer
+FactionBank
+FactionBank2
+TOPfactions
+textures/ui/subscription_glyph_color
+ViewChunks
+textures/ui/cartography_table_empty
+FactionInfo
+textures/ui/creative_icon
+LeaveFaction
+DepositFac
+WithdrawFac
+BackButtonInfo
+DeleteFaction
+FactionSetBase
+FactionSettings
+FactionRoles
+textures/ui/icon_saleribbon
+FactionsInvite
+FactionsKick
+FacDeleteAllClaims
+textures/ui/icon_spring
+FacAlliesManager
+QuitJob
+textures/ui/permissions_visitor_hand
+JobInfo
+textures/items/book_written
+GetJob
+textures/items/book_writable
+JobMiner
+textures/items/iron_pickaxe
+JobLumberjack
+textures/items/iron_axe
+JobHunter
+textures/items/iron_sword
+JobFarmer
+textures/items/iron_hoe
+JobFisherman
+textures/items/fishing_rod_uncast
+JobBackbutton
+SignWeiver
+textures/items/paper
+JobBackbutton2
+Deposit
+Withdraw
+textures/ui/icon_map
+Transfer
+textures/ui/FriendsIcon
+BankLogs
+textures/ui/lock_color
+OtherStats
+textures/ui/dressing_room_skins
+BackButton
+Sidebar
+textures/ui/feedIcon
+Particle
+textures/ui/RTX_Sparkle
+Backbutton2
+DailyIcon
+textures/ui/gift_square
+WeeklyIcon
+Market
+NewAuction
+textures/shops/smithing_icon
+MySells
+textures/shops/misventas
+Sell
+textures/shops/vender
+PlayerMarkets
+BackMarketButton
+BackButtonPS
+BackButtonVaults
+VaultMoney
+textures/shops/vault
+VaultItems
+textures/shops/storageIconColor
+VaultBids
+textures/shops/coin
+ItemRecover
+textures/items/minecart_chest
+MiniGold
+textures/shops/minig
+LittleGold
+textures/shops/littleg
+MediumGold
+textures/shops/mediumg
+BigGold
+textures/shops/bigg
+JumboGold
+textures/shops/jumbog
+CompletedSales
+FailedSales
+ShopEdit
+textures/shops/accessibility_glyph_color
+EndAuction
+textures/shops/anvil_icon
+EditBack
+EditRecover
+UpdateShops
+ShopBuy
+ShopBack
+ShopBid
+YourBidsBack
+RemoveAuction
+textures/blocks/barrier
+PstoneAdmin
+PstoneMembers
+PstoneUpgrade
+PstoneAddMembers
+PstoneRemoveMembers
+PstoneBack
+Grave
+minecraft:skull
+GraveRemove
+GraveTP
+textures/items/ender_pearl
+GraveInfo
+MainMenu
+Bounties
+TPA
+Homes
+Factions
+Jobs
+Stats
+§lAdd Ores\n§r§7[ §o§bClick to Add§r §7]
+§lRemove Ores\n§r§7[ §o§bClick to Remove§r §7]
+§lADD ORES
+Ore ID:
+classLoop
+No data found
+\nBlockP: 
+\nBlockD: 
+\nadded: 
+§lDone
+ §r§dOre successfully added!
+§lREMOVE ORES
+Ores:
+ §r§dOre successfully removed!
+§lLOGS
+§lAdd Logs\n§r§7[ §o§bClick to Add§r §7]
+§lRemove Logs\n§r§7[ §o§bClick to Remove§r §7]
+ §r§dLog successfully added!
+ §r§dLog successfully removed!
+§lVEINCAPITATOR
+§lOre List\n§r§7[ §o§bClick to View§r §7]
+§lLog List\n§r§7[ §o§bClick to View§r §7]
+§lVEINCAPITATOR MAIN
+Link the Jobs Plugin with VeinCapitator
+Maximum blocks mined by Vein Miner:
+Maximum blocks mined by Tree Capitator
+ §r§dVeinCapitator §asettings successfully saved!
+ §r§cFirst and Second fields need to be a valid number.
+clown
+
+bruh
+
+lmao
+
+hot
+
+serious
+
+inlove
+
+love
+
+sob
+
+angel
+
+perv
+
+detective
+
+sus
+
+nerd
+
+pro
+
+stars
+
+cry
+
+rich
+
+vomit
+
+
+
+sweet
+
+shy
+
+angry
+
+badword
+
+demon
+
+dumb
+
+nasty
+
+wow
+
+wow2
+
+fear
+
+fear2
+
+fear3
+
+egg
+
+shh
+
+lier
+
+tasty
+
+sleep
+
+dead
+
+annoyed
+
+hit
+
+hug
+
+clap
+
+doubt
+
+explosion
+
+sick
+
+stress
+
+chinese
+
+simple
+
+
+sad
+
+sad2
+
+sad3
+
+tears
+
+reason
+
+birthday
+
+angry2
+
+laugh
+
+jealous
+
+happy2
+
+happy
+
+happy3
+
+
+XD
+
+lol
+
+duolingo
+
+vex
+
+skull
+
+
+§lWORLD BORDER
+Enabled:
+Radius:
+Max Radius:
+Center X Coord:
+Center Z Coord:
+Sync Dimension Coords:
+Bypass Tags:
+World Border Message:
+ §r§dWorld Border settings successfully saved!
+§lPLUGINS SETTINGS
+§l§4WARNING:\n§r§cIf you bought this addon subscription from a different source that is not our oficial §dDiscord §cor §6Patreon, §cyou probably got Scammed!\n§9https://discord.com/invite/tECQYc3C7E\n§ehttps://www.patreon.com/srcstudios/membership₹\n\n§3AUTHOR: §bgameza_src
+§lMOB STACKER\n§r§7[ §r§o§bClick to Edit§r§7 ]
+textures/ui/permissions_member_star
+§lSHOP UI\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lJOBS UI\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lCUSTOM ENCHANTS\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lPVP ESSENTIALS\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lPROTECTION STONES\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lVEINCAPITATOR\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lWORLD BORDER\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lFORM BUILDER\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lMINE BUILDER\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lQUESTS\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lFACTIONS\n§r§7[ §r§o§bClick to Edit§r§7 ]
+textures/ui/permissions_op_crown
+§lLAND CLAIMS\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lINVSEE\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lDAILY REWARDS\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lAUCTION HOUSE\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lMAGIC CRATES\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lGRAVES\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lMINES\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lTOWERS\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lBLACKJACK\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lMUSIC BOX\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lBACKPACKS\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lPLAYER KITS\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lLAUNCHPADS\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lCHEST BUILDER\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lULTIMATE KOTH\n§r§7[ §r§o§bClick to Edit§r§7 ]
+§lVERSUS (DUELS & SUMOS)\n§r§7[ §r§o§bClick to Edit§r§7 ]
+runCommand
+scriptevent vex:config true
+scriptevent vex:formbuilder
+scriptevent vex:mineb
+scriptevent vex:quest config
+scriptevent vex:kit setup
+scriptevent vex:launchpad
+scriptevent vex:chestbuilder
+scriptevent vex:koth back
+scriptevent vex:versus menu
+§lVEX SETUP
+§lMAIN SETUP
+§lMODULES SETUP
+§lSERVER MENU SETUP
+§lPROTECTED ZONES SETUP
+§lWARPS SETUP
+§lWELCOMES SETUP
+§lSTATISTICS SETUP
+§lSIDEBAR SETUP
+§lSIDEBAR ANIMATION SETUP
+§lREDEEM CODES SETUP
+§lHANGMAN SETUP
+§lBAN MESSAGE SETUP
+§lADMIN MENU SETUP
+§lPLATFORM & DEVICES SETUP
+§lEMOJIS SETUP
+§lADD EMOJI
+§lDELETE EMOJI
+Emoji Name
+Glyph
+Paste here
+ §r§dEmoji §asettings successfully saved!
+§lDELETE EMOJIS
+Select Emoji
+§lPLATFORM & DEVICES NAMES SETUP
+§lPlatforms:§r\nDesktop
+\n§lDevices:§r\nWindows
+Xbox
+Nintendo
+Xbox SS
+Xbox SX
+PS4
+ §r§dPLATFORM & DEVICES §asettings successfully saved!
+getAll
+endsWith
+spawn_egg
+Cancel
+Ban
+Kick
+Main Settings
+Identifier
+Amount of Custom Items
+Command Prefix
+Other Prefixes
+!, #
+Your Discord
+Timezone
+Server name
+Spawn Coords
+10 90 10
+Spawn Dimension
+Spawn TP Delay
+Max Homes per player
+Home Dimensions
+Blocked Dimensions
+the_end, nether
+Default player rank
+Member
+Chat Cooldown (Seconds)
+Chat Format\nPlaceholders: $player, $rank, $msg, $hp, $level, $job, $hour $facname, $facbadge, $facrole, $facbank, $facpower, $faccomplete, %%score%%, &score&
+§7[§b§l$level§r§7] $rank §7| $player $hour: §7$msg
+Banned words
+Horion, toolbox, IP
+Action for banned words:
+ban
+Holo Damage Format\nPlaceholder: $dmg.
+§c§l$dmg
+Holo Items Format\nPlaceholders: $name, $amount, use \\n to skip or break a line.
+Name Ranks Format\nPlaceholders: $player, $rank, $hp, $cps, $level, $job, $money, $facname, $facbadge, $facrole, $facbank, $facpower, $faccomplete, %%score%%, &score&
+$rank $player\n$hp §7| §f§lCPS:§r §u$cps\n§aMoney: $$money$facname
+Default Name Color
+Admin Tag
+TPA Delay (Seconds)
+TPA Particle 1
+tpaDelayParticle1
+TPA Particle 2
+tpaDelayParticle2
+Home TP Delay (Seconds)
+Clear Lag Delay (Seconds)
+Repair Command Cost
+Smelt Command Cost:
+Anti AFK Time (In Seconds)
+600
+Anti AFK Kick Message:
+You were kicked for being AFK
+Leave Message
+Overworld Icon
+Nether Icon
+The End Icon
+Enable Endstone API
+Enable Ping Feature (Endstone)
+ §r§cError some of the fields needs to be a valid number.
+ §r§cError: Prefix cannot be in Other Prefixes.
+ §r§dVEX ESSENTIALS §asettings successfully saved!
+Protected Zones
+Server/Realm Menu
+Ban system
+Anti AFK
+Clear Lag
+Chat Rank
+Chat Emojis
+Anti ASCII
+Spawn TP
+Holo Damage
+Holo Items
+Item Stacker
+Farewells
+New Player Form
+Modify Player NameTags
+Java Bow Ding Sound
+Java Critical Hit Sound
+Rude Mode (Warning! Insults users very rudely)
+Chat Bot
+Insta Collect Items
+Double Doors
+Bouncing Snowballs
+ §r§dVEX MODULES §asettings successfully saved!
+§lEDIT ITEM MENU
+§lEDIT SERVER MENU
+§lEDIT CUSTOM BUTTONS\n§i[§b
+§i]
+§lBUTTON ICONS
+§lITEM MENU
+Item ID
+Item Name
+Item Lore
+Entry date:, $date
+Lock Mode
+Keep On Death
+ §r§dITEM MENU §asettings successfully saved!
+§lSERVER MENU
+Title
+Body
+User Settings Button
+ §r§dSERVER MENU §asettings successfully saved!
+§lADD BUTTON
+§lEDIT BUTTONS
+§lDELETE BUTTONS
+ §r§cNo buttons to edit!
+Enable Button
+Type
+Display:
+My Custom Button\\nClick to view
+Button Icon:
+List of Commands:
+scriptevent vex:menu, give @s diamond 1
+Tags needed:
+premium, vip
+ §r§dItem Menu Button §asuccessfully added!
+§l
+§lEDIT BUTTON
+ §r§dItem Menu Button §asuccessfully edited!
+ §r§dItem Menu Button §asuccessfully deleted!
+§lWELCOME MESSAGES
+§lWELCOME FORM
+WELCOME MESSAGES
+New players Welcome Message\nPlaceholders: $player, %%score%%, &score&.
+$player is a new user! Let\'s give him a warm welcome.
+Welcome Message\nPlaceholders: $player, %%score%%, &score&.
+ §r§dWELCOMES MESSAGES §asettings successfully saved!
+scoreboard players add @s money 10000
+-help
+WELCOME FORM
+Placeholders: $player, %%score%%, &score& and \\n to skip or break a line.\n\nTitle text
+Body Text
+Welcome $player to my new server\nFollow the rules!
+Welcome $player to my new server\x5cnFollow the rules!\\nUse -help in chat!
+Extra line
+Button Text
+Ok!
+Commands to execute:
+boolean
+ §r§dWELCOME FORM §asettings successfully saved!
+§lPROTECTED ZONES
+§lADD ZONE
+§lEDIT ZONE
+§lREMOVE ZONE
+The_end
+Zone Name
+Coords of a corner (x y z)
+52 90 75
+Coords from another corner (x y z)
+90 65 120
+Dimension
+Players can Interact
+Players can Destroy
+Players can Build
+Players can Use Items
+Mob Spawning
+TNT Explodes
+Enable PvP
+ §r§dPROTECTED ZONE §asuccessfully added!
+Select a Zone to Remove
+Unknown
+ §r§dPROTECTED ZONE §csuccessfully removed!
+Select Zone to Edit
+EDIT ZONE: 
+Minimum Coordinates (x y z)
+Maximum Coordinates (x y z)
+ §r§dPROTECTED ZONE §asuccessfully edited
+§lWARP SETTINGS
+§lMAIN
+§lADD WARP
+§lEDIT WARP
+§lREMOVE WARP
+§lRANDOM TP
+Warp Form title text
+WARPS
+Warp Form body text\nUse \\n to skip or break a line.
+ §r§dWARP §asuccessfully added!
+My Warp
+Display Name
+My Warp\\nClick to TP
+Coordinates (x y z)
+0 64 0
+Rotation (x y)
+0 0
+TP Delay (Seconds)
+Icon
+Needed Tag (Optional)
+rot
+tag
+Select Warp to Edit
+EDIT WARP: 
+Display Name, Use \\n to skip or break a line.
+ §r§dWARP §asuccessfully edited!
+Select a Warp to Remove
+ §r§dWARP §csuccessfully removed!
+Delay (Seconds)
+No Movement
+Cooldown (Seconds):
+Corner 1 (x z)
+Corner 2 (x z)
+ §r§dRANDOM TP §asettings successfully saved!
+ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789
+§lREDEEM CODE SETTINGS
+§lADD COMMANDS\nTO CODES
+§lADD CODE
+§lEDIT CODE
+§lREMOVE CODE
+§lSELECT A CODE
+Code List:
+§lCODE OPTIONS
+§lADD COMMAND
+§lDELETE\n§r§5
+ §r§dCommand §asuccessfully removed from code!
+§lADD COMMAND TO CODE
+Command
+ §r§dCommand §asuccessfully added to code!
+Code
+Sound
+You got a reward! :D
+One Time Use
+ §r§dCODE §asuccessfully added!
+Select Code to Edit
+EDIT CODE: 
+Code:
+ §r§dCODE §asuccessfully edited!
+253D3FB468A0E24677C28A624BE0F939
+Select a Code to Remove
+ §r§dCODE §csuccessfully removed!
+STATS Info Settings
+Here you will put what you want to be shown in the statistics.\nHere is the list of placeholders:\n§7$money, $name, $date, $xp, $maxxp, $level,\n§7$rank, $kills, $kdr, $deaths,\n§7$bank, $job, $hp,$kstreak, \n§7$time, skip a line with \\n,\n§7%%blocksm%% for mines blocks,\n§7Use %%score%% to display a score or \n&score& for money format.\n
+Nothing
+Line 
+ §r§dSTATS INFO §asettings successfully saved!
+Wave
+Blink
+Shine
+SIDEBAR Settings
+Here you will put what you want to be shown in the Sidebar.\nHere is the list of placeholders:\n§7$money, $name, $date, $xp, $maxxp, $level,\n§7$rank, $kills, $kdr, $deaths, $cps,\n§7$bank, $job, $hp, $kstreak, $clog,\n§7$online, $members, $bars, $title, $tps,\n§7$time, $facname, $facbadge, $facrole,\n§7$facbank, $facpower, $faccomplete,\n§7%%blocksm%% for mines blocks,\nskip a line with \x5cn, §7Use %%score%% \nto display a score or &score& for money format.\n\nTitle:
+Animation:
+Title Colors:
+§b, §e, §6
+ §r§dSIDEBAR §asettings successfully saved!
+SIDEBAR ANIMATION Settings
+flat
+ §r§dSIDEBAR ANIMATION §asettings successfully saved!
+§lHANGMAN REWARDS
+§lADD A REWARD
+ §r§dReward §asuccessfully removed!
+§lADD REWARD
+Reward
+ §r§dReward §asuccessfully added!
+BAN MESSAGE SETUP
+Ban Message:\nLine 1:
+§cHey §b$player, §cYou are banned from the server
+Line 2:
+§bBy:§c $admin
+Line 3:
+§bDate of ban:§c $date
+Line 4:
+§bReason:§c $reason
+Line 5:
+§bExpires:§c $time
+%vex.utility.shop.main.title
+%vex.utility.shop.main.body
+%vex.utility.shop.main.button1\n%vex.utility.shop.main.subbutton1
+textures/items/egg_wanderingtrader
+§lEdit NPC\n%vex.utility.shop.main.subbutton1
+%vex.utility.shop.main.button2\n%vex.utility.shop.main.subbutton2
+%vex.utility.shop.main.button3\n%vex.utility.shop.main.subbutton3
+textures/ui/structure_block
+§lCATEGORIES\n§r§7[ §b§oClick to View§r §7]
+textures/ui/icon_bookshelf
+§lITEMS\n§r§7[ §b§oClick to View§r §7]
+families
+npc
+substring
+ §r§cThere are no nearby NPCs.
+teleport
+facingLocation
+ §r§cThere are no nearby NPCs to Edit.
+§lSelect NPC to Edit
+Select NPC:
+§lEdit NPC Categories
+%vex.utility.npc.blocks.textfield1
+NPC
+%vex.utility.npc.blocks.textfield2
+hasTag
+shop:
+addTag
+removeTag
+ §r§dNPC successfully updated!
+§lCATEGORIES
+§lAdd Category\n§r§7[ §o§bClick to Add§r §7]
+§lEdit Category\n§r§7[ §o§bClick to Edit§r §7]
+§lRemove Category\n§r§7[ §o§bClick to Remove§r §7]
+§lAdd Category
+Texture:
+ §r§cA category with the same name already exists. Please choose a different name.
+ §r§dCategory successfully added!
+ §r§cThere are no categories!
+§lEdit Category
+Select Category:
+New Name:
+ §r§dCategory successfully updated!
+Delete Category
+ §r§cCategory successfully deleted!
+§lEdit Items
+§lItem Options
+§lAdd Item\n§r§7[ §o§bClick to Add§r §7]
+§lEdit Item\n§r§7[ §o§bClick to Edit§r §7]
+§lRemove Item\n§r§7[ §o§bClick to Remove§r §7]
+Textures:
+textures/items/diamond_sword.png
+Diamond Sword
+Currency (Score objective):
+Currency Symbol:
+Min Stack
+Cost:
+70
+Sell:
+Data:
+XP:
+Item:
+ §r§cCost, Sell and Data must be numbers!
+minecraft:air
+ §r§cYou can\'t sell items with durability component!
+ §r§dItem successfully added!
+ §r§cThere are no Items!
+§lSelect Item to Edit
+Select Item:
+§lEdit Item
+ §r§dItem successfully updated!
+§lSelect Item to Delete
+ §r§cItem successfully deleted!
+value
+src:builder
+%vex.utility.npc.builder
+src:builder2
+%vex.utility.npc.builder 2
+src:builder3
+%vex.utility.npc.builder 3
+src:butcher
+%vex.utility.npc.butcher
+src:butcher2
+%vex.utility.npc.butcher 2
+src:butcher3
+%vex.utility.npc.butcher 3
+src:fisher
+%vex.utility.npc.farmer
+src:fisher2
+%vex.utility.npc.farmer 2
+src:fisher3
+%vex.utility.npc.farmer 3
+src:random5
+%vex.utility.npc.alchemist
+src:random6
+%vex.utility.npc.alchemist 2
+src:random4
+%vex.utility.npc.warrior
+src:random3
+%vex.utility.npc.warrio2
+src:miner
+%vex.utility.npc.miner
+src:miner2
+%vex.utility.npc.miner2
+src:random2
+%vex.utility.npc.engineer
+src:random1
+%vex.utility.npc.engineer2
+src:blacksmith
+%vex.utility.npc.blacksmith
+src:blacksmith2
+%vex.utility.npc.blacksmith 2
+src:blacksmith3
+%vex.utility.npc.blacksmith 3
+§lNPC SPAWN
+%vex.utility.npc.blocks.example1
+%vex.utility.npc.blocks.example2
+%vex.utility.npc.blocks.dropdown
+translate
+vex.utility.npc.spawn
+with
+%vex.npc.remove.title
+vex.npc.remove.msg.failed
+%vex.npc.remove.dropdown
+%vex.npc.remove.toggle
+vex.npc.remove.msg.failed3
+vex.npc.remove.msg.success2
+triggerEvent
+npc:despawn
+vex.npc.remove.msg.failed2
+§lButton Categories
+§eYou can find the specific paths for the icons in here:§r\n§i§ohttps://github.com/Mojang/bedrock-samples/tree/main/resource_pack/textures
+§lMain Menu
+§lBounties
+§lTPA
+§lHomes
+§lClaims
+§lFactions
+§lJobs
+§lBank
+§lStats
+§lSettings
+§lDaily Reward
+§lAuction House
+§lGraves
+§lMain Menu Icons
+Settings:
+ §r§dMain Menu Icons successfully updated!
+§lBounties Icons
+Top:
+Set:
+Refresh:
+Back:
+ §r§dBounties Icons successfully updated!
+§lTPA Icons
+Send Request:
+Request Sent:
+Request Received:
+ §r§dTPA Icons successfully updated!
+§lHomes Icons
+Set Home:
+Remove Home:
+TP Home:
+ §r§dHomes Icons successfully updated!
+§lClaims Icons
+Create Claim:
+Remove Claim:
+TP Claim:
+Manage Claim:
+Manage Members:
+Preferences:
+Set Spawn:
+Delete All Claims:
+Claim Back Button:
+Add Members:
+Remove Member:
+Remove All Members:
+Claim Back Button2:
+Claim Map:
+Claim Border:
+Claim Back Button3:
+ §r§dClaims Icons successfully updated!
+§lFactions Icons
+Create Faction:
+Join Faction:
+Edit Faction:
+Claim Faction Chunk:
+Remove Faction Chunk:
+TP Faction:
+Members:
+Faction Bank:
+Faction Bank2:
+TOP factions:
+View Chunks:
+Faction Info:
+Leave Faction:
+Deposit Fac:
+Withdraw Fac:
+Back Button Info:
+Delete Faction:
+Faction Set Base:
+Faction Settings:
+Faction Roles:
+Factions Invite:
+Factions Kick:
+Fac Delete All Claims:
+Fac Allies Manager:
+ §r§dFactions Icons successfully updated!
+§lJobs Icons
+Quit Job:
+Job Info:
+Get Job:
+Job Miner:
+Job Lumberjack:
+Job Hunter:
+Job Farmer:
+Job Fisherman:
+Job Backbutton:
+Sign Weiver:
+Job Backbutton2:
+ §r§dJobs Icons successfully updated!
+§lBank Icons
+Deposit:
+Withdraw:
+Transfer:
+Bank Logs:
+ §r§dBank Icons successfully updated!
+§lStats Icons
+Other Stats:
+Back Button:
+ §r§dStats Icons successfully updated!
+§lSettings Icons
+Sidebar:
+Particle:
+Backbutton2:
+ §r§dSettings Icons successfully updated!
+§lDaily Reward Icons
+Daily Icon:
+Weekly Icon:
+ §r§dDaily Reward Icons successfully updated!
+§lAuction House Icons
+Market:
+New Auction:
+My Sells:
+Player Markets:
+Back Market Button:
+Back Button PS:
+Back Button Vaults:
+Vault Money:
+Vault Items:
+Vault Bids:
+Item Recover:
+Mini Gold:
+Little Gold:
+Medium Gold:
+Big Gold:
+Jumbo Gold:
+Completed Sales:
+Failed Sales:
+Shop Edit:
+End Auction:
+Edit Back:
+Edit Recover:
+Update Shops:
+Shop Buy:
+Shop Back:
+Shop Bid:
+Your Bids Back:
+Remove Auction:
+Items Icon:
+ §r§dAuction House Icons successfully updated!
+§lProtection Stones Icons
+Pstone Admin:
+Pstone Members:
+Pstone Upgrade:
+Pstone Add Members:
+Pstone Remove Members:
+Pstone Back:
+ §r§dProtection Stones Icons successfully updated!
+§lGraves Icons
+Grave:
+Grave Info:
+Grave TP:
+Grave Remove:
+ §r§dGraves Icons successfully updated!
+§lAdmin Menu Permissions
+Tags for Ban Menu:
+Admin, helper, mod
+Tags for Utilities:
+Tags for Ranks:
+Tags for Members:
+Tags for Vanish:
+Tags for Mute:
+Tags for Freeze:
+Tags for Settings:
+Admin, owner
+ §r§dAdmin Menu Permissions successfully updated!
+banPLR
+autoBan
+§c§lVEX >> §r§cNo se puede banear a un admin
+§c§lVEX >> §6
+ §cya esta baneado
+time
+by
+VEX-AntiCheat
+$admin
+kick "
+\x22 
+vex.world.ban
+newBan
+%vex.autoban.error
+%vex.banadmin.error
+vex.ban.isbanned
+vex.newban.admin
+offlineBan
+§c§lVEX >> §r§c
+ baneo al jugador §e
+ §6Razon: §e
+unban
+vex.unban.error
+vex.unban.alert
+autounban
+vex.unban.player
+banlist
+%vex.nobanned.players
+- 
+\n§c§l-------------------\n
+%vex.banned.list
+\n§c§l-------------------\n\n
+rawtext
+startServer
+db
+absorption
+BadOmen
+bad_omen
+blindness
+ConduitPower
+conduit_power
+Darkness
+darkness
+Empty
+empty
+FatalPoison
+fatal_poison
+FireResistance
+fire_resistance
+Haste
+haste
+HealthBoost
+health_boost
+InstantDamage
+instant_damage
+InstantHealth
+instant_health
+Invisibility
+invisibility
+JumpBoost
+jump_boost
+levitation
+MiningFatigue
+mining_fatigue
+Nausea
+nausea
+NightVision
+night_vision
+poison
+Regeneration
+regeneration
+Resistance
+resistance
+Saturation
+saturation
+SlowFalling
+slow_falling
+Slowness
+slowness
+speed
+Strength
+strength
+VillageHero
+village_hero
+WaterBreathing
+water_breathing
+Weakness
+wither
+WindCharged
+wind_charged
+Oozing
+oozing
+Infested
+infested
+Weaving
+weaving
+Illegal constructor
+Agent
+agent
+Allay
+allay
+AreaEffectCloud
+area_effect_cloud
+ArmorStand
+armor_stand
+Arrow
+arrow
+Axolotl
+axolotl
+bat
+bee
+Blaze
+blaze
+Boat
+boat
+Camel
+camel
+Cat
+cat
+CaveSpider
+cave_spider
+ChestBoat
+chest_boat
+ChestMinecart
+chest_minecart
+chicken
+cod
+CommandBlockMinecart
+command_block_minecart
+cow
+Dolphin
+dolphin
+Donkey
+donkey
+DragonFireball
+dragon_fireball
+Drowned
+drowned
+Egg
+ElderGuardian
+elder_guardian
+EnderCrystal
+ender_crystal
+EnderDragon
+ender_dragon
+EnderPearl
+ender_pearl
+Enderman
+enderman
+endermite
+EvocationIllager
+evocation_illager
+EyeOfEnderSignal
+eye_of_ender_signal
+Fireball
+fireball
+FireworksRocket
+fireworks_rocket
+FishingHook
+fishing_hook
+Fox
+fox
+frog
+Ghast
+ghast
+GlowSquid
+glow_squid
+goat
+Guardian
+guardian
+Hoglin
+hoglin
+HopperMinecart
+hopper_minecart
+Horse
+horse
+Husk
+husk
+IronGolem
+iron_golem
+LightningBolt
+lightning_bolt
+LingeringPotion
+lingering_potion
+llama
+LlamaSpit
+llama_spit
+MagmaCube
+magma_cube
+Minecart
+minecart
+mooshroom
+Mule
+mule
+Npc
+ocelot
+Panda
+panda
+Parrot
+parrot
+phantom
+pig
+Piglin
+piglin
+PiglinBrute
+piglin_brute
+Pillager
+pillager
+Player
+player
+PolarBear
+polar_bear
+pufferfish
+rabbit
+Ravager
+ravager
+salmon
+sheep
+Shulker
+shulker
+ShulkerBullet
+shulker_bullet
+Silverfish
+silverfish
+Skeleton
+skeleton
+SkeletonHorse
+skeleton_horse
+Slime
+slime
+SmallFireball
+small_fireball
+Sniffer
+sniffer
+SnowGolem
+snow_golem
+Snowball
+snowball
+Spider
+spider
+SplashPotion
+splash_potion
+squid
+Stray
+stray
+Strider
+strider
+tadpole
+ThrownTrident
+thrown_trident
+Tnt
+tnt
+TntMinecart
+tnt_minecart
+TraderLlama
+trader_llama
+TripodCamera
+tripod_camera
+tropicalfish
+turtle
+Vex
+Villager
+villager
+VillagerV2
+villager_v2
+Vindicator
+vindicator
+WanderingTrader
+wandering_trader
+Warden
+warden
+Witch
+witch
+WitherSkeleton
+wither_skeleton
+WitherSkull
+wither_skull
+WitherSkullDangerous
+wither_skull_dangerous
+Wolf
+wolf
+XpBottle
+xp_bottle
+XpOrb
+xp_orb
+Zoglin
+zoglin
+Zombie
+zombie
+ZombieHorse
+zombie_horse
+ZombiePigman
+zombie_pigman
+ZombieVillager
+zombie_villager
+ZombieVillagerV2
+zombie_villager_v2
+chatDB
+chatLog
+\x5cb
+ %vex.msg.inapropiate
+run
+gg
+GG
+Gg
+§l§cGG!
+fua
+Fua
+§l§cOh Dear!
+\x5c\x5c
+A
+
+
+
+
+
+F
+
+G
+
+
+
+J
+
+
+
+
+N
+
+O
+
+
+Q
+
+R
+
+
+
+U
+
+
+
+
+
+
+a
+
+b
+
+c
+
+
+e
+
+
+g
+
+h
+
+i
+
+
+k
+
+l
+
+m
+
+n
+
+o
+
+
+q
+
+
+
+t
+
+
+v
+
+w
+
+
+
+
+beforeEvents
+chatSend
+sender
+isAdmin
+MuteOn
+vex.muted.on
+fac_id
+membersList
+role
+Kills
+Deaths
+killstreak
+getFaction
+currentValue
+$xuid
+xuid
+N/A
+hostname
+127.0.0.1
+ping
+$os
+os
+$dimension
+replaceAll
+platform
+device
+getRank
+getName
+getJob
+$msg
+$facbadge
+leader
+
+
+$facname
+factionName
+$facrole
+$facbank
+$facpower
+power
+$faccomplete
+ §i[ §6§l
+§r§i ]§r
+$kills
+$kdr
+muteMode
+vex.mutedworld.on
+currentTick
+vex.fast.messages
+expirationTime
+vex.same.messages
+%vex.ban.mesg.inapropiate
+kick
+\x22 %vex.kick.msg.inapropiate
+fac:
+adminChat
+factionChat
+getPlayers
+%vex.fac.chat.msg 
+%vex.admin.chat.msg 
+ §7
+Duolingo§r
+OWL
+ §i[ §6§lOWL §r§i]§r
+runTimeout
+log
+> 
+pbox
+sbox
+ABC
+abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ_. s0123456789
+cipheredWords
+32-26-38-30-51-26-35-44
+41-14-17-19-0-11-38-0-13-23-65-56-59-56-64
+35-14-18-4-12-8-13-8-14-13-18-18
+51-20-17-24-45-8-19-0-13
+29-0-13-19-4-44-4-17-13-0
+wordAlgorithm
+15-14-15-50-0-17-4
+cipher
+decipher
+hasWord
+chunkString
+high
+low
+toX32
+_X
+_C
+_b
+_S
+_i
+_j
+268435456
+536870912
+805306368
+1073741824
+1342177280
+1610612736
+1879048192
+2147483648
+2415919104
+2684354560
+2952790016
+3221225472
+3489660928
+3758096384
+4026531840
+134217728
+402653184
+671088640
+939524096
+1207959552
+1476395008
+1744830464
+2013265920
+2281701376
+2550136832
+2818572288
+3087007744
+3355443200
+3623878656
+3892314112
+4160749568
+268435457
+536870913
+805306369
+1073741825
+1342177281
+1610612737
+1879048193
+2147483649
+2415919105
+2684354561
+2952790017
+3221225473
+3489660929
+3758096385
+4026531841
+134217729
+402653185
+671088641
+939524097
+1207959553
+1476395009
+1744830465
+2013265921
+2281701377
+2550136833
+2818572289
+3087007745
+3355443201
+3623878657
+3892314113
+4160749569
+16777216
+33554432
+50331648
+67108864
+83886080
+100663296
+117440512
+150994944
+167772160
+184549376
+201326592
+218103808
+234881024
+251658240
+8388608
+25165824
+41943040
+58720256
+75497472
+92274688
+109051904
+125829120
+142606336
+159383552
+176160768
+192937984
+209715200
+226492416
+243269632
+260046848
+285212672
+301989888
+318767104
+335544320
+352321536
+369098752
+385875968
+419430400
+436207616
+452984832
+469762048
+486539264
+503316480
+520093696
+276824064
+293601280
+310378496
+327155712
+343932928
+360710144
+377487360
+394264576
+411041792
+427819008
+444596224
+461373440
+478150656
+494927872
+511705088
+528482304
+1048576
+2097152
+3145728
+4194304
+5242880
+6291456
+7340032
+9437184
+10485760
+11534336
+12582912
+13631488
+14680064
+15728640
+524288
+1572864
+2621440
+3670016
+4718592
+5767168
+6815744
+7864320
+8912896
+9961472
+11010048
+12058624
+13107200
+14155776
+15204352
+16252928
+17825792
+18874368
+19922944
+20971520
+22020096
+23068672
+24117248
+26214400
+27262976
+28311552
+29360128
+30408704
+31457280
+32505856
+17301504
+18350080
+19398656
+20447232
+21495808
+22544384
+23592960
+24641536
+25690112
+26738688
+27787264
+28835840
+29884416
+30932992
+31981568
+33030144
+65536
+131072
+196608
+262144
+327680
+393216
+458752
+589824
+655360
+720896
+786432
+851968
+917504
+983040
+32768
+98304
+163840
+229376
+294912
+360448
+425984
+491520
+557056
+622592
+688128
+753664
+819200
+884736
+950272
+1015808
+1114112
+1179648
+1245184
+1310720
+1376256
+1441792
+1507328
+1638400
+1703936
+1769472
+1835008
+1900544
+1966080
+2031616
+1081344
+1146880
+1212416
+1277952
+1343488
+1409024
+1474560
+1540096
+1605632
+1671168
+1736704
+1802240
+1867776
+1933312
+1998848
+2064384
+4096
+8192
+12288
+16384
+20480
+24576
+28672
+36864
+40960
+45056
+49152
+53248
+57344
+61440
+2048
+6144
+10240
+14336
+18432
+22528
+26624
+30720
+34816
+38912
+43008
+47104
+51200
+55296
+59392
+63488
+69632
+73728
+77824
+81920
+86016
+90112
+94208
+102400
+106496
+110592
+114688
+118784
+122880
+126976
+67584
+71680
+75776
+79872
+83968
+88064
+92160
+96256
+100352
+104448
+108544
+112640
+116736
+120832
+124928
+129024
+256
+512
+768
+1024
+1280
+1536
+1792
+2304
+2560
+2816
+3072
+3328
+3584
+3840
+128
+384
+640
+896
+1152
+1408
+1664
+1920
+2176
+2432
+2688
+2944
+3200
+3456
+3712
+3968
+4352
+4608
+4864
+5120
+5376
+5632
+5888
+6400
+6656
+6912
+7168
+7424
+7680
+7936
+4224
+4480
+4736
+4992
+5248
+5504
+5760
+6016
+6272
+6528
+6784
+7040
+7296
+7552
+7808
+8064
+32
+48
+80
+96
+112
+144
+160
+176
+192
+208
+224
+240
+40
+56
+72
+88
+104
+120
+136
+152
+184
+200
+216
+232
+248
+272
+288
+304
+320
+336
+352
+368
+400
+416
+432
+448
+464
+480
+496
+264
+280
+296
+312
+328
+344
+360
+376
+392
+408
+424
+440
+456
+472
+488
+504
+4
+6
+7
+11
+12
+13
+14
+15
+2147483650
+2147483651
+2147483652
+2147483653
+2147483654
+2147483655
+2147483656
+2147483657
+2147483658
+2147483659
+2147483660
+2147483661
+2147483662
+2147483663
+17
+18
+19
+20
+21
+22
+23
+25
+26
+27
+28
+29
+31
+2147483664
+2147483665
+2147483666
+2147483667
+2147483668
+2147483669
+2147483670
+2147483671
+2147483672
+2147483673
+2147483674
+2147483675
+2147483676
+2147483677
+2147483678
+2147483679
+drop
+_lBlock
+_rBlock
+_subKeys
+_invSubKeys
+Invalid key length - 3DES requires the key length to be 64, 128, 192 or >192.
+_des1
+_des2
+_des3
+tpRequests
+getDimension
+facData
+MEMP
+minecraft:bow
+minecraft:trident
+minecraft:flint_and_steel
+minecraft:fishing_rod
+minecraft:crossbow
+minecraft:player
+minecraft:leash_knot
+minecraft:arrow
+minecraft:thrown_trident
+minecraft:snowball
+minecraft:xp_bottle
+minecraft:xp_orb
+minecraft:painting
+minecraft:armor_stand
+minecraft:chest_boat
+minecraft:boat
+minecraft:minecart
+minecraft:command_block_minecart
+minecraft:chest_minecart
+minecraft:hopper_minecart
+minecraft:ender_crystal
+minecraft:ender_pearl
+minecraft:fireworks_rocket
+minecraft:lightning_bolt
+minecraft:tnt
+floating:text
+VEX
+Details
+FOURLOKO
+VEX Details
+\nI: 
+\nC: 
+\nD: 
+\n            
+Ok
+Fix Menu
+Fix Vex
+vex:fixvex
+scriptEventReceive
+vex:debug
+upgrade
+nam
+%vex.cmd.dev.noperms
+grant
+Grant Menu
+G:
+crate
+vault
+inanimate
+src
+pet
+cosmetic
+excludeFamilies
+excludeTags
+pasive
+Cantidad
+platformType
+runJob
+entitySpawn
+minecraft:tnt_minecart
+ : 
+getImpactedBlocks
+entityHurt
+hurtEntity
+damageSource
+damagingEntity
+source
+itemStack
+shovel
+axe
+hoe
+bucket
+flint_and_steel
+playerInteractWithBlock
+playerBreakBlock
+block
+ %vex.protec.zone.warning
+minecraft:basic_flame_particle
+playerPlaceBlock
+isFirstEvent
+NAN
+creative
+getGameMode
+isSneaking
+emptySlotsCount
+entityHitEntity
+cmd:
+asyncCommand
+playerInteractWithEntity
+entity
+playerDimensionChange
+toDimension
+maxSize
+cache
+timestamps
+$minHp
+$maxHp
+effectiveMax
+getShowHealth
+ §c
+$cps
+$clog
+combat_time
+\n§b[§r §l
+§r §b]§r
+entityHealthChanged
+new
+%vex.alerta.form
+ §r§7Hey §c
+§7 %vex.dimension.text1 §c
+ %vex.dimension.text2\n\n
+%vex.accept.button
+keepVelocity
+permutation
+getState
+upper_block_bit
+getBlock
+door_hinge_bit
+direction
+resolve
+open_bit
+setPermutation
+withState
+state
+isHinged
+removeEffect
+initialSpawn
+getNameColor
+playerName
+MSG
+%vex.hate.message1 §e
+ %vex.hate.message8
+%vex.hate.message2 §e
+ %vex.hate.message9
+%vex.hate.message3 §e
+ %vex.hate.message10
+%vex.hate.message4 §e
+ %vex.hate.message11
+%vex.hate.message5 §e
+ %vex.hate.message12
+%vex.hate.message6 §e
+ %vex.hate.message13
+%vex.hate.message7 §e
+ %vex.hate.message14
+vex.hate.message
+projectileHitEntity
+getEntityHit
+volume
+unsubscribe
+door
+trap
+minecraft:iron_door
+entityRemove
+velocity
+getVelocity
+position
+projectileHitBlock
+projectile
+getBlockHit
+face
+hypot
+atan2
+cos
+getLore
+Debug Stick
+getItemStack
+getAllStates
+facing_direction
+Block facing changed to 
+This block has no facing_direction state.
+isFalling
+entityAttack
+cause
+src.critical_hit
+dropParty
+playerPermissionLevel
+Operator
+pos
+timer
+BnI2v+UejICdjmEf2jr/YjKlm58Eh2RudDCfuH5+5Jw=
+next
+getPing
+finally
+assignXuid
+assignOS
+assignHostname
+dbBount
+XP
+banco
+prestigio
+dias
+hrs
+mins
+secs
+killmobs
+blocksm
+chunkmap
+halo
+PLRid
+personal_id
+addObjective
+sendCommandFeedback
+commandBlockOutput
+showTags
+showBorderEffect
+Error applying external configuration:
+waitTicks
+§7VEX Database | Stored: §6
+§ekb.
+vex.mili.startup
+Error during initialization:
+VEX ESSENTIALS
+\n%vex.firsttimeform.1 §b
+§7 %vex.firsttimeform.2\n%vex.firsttimeform.3\n%vex.firsttimeform.4\n\n%vex.creator.t §egameza_src\n§5Discord:\n§n§dhttps://discord.com/invite/tECQYc3C7E\n\n
+vex.start.setup.world
+startWorld
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+waitingData
+MAX_PENDING
+generateId
+scriptsdkresult
+deserializer
+(.*)
+;#;
+^([a-z]*);#;(\\d{3});#;
+gm
+exec
+getResultBody
+success
+result
+Too many pending requests
+Request timeout
+clearRun
+true
+sendScriptEvent
+scriptsdk:
+lastPosition
+_lastPosition
+inputPermissions
+setPermissionCategory
+Camera
+Movement
+nickname
+name:
+namecolor:
+nickColor
+c:
+getPlayerOS
+Player OS Failed: 
+Failed to get OS for player 
+getPlayerIp
+Player IP Failed: 
+Failed to get hostname for player 
+getPlayerXuid
+Player XUID Failed: 
+Failed to get XUID for player 
+assignPing
+getPlayerPing
+Player Ping Failed: 
+Failed to get ping for player 
+sendToast
+Failed to send toast to player 
+sendPopup
+Failed to send popup to player 
+setBossBar
+Failed to set boss bar for player 
+resetBossBar
+Failed to reset boss bar for player 
+§r 
+job:
+getNameNC
+getEffect
+
+§l§6
+§r§e
+§l§cERROR >>§r
+sendNoti
+tip
+§l§e
+spawnItem
+getInventory
+Head
+Chest
+Legs
+Feet
+Offhand
+getEquipment
+addEquipment
+setEquipment
+stopSound
+stopsound @s 
+hasTags
+removeScore
+resetScore
+removeParticipant
+%vex.punish1
+%vex.punish2
+%vex.punish3
+%vex.punish4
+%vex.punish5
+%vex.punish6
+%vex.punish7
+%vex.punish8
+%vex.punish9
+Reasons
+%vex.banmenu.title
+%vex.banmenu.body 
+§r?\n\n
+%vex.banmenu.button1\n%vex.banmenu.subbutton1
+textures/ui/slowness_effect
+%vex.banmenu.button2\n%vex.banmenu.subbutton2
+textures/ui/slow_falling_effect
+%vex.banmenu.button3\n%vex.banmenu.subbutton3
+%vex.back.button
+%vex.ban.search.user.title
+%vex.ban.search.user.body 
+%vex.ban.search.user.textfield
+\n%vex.ban.search.error "
+\x22
+%vex.ban.form1.title
+%vex.ban.form1.body \x22
+textures/ui/friend_glyph_desaturated
+%vex.next.button
+textures/ui/arrow_right
+%vex.back.button.nobold
+textures/ui/arrow_left
+%vex.bane.form2.title 
+vex.ban.modal.body
+Classified
+§r\n\n%vex.ban.punish.list
+%vex.ban.duration %vex.ban.hours
+%vex.ban.days
+%vex.ban.weeks
+%vex.ban.months
+vex.player.ban.ok
+vex.player.ban.ok2
+vex.player.ban.ok3
+kick \x22
+%vex.ban.user1.title
+%vex.ban.user2.body 
+%vex.bane.username
+%vex.ban.select.user
+%vex.ban.select.users "
+textures/ui/sidebar_icons/profile_screen_icon
+\n%vex.ban.search.error \x22
+%vex.unbanmenu.titulo §b
+%vex.nombre.inmenu §c
+§r\n§bID: §c
+§r\n%vex.ban.status§r\n%vex.byadmin 
+§r\n%vex.dateban §c
+§r\n%vex.razonban §c
+§r\n%vex.expiraban §c
+§r\n\n
+%vex.unbanmenu.player
+textures/ui/hammer_r
+§l§bVEX >> §r§b
+ §7fue desbaneado por §b
+vex.expiraunban
+vex.isnobanned
+backups
+%vex.adminmenu.title
+%vex.adminmenu.body §b
+?\n\n
+%vex.adminmenu.button1\n%vex.adminmenu.subbutton1
+textures/ui/anvil_icon
+%vex.adminmenu.button2\n%vex.adminmenu.subbutton2
+%vex.adminmenu.button3\n%vex.adminmenu.subbutton3
+%vex.adminmenu.button4\n%vex.adminmenu.subbutton4
+%vex.adminmenu.button5\n%vex.adminmenu.subbutton5
+textures/ui/invisibility_effect
+%vex.adminmenu.button6\n%vex.adminmenu.subbutton6
+textures/ui/mute_on
+%vex.adminmenu.button7\n%vex.adminmenu.subbutton7
+textures/ui/icon_winter
+§lVEX CONFIGURATION\n%vex.adminmenu.subbutton9
+textures/ui/automation_glyph_color
+credits
+%vex.adminmenu.button9\n%vex.adminmenu.subbutton9
+textures/ui/icon_agent
+vex.members.count
+showParticles
+amplifier
+vex.vanish.off
+addEffect
+vex.vanish.on
+%vex.freeze.title
+%vex.freeze.select.p
+%vex.freeze.toggle1\n%vex.freeze.toggle2
+vex.freeze.player.msg1
+vex.freeze.player.msg2
+src.annihilation
+vex.unfreeze.player.msg1
+vex.unfreeze.player.msg2
+§lCONFIGURATION
+§lPLUGINS SETUP
+§lAPPLY\n§lEXTERNAL CONFIG
+§lUPDATE VEX CONFIG\n§r§7[ §b§oUse for new VEX Updates§r §7]
+§lDATA BACKUP§r\n§i[§o§b Saves the VEX Data §r§i]
+EXTERNAL CONFIG
+Language:
+English
+Spanish
+§l§bVEX >>§r §aEnglish external configuration successfully applied!
+§l§bVEX >>§r §aSpanish external configuration successfully applied!
+§lUPDATE VEX CONFIG
+Main
+Menu
+Icons (Reset to default)
+§l§bVEX >>§r §aConfig successfully updated!
+ §r§cYou need §l§bOP§r§c permissions to access this menu!
+main_
+§lBACKUP
+Backups
+None
+Action:
+Save
+Apply
+mobs_
+jobs_
+crate_
+ §r§7Backup successfully §acompleted§7!
+ §r§7There is §cno backup§7 to apply.
+ §r§7Backup successfully §eapplied§7!
+ §r§7There is §cno backup§7 to delete.
+ §r§7Backup successfully §cdeleted§7!
+%vex.mutemenu.title
+%vex.mutemenu.button1\n%vex.mutemenu.subbutton1
+textures/ui/language_glyph_color
+%vex.mutemenu.button2\n%vex.mutemenu.subbutton2
+%vex.mutemenu.button3\n%vex.mutemenu.subbutton3
+textures/ui/mute_off
+\n§b------------------------§r\n       
+%vex.mute.world.alert
+%vex.unmute.world.alert
+%vex.mute.world.alert3
+\n§b------------------------\n\n
+%vex.mute.world.alert2
+vex.mute.noplayer.available
+%vex.mute.menu.title
+%vex.mute.menu.body
+%vex.mute.menu.toggle
+vex.mute.already
+vex.mute.success
+vex.mute.notconfirm
+vex.unmute.noplayer.available
+%vex.unmute.menu.title
+%vex.unmute.menu.body
+%vex.unmute.menu.toggle
+vex.unmute.success
+vex.unmute.notconfirm
+%vex.creditos.menu.title
+%vex.creditos.menu.body1 §b
+§7 %vex.creditos.menu.body2\n%vex.creditos.menu.body3\n  \n%vex.creditos.menu.body6 §bgameza_src\n%vex.creditos.menu.body7 §balbert35m\n%vex.creditos.menu.body7 §bhalo333x\n%vex.creditos.menu.body7 §bangelosoyt\n  \n§eSi deseas comprar la version premium del addon mandame un mensaje a mi discord: gameza_src\n\n§6If you want to buy the premium version of the addon send me a message to my discord: gameza_src§r\n  \n%vex.creditos.menu.body4\n§n§dhttps://discord.com/invite/tECQYc3C7E\n  \n%vex.creditos.menu.body5\n₹\n
+%vex.ranks.menu.title
+%vex.ranks.menu.button1\n%vex.ranks.menu.subbutton1
+textures/ui/mashup_PaintBrush
+%vex.ranks.menu.button2\n%vex.ranks.menu.subbutton2
+textures/ui/glyph_resource_pack
+Displayname
+%vex.addrank.colorlist.nocolor
+Color
+%vex.addrank.colorlist.lime
+%vex.addrank.colorlist.green
+§2
+%vex.addrank.colorlist.aqua
+§s
+%vex.addrank.colorlist.blue
+%vex.addrank.colorlist.red
+%vex.addrank.colorlist.cherry
+§m
+%vex.addrank.colorlist.yellow
+%vex.addrank.colorlist.orange
+%vex.addrank.colorlist.lila
+%vex.addrank.colorlist.lightpurple
+§u
+%vex.addrank.colorlist.purple
+§5
+%vex.addrank.colorlist.gold
+§g
+%vex.addrank.colorlist.gray
+%vex.addrank.colorlist.black
+§0
+%vex.addrank.colorlist.white
+%vex.addrank.colorlist.brown
+§n
+%vex.addrank.title
+%vex.addrank.dropdown
+%vex.addrank.secmenu.title 
+%vex.addrank.secmenu.textfield
+%vex.addrank.secmenu.textfield.option
+%vex.addrank.secmenu.dropdown
+%vex.addrank.secmenu.toggle
+%vex.removerank.title
+%vex.removerank.dropdown
+%vex.removerank.title2 
+%vex.removerank.dropdown2\n\n%vex.removerank.dropdown.option
+vex.removerank.msg.success
+%vex.utility.main.title
+%vex.utility.main.body\n\n
+%vex.utility.main.button1\n%vex.utility.main.subbutton1
+%vex.utility.main.button2\n%vex.utility.main.subbutton2
+%vex.utility.floatingtext.title
+%vex.utility.floatingtext.button1
+%vex.utility.floatingtext.editbutton
+textures/ui/editIcon
+%vex.utility.floatingtext.button2
+%vex.lb.colorlist.lime
+%vex.lb.colorlist.green
+%vex.lb.colorlist.aqua
+%vex.lb.colorlist.blue
+%vex.lb.colorlist.red
+%vex.lb.colorlist.cherry
+%vex.lb.colorlist.yellow
+%vex.lb.colorlist.orange
+%vex.lb.colorlist.lilac
+%vex.lb.colorlist.lightpurple
+%vex.lb.colorlist.purple
+%vex.lb.colorlist.gold
+%vex.lb.colorlist.gray
+%vex.lb.colorlist.black
+%vex.lb.colorlist.white
+%vex.lb.colorlist.brown
+%vex.leaderboards.menu.title
+%vex.lb.textfield.cr
+%vex.lb.textfield.exa
+%vex.lb.textfield.cr1
+%vex.lb.textfield.exa1
+--=[ $titulo ]=--
+%vex.lb.textfield.cr2
+%vex.lb.textfield.exa2
+%vex.lb.toggle.form1
+%vex.lb.slider.cr
+%vex.lb.dropdown.cr
+%vex.lb.toggle.form2
+%vex.lb.toggle.form3
+%vex.lb.dropdown.cr1
+Order:
+Ascending
+Descending
+lba:def
+lba:blink
+lba:wave
+lba:shine
+lbm:
+lb:
+top:
+lbc:
+lbpc:
+lbdeco:
+lbo:
+asc
+desc
+lbr:ranks
+t:
+vex.lb.created.success
+vex.lb.created.failed
+%vex.ft.cr.title
+%vex.ft.cr.textfield\n\n%vex.ft.cr.textfield2
+%vex.ft.cr.exa
+%vex.ft.cr.toggle
+vex.ft.cr.success
+vex.ft.cr.failed.blank
+%vex.ft.remove.title
+%vex.ft.remove.dropdown
+%vex.ft.remove.toggle
+vex.ft.remove.failed3
+vex.ft.remove.failed4
+text:despawn
+vex.ft.remove.failed2
+vex.ft.remove.failed.noft
+%vex.ft.edit.title
+%vex.ft.edit.dropdown
+%vex.ft.edit.newtext
+%vex.ft.edit.input
+vex.ft.edit.success
+vex.ft.edit.failed.noft
+ArrowSpellEmitter
+minecraft:arrow_spell_emitter
+BalloonGasParticle
+minecraft:balloon_gas_particle
+BasicBubbleParticle
+minecraft:basic_bubble_particle
+BasicCritParticle
+minecraft:basic_crit_particle
+BasicFlameParticle
+BasicPortalParticle
+minecraft:basic_portal_particle
+BasicSmokeParticle
+minecraft:basic_smoke_particle
+Bleach
+minecraft:bleach
+BlockDestruct
+minecraft:block_destruct
+BlockSlide
+minecraft:block_slide
+BlueFlameParticle
+minecraft:blue_flame_particle
+BreakingItemIcon
+minecraft:breaking_item_icon
+BreakingItemTerrain
+minecraft:breaking_item_terrain
+BubbleColumnBubble
+minecraft:bubble_column_bubble
+BubbleColumnDownParticle
+minecraft:bubble_column_down_particle
+BubbleColumnUpParticle
+minecraft:bubble_column_up_particle
+CameraShootExplosion
+minecraft:camera_shoot_explosion
+CampfireSmokeParticle
+minecraft:campfire_smoke_particle
+CampfireTallSmokeParticle
+minecraft:campfire_tall_smoke_particle
+CandleFlameParticle
+minecraft:candle_flame_particle
+CauldronBubbleParticle
+minecraft:cauldron_bubble_particle
+CauldronExplosionEmitter
+minecraft:cauldron_explosion_emitter
+CauldronSpellEmitter
+minecraft:cauldron_spell_emitter
+CauldronSplashParticle
+minecraft:cauldron_splash_particle
+ColoredFlameParticle
+minecraft:colored_flame_particle
+ConduitAbsorbParticle
+minecraft:conduit_absorb_particle
+ConduitAttackEmitter
+minecraft:conduit_attack_emitter
+ConduitParticle
+minecraft:conduit_particle
+CriticalHitEmitter
+CropGrowthAreaEmitter
+minecraft:crop_growth_area_emitter
+CropGrowthEmitter
+minecraft:crop_growth_emitter
+DeathExplosionEmitter
+minecraft:death_explosion_emitter
+DolphinMoveParticle
+minecraft:dolphin_move_particle
+DragonBreathFire
+minecraft:dragon_breath_fire
+DragonBreathLingering
+minecraft:dragon_breath_lingering
+DragonBreathTrail
+minecraft:dragon_breath_trail
+DragonDeathExplosionEmitter
+minecraft:dragon_death_explosion_emitter
+DragonDestroyBlock
+minecraft:dragon_destroy_block
+DragonDyingExplosion
+minecraft:dragon_dying_explosion
+EggDestroyEmitter
+minecraft:egg_destroy_emitter
+ElectricSparkParticle
+minecraft:electric_spark_particle
+ElephantToothPasteVaporParticle
+minecraft:elephant_tooth_paste_vapor_particle
+EnchantingTableParticle
+minecraft:enchanting_table_particle
+EndChest
+EndRod
+minecraft:endrod
+EvocationFangParticle
+minecraft:evocation_fang_particle
+EvokerSpell
+minecraft:evoker_spell
+ExplosionManual
+minecraft:explosion_manual
+ExplosionParticle
+minecraft:explosion_particle
+EyeOfEnderBubbleParticle
+minecraft:eye_of_ender_bubble_particle
+EyeOfEnderDeathExplodeParticle
+minecraft:eyeofender_death_explode_particle
+FallingBorderDustParticle
+minecraft:falling_border_dust_particle
+FallingDust
+minecraft:falling_dust
+FallingDustConcretePowderParticle
+minecraft:falling_dust_concrete_powder_particle
+FallingDustDragonEggParticle
+minecraft:falling_dust_dragon_egg_particle
+FallingDustGravelParticle
+minecraft:falling_dust_gravel_particle
+FallingDustRedSandParticle
+minecraft:falling_dust_red_sand_particle
+FallingDustSandParticle
+minecraft:falling_dust_sand_particle
+FallingDustScaffoldingParticle
+minecraft:falling_dust_scaffolding_particle
+FallingDustTopSnowParticle
+minecraft:falling_dust_top_snow_particle
+FishHookParticle
+minecraft:fish_hook_particle
+FishPosParticle
+minecraft:fish_pos_particle
+GlowParticle
+minecraft:glow_particle
+GuardianAttackParticle
+minecraft:guardian_attack_particle
+HeartParticle
+minecraft:heart_particle
+HoneyDripParticle
+minecraft:honey_drip_particle
+HugeExplosionEmitter
+minecraft:huge_explosion_emitter
+HugeExplosionLabMiscEmitter
+minecraft:huge_explosion_lab_misc_emitter
+IceEvaporationEmitter
+minecraft:ice_evaporation_emitter
+InkEmitter
+minecraft:ink_emitter
+KnockbackRoarParticle
+minecraft:knockback_roar_particle
+LabTableHeatblockDustParticle
+minecraft:lab_table_heatblock_dust_particle
+LabTableMiscMysticalParticle
+minecraft:lab_table_misc_mystical_particle
+LargeExplosion
+minecraft:large_explosion
+LavaDripParticle
+minecraft:lava_drip_particle
+LavaParticle
+minecraft:lava_particle
+LlamaSpitSmoke
+minecraft:llama_spit_smoke
+MagnesiumSaltsEmitter
+minecraft:magnesium_salts_emitter
+MiscFireVaporParticle
+minecraft:misc_fire_vapor_particle
+MobBlockSpawnEmitter
+minecraft:mob_block_spawn_emitter
+MobPortal
+minecraft:mob_portal
+MobflameEmitter
+minecraft:mobflame_emitter
+MobflameSingle
+minecraft:mobflame_single
+MobspellEmitter
+minecraft:mobspell_emitter
+MyceliumDustParticle
+minecraft:mycelium_dust_particle
+NectarDripParticle
+minecraft:nectar_drip_particle
+NoteParticle
+minecraft:note_particle
+ObsidianGlowDustParticle
+minecraft:obsidian_glow_dust_particle
+ObsidianTearParticle
+minecraft:obsidian_tear_particle
+PhantomTrailParticle
+minecraft:phantom_trail_particle
+PortalDirectional
+minecraft:portal_directional
+PortalEastWest
+minecraft:portal_east_west
+PortalNorthSouth
+minecraft:portal_north_south
+PortalReverseParticle
+minecraft:portal_reverse_particle
+RainSplashParticle
+minecraft:rain_splash_particle
+RedstoneOreDustParticle
+minecraft:redstone_ore_dust_particle
+RedstoneRepeaterDustParticle
+minecraft:redstone_repeater_dust_particle
+RedstoneTorchDustParticle
+minecraft:redstone_torch_dust_particle
+RedstoneWireDustParticle
+minecraft:redstone_wire_dust_particle
+RisingBorderDustParticle
+minecraft:rising_border_dust_particle
+SculkSensorRedstoneParticle
+minecraft:sculk_sensor_redstone_particle
+SculkSoulParticle
+minecraft:sculk_soul_particle
+ShriekParticle
+minecraft:shriek_particle
+minecraft:shulker_bullet
+SilverfishGriefEmitter
+minecraft:silverfish_grief_emitter
+SnowflakeParticle
+minecraft:snowflake_particle
+SoulParticle
+minecraft:soul_particle
+SparklerEmitter
+minecraft:sparkler_emitter
+SplashSpellEmitter
+minecraft:splash_spell_emitter
+SpongeAbsorbWaterParticle
+minecraft:sponge_absorb_water_particle
+SporeBlossomAmbientParticle
+minecraft:spore_blossom_ambient_particle
+SporeBlossomShowerParticle
+minecraft:spore_blossom_shower_particle
+SquidFleeParticle
+minecraft:squid_flee_particle
+SquidInkBubble
+minecraft:squid_ink_bubble
+SquidMoveParticle
+minecraft:squid_move_particle
+StalactiteLavaDripParticle
+minecraft:stalactite_lava_drip_particle
+StalactiteWaterDripParticle
+minecraft:stalactite_water_drip_particle
+StunnedEmitter
+minecraft:stunned_emitter
+TotemManual
+minecraft:totem_manual
+TotemParticle
+UnderwaterTorchParticle
+minecraft:underwater_torch_particle
+VibrationSignal
+minecraft:vibration_signal
+VillagerAngry
+minecraft:villager_angry
+VillagerHappy
+minecraft:villager_happy
+WaterDripParticle
+minecraft:water_drip_particle
+WaterEvaporationActorEmitter
+minecraft:water_evaporation_actor_emitter
+WaterEvaporationBucketEmitter
+minecraft:water_evaporation_bucket_emitter
+WaterEvaporationManual
+minecraft:water_evaporation_manual
+WaterSplashParticle
+minecraft:water_splash_particle
+WaterSplashParticleManual
+minecraft:water_splash_particle_manual
+WaterWakeParticle
+minecraft:water_wake_particle
+WaxParticle
+minecraft:wax_particle
+WitherBossInvulnerable
+minecraft:wither_boss_invulnerable
+SelvyMC
+EKats01
+TZGGEUXX
+CalaSur
+AkuOness
+Elite Striker85
+Aevinery
+" You have been globally banned from Realms/Servers.
+homes2
+%vex.warps.settings\n%vex.button.open.text
+Error executing pre-defined function for button.
+getScores
+scoreboard players operation "dataBase_
+" dbBount = @s 
+dataBase_
+participant
+.-§r§7 
+ §e- §a$§f
+%vex.bounty.top.title
+\n\n
+%vex.bounty.top.button
+%vex.bounty.top.button2
+ui.click
+%vex.bounty.set.bounty.title2
+%vex.bounty.set.bounty.button\n%vex.bounty.set.bounty.subbutton
+%vex.bounty.set.bounty.button2\n%vex.bounty.set.bounty.subbutton2
+%vex.bounty.set.bounty.title
+%vex.bounty.set.bounty.dropdown
+%vex.bounty.set.bounty.input
+%vex.bounty.set.bounty.input2
+ %vex.bounty.yourself.error
+ %vex.bounty.plr.left
+ %vex.bounty.notanumber
+ %vex.bounty.negative.number
+ %vex.bounty.insuficient.funds
+vex.bounty.placed.player
+mob.wither.spawn
+vex.bounty.placed.target
+vex.bounty.placed.global
+Max
+ / %vex.hace.text 
+$xp
+%vex.form.youstats
+%vex.otherstats.button1\n%vex.otherstats.button2
+%vex.otherstats.title
+%vex.select.player.form
+NA
+%vex.form.statsfrom §b
+%vex.bank.form.title
+%vex.bank.form.body\n\n%vex.bank.form.body.money §e
+%vex.bank.form.body.moneybank §e
+\n§f\n
+%vex.bank.button1\n%vex.bank.subbutton1
+%vex.bank.button2\n%vex.bank.subbutton2
+%vex.bank.button3\n%vex.bank.subbutton3
+%vex.bank.button4\n%vex.bank.subbutton4
+bankLog
+[]
+%vex.bank.deposit.title
+§f--------------------------------\n%vex.bank.deposit.body\n\n%vex.bank.form.body.money §e
+\n%vex.bank.deposit.body.moneybank §e
+\n§f--------------------------------\n\n%vex.enter.deposit.amount\n
+%vex.enter.money.bank
+vex.bank.deposit.lowmoney
+vex.bank.deposit.success
+unshift
+\n\n§e
+ %vex.bank.deposit.log §e
+%vex.bank.withdraw.title
+§f--------------------------------\n%vex.bank.withdraw.body\n\n%vex.bank.form.body.money §e
+\n§f--------------------------------\n\n%vex.bank.withdraw.textfield\n
+%vex.bank.withdraw.textfield2
+vex.bank.withdraw.lowmoney
+vex.bank.withdraw.success
+ %vex.bank.withdraw.log §e
+%vex.bank.transfer.title
+%vex.bank.transfer.body.money 
+\n%vex.bank.transfer.body.amount
+%vex.bank.transfer.body.transfermoney
+%vex.bank.transfer.greeting
+%vex.bank.transfer.example.greeting
+.
+%vex.bank.transfer.sendGreet §e
+vex.bank.transfer.error.money
+vex.bank.transfer.success1
+vex.bank.transfer.success2
+ %vex.bank.transfer.log.success §e
+%vex.bank.historial.title
+%vex.bank.historial.body
+%vex.codes.title
+\n%vex.codes.body\n\n%vex.codes.body2
+%vex.codes.enter.code
+%vex.codes.already.claimed
+findIndex
+%vex.codes.incorrect
+entityTypes
+Entity
+vex:menu
+vex:warps
+vex:tpa
+vex:homes
+vex:home
+vex:bounties
+vex:jobs
+vex:bank
+vex:moneytransfer
+vex:stats
+vex:redeem
+vex:itemmenu
+entityDie
+deadEntity
+ %vex.bounty.claim.error
+vex.bounty.claimed
+vex.tp.failed.combat
+ %vex.landc.error.teleporting
+ %vex.landc.error2.teleporting
+%vex.segundo
+%vex.segundos
+vex.teleport.warp.intp
+vex.warp.tp.msg
+getRotation
+rotation
+ %vex.cmd.home.teleported §b
+§a.
+vex.cmd.home.return
+%vex.cmd.homes.title
+%vex.cmd.homes.body §e
+§7/§6
+%vex.cmd.homes.create\n%vex.cmd.homes.subcreate
+%vex.cmd.homes.remove\n%vex.cmd.homes.subremove
+Manage Homes\n%vex.landc.mform.subbutton8
+§l§5
+\n%vex.cmd.homes.go
+scriptevent vex:homeadmin manage
+Invalid home selection: 
+%vex.cmd.home.limit.reached §6
+%vex.cmd.home.error
+%vex.cmd.homes.create
+%vex.nombre.inmenu
+Casa1
+%vex.cmd.home.name.inuse
+ownerName
+vex.cmd.home.created
+%vex.cmd.home.blocked.dim
+Invalid home name.
+%vex.cmd.homes.remove
+ %vex.cmd.home.nohome
+%vex.cmd.homes.body
+%vex.cmd.home.deleted 
+%vex.settings.title
+%vex.settings.body\n\n
+%vex.settings.button\n%vex.settings.subbutton
+border
+§lBORDER PARTICLES§r\n%vex.settings.subbutton
+back
+noSB
+vex.settings.sbon
+vex.settings.sboff
+ %vex.landc.border.off
+ %vex.landc.border.on
+%vex.jobs.title
+%vex.jobs.body2 §b
+%vex.unemployed.text
+%vex.jobs.quit
+%vex.jobs.info
+%vex.jobs.requestjob
+vex.jobs.has.nojob
+%vex.jobs.body\n\n
+%vex.jobs.minero
+%vex.jobs.lumberjack
+%vex.jobs.hunter
+%vex.jobs.farmer
+%vex.jobs.fisherman
+%vex.jobs.desc.miner
+%vex.jobs.desc.lumberjack
+%vex.jobs.desc.hunter
+%vex.jobs.desc.farmer
+%vex.jobs.desc.fisherman
+%vex.jobs.info.bold
+\n%vex.greet §6
+\n\n%vex.jobs.currentjob §6
+\n\n§r
+%vex.jobs.acceptjob.title
+%vex.jobs.accept.miner.job
+%vex.jobs.accept.button
+vex.jobs.join.miner
+%vex.jobs.accept.lumberjack.job
+vex.jobs.join.lumberjack
+%vex.jobs.accept.hunter.job
+vex.jobs.join.hunter
+%vex.jobs.accept.farmer.job
+vex.jobs.join.farmer
+%vex.jobs.accept.fisherman.job
+vex.jobs.join.fisherman
+%vex.jobs.quit.title
+%vex.jobs.currentjob2 §b
+%vex.jobs.sign\n%vex.jobs.quit.job
+vex.jobs.quit.msg
+%vex.no.invitation
+%vex.tpa.menu.title
+%vex.send.tpa1
+%vex.tpasend.requests\n§8[§b
+§8]§r
+%vex.tpareceived.requests\n§8[§b
+§8]
+%vex.titletpa.request
+%vex.tpa.search 
+%vex.playername.field
+%vex.select.player
+%vex.players.found "
+vex.target.tpamessage
+vex.player.tpamessage
+\n%vex.noplayer.match \x22
+%vex.manage.tpatitle
+%vex.manage.tpabody
+ %vex.manage.tparequests
+%vex.decline.button
+checkForBlocks
+vex.tpa.success
+vex.intpa.count
+vex.tpa.failed.combat
+vex.tpa.request.accepted
+vex.tpa.request.accepted2
+vex.tpa.invitation.decline
+vex.tpa.invitation.decline2
+node.bass
+%vex.outgoing.request.body 
+, %vex.outgoing.request.body2
+%vex.cancel.request.button
+%vex.return.button
+vex.tpa.invitation.cancel
+vex.tpa.invitation.cancel2
+1-§f
+2-§f
+3-§f
+4-§f
+5-§f
+6-§f
+7-§f
+8-§f
+9-§f
+10-§f
+11-§f
+12-§f
+13-§f
+14-§f
+15-§f
+16-§f
+17-§f
+18-§f
+19-§f
+20-§f
+21-§f
+22-§f
+23-§f
+24-§f
+25-§f
+26-§f
+27-§f
+28-§f
+29-§f
+30-§f
+31-§f
+32-§f
+33-§f
+34-§f
+35-§f
+36-§f
+37-§f
+38-§f
+39-§f
+40-§f
+41-§f
+42-§f
+43-§f
+44-§f
+45-§f
+46-§f
+47-§f
+48-§f
+49-§f
+50-§f
+def
+--=[ 
+§r ]=--
+§r\n
+ §r
+lb
+lba:
+(Error)
+getUTCHours
+getUTCMinutes
+padStart
+$memory
+serverSystemInfo
+memoryTier
+$localtime
+$online
+$tps
+onScreenDisplay
+playtropical.net
+port
+§r\n§a§lTROPICAL NETWORK\n§r\n\n  §aUnete §ral server al hacer §aclick§r! \n §eServer Anarquico con clanes \n \n §aplaytropical.net§2 | §a19134 \n§r
+tropical:logo
+tropical:size_1
+initializeLogoEntities
+setLogoProperties
+handleSpawnedEntity
+transfer
+@minecraft/server-admin
+logoEntityManager
+serverTransfer
+handleEntitySpawn
+handlePlayerInteraction
+handleEntityHit
+interactionHandler
+initialize
+registerEvents
+vex:transfer
+%vex.cmd.config.title
+%vex.cmd.config.button.one
+%vex.cmd.config.button.two
+%vex.cmd.config.button.three\n%vex.cmd.config.button.six
+%vex.cmd.config.button.four\n%vex.cmd.config.button.five
+%vex.cmd.config.button.six
+%vex.cmd.config.lang
+%vex.cmd.config.lang.us
+%vex.cmd.config.lang.es
+§l§bVEX >>§r %vex.cmd.config.apply.us
+§l§bVEX >>§r %vex.cmd.config.apply.es
+%vex.cmd.config.title.update
+%vex.cmd.config.toggle.main
+%vex.cmd.config.toggle.menu
+%vex.cmd.config.toggle.cmds
+%vex.cmd.config.toggle.plgs
+§l§bVEX >> %vex.cmd.config.updated
+vex:config
+5.9.8
+vex:version
+§aVersion: V
+devMode
+" .\n
+ %vex.devmode.kick.msg\n%vex.devmode.kick.msg2
+vex:maintenance
+on
+off
+false
+disabled
+vex:database
+storage
+[VEX DATABASE ] - Stored: 
+§6Stored: §e
+§6kb§e.\n\n
+clearDynamicProperties
+removeObjective
+§lScript Events
+§l§bList of script events:§r\n§eYou can run these events with the command /scriptevent <event_id>§r\n\n§g- §6Main Menu: §cvex:menu\n§g- §6Admin Menu: §cvex:admin\n§g- §6Config Menu: §cvex:config\n§g- §6Warps Menu: §cvex:warps\n§g- §6Random TP: §cvex:rtp§r\n§g- §6Factions Menu: §cvex:factions\n§g- §6LandClaims Menu: §cvex:landclaims\n§g- §6Homes Menu: §cvex:homes\n§g- §6Bank Menu: §cvex:bank\n§g- §6Stats Menu: §cvex:stats\n§g- §6TPA Menu: §cvex:tpa\n§g- §6Bounties Menu: §cvex:bounties\n§g- §6Jobs Menu: §cvex:jobs\n§g- §6Money Transfer: §cvex:moneytransfer\n§g- §6Protection Stones Menu: §cvex:stones\n§g- §6Redeem Code Menu: §cvex:redeem\n§g- §6Graves Menu: §cvex:graves\n§g- §6Auction House Menu: §cvex:auctions\n§g- §6Blackjack Game Menu: §cvex:blackjack\n§g- §6Mines Game Menu: §cvex:mines\n§g- §6Towers Game Menu: §cvex:towers\n§g- §6Daily Rewards Menu: §cvex:dailyrw\n§g- §6Invsee Menu: §cvex:invsee\n§g- §6MusicBox Menu: §cvex:music\n§g- §6Commands UI Menu: §cvex:commands\n§g- §6Emojis Menu: §cvex:emojis§r\n₹\n
+vex:script
+vex:clearchat
+\n\n\n\n\n
+repeat
+vex.cmd.clear.msg
+Internal
+vex:dimension
+targets
+getEntity
+tryTeleport
+%vex.cmd.tp.yes §6
+ %vex.cmd.tp.yes.two 
+§a, §6
+§a!
+ %vex.cmd.tp.yes.three §6
+§e, §6
+§cEntities %vex.cmd.tp.yes.three §6
+vex:broadcast
+%n
+vex:punish
+players
+vex.punished.cmd
+vex:leaderboard
+vex:members
+%vex.cmd.members.error
+%vex.cmd.members.yay 
+ %vex.cmd.members.yay.two\n
+\n%vex.cmd.members.page.two 
+§e/§a
+§e.
+%vex.cmd.members.name 
+§e, %vex.cmd.members.date 
+ %vex.cmd.members.ago 
+%vex.cmd.itemuse.title
+vex.cmd.itemuse.button.one
+%vex.cmd.itemuse.button.two
+%vex.cmd.itemuse.button.three
+selectedSlotIndex
+%vex.cmd.itemuse.error.three
+%vex.cmd.itemuse.button.one
+%vex.cmd.itemuse.body.one
+%vex.cmd.itemuse.action
+%vex.cmd.itemuse.use.drop
+%vex.cmd.itemuse.hit.drop
+%vex.cmd.itemuse.error.four
+vex.cmd.itemuse.success.added
+vex.cmd.itemuse.success.added.hit
+%vex.cmd.itemuse.cmds.removed 
+§e!
+%vex.cmd.itemuse.use
+%vex.cmd.itemuse.hit
+Use
+Hit
+§lITEM 
+§l§d
+%vex.cmd.itemuse.title.cmds
+\n%vex.cmd.itemuse.remove
+vex.cmd.itemuse.success.removed
+VEXCUSE
+VEXCHIT
+entityHitBlock
+equippable
+Mainhand
+vex:itemuse
+vex:editname
+Player 
+ added name 
+ to 
+vex.cmd.editname.changed
+%vex.cmd.editname.error §6"
+"§c.
+ removed name 
+ from 
+vex.cmd.editname.removed.two
+ set name for 
+vex.cmd.editname.set
+ cleared all names from 
+%vex.cmd.editname.removed 
+vex:lore
+%vex.cmd.lore.error §7(§b
+§7)
+%vex.cmd.lore.error.two
+%vex.cmd.lore.updated 
+§e! §7(§b
+vex:text
+Create Text
+Text:
+Hello world!\x5cnThis is my server
+%vex.cmd.text.useline
+vex:admin
+ §r§c
+ §7Has Been EnderChest Cleared.
+replaceitem entity "
+" slot.enderchest 
+ air
+\x22 slot.enderchest 
+ §r§cYou §7Have Been EnderChest Cleared.
+§cPlayers %vex.cmd.tp.yes.three §6EnderChest Cleared!
+vex:echest
+gmz1
+setActionBar
+§7TPS: 
+§r\n§7Entities:§a 
+\n§7Players:§a 
+\n§7Members:§a 
+\n§7Items on Ground:§a 
+\n§7Current Tick:§a 
+\n§7Scoreboards: §a
+getObjectives
+\n§7Dynamic Properties: §a
+\n§7DB Stored:§a 
+kb\n§7Date:§a 
+debug
+world
+§eDebug mode disabled!
+fmap
+§eDebug mode enabled!
+minecraft:stick
+§r§l§bDebug Stick
+§r§7Interact with a container
+§r§7to get the block with its §r§5+Data
+stick
+§r§eData was sent to the console.
+blue
+green
+pink
+purple
+rebecca_purple
+red
+white
+yellow
+vex:bossbar
+color
+percent
+[BossBar] Action: 
+, Title: 
+, Color: 
+, Percent: 
+vex:toast
+vex:popup
+vex:discord
+ §r§d§o
+vex:sidebar
+vex:spawn
+ %vex.cmd.spawn.teleport 
+§7 
+%vex.cmd.spawn.error
+Player Homes Manager
+Select a player to manage their homes:
+\nHomes: 
+Homes of 
+Total Homes: 
+\nCoords: 
+Delete Homes
+All homes of 
+ have been deleted.
+vex:homeadmin
+ §r§cAll homes have been cleared.
+melee
+mace
+scythe
+trident
+hammer
+bow
+lightsaber
+katana
+spear
+dagger
+crossbow
+enchanted_book
+helmet
+chestplate
+leggings
+boots
+itemCategory
+pyro
+lightning
+updating
+onEntityHurt
+onUserHurt
+userHurt
+onEntityDie
+onUserDie
+userDie
+onEntityHit
+entityHit
+onBlockHit
+blockHit
+onBlockBreak
+blockBreak
+onItemUse
+onItemUseOn
+itemUseOn
+enchants
+displayToId
+getEnchants
+getEnchant
+addEnchant
+Enchant ID 
+ not found.
+any
+ §r§7El encantamiento 
+§r §r§7no esta §cpermitido §7para este objeto.
+maxLevel
+setEnchant
+§7The enchant 
+§7 isn\'t §callowed§7 on this item.
+removeEnchant
+minecraft:equippable
+§lENCANTAMIENTOS CUSTOM
+§lAGREGAR ENCANTAMIENTO§r\n§7[§b§o Click to add§r§7 ]
+§lREMOVER ENCANTAMIENTO§r\n§7[§b§o Click to remove§r§7 ]
+ §r§7No tienes ningun §cobjeto §7en la mano.
+§lAGREGAR ENCANTAMIENTO
+§lRAREZA:
+§lENCANTAMIENTO
+§lNIVEL
+§c§e
+$rarity
+note.pling
+ §r§7Agregaste el encantamiento §c
+§r§7 al objeto.
+§lREMOVER ENCANTAMIENTO
+ §r§7El encantamiento §c
+§r§7 fue removido del objeto.
+ §r§cFallo al remover el encantamiento.
+blockFace
+brokenBlockPermutation
+faceLocation
+pickaxe
+waxed
+ §r§6Silencio
+ §r§cEjecucion
+ §r§bHelado
+ §r§eMareo
+ §r§cSangrado
+ §r§aVeneno
+ §r§8Wither
+ §r§dLevitación
+ §r§gAbsorción
+ §r§7Cegera
+ §r§cExplosión
+ §r§5Lifesteal
+ §r§eTrueno
+ §r§6Pyro
+ §r§sVelocidad
+ §r§aZomboid
+ §r§cVampiro
+ §r§bTornado
+ §r§aExperimentado
+ §r§6Barrido
+ §r§dLadron
+ §r§cImpacto Directo
+ §r§dEvocacion
+ §r§6Colmena
+ §r§6Earthquake
+force
+camerashake add @s 
+summon evocation_fang 
+magic
+applyDamage
+sweep
+src:sweep
+hasTypeFamily
+monster
+src:blood
+mob.player.hurt_freeze
+src:freeze
+frozen
+fall.copper
+ §7Espera §c
+s §7para usar §eTrueno§7 otra vez!
+closest
+bees
+copper.wax.off
+s §7para usar §6Honeycomb§7 otra vez!
+ §7No hay jugadores §ccerca§7.
+copper.wax.on
+setColorRGB
+minecraft:exited_disturbed_hive
+createExplosion
+allowUnderwater
+breaksBlocks
+causesFire
+ §r§fFantasma
+ §r§aEbriedad
+ §r§bIluminado
+ §r§6Renacido
+ §r§cGlobo
+ §r§bExplosion Helada
+ §r§eInmortalidad
+ §r§eObesidad
+ §r§cEvación
+ §r§aRadioactivo
+ §r§6Valiente
+ §r§aHambrón
+ §r§bAngelical
+ §r§eSalvador
+ §r§eEquipo
+ §r§cTanque
+ §r§6Espinas Ardientes
+ §r§2Creeper
+ §r§cCohete
+ §r§eResorte
+ §r§6Impulso
+ §r§eImplante
+ §r§fVentisca
+ §r§dEvocador
+radio
+setOnFire
+minecraft:health
+setCurrentValue
+getViewDirection
+applyKnockback
+enchanting
+pickup_enchanted.chiseled_bookshelf
+block.enchanting_table.use
+book
+ §r§aEncantamientos aplicados!
+§lCUSTOM ENCHANTMENTS
+§lADD ENCHANTMENT§r\n§7[§b§o Click to add§r§7 ]
+§lREMOVE ENCHANTMENT§r\n§7[§b§o Click to remove§r§7 ]
+ §r§7You don\'t have any §citems §7in hand.
+§lADD ENCHANTMENT
+§lRARITY:
+§lENCHANTMENT
+§lLEVEL
+ §r§7You have added the enchantment §c
+§r§7 to the item.
+§lREMOVE ENCHANTMENT
+ §r§7Enchantment §c
+§r§7 removed from the item.
+ §r§cFailed to remove enchantment.
+ §r§aPoison
+ §r§dLevitation
+ §r§gAbsorption
+ §r§7Blindness
+ §r§cExplosion
+ §r§eLightning
+ §r§sSpeed
+ §r§6Silence
+ §r§cExecute
+ §r§bFreeze
+ §r§eDizzy
+ §r§cBleeding
+ §r§cVampire
+ §r§aExperienced
+ §r§6Sweeping Edge
+ §r§dStealer
+ §r§cDirect Impact
+ §r§dEvocation
+ §r§6Honeycomb
+ §7Wait §c
+s §7to use §eLightning§7 again!
+s §7to use §6Honeycomb§7 again!
+ §7There are no players §cnearby§7.
+ §r§fGhost
+ §r§aDrunk
+ §r§bEnlightened
+ §r§6Revival
+ §r§cBalloon
+ §r§bFrost Blast
+ §r§eImmortality
+ §r§eFat
+ §r§cDodge
+ §r§aRadioactive
+ §r§6Valiant
+ §r§aHunger
+ §r§bAngelic
+ §r§eSavior
+ §r§eGears
+ §r§cTank
+ §r§6Fire-Thorns
+ §r§cRocket
+ §r§eSprings
+ §r§6Dash
+ §r§eImplants
+ §r§fWind Charged
+ §r§dEvocator
+ §r§aEnchantments applied!
+§lEnchantment Info
+§l§bList of enchantments:§r\n    \n§d§lHELMET ENCHANTS:§r\n§g- §6 Ghost: §cTarget will become invisible for a short period of time.\n§g- §6 Drunk: §cIncreases strength but decreases clarity.\n§g- §6 Enlightened: §cGives night vision to the player when damaged.\n§g- §6 Revival: §cPlayer gets regeneration when damaged.\n§g- §6 Balloon: §cPlayer will start to levitate.\n§g- §6 Frostblast: §cAll enemies near a player will be frozen.\n    \n§d§lCHESTPLATE ENCHANTS:§r\n§g- §6 Immortality: §cGrants temporary invulnerability.\n§g- §6 Fat: §cIncreases defense but decreases speed.\n§g- §6 Dodge: §cIncreases chance to dodge attacks.\n§g- §6 Radioactive: §cDeals damage to nearby enemies and some bad effects.\n§g- §6 Valiant: §cIncreases player\'s strength.\n§g- §6 Hunger: §cEnemies will begin to starve.\n\n§d§lLEGGINGS ENCHANTS:§r\n§g- §6 Angelic: §cIncreases player\x27s movement when low health.\n§g- §6 Savior: §cPlayer gets insta +12 HP when health is lower than 10 hp.\n§g- §6 Gears: §cIncreases movement 
+speed and falling speed.\n§g- §6 Tank: §cIncreases the player\'s defense.\n§g- §6 Firethorns: §cSets on fire your enemies.\n§g- §6 Creeper: §cCreates an explosion on your position.\n   \n§d§lBOOSTS ENCHANTS:§r\n§g- §6 Rocket Escape: §cLaunches the player into the air when in danger.\n§g- §6 Springs: §cIncreases jump height.\n§g- §6 Dash: §cIncreases dash speed and distance.\n§g- §6 Implants: §cRestores hunger.\n§g- §6 Windcharged: §cGives Windcharged effect.\n§g- §6 Evocator: §cSummons fang creatures to fight for you.\n    \n§d§lMELEE ENCHANTS:§r\n§g- §6 Poison: §cInflicts poison damage over time.\n§g- §6 Wither: §cInflicts wither effect on enemies.\n§g- §6 Levitation: §cCauses enemies to levitate.\n§g- §6 Absorption: §cGrants extra health.\n§g- §6 Blindness: §cBlinds enemies on hit.\n§g- §6 Explosion: §cCauses explosions on hit.\n§g- §6 Lightning: §cStrikes enemies with lightning when right click.\n§g- §6 Pyro: §cGet inmunity to fire.\n§g- §6 Speed: §cIncreases movement speed.\n§g- §6 Life
+steal: §cRestores health when dealing damage.\n§g- §6 Silence: §cMake your enemies slow.\n§g- §6 Execute: §cDeals extra damage to low-health enemies.\n§g- §6 Freeze: §cFreezes the target.\n§g- §6 Dizzy: §cCauses dizziness in the target.\n§g- §6 Bleeding: §cEnemies will lose extra health per level.\n§g- §6 Zomboid: §cEnemies will get hunger and poison.\n§g- §6 Vampire: §cRestores health when dealing damage and adds wither and darkness effect to enemies.\n§g- §6 Tornado: §cEnemies are thrown into the sky.\n§g- §6 Experienced: §cIncreases experience gained from kills.\n§g- §6 Sweeping Edge: §cJava Sweeping edge attack.\n§g- §6 Stealer: §cSteals equipment from enemies on hit.\n§g- §6 Directimpact: §cIncreases damage on hits, and armor points are not considerated.\n§g- §6 Evocation: §cSummons evoker fangs to attack enemies.\n§g- §6 Honeycomb: §cSpawn letal bees around enemies when right click.\n§g- §6 Earthquake: §cCauses a camera shake to enemies.
+vex:enchant
+ %vex.cmd.enchant.notenabled
+%vex.cmd.emoji.button.close
+vex:v2stats
+%vex.cmd.repair.cant.repair
+durability
+%vex.cmd.repair.no.dmg
+mob.villager.yes
+ §r§d
+ %vex.cmd.repair.repaired
+ %vex.cmd.repair.nomoney
+ %vex.cmd.repair.all.repaired
+ %vex.cmd.repair.equipment.repaired
+ %vex.cmd.repair.empty
+vex:repair
+equipment
+vex:suicide
+kill
+vex.cmd.suicide.msg
+vex:bounty
+vex:fly
+fly_on
+%vex.cmd.fly.on
+ability @s mayfly true
+%vex.cmd.fly.off
+ability @s mayfly false
+ %vex.rtp.error.cooldown
+vex.cmd.rtp.inprocess
+includeLiquidBlocks
+getBlockBelow
+vex:rtp
+minecraft:raw_iron
+minecraft:raw_gold
+minecraft:raw_copper
+minecraft:copper_ingot
+minecraft:netherite_scrap
+vex:smelt
+ %vex.cmd.smelt.nomoney
+vex.cmd.smelt.smelted
+vex.cmd.smelt.cantsmelt
+vex.cmd.smelt.nothing
+vex.cmd.smelt.noOres
+vex:rickroll
+%vex.cmd.rickroll.errors.yourself
+kissCooldown
+vex.cmd.rickroll.cooldown
+ %vex.cmd.rickroll.requested 
+§8!
+%vex.cmd.rickroll.requested.two 
+vex:kiss
+%vex.cmd.kiss.error
+getHeadLocation
+%vex.cmd.kiss.error.two
+%vex.cmd.kiss.error.three 
+ %vex.cmd.kiss.error.four
+src.kiss
+vex.cmd.kiss.msg.one
+vex.cmd.kiss.msg.two
+vex.cmd.kiss.msg.three
+vex:feed
+feed
+fedCooldown
+ §r§cYou must wait 
+ seconds before feeding again!
+resetToMaxValue
+ §r§aYou have been §efed§a by §bVEX§a!
+%vex.cmd.emoji.title
+%vex.cmd.emoji.icon 
+\n%vex.cmd.emoji.code :
+:§r\n
+vex:emojis
+Last Seen - Page 
+§b- §ePlayer: §a
+, §eLast seen 
+No players found.
+page
+Next
+vex:lastseen
+vex.cmd.lastseen.listed.plr
+list
+%vex.cmd.config.arg.error
+%vex.cmd.lastseen.deleted
+stored
+ §6kb %vex.cmd.lastseen.stored.
+vex:tps
+%vex.cmd.tps.measure 
+timestamp
+clearAll
+clog
+vex.antilog.die
+%vex.based.msg1 
+ %vex.based.msg2
+%vex.based.msg3 
+ %vex.based.msg4
+%vex.based.msg5 
+ %vex.based.msg6
+%vex.based.msg7 
+ %vex.based.msg8
+ %vex.based.msg10
+%vex.based.msg11 
+ %vex.based.msg12
+%vex.based.msg13 
+ %vex.based.msg14
+ %vex.based.msg16
+%vex.based.msg17 
+... %vex.based.msg18
+%vex.based.msg19 
+... %vex.based.msg20
+§c§lAntiLog >> §r§e 
+%vex.antilog.owndie
+hitEntity
+vex.cps.fast
+vex.money.steal
+ %vex.kill.rewardRP §b
+§r, %vex.kill.rewardRP1
+ +§b
+XP§r
+levelup
+ +§a
+%vex.pvpessentials.gapple
+activo
+minecraft:enchanted_golden_apple
+%vex.pvpessentials.Egapple
+%vex.pvpessentials.enderp
+vex.item.cooldown
+itemCompleteUse
+vex.item.cooldown.done
+vex.item.cooldown.wait
+minecraft:totem_of_undying
+minecraft:firework_rocket
+ %vex.shop.no.categories
+%vex.shop.remove.npc
+§lSelect Category
+\n%vex.form.b
+ §r§7It seems that there are no items §cavailable§7.
+%vex.shop.cost
+%vex.shop.sell.button:
+\n§e
+ §6
+§7- %vex.shop.money : 
+%vex.shop.buy.button
+buy
+%vex.shop.sell.button
+\n§c•> %vex.shop.buy x1 §7
+ §a= §e
+\n§c•> %vex.shop.sell x1 §7
+\n§c•> §3XP x1 §7
+ §a= §f+§b
+ XP
+\n\n%vex.shop.amount
+%vex.shop.action
+§7Sell all
+$lvlup
+$lvldown
+\n§f------------------------\n%vex.shop.success.purchase \n§f§lx
+§r\n§7-§c
+§7+§b
+ XP\n
+§f------------------------\n
+give @s 
+%vex.shop.poor
+ §r§cNot enough items to sell.
+\n§f------------------------\n%vex.shop.success.sold \n§f§lx
+§r\n§f+§a
+\n§r§f------------------------\n
+clear @s 
+%vex.shop.failed.sold §ex
+ %vex.shop.failed.sold2
+vex:shop
+sfx
+arenaMob
+elite
+minion
+Marca
+maxStackSize
+§c|§r
+§0|§r
+$mob
+[§c
+§r]
+silk_touch
+§l§aXP:§r§b 
+growth
+minecraft:fishing_hook
+%vex.pstones.shop.title
+%vex.pstones.shop.body
+\n%vex.pstones.shop.button 
+%vex.pstones.shop.body2\n%vex.pstones.shop.body3
+vex.pstones.shop.error
+ §r§cNo players were found with protection stones.
+Players with Stones
+Here you will find the claims of all players with protection stones.
+\x27s Stones
+Here are all the stones owned by 
+\nTier: 
+Stone Information
+\nOwner: 
+\nStone: 
+coords
+\nDimension: 
+\nRatio: 
+\nMembers: 
+\nCreated: 
+\n    
+Teleport
+Delete
+vex.pstones.stone.admin.removed
+vex:stones
+ §r§aRemoving protection stone for the player: §e
+§r§cYou don\'t have permission to run this argument.
+timeclear
+§r§cYou don\x27t have permission to run this argument.
+store
+PStones
+%vex.pstones.mainForm.title
+%vex.pstones.mainForm.body\n\n%vex.pstones.mainForm.owner 
+\n%vex.pstones.mainForm.stone 
+\n%vex.pstones.mainForm.tier 
+\n%vex.pstones.mainForm.coords 
+\n%vex.pstones.mainForm.ratio 
+\n%vex.pstones.mainForm.members 
+\n%vex.pstones.mainForm.created 
+%vex.pstones.mainForm.button
+%vex.pstones.mainForm.button2
+%vex.pstones.mainForm.button3
+%vex.pstones.mainForm.title2
+%vex.pstones.mainForm.body2\n%vex.pstones.mainForm.stone 
+\n\n%vex.pstones.mainForm.price 
+%vex.pstones.mainForm.button4
+%vex.pstones.mainForm.cancel
+%vex.pstones.inviteF.title
+%vex.pstones.inviteF.button
+%vex.pstones.inviteF.button2
+%vex.pstones.inviteF.back
+vex.pstones.inviteF.remove.error
+%vex.pstones.removeF.title
+%vex.pstones.mainForm.members
+safe
+vex.pstones.inviteF.remove.success
+vex.pstones.inviteF.add.error
+%vex.pstones.add.title
+%vex.pstones.mainForm.players
+vex.pstones.inviteF.add.success
+%vex.pstones.admin.title
+%vex.pstones.admin.toggle
+%vex.pstones.admin.dropdown
+No
+%vex.pstones.admin.dropdown2
+%vex.pstones.admin.save
+%vex.pstones.admin.remove
+vex.pstones.stone.removed
+setBlockType
+vex.pstones.settings.saved
+vex.pstones.owner.change
+vex.pstones.newowner.change
+vex.pstones.upgrade.error
+vex.pstones.upgrade.collision
+vex.pstones.upgrade.success
+vex.pstones.create.collision
+vex.pstones.create.maxstones
+vex.pstones.create
+getEntitiesAtBlockLocation
+vex:stoneholo
+$tier
+PI
+vex.pstones.area.protected
+chest
+trapdoor
+anvil
+dispenser
+hopper
+dropper
+beacon
+furnace
+bed
+candle
+lectern
+barrel
+respawn
+cauldron
+brewing_stand
+composter
+campfire
+dragon_egg
+end_portal_frame
+lever
+daylight
+steel
+shears
+brush
+end_crystal
+startVeinMining
+fortune
+getEnchantment
+unbreaking
+oreData
+getPickaxeLevel
+mineBlocks
+minecraft:wooden_pickaxe
+minecraft:golden_pickaxe
+minecraft:stone_pickaxe
+minecraft:iron_pickaxe
+minecraft:diamond_pickaxe
+minecraft:netherite_pickaxe
+above
+below
+north
+south
+east
+west
+breakBlock
+shouldReduceDurability
+maxDurability
+redstone_ore
+isBlockDenied
+Creative
+fill 
+ air [] destroy
+calculateExtraItems
+itemPerLevel
+spawnItemAnywhere
+minecraft:gold_nugget
+minecraft:quartz
+startTreeCapitator
+getBlocks
+isDenied
+break
+reduceDurability
+getEquipmentSlot
+minecraft:is_axe
+minecraft:is_pickaxe
+lastMessage
+§7You are §cnear §7the §cworld border§7!
+maxListeners
+_listeners
+_configurations
+_addListener
+listenerCount
+Memory leak detected
+eventName
+listener
+once
+executed
+_removeListener
+addListener
+emit
+eventNames
+getMaxListeners
+listeners
+prependListener
+prependOnceListener
+removeAllListeners
+removeListener
+setMaxListeners
+rawListeners
+mineTimers
+Error during mine creation: A mine with the name §e
+§r already exists!
+ §r§aSuccesfully 
+edited
+created
+ mine §e
+mineCreated
+ §r§cThis server does not have a mine called §a
+ §r§aSuccesfully deleted mine §e
+mineDeleted
+isReset
+holoLocation
+holo
+every
+mineBlocksChange
+blocks
+to
+creator
+defaultBlock
+OFNB
+holoText
+getCenter
+includeTypes
+getBlockLocationIterator
+mineReset
+isChunkLoaded
+$hrs
+$mins
+$secs
+$description
+§lMINES
+§lMAIN CONFIG
+§lCREATE NEW MINE
+Commands Enabled
+Command Name
+Command Aliases
+mineb, bmine, buildermine
+Command Description
+Opens the mine builder menu.
+Command Category
+ §r§aMain config updated!
+mine1
+Op mine
+textures/items/diamond_sword
+Reset time(in seconds):\nSet to 0 if this mine can\x27t reset automatically
+From(Corner location):
+-100 60 -100
+To(Corner location):
+-120 1 -120
+Reset Message:
+Mine 1 Has been reset
+Only Fill the necessary blocks
+Hologram Text ($hrs, $mins, $secs):
+§bMine 1\\n§eReset in: $hrsh : $minsm : $secss
+Hologram Location:
+-110 61 -110
+ §r§cYou must specify a mine name!
+ §r§cReset time must be a number
+ §r§cInvalid location format in from or to arguments
+ §r§cInvalid location format in hologram location arguments
+§lMINE INFO
+§6Name: §e
+§r\n§6Description: §e
+§7None
+§r\n§6Resets every: §e
+ Seconds
+§7No auto reset
+§r\n§6From: §c
+ §a
+ §b
+§r\n§6To: §c
+§r\n§6Creation Date: §e
+ ago§r
+\n§6Reset in: §e
+§lENABLED MINE\n§i[ 
+§aEnabled
+§cDisabled
+ §i]
+§lADD BLOCK
+§lREMOVE BLOCK
+§lEDIT MINE
+§lDELETE MINE
+§lRESET MINE
+mineEdited
+oldData
+ §r§aMine §r§e
+ §r§ahas been 
+§aenabled
+§cdisabled
+!
+§aAre you sure you want to delete mine §r§7
+?
+§l§aYes
+§l§cNo
+§lEDITING §r
+§cMine1
+Reset time (seconds):
+From (Corner location):
+To (Corner location):
+-120 -60 -120
+Mine1 Has been reset
+§bMine 1\x5cn§eReset in: $hrsh : $minsm : $secss
+vex:mineb
+minecraft:mossy_cobblestone
+minecraft:granite
+minecraft:diorite
+minecraft:andesite
+minecraft:netherrack
+minecraft:end_stone
+§lADD NEW BLOCK - §r
+§lBLOCK LIST
+§lTYPE ID
+§lREMOVE BLOCK - §r
+§cNo Blocks
+ - 
+Block Type:
+ §r§cChance must be a number!
+ §r§cThat is not a block!
+ §r§cYou must specify the block type!
+ §r§cThat mine does not exist!
+ §r§cFailed to set block type!
+vex:minebuilder
+load
+Method load not implemented
+unload
+Method unload not implemented
+unloadAll
+Method unloadAll not implemented
+Method list not implemented
+ChunkLoader
+disable
+isEnabled
+synchronized
+: Chunks synchronized: 
+loaded
+: Chunk loaded at 
+unloaded
+: Chunk unloaded 
+unloadedAll
+: 
+ chunks unloaded
+: ERROR - 
+Invalid parameters: x and z must be numbers.
+equals
+getEntitiesInside
+Dimension not set for this chunk.
+isLoaded
+tickingAreaManager
+loadComplete
+chunkCount
+maxChunkCount
+CL_
+getDimensionId
+getTickingArea
+Failed to synchronize chunk 
+Synchronization complete: 
+ chunks loaded
+Ticking Area limit reached! Cannot load more chunks.
+hasTickingArea
+createTickingArea
+This chunk is not loaded
+removeTickingArea
+keyList
+isPersistent
+getLimit
+getCount
+ §r§eYou have reset the mine §r§7
+createValid
+getMax
+isInside
+ §r§eSuccess§r
+initialPersistence
+build
+createForm
+populateForm
+sendForm
+buttons
+closeAllForms
+handleCancellation
+handleSelection
+onCancel
+command
+msg
+§lMain Creator UI
+§lCreate Form
+§lEdit Form
+§lDelete Form
+Form ID:
+Example: vex:form1
+Form Title:
+Example: My Form
+Form Body:
+Example: This is a form
+Form Cancel Command:
+Example: say Form canceled!
+§cForm already exists§7, please use a different ID!
+§aForm §e
+ §acreated!
+§cInvalid ID§7, please include a §cnamespace§7!
+§cInvalid ID§7, please include an §cid§7!
+§lMain Form Info§r\n§iID: §6
+§lAdd Button
+§lEdit Button
+§lRemove Button
+§cNo forms found§7, please create a form first!
+Select Form:
+§7 - §6
+Edit
+§lEdit Form Info
+§aForm info updated!
+Select Element Type:
+Button Text:
+Example: Click me!
+Example: textures/items/diamond
+Button Command:
+Example: say Hello!
+Send Message:
+Example: Hello!
+Sound ID:
+Example: random.levelup
+Sound Volume:
+Example: 1
+Sound Pitch:
+Example: 2
+Add
+§aButton added!
+\n§i( §6
+§cNo Command
+§i )
+Element Type:
+§aButton updated!
+Select Button:
+§aButton removed!
+§cNo forms found!
+§aForm deleted!
+vex:formbuilder
+FBuilder
+QuestConfig
+minecraft:iron_golem
+QUESTS
+subName
+\n§7> Click to Open <
+newQuestAfterCompletion
+autoReset
+resetHour
+questsPerDay
+questLimitPerDay
+quests
+questTemplates
+toObject
+loadFromObject
+[Quests] ⚠ quests was an array, converting to object
+[Quests] ⚠ Invalid quests format, resetting to empty object
+saveToWorld
+questConfig
+[Quests] Configuration saved to world database
+[Quests] Error saving configuration:
+loadFromWorld
+Error loading configuration:
+KILL
+DESTROY
+destroy
+BUILD
+CONSUME
+consume
+USE
+use
+INTERACT
+interact
+EMOTE
+emote
+SHOOT
+shoot
+DIMENSION
+CHAT
+chat
+EFFECT
+effect
+PENDING_ACCEPTANCE
+pending_acceptance
+PENDING
+pending
+COMPLETED
+completed
+CLAIMED
+claimed
+targetValue
+getProgress
+isCompleted
+increment
+serialize
+deserialize
+fromString
+experiencePoints
+customRewards
+eventType
+arguments
+startedAt
+completedAt
+complete
+isClaimed
+logLevel
+showTimestamps
+showCallerInfo
+QUEST_STARTED
+quest:started
+QUEST_COMPLETED
+quest:completed
+QUEST_FAILED
+quest:failed
+QUEST_CLAIMED
+quest:claimed
+QUEST_RESET
+quest:reset
+OBJECTIVE_PROGRESS
+objective:progress
+OBJECTIVE_COMPLETED
+objective:completed
+PLAYER_QUESTS_CLEARED
+player:quests_cleared
+PLAYER_QUESTS_RESET
+player:quests_reset
+PLAYER_QUEST_LOAD
+player:quest_load
+ARGUMENT_VALIDATED
+argument:validated
+ARGUMENT_FAILED
+argument:failed
+namespace
+[QUESTS]
+logLevels
+shouldLog
+formatMessage
+[
+toLocaleTimeString
+es-ES
+] 
+ | 
+setLogLevel
+hasOwnProperty
+Log level changed to: 
+setEnabled
+createNamespacedLogger
+]
+measureTime
+ executed in 
+validate
+validate() must be implemented by subclasses.
+midnight
+night
+noon
+sunrise
+sunset
+Arguments: 
+enchantable
+getEnchantments
+offhand
+fullmoon
+waninggibbous
+firstquarter
+waningcrescent
+newmoon
+waxingcrescent
+lastquarter
+waxinggibbous
+validators
+registerDefaultValidators
+register
+tool
+method
+weather
+timeOfDay
+height
+biome
+wear
+health
+nearEntity
+moonPhase
+underwater
+sneaking
+onFire
+onAir
+noDamage
+noArmor
+riding
+onBlock
+graphicsMode
+The validator must be an instance of ArgumentValidator.
+No validator found for argument type: 
+events
+function
+listener must be a function
+Warning: More than 
+ listeners added to event \'
+\x27
+Error in listener for \'
+\x27:
+getEventListeners
+playerQuests
+playerQuestStats
+eventEmitter
+validatorRegistry
+questTimers
+registerQuestTemplate
+questTemplate must be an instance of Quest
+getQuestTemplate
+loadQuestsFromConfig
+Untitled
+Error loading quest 
+loadQuestFromData
+loadPlayerQuests
+Loading quests for 
+Loaded 
+ quests for 
+Error loading quests for 
+No quests saved for 
+checkQuestReset
+savePlayerQuests
+Saved 
+getPlayerQuests
+addQuestToPlayer
+Quest 
+ already exists for player 
+quest
+createQuestFromTemplate
+The quest template was not found: 
+incrementQuestsAssignedToday
+reloadPlayerQuestFromTemplate
+reloadAllPlayerQuests
+acceptQuest
+Quest accepted: 
+vex.quests.messages.accepted
+updateQuestProgress
+startTime
+setQuestTimer
+validateQuestArguments
+previousProgress
+newProgress
+percentage
+clearQuestTimer
+vex.quests.messages.timeExpired
+Validating OR arguments of type \'
+\': 
+Validating AND arguments of type \'
+\x27: 
+claimQuestRewards
+assignRandomQuest
+QUEST_ASSIGNED
+hasQuestsExpired
+questResetTime
+getTime
+setUTCHours
+resetPlayerQuests
+questsAssignedToday
+questsCompletedToday
+clearPlayerQuests
+getQuestsByState
+getCompletedQuests
+getPendingQuests
+getPlayerQuestStats
+getQuestsAssignedToday
+total
+assignedToday
+limitReached
+averageProgress
+getQuestsCompletedToday
+hasReachedDailyLimit
+incrementQuestsCompletedToday
+autoAssignQuests
+Error assigning quest 
+cleanupPlayerData
+questEventEmitter
+initialize() must be implemented by subclasses
+getValidationContext
+isInWater
+isOnGround
+victimType
+minecraft:entity_die
+blockType
+minecraft:block_destroyed
+minecraft:block_placed
+itemType
+useDuration
+minecraft:item_consumed
+minecraft:item_used
+minecraft:block_interacted
+entityType
+minecraft:entity_interacted
+playerEmote
+minecraft:emote_used
+hitVector
+projectileType
+minecraft:projectile_shot
+fromDimension
+toLocation
+minecraft:dimension_changed
+minecraft:chat_message
+effectAdd
+effectType
+minecraft:effect_applied
+createMainQuestForm
+vex.quests.ui.menu.title
+vex.quests.ui.menu.availableQuests
+§7[
+%%]
+createQuestDetailForm
+§l§c
+vex.quests.ui.body.text
+getStateText
+vex.quests.ui.button.acceptQuest
+vex.quests.ui.button.claimRewards
+vex.quests.ui.button.inProgress
+vex.quests.ui.button.completed
+vex.quests.ui.button.back
+scriptevent vex:quest menu
+vex.quests.messages.rewardsClaimed
+createQuestStatsForm
+vex.quests.ui.stats.title
+vex.quests.ui.button.close
+vex.quests.ui.stats.body
+createNewQuestModal
+vex.quests.ui.create.title
+vex.quests.ui.create.titleField
+vex.quests.ui.create.description
+vex.quests.ui.create.eventType
+vex.quests.ui.create.objective
+vex.quests.ui.create.targetValue
+vex.quests.ui.create.arguments
+Example: Kill 10 Zombies
+Example: You must kill 10 zombies
+Example: kill
+Example: zombie
+Example: 10
+Example: <time:300>
+%vex.quests.states.pendingAcceptance
+%vex.quests.states.inProgress
+%vex.quests.states.completed
+%vex.quests.states.claimed
+%vex.quests.states.unknown
+questManager
+activeMenus
+showMainMenu
+vex.quests.messages.noQuestsAvailable
+vex.quests.ui.menu.questsAssigned
+showQuestDetail
+quest_
+showQuestStats
+showCreateQuestForm
+handleCreateQuest
+vex.quests.config.quest.createdSuccess
+%vex.quests.messages.newQuests
+closeMenu
+formatTime
+d 
+h 
+m 
+getTimeUntilReset
+isValidItemName
+isValidEntityName
+getReadableEntityName
+getReadableItemName
+generateQuestId
+parseCoordinates
+getPlayerInfo
+entityRidingOn
+getBlockStandingOn
+wearingArmor
+ridingEntity
+blockBelow
+maxHealth
+player.hunger
+getWorldInfo
+getTimeOfDay
+getMoonPhase
+getWeather
+sendQuestProgressMessage
+createProgressBar
+] §e
+%
+█
+[Quests]
+uiManager
+listenerManager
+initialized
+§l§e[Quests] The quest system is already initialized.
+§l§6[Quests] Initializing system...
+registerPlayerEvents
+Quest started: 
+ for 
+vex.quests.messages.completed
+§l§a[Quests] System initialized successfully!
+questSystemInitialized
+Saving quests when exiting for 
+ (
+getQuestManager
+getUIManager
+getEventEmitter
+showMainConfigMenu
+vex.quests.config.main.title
+vex.quests.config.main.description
+vex.quests.config.main.behavior
+vex.quests.config.main.dailyLimits
+vex.quests.config.main.npc
+vex.quests.config.main.debug
+vex.quests.config.main.quests
+vex.quests.config.main.argumentList
+showBehaviorConfig
+showDailyLimitsConfig
+showNPCConfig
+showDebuggerConfig
+showQuestConfig
+showArgumentList
+Error in configuration form:
+vex.quests.commands.error
+vex.quests.config.arguments.title
+vex.quests.ui.tooltip.arguments
+vex.quests.ui.menu.back
+vex.quests.config.behavior.title
+vex.quests.config.behavior.autoAssign
+vex.quests.config.behavior.timeLimits
+vex.quests.config.behavior.resetHour
+vex.quests.config.behavior.timezone
+vex.quests.config.behavior.feedback
+[Quests] Behavior config saved: Auto-Reset=
+Error in behavior form:
+vex.quests.config.dailyLimits.title
+vex.quests.config.dailyLimits.maxQuests
+vex.quests.config.dailyLimits.maxCompletions
+vex.quests.config.dailyLimits.feedback
+Error in daily limits form:
+vex.quests.config.npc.title
+vex.quests.config.npc.entityId
+vex.quests.config.npc.name
+vex.quests.config.npc.subtitle
+vex.quests.config.npc.animatedName
+> Click to Open <
+\n§7
+Colors:
+§b,§s,§f
+vex.quests.config.quest.npcUpdated
+Error in NPC config form:
+showConfigSummary
+vex.quests.config.summary.title
+vex.quests.config.summary.behavior
+vex.quests.config.summary.dailyLimits
+vex.quests.config.summary.npc
+vex.quests.config.summary.autoAssign
+vex.quests.config.summary.autoReset
+vex.quests.config.summary.resetTime
+vex.quests.config.summary.questsPerDay
+vex.quests.config.summary.questLimit
+vex.quests.config.summary.npcName
+vex.quests.config.summary.footer
+vex.quests.config.summary.animated
+vex.quests.config.quests.manageTitle
+vex.quests.config.quests.selectAction
+vex.quests.config.quests.button.create
+vex.quests.config.quests.button.edit
+vex.quests.config.quests.button.delete
+vex.quests.config.quests.button.list
+vex.quests.config.quests.button.back
+showEditQuestForm
+showDeleteQuestForm
+showQuestList
+Error in quest management:
+vex.quests.config.quest.createTitle
+vex.quests.config.quest.idField
+vex.quests.config.quest.titleField
+vex.quests.config.quest.descriptionField
+vex.quests.config.quest.textureField
+vex.quests.config.quest.eventTypeField
+vex.quests.config.quest.objectiveField
+vex.quests.config.quest.targetValueField
+vex.quests.config.quest.rewardCommandsField
+vex.quests.config.quest.argumentsField
+quest_id_123
+My Quest
+Quest description
+give @s diamond 1; say Congratulations!
+<tool:diamond_sword>; <time:300>
+;
+createdAt
+createdBy
+Quest created by 
+vex.quests.config.quest.createdId
+vex.quests.config.quest.questArguments
+Error creating quest:
+vex.quests.config.quest.noQuestsFound
+vex.quests.config.quest.editTitle
+vex.quests.config.quest.selectToEdit
+\n§7ID: 
+showEditQuestDetailsForm
+Error in edit quest form:
+; 
+updatedAt
+updatedBy
+vex.quests.config.quest.editedSuccess
+Error updating quest:
+vex.quests.config.quest.deleteTitle
+vex.quests.config.quest.selectToDelete
+vex.quests.config.quest.confirmDelete
+vex.quests.config.quest.deleteConfirmText
+vex.quests.config.quest.confirmYes
+vex.quests.config.quest.confirmNo
+vex.quests.config.quest.deletionCanceled
+vex.quests.config.quest.deletedSuccess
+Error deleting quest:
+vex.quests.ui.list.title
+vex.quests.config.quest.noQuestsCreated
+vex.quests.ui.list.index
+vex.quests.ui.list.id
+vex.quests.ui.list.type
+vex.quests.ui.list.objective
+vex.quests.ui.list.arguments
+vex.quests.config.debug.title
+vex.quests.config.debug.enableLogs
+vex.quests.config.debug.logLevel
+vex.quests.config.debug.showTimestamps
+vex.quests.config.debug.showCallerInfo
+vex.quests.config.debug.feedback
+questsDebug
+Debug settings updated by 
+Error in debugger form:
+showDatabaseStatus
+§6====== QUESTS DATABASE DEBUG ======
+§e📦 Propiedades dinámicas del mundo:
+db_QuestConfig
+  §cNo hay propiedades dinámicas guardadas
+  §aEncontradas 
+ propiedades:
+  §b├─ §e
+: §f
+ bytes)
+§a📋 Base de datos (memoria):
+  §b├─ Quests: §a
+  §b│  ├─ §e
+  §cNo quests found in database
+  §b├─ Auto-Reset: §a
+  §b├─ Quests/Day: §a
+  §b└─ NPC: §a
+§cNo configuration found in database
+§cError reading database: 
+§a🧠 Memoria (questConfig):
+§cError reading memory: 
+§6====================================
+compareStatus
+§6====== QUESTS COMPARISON ======
+§eQuests en DB: §a
+§eQuests en memoria: §a
+§c⚠ Falta en memoria:
+  §c├─ §e
+§c⚠ Falta en DB:
+§a✓ DB y memoria están sincronizados
+§cError comparing: 
+§6===========================
+forceSave
+[Quests] Force saving 
+ quests to database...
+§a✓ Guardado completado: 
+ quests
+[Quests] Force save completed: 
+ quests saved
+§c✗ Error: Los datos no se guardaron correctamente
+[Quests] Force save failed: No data found after save
+§c✗ Error en verificación: 
+[Quests] Error verifying save: 
+§a⏳ Guardando configuración en la base de datos...
+§c✗ Error al guardar: 
+[Quests] Force save error: 
+readDirectFromWorldProperties
+§6====== LEITURA DIRECTA PROPIEDADES DINÁMICAS ======
+§eEncontradas 
+ propiedades dinámicas
+§c⚠ NO HAY PROPIEDADES DINÁMICAS GUARDADAS - Este es el problema!
+§cLos datos NO se están escribiendo en el mundo
+§ePropiedad 
+ = 
+§c✗ Tamaño inválido - Los datos NO se escribieron correctamente
+§aLeyendo 
+ chunks de datos...
+db_QuestConfig_
+  §b├─ Chunk 
+ caracteres
+  §c├─ Chunk 
+: VACÍO o INVÁLIDO
+§a✓ Datos parseados correctamente
+§a✓ 
+ quests encontradas en propiedades dinámicas
+§c✗ Error parseando JSON: 
+§c✗ Error: 
+[QuestDebugger] Error reading properties: 
+§6===========================================
+forceReload
+§a✓ Recargado: 
+ quests desde la BD
+[Quests] Force reload completed: 
+ quests loaded
+§cNo hay configuración guardada en la base de datos
+[Quests] Force reload: No data found in database
+§c✗ Error al recargar: 
+[Quests] Force reload error: 
+handleCommand
+vex:quest
+cmdShowHelp
+executeCommand
+§cError: 
+Error in command \x27vex:quest 
+cmdShowMenu
+view
+cmdListQuests
+statistics
+cmdShowStats
+progress
+cmdShowProgress
+cmdClaimReward
+give
+cmdGiveQuest
+cmdResetQuests
+cmdClearQuests
+cmdShowConfig
+cmdDebug
+vex.quests.commands.unknownCommand
+vex.quests.commands.yourQuests
+ [
+calculateTimeUntilReset
+vex.quests.stats.title
+vex.quests.stats.total
+vex.quests.stats.pending
+vex.quests.stats.completed
+vex.quests.stats.claimed
+vex.quests.stats.average
+  §7
+vex.quests.commands.invalidUsage
+progress <id>
+vex.quests.commands.questNotFound
+  
+ §7[
+  §7Status: 
+Quest is not completed
+claim <id>
+vex.quests.commands.noPermission
+give <id>
+vex.quests.commands.questGiven
+vex.quests.commands.questReset
+getStateIcon
+§b◉
+§a✓
+§e★
+§7?
+§bPending
+§aCompleted
+§eClaimed
+§7Unknown
+§a█
+§7█
+vex.quests.commands.adminOnly
+status
+check
+compare
+save
+reload
+direct
+props
+§6=== QUESTS DEBUG HELP ===
+§e/quest debug status  §7- Ver estado de la BD
+§e/quest debug compare §7- Comparar BD vs memoria
+§e/quest debug save    §7- Guardar configuración
+§e/quest debug reload  §7- Recargar desde BD
+§e/quest debug direct  §7- Leer propiedades del mundo
+§6=======================
+§cDebe ser administrador para usar este comando
+vex.quests.help.title
+vex.quests.help.menu
+vex.quests.help.list
+vex.quests.help.stats
+vex.quests.help.progress
+vex.quests.help.claim
+vex.quests.help.help
+vex.quests.help.config
+vex.quests.help.reset
+vex.quests.help.footer
+Command system (vex:quest) initialized
+ completed: 
+vex.quests.events.questProgress
+vex.quests.events.questClaimed
+vex.quests.events.questReset
+getBiome
+Configured event handlers
+Configuration loaded from database
+Found 
+ quests in configuration
+Error loading configuration from database
+Using default configuration
+No configuration found in database, using defaults
+ quests loaded from configuration
+§l§a[Quests]§r System fully ready!
+watchdogTerminate

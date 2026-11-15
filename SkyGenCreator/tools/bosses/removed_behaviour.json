@@ -1,0 +1,375 @@
+{
+  "_note": "Holiday-Creator item components removed in the 1.21.60 port of the 'all bosses' add-on (tnt:). 'did' = what the removed behaviour did. Summon items need a script (world.afterEvents.itemUse) to keep working - owned by the bosses script module.",
+  "_dropped_for_every_item": "minecraft:creative_category -> description.menu_category; minecraft:icon.texture -> icon.textures.default; use_duration/food(can_always_eat)/on_use existed only to fire the use event; cooldown had duration 0; render_offsets (scale 0) only hid the flat icon under the 3D attachable; mining_speed is gone. Non-gear items (crystal, ore, eye, summons) also lost sword enchantability/damage/hand_equipped; summon items and ore lost durability (never used).",
+  "items": {
+    "tnt:cristal_renacimento": {
+      "name": "Rebirth Crystal",
+      "removed_components": [
+        "minecraft:hand_equipped",
+        "minecraft:use_duration",
+        "minecraft:mining_speed",
+        "minecraft:enchantable",
+        "minecraft:cooldown",
+        "minecraft:on_use",
+        "minecraft:food",
+        "events"
+      ],
+      "converted": [
+        "minecraft:creative_category -> description.menu_category"
+      ],
+      "source_use_commands": [],
+      "did": "use: nothing (empty run_command). Still works from entity JSON: interact with tnt:golem_shadow_selado ('place the rebirth crystal', hurt_item 1) awakens the Shadow Golem. Was also an ingredient of the dropped tnt:sword_shadow_ativo recipe."
+    },
+    "tnt:daga": {
+      "name": "Nethern Dagger",
+      "removed_components": [
+        "minecraft:use_duration",
+        "minecraft:mining_speed",
+        "minecraft:cooldown",
+        "minecraft:on_use",
+        "minecraft:food",
+        "minecraft:render_offsets",
+        "events"
+      ],
+      "converted": [
+        "minecraft:creative_category -> description.menu_category"
+      ],
+      "source_use_commands": [],
+      "did": "use: nothing (empty run_command). The add-on's minecraft:player override animated controller.animation.daga_habs_1, which exists in neither pack - ability was already dead in the source."
+    },
+    "tnt:escudo": {
+      "name": "Nethern Shield",
+      "removed_components": [
+        "minecraft:use_duration",
+        "minecraft:mining_speed",
+        "minecraft:cooldown",
+        "minecraft:on_use",
+        "minecraft:liquid_clipped",
+        "minecraft:food",
+        "minecraft:render_offsets",
+        "events"
+      ],
+      "converted": [
+        "minecraft:creative_category -> description.menu_category"
+      ],
+      "source_use_commands": [],
+      "did": "use: nothing (empty run_command). Real behaviour lived in the add-on's minecraft:player override (entities/demon king/player.json damage_sensor): while SNEAKING with tnt:escudo in the main hand, hits from mobs/players deal no damage and run 'summon tnt:escudo' + 'playsound item.shield.block @a[x=~,y=~,z=~,r=10]'. PORTED: that damage_sensor + the tnt:escudo event live in BP/entities/bosses/player.json - do NOT script the shield too (block and knock-back would run twice)."
+    },
+    "tnt:espada": {
+      "name": "Nethern Sword",
+      "removed_components": [
+        "minecraft:use_duration",
+        "minecraft:mining_speed",
+        "minecraft:cooldown",
+        "minecraft:on_use",
+        "minecraft:food",
+        "minecraft:render_offsets",
+        "events"
+      ],
+      "converted": [
+        "minecraft:creative_category -> description.menu_category"
+      ],
+      "source_use_commands": [],
+      "did": "use: nothing (empty run_command). Player override animated controller.animation.trocas_espada / espada_habs (missing in both packs) - already dead in the source."
+    },
+    "tnt:katana": {
+      "name": "Nethern Katana",
+      "removed_components": [
+        "minecraft:use_duration",
+        "minecraft:mining_speed",
+        "minecraft:cooldown",
+        "minecraft:on_use",
+        "minecraft:food",
+        "minecraft:render_offsets",
+        "events"
+      ],
+      "converted": [
+        "minecraft:creative_category -> description.menu_category"
+      ],
+      "source_use_commands": [],
+      "did": "use: nothing (empty run_command). Player override animated controller.animation.trocas_katana / katana_habs (missing in both packs) - already dead in the source."
+    },
+    "tnt:minerio": {
+      "name": "Boss Ore",
+      "removed_components": [
+        "minecraft:hand_equipped",
+        "minecraft:use_duration",
+        "minecraft:mining_speed",
+        "minecraft:enchantable",
+        "minecraft:damage",
+        "minecraft:cooldown",
+        "minecraft:durability",
+        "minecraft:on_use",
+        "minecraft:food",
+        "events"
+      ],
+      "converted": [
+        "minecraft:creative_category -> description.menu_category"
+      ],
+      "source_use_commands": [],
+      "did": "use: nothing (empty run_command). Crafting ingredient of tnt:daga / tnt:escudo / tnt:espada (recipes dropped: non-vanilla ingredient)."
+    },
+    "tnt:olho_boss": {
+      "name": "Demon Lord's Eye",
+      "removed_components": [
+        "minecraft:hand_equipped",
+        "minecraft:use_duration",
+        "minecraft:mining_speed",
+        "minecraft:enchantable",
+        "minecraft:damage",
+        "minecraft:cooldown",
+        "minecraft:on_use",
+        "minecraft:food",
+        "minecraft:render_offsets",
+        "events"
+      ],
+      "converted": [
+        "minecraft:creative_category -> description.menu_category"
+      ],
+      "source_use_commands": [],
+      "did": "use: nothing (empty run_command). Still works from entity JSON: interact with tnt:lord_demon_selado ('put eye', hurt_item 1, then 'clear @p[r=7] tnt:olho_boss 0 1') awakens the Demon Lord."
+    },
+    "tnt:invocar_boss": {
+      "name": "Summon Demon Lord",
+      "removed_components": [
+        "minecraft:hand_equipped",
+        "minecraft:use_duration",
+        "minecraft:mining_speed",
+        "minecraft:enchantable",
+        "minecraft:damage",
+        "minecraft:cooldown",
+        "minecraft:durability",
+        "minecraft:on_use",
+        "minecraft:food",
+        "minecraft:render_offsets",
+        "events"
+      ],
+      "converted": [
+        "minecraft:creative_category -> description.menu_category"
+      ],
+      "source_use_commands": [
+        "summon tnt:lord_demon_selado",
+        "clear @s tnt:invocar_boss 0 1 "
+      ],
+      "did": "use: summon tnt:lord_demon_selado (at the user), then 'clear @s tnt:invocar_boss 0 1' (consume one)."
+    },
+    "tnt:invocar_boss_golem_shadow": {
+      "name": "Summon Shadow Golem",
+      "removed_components": [
+        "minecraft:hand_equipped",
+        "minecraft:use_duration",
+        "minecraft:mining_speed",
+        "minecraft:enchantable",
+        "minecraft:cooldown",
+        "minecraft:durability",
+        "minecraft:on_use",
+        "minecraft:food",
+        "events"
+      ],
+      "converted": [
+        "minecraft:creative_category -> description.menu_category"
+      ],
+      "source_use_commands": [
+        "clear @s tnt:invocar_boss_golem_shadow 0 1",
+        "summon tnt:golem_shadow_selado"
+      ],
+      "did": "use: 'clear @s tnt:invocar_boss_golem_shadow 0 1' (consume one), then summon tnt:golem_shadow_selado (at the user)."
+    },
+    "tnt:portal": {
+      "name": "Summon Ender Warlord",
+      "removed_components": [
+        "minecraft:hand_equipped",
+        "minecraft:use_duration",
+        "minecraft:mining_speed",
+        "minecraft:enchantable",
+        "minecraft:damage",
+        "minecraft:cooldown",
+        "minecraft:durability",
+        "minecraft:on_use",
+        "minecraft:food",
+        "minecraft:render_offsets",
+        "events"
+      ],
+      "converted": [
+        "minecraft:creative_category -> description.menu_category"
+      ],
+      "source_use_commands": [
+        "summon tnt:pedra",
+        "clear @s tnt:portal 0 1 "
+      ],
+      "did": "use: summon tnt:pedra (at the user; the portal stone transforms pedra_1..pedra_6 into tnt:boss_enderman), then 'clear @s tnt:portal 0 1' (consume one)."
+    },
+    "tnt:espada_end": {
+      "name": "Ender Sword",
+      "removed_components": [
+        "minecraft:use_duration",
+        "minecraft:mining_speed",
+        "minecraft:cooldown",
+        "minecraft:on_use",
+        "minecraft:food",
+        "minecraft:render_offsets",
+        "events"
+      ],
+      "converted": [
+        "minecraft:creative_category -> description.menu_category"
+      ],
+      "source_use_commands": [],
+      "did": "use: nothing (empty run_command)."
+    },
+    "tnt:foice": {
+      "name": "Ender Scythe",
+      "removed_components": [
+        "minecraft:use_duration",
+        "minecraft:mining_speed",
+        "minecraft:cooldown",
+        "minecraft:on_use",
+        "minecraft:food",
+        "minecraft:render_offsets",
+        "events"
+      ],
+      "converted": [
+        "minecraft:creative_category -> description.menu_category"
+      ],
+      "source_use_commands": [],
+      "did": "use: nothing (empty run_command)."
+    },
+    "tnt:lanca": {
+      "name": "Ender Spear",
+      "removed_components": [
+        "minecraft:use_duration",
+        "minecraft:mining_speed",
+        "minecraft:cooldown",
+        "minecraft:on_use",
+        "minecraft:food",
+        "minecraft:render_offsets",
+        "events"
+      ],
+      "converted": [
+        "minecraft:creative_category -> description.menu_category"
+      ],
+      "source_use_commands": [],
+      "did": "use: nothing (empty run_command)."
+    },
+    "tnt:luva": {
+      "name": "Ender Gauntlet",
+      "removed_components": [
+        "minecraft:use_duration",
+        "minecraft:mining_speed",
+        "minecraft:cooldown",
+        "minecraft:on_use",
+        "minecraft:food",
+        "minecraft:render_offsets",
+        "events"
+      ],
+      "converted": [
+        "minecraft:creative_category -> description.menu_category"
+      ],
+      "source_use_commands": [],
+      "did": "use: nothing (empty run_command)."
+    },
+    "tnt:martelo": {
+      "name": "Ender Hammer",
+      "removed_components": [
+        "minecraft:use_duration",
+        "minecraft:mining_speed",
+        "minecraft:cooldown",
+        "minecraft:on_use",
+        "minecraft:food",
+        "minecraft:render_offsets",
+        "events"
+      ],
+      "converted": [
+        "minecraft:creative_category -> description.menu_category"
+      ],
+      "source_use_commands": [],
+      "did": "use: nothing (empty run_command)."
+    },
+    "tnt:botas_end": {
+      "name": "Boots of the End",
+      "removed_components": [
+        "minecraft:repairable"
+      ],
+      "converted": [
+        "minecraft:armor -> minecraft:wearable.protection",
+        "minecraft:creative_category -> description.menu_category",
+        "minecraft:wearable.dispensable dropped"
+      ],
+      "source_use_commands": [],
+      "did": "no use behaviour. 'dispensable' dropped from wearable; minecraft:armor.protection moved to minecraft:wearable.protection. minecraft:repairable dropped: it repaired with minecraft:stick by 'context.other->q.remaining_durability + 0.05 * context.other->q.max_durability', which is 0 for a stick (formula only fits same-item merging). Two pieces of the same armour still combine on an anvil without it."
+    },
+    "tnt:cabesa_end": {
+      "name": "Helmet of the End",
+      "removed_components": [
+        "minecraft:repairable"
+      ],
+      "converted": [
+        "minecraft:armor -> minecraft:wearable.protection",
+        "minecraft:creative_category -> description.menu_category",
+        "minecraft:wearable.dispensable dropped"
+      ],
+      "source_use_commands": [],
+      "did": "no use behaviour in item JSON. The add-on's minecraft:player override (enderman/player.json + controller.animation.teleport_cap): SNEAK while wearing it -> event tnt:telp -> launches an ender pearl (launch_power 30) = short teleport. PORTED: the tnt:telp component group/event and the 'teleport_cap' animate entry live in BP/entities/bosses/player.json - do NOT script it. Still missing: the BP animation controller itself (source animation_controllers/teleport_cap.json -> BP/animation_controllers/), without which tnt:telp never fires. minecraft:repairable dropped: it repaired with minecraft:stick by 'context.other->q.remaining_durability + 0.05 * context.other->q.max_durability', which is 0 for a stick (formula only fits same-item merging). Two pieces of the same armour still combine on an anvil without it."
+    },
+    "tnt:calsa_end": {
+      "name": "Leggings of the End",
+      "removed_components": [
+        "minecraft:repairable"
+      ],
+      "converted": [
+        "minecraft:armor -> minecraft:wearable.protection",
+        "minecraft:creative_category -> description.menu_category",
+        "minecraft:wearable.dispensable dropped"
+      ],
+      "source_use_commands": [],
+      "did": "no use behaviour. 'dispensable' dropped from wearable; minecraft:armor.protection moved to minecraft:wearable.protection. minecraft:repairable dropped: it repaired with minecraft:stick by 'context.other->q.remaining_durability + 0.05 * context.other->q.max_durability', which is 0 for a stick (formula only fits same-item merging). Two pieces of the same armour still combine on an anvil without it."
+    },
+    "tnt:peito_end": {
+      "name": "Chestplate of the End",
+      "removed_components": [
+        "minecraft:repairable"
+      ],
+      "converted": [
+        "minecraft:armor -> minecraft:wearable.protection",
+        "minecraft:creative_category -> description.menu_category",
+        "minecraft:wearable.dispensable dropped"
+      ],
+      "source_use_commands": [],
+      "did": "no use behaviour. 'dispensable' dropped from wearable; minecraft:armor.protection moved to minecraft:wearable.protection. minecraft:repairable dropped: it repaired with minecraft:stick by 'context.other->q.remaining_durability + 0.05 * context.other->q.max_durability', which is 0 for a stick (formula only fits same-item merging). Two pieces of the same armour still combine on an anvil without it."
+    },
+    "tnt:sword_shadow": {
+      "name": "Shadow Sword",
+      "removed_components": [
+        "minecraft:use_duration",
+        "minecraft:mining_speed",
+        "minecraft:cooldown",
+        "minecraft:on_use",
+        "minecraft:food",
+        "minecraft:render_offsets",
+        "events"
+      ],
+      "converted": [
+        "minecraft:creative_category -> description.menu_category"
+      ],
+      "source_use_commands": [],
+      "did": "use: nothing (empty run_command). Upgraded to tnt:sword_shadow_ativo by crafting with tnt:cristal_renacimento (recipe dropped: non-vanilla ingredients). Given by tnt:sword_shadow_drop ('give @p[r=4] tnt:sword_shadow')."
+    },
+    "tnt:sword_shadow_ativo": {
+      "name": "Awakened Shadow Sword",
+      "removed_components": [
+        "minecraft:use_duration",
+        "minecraft:mining_speed",
+        "minecraft:cooldown",
+        "minecraft:on_use",
+        "minecraft:food",
+        "minecraft:render_offsets",
+        "events"
+      ],
+      "converted": [
+        "minecraft:foil -> minecraft:glint",
+        "minecraft:creative_category -> description.menu_category"
+      ],
+      "source_use_commands": [],
+      "did": "use: nothing (empty run_command). minecraft:foil -> minecraft:glint."
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "tnt:pedra_4",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "component_groups": {
+      "minecraft:evoluir": {
+        "minecraft:transformation": {
+          "into": "tnt:pedra_5",
+          "delay": 0.2
+        }
+      }
+    },
+    "components": {
+      "minecraft:interact": {
+        "interactions": [
+          {
+            "on_interact": {
+              "filters": {
+                "all_of": [
+                  {
+                    "test": "has_equipment",
+                    "domain": "hand",
+                    "subject": "other",
+                    "value": "minecraft:ender_eye"
+                  },
+                  {
+                    "test": "has_component",
+                    "subject": "self",
+                    "operator": "!=",
+                    "value": "minecraft:transformation"
+                  }
+                ]
+              },
+              "event": "minecraft:evol",
+              "target": "self"
+            },
+            "swing": true,
+            "play_sounds": "",
+            "interact_text": "Insert Eye of Ender",
+            "use_item": true
+          }
+        ]
+      },
+      "minecraft:type_family": {
+        "family": [
+          "ferreiros"
+        ]
+      },
+      "minecraft:loot": {
+        "table": "loot_tables/empty.json"
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "all",
+            "deals_damage": false
+          }
+        ]
+      },
+      "minecraft:collision_box": {
+        "width": 0.6,
+        "height": 1.8
+      },
+      "minecraft:health": {
+        "value": 1158,
+        "max": 1158
+      },
+      "minecraft:hurt_on_condition": {
+        "damage_conditions": [
+          {
+            "filters": {
+              "test": "in_lava",
+              "subject": "self",
+              "operator": "==",
+              "value": true
+            },
+            "cause": "lava",
+            "damage_per_tick": 4
+          }
+        ]
+      },
+      "minecraft:can_climb": {},
+      "minecraft:scale": {
+        "value": 1
+      },
+      "minecraft:behavior.melee_attack": {
+        "priority": 0,
+        "speed_multiplier": 0,
+        "track_target": false
+      },
+      "minecraft:navigation.walk": {
+        "can_path_over_water": true,
+        "avoid_damage_blocks": true
+      },
+      "minecraft:knockback_resistance": {
+        "value": 10.5
+      },
+      "minecraft:annotation.break_door": {},
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:physics": {},
+      "minecraft:scaffolding_climber": {}
+    },
+    "events": {
+      "minecraft:evol": {
+        "add": {
+          "component_groups": [
+            "minecraft:evoluir"
+          ]
+        },
+        "queue_command": {
+          "command": [
+            "playsound block.end_portal_frame.fill @a[r=7]"
+          ]
+        }
+      }
+    }
+  }
+}

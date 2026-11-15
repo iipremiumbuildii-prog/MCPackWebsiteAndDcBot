@@ -1,0 +1,13 @@
+import{command as e}from"../core/cmd.js"
+import{registerModule as r}from"../core/modules.js"
+import"./reset.js"
+import{flow as o}from"../core/ui.js"
+import{openPerkAdmin as t}from"./admin.js"
+import{startDropPerks as m}from"./drops.js"
+import{startEffects as s}from"./effects.js"
+import{startKeepInventory as p}from"./keepinv.js"
+import{startMagnet as i}from"./magnet.js"
+import"./rewards.js"
+import{openPerkShop as n}from"./shop.js"
+import{startUnbreakable as a}from"./tools.js"
+r({id:"perkshop",init(){s(),a(),m(),i(),p()},adminMenu:{text:"Perk Shop",icon:"textures/items/nether_star",open:t},playerMenu:{text:"Perk Shop",icon:"textures/items/nether_star",group:"economy",open:n}}),e({name:"perks",description:"Open the Perk Shop - buy perks like Unbreakable Tools, Haste and Auto-Sell"},e=>{o(e.player,e=>n(e))})

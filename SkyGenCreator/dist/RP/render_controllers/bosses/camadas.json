@@ -1,0 +1,1 @@
+{"format_version":"1.8.0","render_controllers":{"controller.render.camada_1":{"geometry":"Geometry.camada_1","materials":[{"*":"Material.default"}],"textures":["Texture.camada_1"]},"controller.render.camada_2":{"geometry":"Geometry.camada_2","materials":[{"*":"Material.default"}],"textures":["Texture.camada_2"]}}}

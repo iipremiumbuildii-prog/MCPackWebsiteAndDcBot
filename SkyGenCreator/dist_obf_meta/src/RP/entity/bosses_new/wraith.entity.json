@@ -1,0 +1,50 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "sg:boss_wraith",
+			"materials": { "default": "entity_emissive_alpha" },
+			"textures": { "default": "textures/bosses_new/wraith" },
+			"geometry": { "default": "geometry.sg_wraith" },
+			"render_controllers": ["controller.render.default"],
+			"animations": {
+				"idle": "animation.sg_wraith.idle",
+				"fly": "animation.sg_wraith.fly",
+				"look": "animation.sg_wraith.look",
+				"claw": "animation.sg_wraith.claw",
+				"volley": "animation.sg_wraith.volley",
+				"summon": "animation.sg_wraith.summon",
+				"death": "animation.sg_wraith.death",
+				"base": "controller.animation.sg_wraith.base",
+				"attack": "controller.animation.sg_wraith.attack",
+				"fx": "controller.animation.sg_wraith.fx"
+			},
+			"scripts": {
+				"scale": "1.25",
+				"animate": ["base", "attack", "fx"]
+			},
+			"particle_effects": {
+				"mist": "sg:wraith_mist",
+				"wisps": "sg:wraith_wisps",
+				"sparkle": "sg:wraith_sparkle",
+				"motes": "sg:wraith_motes",
+				"charge": "sg:wraith_charge",
+				"ring": "sg:wraith_summon_ring",
+				"runes": "sg:wraith_runes",
+				"burst": "sg:wraith_burst",
+				"shards": "sg:wraith_shards"
+			},
+			"sound_effects": {
+				"swoop": "mob.phantom.swoop",
+				"charge": "mob.evocation_illager.prepare_attack",
+				"cast": "mob.evocation_illager.prepare_summon",
+				"summon": "mob.evocation_illager.cast_spell",
+				"wail": "mob.endermen.death"
+			},
+			"spawn_egg": {
+				"base_color": "#1b0f2e",
+				"overlay_color": "#5ce1f0"
+			}
+		}
+	}
+}

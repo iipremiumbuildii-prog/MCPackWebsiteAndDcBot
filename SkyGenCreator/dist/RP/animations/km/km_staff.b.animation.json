@@ -1,0 +1,1 @@
+{"format_version":"1.8.0","animations":{"animation.km_staff.first_person":{"loop":true,"animation_length":10,"bones":{"rightitem":{"rotation":[90,67.5,-30],"position":[0,-1,0],"scale":0.7},"bone2":{"rotation":{"0.0":[0,0,0],"10.0":[-360,0,0]},"position":[0,1,-1],"scale":0.6},"bone3":{"rotation":{"0.0":[0,0,0],"10.0":[360,0,0]},"position":[0,1,-1],"scale":0}}}}}

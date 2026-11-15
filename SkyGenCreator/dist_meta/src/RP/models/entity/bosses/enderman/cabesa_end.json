@@ -1,0 +1,283 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.cabesa_end",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [
+					0,
+					1.25,
+					0
+				]
+			},
+			"bones": [
+				{
+					"name": "root",
+					"pivot": [
+						0,
+						0,
+						0
+					]
+				},
+				{
+					"name": "waist",
+					"parent": "root",
+					"pivot": [
+						0,
+						12,
+						0
+					]
+				},
+				{
+					"name": "body",
+					"parent": "waist",
+					"pivot": [
+						0,
+						12,
+						0
+					]
+				},
+				{
+					"name": "head",
+					"parent": "body",
+					"pivot": [
+						0,
+						24,
+						0
+					],
+					"cubes": [
+						{
+							"origin": [
+								-4.125,
+								23.875,
+								-4.125
+							],
+							"size": [
+								8.25,
+								8.25,
+								8.25
+							],
+							"inflate": 0.5,
+							"uv": {
+								"north": {
+									"uv": [
+										0,
+										13
+									],
+									"uv_size": [
+										8.5,
+										8.5
+									]
+								},
+								"east": {
+									"uv": [
+										9,
+										13
+									],
+									"uv_size": [
+										8.5,
+										8.5
+									]
+								},
+								"south": {
+									"uv": [
+										18,
+										0
+									],
+									"uv_size": [
+										8.5,
+										8.5
+									]
+								},
+								"west": {
+									"uv": [
+										18,
+										9
+									],
+									"uv_size": [
+										8.5,
+										8.5
+									]
+								},
+								"up": {
+									"uv": [
+										18,
+										18
+									],
+									"uv_size": [
+										8.5,
+										8.5
+									]
+								},
+								"down": {
+									"uv": [
+										0,
+										30.5
+									],
+									"uv_size": [
+										8.5,
+										-8.5
+									]
+								}
+							}
+						},
+						{
+							"origin": [
+								-4.125,
+								33.125,
+								-4.125
+							],
+							"size": [
+								8.25,
+								4,
+								8.25
+							],
+							"inflate": 0.5,
+							"uv": {
+								"north": {
+									"uv": [
+										47,
+										28
+									],
+									"uv_size": [
+										8.5,
+										4
+									]
+								},
+								"east": {
+									"uv": [
+										47,
+										32
+									],
+									"uv_size": [
+										8.5,
+										4
+									]
+								},
+								"south": {
+									"uv": [
+										47,
+										36
+									],
+									"uv_size": [
+										8.5,
+										4
+									]
+								},
+								"west": {
+									"uv": [
+										47,
+										40
+									],
+									"uv_size": [
+										8.5,
+										4
+									]
+								},
+								"up": {
+									"uv": [
+										9,
+										22
+									],
+									"uv_size": [
+										8.5,
+										8.5
+									]
+								},
+								"down": {
+									"uv": [
+										27,
+										8.5
+									],
+									"uv_size": [
+										8.5,
+										-8.5
+									]
+								}
+							}
+						},
+						{
+							"origin": [
+								-4.125,
+								18.875,
+								-4.125
+							],
+							"size": [
+								8.25,
+								4,
+								-1
+							],
+							"inflate": 0.5,
+							"uv": {
+								"north": {
+									"uv": [
+										47,
+										44
+									],
+									"uv_size": [
+										8.5,
+										4
+									]
+								},
+								"east": {
+									"uv": [
+										0,
+										0
+									],
+									"uv_size": [
+										0,
+										4
+									]
+								},
+								"south": {
+									"uv": [
+										47,
+										48
+									],
+									"uv_size": [
+										8.5,
+										4
+									]
+								},
+								"west": {
+									"uv": [
+										0,
+										0
+									],
+									"uv_size": [
+										0,
+										4
+									]
+								},
+								"up": {
+									"uv": [
+										0,
+										0
+									],
+									"uv_size": [
+										8.5,
+										0
+									]
+								},
+								"down": {
+									"uv": [
+										0,
+										0
+									],
+									"uv_size": [
+										8.5,
+										0
+									]
+								}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

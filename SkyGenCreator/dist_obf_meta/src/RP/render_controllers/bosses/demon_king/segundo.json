@@ -1,0 +1,16 @@
+{
+	"format_version": "1.8.0",
+	"render_controllers": {
+		"controller.render.segundo": {
+			"geometry": "Geometry.default2",
+			"materials": [
+				{
+					"*": "Material.default2"
+				}
+			],
+			"textures": [
+				"Texture.default2"
+			]
+		}
+	}
+}

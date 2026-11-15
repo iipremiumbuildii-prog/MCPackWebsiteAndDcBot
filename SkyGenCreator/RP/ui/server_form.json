@@ -1,0 +1,497 @@
+{
+  "namespace": "server_form",
+
+  "main_screen_content": {
+    "type": "panel",
+    "size": ["100%", "100%"],
+    "controls": [
+      {
+        "server_form_factory": {
+          "type": "factory",
+          "control_ids": {
+            "long_form": "@server_form.long_form",
+            "custom_form": "@server_form.custom_form"
+          }
+        }
+      }
+    ]
+  },
+
+  "long_form": {
+    "type": "panel",
+    "size": ["100%", "100%"],
+    "controls": [
+      {
+        "sg_list@server_form.sg_long_form": {
+          "bindings": [
+            { "binding_name": "#title_text" },
+            {
+              "binding_type": "view",
+              "source_property_name": "(((((#title_text - '§c§g§6§r') = #title_text) and ((#title_text - '§c§g§7§r') = #title_text)) and (((#title_text - '§c§g§3§r') = #title_text) and ((#title_text - '§c§t§b§r') = #title_text))) and ((#title_text - '§c§g§9§r') = #title_text))",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      { "casino_grid5@server_form.casino_form": { "$child_control": "server_form.casino_grid5", "bindings": [
+        { "binding_name": "#title_text" },
+        { "binding_type": "view", "source_property_name": "(not ((#title_text - '§c§g§6§r') = #title_text))", "target_property_name": "#visible" } ] } },
+      { "casino_grid4@server_form.casino_form": { "$child_control": "server_form.casino_grid4", "bindings": [
+        { "binding_name": "#title_text" },
+        { "binding_type": "view", "source_property_name": "(not ((#title_text - '§c§g§7§r') = #title_text))", "target_property_name": "#visible" } ] } },
+      { "casino_grid3@server_form.casino_form": { "$child_control": "server_form.casino_grid3", "bindings": [
+        { "binding_name": "#title_text" },
+        { "binding_type": "view", "source_property_name": "(not ((#title_text - '§c§g§3§r') = #title_text))", "target_property_name": "#visible" } ] } },
+      { "casino_table@server_form.casino_form": { "$child_control": "server_form.casino_table", "max_size": [340, 264], "bindings": [
+        { "binding_name": "#title_text" },
+        { "binding_type": "view", "source_property_name": "(not ((#title_text - '§c§t§b§r') = #title_text))", "target_property_name": "#visible" } ] } },
+      { "casino_grid9@server_form.casino_form": { "$child_control": "server_form.casino_grid9", "max_size": [252, 200], "bindings": [
+        { "binding_name": "#title_text" },
+        { "binding_type": "view", "source_property_name": "(not ((#title_text - '§c§g§9§r') = #title_text))", "target_property_name": "#visible" } ] } }
+    ]
+  },
+
+  "sg_long_form@common_dialogs.main_panel_no_buttons": {
+    "$title_panel": "common_dialogs.standard_title_label",
+    "$title_size": ["100% - 15px", 10],
+    "$title_max_size": ["100% - 15px", 10],
+    "$use_custom_title_control": true,
+    "$custom_title_label": "server_form.sg_form_title",
+    "size": ["100% - 20px", "100% - 16px"],
+    "max_size": [360, 256],
+    "$text_name": "#title_text",
+    "$title_text_binding_type": "none",
+    "$child_control": "server_form.long_form_panel",
+    "$always_handle_scrolling": true,
+    "layer": 2
+  },
+
+  "custom_form@common_dialogs.main_panel_no_buttons": {
+    "$title_panel": "common_dialogs.standard_title_label",
+    "$title_size": ["100% - 15px", 10],
+    "$title_max_size": ["100% - 15px", 10],
+    "$use_custom_title_control": true,
+    "$custom_title_label": "server_form.sg_form_title",
+    "size": ["100% - 20px", "100% - 16px"],
+    "max_size": [360, 256],
+    "$text_name": "#title_text",
+    "$title_text_binding_type": "none",
+    "$child_control": "server_form.custom_form_panel",
+    "$always_handle_scrolling": true,
+    "layer": 2
+  },
+
+  "sg_form_title": {
+    "type": "label",
+    "size": ["default", 10],
+    "$title_max_size|default": ["default", 10],
+    "max_size": "$title_max_size",
+    "color": [1, 1, 1],
+    "font_type": "MinecraftTen",
+    "shadow": true,
+    "text": "$text_name",
+    "layer": 4,
+    "property_bag": {
+      "#tts_dialog_title": "$text_name"
+    },
+    "bindings": [
+      {
+        "binding_type": "$title_text_binding_type",
+        "binding_condition": "$title_binding_condition",
+        "binding_name": "$text_name",
+        "binding_name_override": "$text_name"
+      },
+      {
+        "binding_type": "global",
+        "binding_condition": "once",
+        "binding_name": "#tts_dialog_title"
+      }
+    ]
+  },
+
+  "dynamic_button": {
+    "type": "stack_panel",
+    "size": ["100%", 34],
+    "orientation": "horizontal",
+    "controls": [
+      {
+        "panel_name": {
+          "type": "panel",
+          "size": [34, "100%c"],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "image",
+              "resolve_sibling_scope": true,
+              "source_property_name": "(not (#texture = ''))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "controls": [
+            {
+              "image": {
+                "type": "image",
+                "layer": 2,
+                "size": [32, 32],
+                "offset": [0, 0],
+                "bindings": [
+                  {
+                    "binding_name": "#form_button_texture",
+                    "binding_name_override": "#texture",
+                    "binding_type": "collection",
+                    "binding_collection_name": "form_buttons"
+                  },
+                  {
+                    "binding_name": "#form_button_texture_file_system",
+                    "binding_name_override": "#texture_file_system",
+                    "binding_type": "collection",
+                    "binding_collection_name": "form_buttons"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#texture = '') or (#texture = 'loading')))",
+                    "target_property_name": "#visible"
+                  }
+                ]
+              }
+            },
+            {
+              "progress@progress.progress_loading_bars": {
+                "size": [30, 4],
+                "offset": [-2, 16],
+                "bindings": [
+                  {
+                    "binding_type": "view",
+                    "source_control_name": "image",
+                    "resolve_sibling_scope": true,
+                    "source_property_name": "(#texture = 'loading')",
+                    "target_property_name": "#visible"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "form_button@common_buttons.light_text_button": {
+          "$pressed_button_name": "button.form_button_click",
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "size": ["fill", 32],
+          "$button_text": "#form_button_text",
+          "$button_text_binding_type": "collection",
+          "$button_text_grid_collection_name": "form_buttons",
+          "$button_text_max_size": ["100%", 20],
+          "$default_text_color": [0.94, 0.94, 0.94],
+          "$locked_text_color": [0.56, 0.56, 0.56],
+          "$default_font": "default",
+          "bindings": [
+            {
+              "binding_type": "collection_details",
+              "binding_collection_name": "form_buttons"
+            }
+          ]
+        }
+      }
+    ]
+  },
+
+  "dynamic_header@settings_common.option_group_spaced_header": {
+    "$text": "#form_button_text",
+    "$font_type": "MinecraftTen",
+    "$text_bindings": [
+      {
+        "binding_name": "#form_button_text",
+        "binding_type": "collection",
+        "binding_collection_name": "form_buttons"
+      }
+    ]
+  },
+
+  "custom_form_scrolling_content": {
+    "type": "stack_panel",
+    "size": ["100% - 4px", "100%c"],
+    "offset": [2, 0],
+    "orientation": "vertical", "$always_handle_scrolling": false,
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "controls": [
+      {
+        "generated_form@server_form.generated_contents": {}
+      },
+      {
+        "submit_button@common_buttons.light_text_button": {
+          "$pressed_button_name": "button.submit_custom_form",
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "size": ["100%", 32],
+          "$button_text": "#submit_text",
+          "$button_text_binding_type": "global",
+          "$button_binding_condition": "once",
+          "$default_text_color": [0.94, 0.94, 0.94],
+          "$locked_text_color": [0.56, 0.56, 0.56],
+          "$default_font": "default",
+          "bindings": [
+            {
+              "binding_name": "#submit_button_visible",
+              "binding_name_override": "#visible"
+            }
+          ]
+        }
+      }
+    ]
+  },
+
+  "custom_header@settings_common.option_group_header": {
+    "$text": "#custom_text",
+    "$font_type": "MinecraftTen",
+    "$text_bindings": [
+      {
+        "binding_name": "#custom_text",
+        "binding_type": "collection",
+        "binding_collection_name": "custom_form"
+      }
+    ]
+  },
+
+  "casino_form@common_dialogs.main_panel_no_buttons": {
+    "$use_custom_title_control": true,
+    "$custom_title_label": "server_form.casino_title",
+    "$title_size": ["100% - 50px", 10],
+    "$custom_background": "server_form.casino_bg",
+    "$panel_indent_size": ["100% - 14px", "100% - 30px"],
+    "size": ["100% - 12px", "100% - 8px"],
+    "max_size": [420, 264],
+    "layer": 2
+  },
+
+  "casino_bg": { "type": "image", "texture": "textures/ui/casino/panel", "size": ["100%", "100%"] },
+
+  "casino_title": {
+    "type": "label",
+    "size": ["default", 10],
+    "max_size": ["100%", 10],
+    "color": [1.0, 0.84, 0.35],
+    "font_type": "MinecraftTen",
+    "shadow": true,
+    "text": "#text",
+    "layer": 4,
+    "bindings": [
+      { "binding_name": "#title_text" },
+      {
+        "binding_type": "view",
+        "source_property_name": "(((((#title_text - '§c§g§6§r') - '§c§g§7§r') - '§c§g§3§r') - '§c§t§b§r') - '§c§g§9§r')",
+        "target_property_name": "#text"
+      }
+    ]
+  },
+
+  "casino_grid": {
+    "type": "stack_panel",
+    "orientation": "horizontal",
+    "size": ["100%", "100%"],
+    "controls": [
+      { "body@server_form.casino_felt": { "size": ["fill", "100%"] } },
+      { "gap": { "type": "panel", "size": [3, "100%"] } },
+      {
+        "tiles@common.scrolling_panel": {
+          "size": "$tiles_panel_size",
+          "$show_background": false, "$always_handle_scrolling": false,
+          "$scrolling_content": "$tiles_content",
+          "$scroll_size": [4, "100% - 4px"],
+          "$scrolling_pane_size": ["100% - 2px", "100%"],
+          "$scroll_bar_right_padding_size": [0, 0]
+        }
+      }
+    ]
+  },
+  "casino_grid5@server_form.casino_grid": { "$tiles_panel_size": [230, "100%"], "$tiles_content": "server_form.casino_tiles5" },
+  "casino_grid4@server_form.casino_grid": { "$tiles_panel_size": [218, "100%"], "$tiles_content": "server_form.casino_tiles4" },
+  "casino_grid3@server_form.casino_grid": { "$tiles_panel_size": [232, "100%"], "$tiles_content": "server_form.casino_tiles3" },
+
+  "casino_table": {
+    "type": "stack_panel",
+    "orientation": "vertical",
+    "size": ["100%", "100%"],
+    "$actions_grid|default": "server_form.casino_wide_grid",
+    "controls": [
+      { "felt@server_form.casino_felt": { "size": ["100%", "fill"], "$felt_align": "center" } },
+      { "gap": { "type": "panel", "size": ["100%", 3] } },
+      { "actions": { "type": "panel", "size": ["100%", "100%c"], "controls": [{ "grid@$actions_grid": {} }] } }
+    ]
+  },
+  "casino_grid9@server_form.casino_table": { "$actions_grid": "server_form.casino_tiles9" },
+
+  "casino_felt": {
+    "type": "image",
+    "texture": "textures/ui/casino/felt",
+    "controls": [
+      {
+        "scroll@common.scrolling_panel": {
+          "size": ["100% - 10px", "100% - 10px"],
+          "$show_background": false, "$always_handle_scrolling": true,
+          "$scrolling_content": "server_form.casino_body_text",
+          "$scroll_size": [4, "100% - 4px"],
+          "$scrolling_pane_size": ["100% - 2px", "100%"],
+          "$scroll_bar_right_padding_size": [0, 0]
+        }
+      }
+    ]
+  },
+  "casino_body_text": {
+    "type": "panel",
+    "size": ["100% - 4px", "100%c + 4px"],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "$felt_align|default": "left",
+    "controls": [
+      {
+        "text": {
+          "type": "label",
+          "size": ["100% - 4px", "default"],
+          "offset": [2, 2],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "color": [1, 1, 1],
+          "shadow": true,
+          "text_alignment": "$felt_align",
+          "text": "#form_text",
+          "bindings": [{ "binding_name": "#form_text" }]
+        }
+      }
+    ]
+  },
+
+  "casino_tile_grid": {
+    "type": "grid",
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "collection_name": "form_buttons"
+  },
+  "casino_tiles5@server_form.casino_tile_grid": { "size": [220, 238], "grid_dimensions": [5, 7], "grid_item_template": "server_form.casino_tile5" },
+  "casino_tiles4@server_form.casino_tile_grid": { "size": [208, 220], "grid_dimensions": [4, 5], "grid_item_template": "server_form.casino_tile4" },
+  "casino_tiles3@server_form.casino_tile_grid": { "size": [222, 288], "grid_dimensions": [3, 6], "grid_item_template": "server_form.casino_tile3" },
+  "casino_tiles9@server_form.casino_tile_grid": { "size": [216, 72], "grid_dimensions": [9, 3], "anchor_from": "top_middle", "anchor_to": "top_middle", "grid_item_template": "server_form.casino_tile9" },
+  "casino_wide_grid@server_form.casino_tile_grid": { "size": [300, 180], "grid_dimensions": [2, 6], "anchor_from": "top_middle", "anchor_to": "top_middle", "grid_item_template": "server_form.casino_wide" },
+
+  "casino_tile": {
+    "type": "panel",
+    "size": "$tile_size",
+    "$tile_content|default": "server_form.casino_tile_content",
+    "bindings": [
+      { "binding_name": "#form_button_text", "binding_type": "collection", "binding_collection_name": "form_buttons" },
+      { "binding_name": "#form_button_texture", "binding_type": "collection", "binding_collection_name": "form_buttons" },
+      { "binding_type": "view", "source_property_name": "(not ((#form_button_text = '') and (#form_button_texture = '')))", "target_property_name": "#visible" }
+    ],
+    "controls": [
+      {
+        "button@common.button": {
+          "size": ["100% - 2px", "100% - 2px"],
+          "$pressed_button_name": "button.form_button_click",
+          "bindings": [{ "binding_type": "collection_details", "binding_collection_name": "form_buttons" }],
+          "controls": [
+            { "default@server_form.casino_face": { "color": "$tile_color" } },
+            { "hover@server_form.casino_face": { "color": "$tile_hover_color", "$face_frame": true } },
+            { "pressed@server_form.casino_face": { "color": "$tile_pressed_color", "$face_frame": true } },
+            { "content@$tile_content": {} }
+          ]
+        }
+      }
+    ]
+  },
+  "casino_tile5@server_form.casino_tile": {
+    "$tile_size": [44, 34], "$tile_icon_panel": ["100%", 16], "$tile_icon": [16, 16], "$tile_label_max": ["100%", 16], "$tile_font_scale": 0.8,
+    "$tile_color": [0.4, 0.45, 0.52], "$tile_hover_color": [0.55, 0.61, 0.7], "$tile_pressed_color": [0.28, 0.32, 0.38]
+  },
+  "casino_tile4@server_form.casino_tile": {
+    "$tile_size": [52, 44], "$tile_icon_panel": ["100%", 20], "$tile_icon": [20, 20], "$tile_label_max": ["100%", 19], "$tile_font_scale": 1.0,
+    "$tile_color": [0.58, 0.17, 0.2], "$tile_hover_color": [0.76, 0.26, 0.28], "$tile_pressed_color": [0.42, 0.11, 0.14]
+  },
+  "casino_tile3@server_form.casino_tile": {
+    "$tile_size": [74, 48], "$tile_icon_panel": ["100%", 22], "$tile_icon": [22, 22], "$tile_label_max": ["100%", 20], "$tile_font_scale": 1.0,
+    "$tile_color": [0.38, 0.24, 0.58], "$tile_hover_color": [0.52, 0.35, 0.75], "$tile_pressed_color": [0.27, 0.16, 0.42]
+  },
+  "casino_tile9@server_form.casino_tile": {
+    "$tile_size": [24, 24], "$tile_content": "server_form.casino_slot_content", "$tile_icon": [18, 18], "$tile_font_scale": 0.6,
+    "$tile_color": [0.33, 0.33, 0.36], "$tile_hover_color": [0.5, 0.5, 0.54], "$tile_pressed_color": [0.24, 0.24, 0.26]
+  },
+  "casino_wide@server_form.casino_tile": {
+    "$tile_size": [150, 30], "$tile_content": "server_form.casino_wide_content", "$tile_icon": [20, 20], "$tile_font_scale": 1.0,
+    "$tile_color": [0.5, 0.33, 0.14], "$tile_hover_color": [0.68, 0.47, 0.2], "$tile_pressed_color": [0.36, 0.23, 0.09]
+  },
+
+  "casino_face": {
+    "type": "image",
+    "texture": "textures/ui/casino/tile",
+    "size": ["100%", "100%"],
+    "layer": 1,
+    "$face_frame|default": false,
+    "controls": [{ "frame": { "type": "image", "texture": "textures/ui/casino/frame", "size": ["100%", "100%"], "layer": 1, "ignored": "(not $face_frame)" } }]
+  },
+
+  "casino_icon": {
+    "type": "image",
+    "size": "$tile_icon",
+    "layer": 3,
+    "bindings": [
+      { "binding_name": "#form_button_texture", "binding_name_override": "#texture", "binding_type": "collection", "binding_collection_name": "form_buttons" },
+      { "binding_name": "#form_button_texture_file_system", "binding_name_override": "#texture_file_system", "binding_type": "collection", "binding_collection_name": "form_buttons" },
+      { "binding_type": "view", "source_property_name": "(not ((#texture = '') or (#texture = 'loading')))", "target_property_name": "#visible" }
+    ]
+  },
+  "casino_label": {
+    "type": "label",
+    "color": [1, 1, 1],
+    "shadow": true,
+    "layer": 3,
+    "font_scale_factor": "$tile_font_scale",
+    "text": "#form_button_text",
+    "bindings": [{ "binding_name": "#form_button_text", "binding_type": "collection", "binding_collection_name": "form_buttons", "binding_condition": "visible" }]
+  },
+  "casino_icon_slot": {
+    "type": "panel",
+    "bindings": [{ "binding_type": "view", "source_control_name": "icon", "resolve_sibling_scope": true, "source_property_name": "(not (#texture = ''))", "target_property_name": "#visible" }],
+    "controls": [{ "icon@server_form.casino_icon": {} }]
+  },
+
+  "casino_tile_content": {
+    "type": "stack_panel",
+    "orientation": "vertical",
+    "size": ["100% - 4px", "100%c"],
+    "layer": 3,
+    "controls": [
+      { "icon_slot@server_form.casino_icon_slot": { "size": "$tile_icon_panel" } },
+      { "gap": { "type": "panel", "size": ["100%", 1] } },
+      { "label@server_form.casino_label": { "size": ["100%", "default"], "max_size": "$tile_label_max", "text_alignment": "center" } }
+    ]
+  },
+  "casino_wide_content": {
+    "type": "stack_panel",
+    "orientation": "horizontal",
+    "size": ["100% - 8px", "100% - 4px"],
+    "layer": 3,
+    "controls": [
+      { "icon_slot@server_form.casino_icon_slot": { "size": [24, "100%"] } },
+      {
+        "label_slot": {
+          "type": "panel",
+          "size": ["fill", "100%"],
+          "controls": [{ "label@server_form.casino_label": { "size": ["100%", "default"], "max_size": ["100%", "100%"], "anchor_from": "left_middle", "anchor_to": "left_middle" } }]
+        }
+      }
+    ]
+  },
+  "casino_slot_content": {
+    "type": "panel",
+    "size": ["100%", "100%"],
+    "layer": 3,
+    "controls": [
+      { "icon@server_form.casino_icon": {} },
+      { "label@server_form.casino_label": { "size": ["100%", "default"], "max_size": ["100%", 6], "anchor_from": "bottom_middle", "anchor_to": "bottom_middle", "text_alignment": "center", "layer": 4,
+        "bindings": [
+          { "binding_name": "#form_button_text", "binding_type": "collection", "binding_collection_name": "form_buttons" },
+          { "binding_type": "view", "source_property_name": "(not (#form_button_text = ''))", "target_property_name": "#visible" } ] } }
+    ]
+  }
+}

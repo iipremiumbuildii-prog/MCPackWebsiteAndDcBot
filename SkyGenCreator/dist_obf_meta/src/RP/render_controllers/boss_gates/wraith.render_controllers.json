@@ -1,0 +1,44 @@
+{
+	"format_version": "1.8.0",
+	"render_controllers": {
+		"controller.render.sg_gate_wraith": {
+			"geometry": "Geometry.default",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Texture.default"
+			]
+		},
+		"controller.render.sg_gate_wraith_portal": {
+			"geometry": "Geometry.portal",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Texture.portal"
+			],
+			"uv_anim": {
+				"offset": [
+					"math.mod(math.mod(math.floor(q.life_time * 14), 21), 7) * 0.1328125",
+					"math.floor(math.mod(math.floor(q.life_time * 14), 21) / 7) * 0.265625"
+				],
+				"scale": [
+					1,
+					1
+				]
+			},
+			"overlay_color": {
+				"r": 0.55,
+				"g": 0.95,
+				"b": 1,
+				"a": "0.07 + math.sin(q.life_time * 110) * 0.07"
+			},
+			"ignore_lighting": true
+		}
+	}
+}

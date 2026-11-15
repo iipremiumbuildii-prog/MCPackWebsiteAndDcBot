@@ -1,0 +1,5 @@
+import{command as e}from"../core/cmd.js"
+import{ISLAND_STYLES as a}from"./island.js"
+import{doCyl as t,doIsland as i,doPlatform as n,doPyramid as r,doSphere as o}from"./shapeops.js"
+const p={name:"pattern",type:"string"},s={name:"hollow",type:"bool",optional:!0}
+function l(a,t,i,n){e({name:a,description:t,permission:"builder",params:i},n)}l("sphere","Build a sphere where you stand",[p,{name:"radius",type:"int"},s],(e,a,t,i)=>{o(e.player,a,t,!!i)}),l("cyl","Build a cylinder where you stand",[p,{name:"radius",type:"int"},{name:"height",type:"int",optional:!0},s],(e,a,i,n,r)=>{t(e.player,a,i,n??1,!!r)}),l("pyramid","Build a pyramid where you stand",[p,{name:"size",type:"int"},s],(e,a,t,i)=>{r(e.player,a,t,!!i)}),l("platform","Drop a flat disc under your feet - how you start in the void",[p,{name:"radius",type:"int"}],(e,a,t)=>{n(e.player,a,t)}),l("island","Grow a floating sky island under your feet",[{name:"radius",type:"int"},{name:"style",type:"enum",values:a,optional:!0}],(e,a,t)=>{i(e.player,a,t??"classic")})

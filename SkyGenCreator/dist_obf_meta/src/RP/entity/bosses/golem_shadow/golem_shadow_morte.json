@@ -1,0 +1,34 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "tnt:golem_shadow_morte",
+			"materials": {
+				"default": "enderman"
+			},
+			"textures": {
+				"camada_1": "textures/bosses/boss/boss_golem_shadow"
+			},
+			"geometry": {
+				"camada_1": "geometry.boss_golem_shadow"
+			},
+			"particle_effects": {
+				"morte_golem_shadow": "tnt:morte_golem_shadow",
+				"morte_golem_shadow_po": "tnt:morte_golem_shadow_po",
+				"morte_golem_shadow_final_onda": "tnt:morte_golem_shadow_final_onda",
+				"morte_golem_shadow_coracao": "tnt:morte_golem_shadow_coracao"
+			},
+			"render_controllers": [
+				"controller.render.camada_1"
+			],
+			"animations": {
+				"test": "animation.boss_golem_shadow_morte"
+			},
+			"scripts": {
+				"animate": [
+					"test"
+				]
+			}
+		}
+	}
+}

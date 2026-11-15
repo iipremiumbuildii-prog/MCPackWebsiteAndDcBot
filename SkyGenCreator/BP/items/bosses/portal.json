@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:item": {
+    "description": {
+      "identifier": "tnt:portal",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "textures": {
+          "default": "tnt_end_portal"
+        }
+      },
+      "minecraft:display_name": {
+        "value": "§5Summon Ender Warlord"
+      },
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

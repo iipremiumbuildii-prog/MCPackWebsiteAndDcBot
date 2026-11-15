@@ -1,0 +1,1 @@
+{"format_version":"1.10.0","minecraft:client_entity":{"description":{"identifier":"sg:fog_dome","materials":{"default":"sg_fog_dome"},"textures":{"default":"textures/fog_dome/fog_dome"},"geometry":{"default":"geometry.sg_fog_dome"},"animations":{"shape":"animation.sg_fog_dome.shape"},"scripts":{"animate":["shape"]},"render_controllers":["controller.render.sg_fog_dome"]}}}

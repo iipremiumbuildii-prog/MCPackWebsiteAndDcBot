@@ -1,0 +1,15 @@
+import{getModules as e}from"./modules.js"
+export const PLAYER_GROUPS=[{id:"shop",text:"Gens & Shop",about:"gens, items, perks",icon:"textures/items/egg"},{id:"plot",text:"My Plot",about:"tp home, save, visit",icon:"textures/items/bed_red"},{id:"economy",text:"Money & Ranks",about:"rank up, bank, casino",icon:"textures/items/gold_ingot"},{id:"rewards",text:"Quests & Rewards",about:"daily, quests, kits",icon:"textures/ui/icon_book_writable"},{id:"class",text:"My Class",about:"abilities and story",icon:"textures/items/nether_star"},{id:"social",text:"Friends & PvP",about:"teams, teleport, duels",icon:"textures/items/name_tag"},{id:"server",text:"Warps & Info",about:"warps, stats, rules",icon:"textures/items/ender_pearl"}]
+export const GROUP_ALIAS={base:"plot",pvp:"social",travel:"server"}
+export const MODULE_GROUP={classes:"class",plots:"plot",hud:"server",bosses:"social"}
+export const PLACE={"eco:Gen Shop":["shop",1],"gens:My Gens":["shop",2,{text:"My Gens\n§8count, where, trust"}],"eco:Shop":["shop",3,{text:"Item Shop\n§8tools, blocks, food"}],"perkshop:Perk Shop":["shop",4],"crates:Crates":["shop",5],"market:Auction House":["shop",6],"echest:Ender Chest Slots":["shop",7],"plots:Plots":["plot",1],"eco:Rank Up":["economy",1],"social:Bank":["economy",2],"server:Prestige":["economy",3],"market:Coinflip":["economy",4,{icon:"textures/items/gold_nugget"}],"casino:Casino":["economy",5],"social:Daily Reward":["rewards",1],"quests:Quests":["rewards",2],"world:Kits":["rewards",3],"koth:AFK Rewards":["rewards",4],"quests:Redeem Code":["rewards",5],"social:Referrals":["rewards",6],"classes:My Class":["class",1],"social:Teams":["social",1],"social:Teleport Requests":["social",2],"market:Trade":["social",3,{icon:"textures/items/diamond"}],"pvp:Duels":["social",4],"pvp:Bounties":["social",5,{text:"Bounties\n§8price on a head",icon:"textures/items/diamond_sword"}],"koth:King of the Hill":["social",6],"world:Warps":["server",1],"hud:Stats & Top":["server",2,{icon:"textures/items/book_enchanted"}],"social:Rules":["server",3],"menus:Commands":["server",4],"staff:Report a Player":["server",5],"server:Nickname":["server",6],"staff:Staff (staff only)":["server",7,{text:"§c§lStaff Menu"}],"credits:Credits":["server",8],"eco:Sell All":null,"quests:Achievements":null}
+export const firstLine=e=>String(e??"").split("\n")[0].replace(/§[\s\S]?/g,"").trim()
+export const placeKey=(e,s)=>{return`${e}:${t=s.text,String(t??"").split("\n")[0].replace(/§[\s\S]?/g,"").trim()}`
+var t}
+export function placeEntry(e,s){const t=placeKey(e,s)
+if(!s.custom&&t in PLACE){const e=PLACE[t]
+return e&&{...s,...e[2],group:e[0],order:e[1],key:t}}const o=e=>PLAYER_GROUPS.some(s=>s.id===e),r=!s.custom&&!o(s.group)&&MODULE_GROUP[e]||(GROUP_ALIAS[s.group]??s.group)
+return{...s,group:o(r)?r:"server",order:99,key:t}}export function playerEntries(s,t=[]){const o=[]
+for(const s of e()){const e=s.playerMenu
+if(e)for(const t of Array.isArray(e)?e:[e])o.push(placeEntry(s.id,t))}for(const[e,s]of t)o.push(placeEntry(e,s))
+return o.filter(e=>e&&(e.visible?.(s)??!0)).sort((e,s)=>e.order-s.order)}

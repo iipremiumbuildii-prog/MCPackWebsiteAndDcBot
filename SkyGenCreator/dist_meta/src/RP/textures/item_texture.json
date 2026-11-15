@@ -1,0 +1,303 @@
+{
+  "resource_pack_name": "SkyGen Creator RP",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "sg_locked_slot": {
+      "textures": "textures/items/locked_slot"
+    },
+    "sg_invsee_filler": {
+      "textures": "textures/blocks/glass_gray"
+    },
+    "sg_invsee_info": {
+      "textures": "textures/items/book_written"
+    },
+    "sg_invsee_helmet": {
+      "textures": "textures/ui/empty_armor_slot_helmet"
+    },
+    "sg_invsee_chestplate": {
+      "textures": "textures/ui/empty_armor_slot_chestplate"
+    },
+    "sg_invsee_leggings": {
+      "textures": "textures/ui/empty_armor_slot_leggings"
+    },
+    "sg_invsee_boots": {
+      "textures": "textures/ui/empty_armor_slot_boots"
+    },
+    "sg_invsee_offhand": {
+      "textures": "textures/ui/empty_armor_slot_shield"
+    },
+    "sg_invsee_locked": {
+      "textures": "textures/items/locked_slot"
+    },
+    "sg_invsee_prev": {
+      "textures": "textures/ui/arrow_left"
+    },
+    "sg_invsee_next": {
+      "textures": "textures/ui/arrow_right"
+    },
+    "sg_invsee_ender": {
+      "textures": "textures/blocks/ender_chest_front"
+    },
+    "sg_invsee_inv": {
+      "textures": "textures/blocks/chest_front"
+    },
+    "sg_invsee_close": {
+      "textures": "textures/blocks/barrier"
+    },
+    "sg_fog_dome_wand": {
+      "textures": "textures/items/fog_dome_wand"
+    },
+    "sg_sorc_staff": {
+      "textures": "textures/items/sorc/sorc_staff"
+    },
+    "sg_sorc_scythe": {
+      "textures": "textures/items/sorc/sorc_scythe"
+    },
+    "sg_sorc_bow": {
+      "textures": "textures/items/sorc/sorc_bow"
+    },
+    "sg_sorc_blade": {
+      "textures": "textures/items/sorc/sorc_blade"
+    },
+    "sg_sorc_axe": {
+      "textures": "textures/items/sorc/sorc_axe"
+    },
+    "sg_crusader_helm": {
+      "textures": "textures/items/crusader/crusader_helm"
+    },
+    "sg_crusader_chestplate": {
+      "textures": "textures/items/crusader/crusader_chestplate"
+    },
+    "sg_crusader_leggings": {
+      "textures": "textures/items/crusader/crusader_leggings"
+    },
+    "sg_crusader_boots": {
+      "textures": "textures/items/crusader/crusader_boots"
+    },
+    "sg_crusader_sword": {
+      "textures": "textures/items/crusader/crusader_sword"
+    },
+    "sg_crusader_spear": {
+      "textures": "textures/items/crusader/crusader_spear"
+    },
+    "sg_crusader_battleaxe": {
+      "textures": "textures/items/crusader/crusader_battleaxe"
+    },
+    "sg_crusader_mace": {
+      "textures": "textures/items/crusader/crusader_mace"
+    },
+    "sg_crusader_warhammer": {
+      "textures": "textures/items/crusader/crusader_warhammer"
+    },
+    "sg_gen_cobblestone": {
+      "textures": "textures/items/gen_cobblestone"
+    },
+    "sg_gen_stone": {
+      "textures": "textures/items/gen_stone"
+    },
+    "sg_gen_clay": {
+      "textures": "textures/items/gen_clay"
+    },
+    "sg_gen_pumpkin": {
+      "textures": "textures/items/gen_pumpkin"
+    },
+    "sg_gen_melon": {
+      "textures": "textures/items/gen_melon"
+    },
+    "sg_gen_coal": {
+      "textures": "textures/items/gen_coal"
+    },
+    "sg_gen_iron": {
+      "textures": "textures/items/gen_iron"
+    },
+    "sg_gen_gold": {
+      "textures": "textures/items/gen_gold"
+    },
+    "sg_gen_lapis": {
+      "textures": "textures/items/gen_lapis"
+    },
+    "sg_gen_coal_dropper": {
+      "textures": "textures/items/gen_coal_dropper"
+    },
+    "sg_gen_glowstone": {
+      "textures": "textures/items/gen_glowstone"
+    },
+    "sg_gen_quartz": {
+      "textures": "textures/items/gen_quartz"
+    },
+    "sg_gen_redstone": {
+      "textures": "textures/items/gen_redstone"
+    },
+    "sg_gen_iron_dropper": {
+      "textures": "textures/items/gen_iron_dropper"
+    },
+    "sg_gen_gold_dropper": {
+      "textures": "textures/items/gen_gold_dropper"
+    },
+    "sg_gen_diamond": {
+      "textures": "textures/items/gen_diamond"
+    },
+    "sg_gen_emerald": {
+      "textures": "textures/items/gen_emerald"
+    },
+    "sg_gen_diamond_dropper": {
+      "textures": "textures/items/gen_diamond_dropper"
+    },
+    "sg_gen_emerald_dropper": {
+      "textures": "textures/items/gen_emerald_dropper"
+    },
+    "sg_gen_obsidian": {
+      "textures": "textures/items/gen_obsidian"
+    },
+    "sg_gen_oak_log": {
+      "textures": "textures/items/gen_oak_log"
+    },
+    "sg_gen_copper": {
+      "textures": "textures/items/gen_copper"
+    },
+    "sg_gen_nether_gold": {
+      "textures": "textures/items/gen_nether_gold"
+    },
+    "sg_gen_amethyst": {
+      "textures": "textures/items/gen_amethyst"
+    },
+    "sg_gen_netherite": {
+      "textures": "textures/items/gen_netherite"
+    },
+    "sg_gen_custom": {
+      "textures": "textures/items/gen_custom"
+    },
+    "sg_wand": {
+      "textures": "textures/items/wand"
+    },
+    "sg_brush": {
+      "textures": "textures/items/brush"
+    },
+    "sg_sell_wand": {
+      "textures": "textures/items/sell_wand"
+    },
+    "sg_zone_wand": {
+      "textures": "textures/items/zone_wand"
+    },
+    "sg_plot_select_wand": {
+      "textures": "textures/items/plot_select_wand"
+    },
+    "sg_camera_wand": {
+      "textures": "textures/items/camera_wand"
+    },
+    "sg_menu": {
+      "textures": "textures/items/menu"
+    },
+    "sg_admin_panel": {
+      "textures": "textures/items/admin_panel"
+    },
+    "sg_floating_text": {
+      "textures": "textures/items/name_tag"
+    },
+    "sg_pulse_dust": {
+      "textures": "textures/items/pulse_dust"
+    },
+    "sg_class_sigil": {
+      "textures": "textures/items/echo_shard"
+    },
+    "sg_class_shrine_tool": {
+      "textures": "textures/items/blaze_rod"
+    },
+    "sg_km_staff": {
+      "textures": "textures/km/items/gu_staff"
+    },
+    "sg_km_staff2": {
+      "textures": "textures/km/items/gu_staff2"
+    },
+    "sg_km_staff3": {
+      "textures": "textures/km/items/gu_staff3"
+    },
+    "sg_dust_ironroot": {
+      "textures": "textures/items/class_dust/dust_ironroot"
+    },
+    "sg_dust_cinderscribe": {
+      "textures": "textures/items/class_dust/dust_cinderscribe"
+    },
+    "sg_dust_gapwalker": {
+      "textures": "textures/items/class_dust/dust_gapwalker"
+    },
+    "sg_dust_hushblade": {
+      "textures": "textures/items/class_dust/dust_hushblade"
+    },
+    "sg_dust_hollowborn": {
+      "textures": "textures/items/class_dust/dust_hollowborn"
+    },
+    "sg_dust_galeborn": {
+      "textures": "textures/items/class_dust/dust_galeborn"
+    },
+    "sg_dust_starwright": {
+      "textures": "textures/items/class_dust/dust_starwright"
+    },
+    "tnt_cristal_renacimento": {
+      "textures": "textures/bosses/items/cristal_renacimento"
+    },
+    "tnt_daga": {
+      "textures": "textures/bosses/items/daga"
+    },
+    "tnt_escudo": {
+      "textures": "textures/bosses/items/escudo"
+    },
+    "tnt_espada": {
+      "textures": "textures/bosses/items/espada"
+    },
+    "tnt_katana": {
+      "textures": "textures/bosses/items/katana"
+    },
+    "tnt_minerio": {
+      "textures": "textures/bosses/items/minerio"
+    },
+    "tnt_olho_boss": {
+      "textures": "textures/bosses/items/olho_boss"
+    },
+    "tnt_invocar_boss": {
+      "textures": "textures/bosses/items/invocar_boss"
+    },
+    "tnt_invocar_boss_golem_shadow": {
+      "textures": "textures/bosses/items/invocar_boss_golem_shadow"
+    },
+    "tnt_sword_shadow": {
+      "textures": "textures/bosses/items/sword_shadow"
+    },
+    "tnt_end_botas": {
+      "textures": "textures/bosses/items2/botas"
+    },
+    "tnt_end_capacete": {
+      "textures": "textures/bosses/items2/capacete"
+    },
+    "tnt_end_calca": {
+      "textures": "textures/bosses/items2/calca"
+    },
+    "tnt_end_peitoral": {
+      "textures": "textures/bosses/items2/peitoral"
+    },
+    "tnt_end_espada": {
+      "textures": "textures/bosses/items2/espada"
+    },
+    "tnt_end_foice": {
+      "textures": "textures/bosses/items2/foice"
+    },
+    "tnt_end_lanca": {
+      "textures": "textures/bosses/items2/lanca"
+    },
+    "tnt_end_luva": {
+      "textures": "textures/bosses/items2/luva"
+    },
+    "tnt_end_martelo": {
+      "textures": "textures/bosses/items2/martelo"
+    },
+    "tnt_end_portal": {
+      "textures": "textures/bosses/items2/portal"
+    },
+    "sg_summon_wraith": {
+      "textures": "textures/items/bosses_new/summon_wraith"
+    },
+    "sg_summon_colossus": {
+      "textures": "textures/items/bosses_new/summon_colossus"
+    }
+  }
+}

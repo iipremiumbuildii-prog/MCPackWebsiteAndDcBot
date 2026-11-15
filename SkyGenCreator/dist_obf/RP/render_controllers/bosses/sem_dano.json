@@ -1,0 +1,1 @@
+{"format_version":"1.8.0","render_controllers":{"controller.render.sem_dano":{"geometry":"Geometry.camada_1","materials":[{"*":"Material.default"}],"textures":["Texture.camada_1"],"is_hurt_color":{"r":0,"b":0,"g":0,"a":0}}}}

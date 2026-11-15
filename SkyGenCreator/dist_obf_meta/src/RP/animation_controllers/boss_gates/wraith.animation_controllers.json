@@ -1,0 +1,38 @@
+{
+	"format_version": "1.10.0",
+	"animation_controllers": {
+		"controller.animation.sg_gate_wraith.fx": {
+			"initial_state": "default",
+			"states": {
+				"default": {
+					"particle_effects": [
+						{
+							"effect": "wisps",
+							"locator": "portal_loc"
+						},
+						{
+							"effect": "swirl",
+							"locator": "portal_loc"
+						},
+						{
+							"effect": "mist",
+							"locator": "base_loc"
+						},
+						{
+							"effect": "sparkle",
+							"locator": "crown_loc"
+						},
+						{
+							"effect": "sparkle",
+							"locator": "tip_r_loc"
+						},
+						{
+							"effect": "sparkle",
+							"locator": "tip_l_loc"
+						}
+					]
+				}
+			}
+		}
+	}
+}

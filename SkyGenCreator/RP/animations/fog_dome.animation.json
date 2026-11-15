@@ -1,0 +1,18 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.sg_fog_dome.shape": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "scale": "math.clamp(q.property('sg:radius'), 4, 64) / 16",
+          "rotation": [
+            0,
+            "(math.mod(q.time_stamp, 6000) + q.frame_alpha) * 0.06",
+            0
+          ]
+        }
+      }
+    }
+  }
+}

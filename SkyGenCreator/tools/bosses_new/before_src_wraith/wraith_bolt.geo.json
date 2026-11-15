@@ -1,0 +1,27 @@
+{
+	"format_version": "1.16.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.sg_wraith_bolt",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 1,
+				"visible_bounds_height": 1,
+				"visible_bounds_offset": [0, 0.2, 0]
+			},
+			"bones": [
+				{
+					"name": "bolt",
+					"pivot": [0, 3, 0],
+					"cubes": [
+						{"origin": [-1.5,1.5,-1.5], "size": [3,3,3], "uv": {"north": {"uv": [32,93], "uv_size": [3,3]}, "south": {"uv": [35,93], "uv_size": [3,3]}, "east": {"uv": [38,93], "uv_size": [3,3]}, "west": {"uv": [41,93], "uv_size": [3,3]}, "up": {"uv": [44,93], "uv_size": [3,3]}, "down": {"uv": [47,93], "uv_size": [3,3]}}},
+						{"origin": [-4,-1,0], "size": [8,8,0], "uv": {"north": {"uv": [71,54], "uv_size": [8,8]}}},
+						{"origin": [0,-1,-4], "size": [0,8,8], "uv": {"east": {"uv": [71,54], "uv_size": [8,8]}}},
+						{"origin": [-4,3,-4], "size": [8,0,8], "uv": {"up": {"uv": [71,54], "uv_size": [8,8]}}}
+					]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "tnt:lord_demon_morte",
+			"materials": {
+				"default": "enderman",
+				"default2": "enderman"
+			},
+			"textures": {
+				"default": "textures/bosses/tudo/lord_demon"
+			},
+			"geometry": {
+				"default": "geometry.lord_demon"
+			},
+			"particle_effects": {
+				"morte_golem_shadow": "tnt:morte_golem_shadow",
+				"morte_golem_shadow_po": "tnt:morte_golem_shadow_po",
+				"morte_golem_shadow_final_onda": "tnt:morte_golem_shadow_final_onda",
+				"morte_golem_shadow_coracao": "tnt:morte_golem_shadow_coracao"
+			},
+			"render_controllers": [
+				"controller.render.true_zombie"
+			],
+			"animations": {
+				"resp_lua_4": "animation.lord_demon_morte"
+			},
+			"scripts": {
+				"animate": [
+					"resp_lua_4"
+				]
+			}
+		}
+	}
+}

@@ -1,0 +1,38 @@
+{
+	"format_version": "1.10.0",
+	"animation_controllers": {
+		"controller.animation.sg_gate_ender_warlord.fx": {
+			"initial_state": "default",
+			"states": {
+				"default": {
+					"particle_effects": [
+						{
+							"effect": "motes",
+							"locator": "portal_loc"
+						},
+						{
+							"effect": "fall",
+							"locator": "maw_loc"
+						},
+						{
+							"effect": "wisps",
+							"locator": "eyes_loc"
+						},
+						{
+							"effect": "crown",
+							"locator": "crown_loc"
+						},
+						{
+							"effect": "rods",
+							"locator": "spire_l_loc"
+						},
+						{
+							"effect": "rods",
+							"locator": "spire_r_loc"
+						}
+					]
+				}
+			}
+		}
+	}
+}

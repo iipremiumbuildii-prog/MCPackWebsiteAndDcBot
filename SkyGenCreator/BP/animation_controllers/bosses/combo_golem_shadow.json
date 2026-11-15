@@ -1,0 +1,46 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.combo_golem_shadow": {
+      "states": {
+        "1": {
+          "animations": [
+            "ataque_golem_shadow_1"
+          ],
+          "transitions": [
+            {
+              "2": "q.all_animations_finished && variable.attack_time"
+            }
+          ]
+        },
+        "2": {
+          "animations": [
+            "ataque_golem_shadow_2"
+          ],
+          "transitions": [
+            {
+              "3": "q.all_animations_finished && variable.attack_time"
+            }
+          ]
+        },
+        "3": {
+          "animations": [
+            "ataque_golem_shadow_3"
+          ],
+          "transitions": [
+            {
+              "default": "q.all_animations_finished"
+            }
+          ]
+        },
+        "default": {
+          "transitions": [
+            {
+              "1": "v.attack_time"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

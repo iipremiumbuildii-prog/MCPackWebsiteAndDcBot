@@ -1,0 +1,33 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.sword_shadow_ativo": {
+			"loop": true,
+			"animation_length": 1,
+			"particle_effects": {
+				"0.0": [
+					{
+						"effect": "sombra_roxa",
+						"locator": "local_shadow_1"
+					},
+					{
+						"effect": "sombra_roxa",
+						"locator": "local_shadow_2"
+					},
+					{
+						"effect": "sombra_roxa",
+						"locator": "local_shadow_3"
+					},
+					{
+						"effect": "sombra_roxa",
+						"locator": "local_shadow_4"
+					},
+					{
+						"effect": "sombra_roxa",
+						"locator": "local_shadow_5"
+					}
+				]
+			}
+		}
+	}
+}

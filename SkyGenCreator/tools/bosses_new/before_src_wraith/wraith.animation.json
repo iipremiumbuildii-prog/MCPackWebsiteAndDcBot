@@ -1,0 +1,222 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.sg_wraith.idle": {
+			"loop": true,
+			"animation_length": 2,
+			"bones": {
+				"body": {
+					"rotation": ["math.sin(q.life_time * 45) * 1.5", 0, "math.sin(q.life_time * 36) * 1.2"],
+					"position": [0, "math.sin(q.life_time * 90) * 1.2", 0]
+				},
+				"mist": {
+					"rotation": [0, "q.life_time * -40", 0],
+					"scale": "1 + math.sin(q.life_time * 120) * 0.06"
+				},
+				"hem_f": { "rotation": ["math.sin(q.life_time * 110) * 4", 0, 0] },
+				"hem_b": { "rotation": ["math.sin(q.life_time * 110 + 90) * -4", 0, 0] },
+				"hem_r": { "rotation": [0, 0, "math.sin(q.life_time * 100 + 45) * 4"] },
+				"hem_l": { "rotation": [0, 0, "math.sin(q.life_time * 100 + 135) * -4"] },
+				"tabard": { "rotation": ["math.sin(q.life_time * 80) * 3", 0, "math.sin(q.life_time * 60) * 2"] },
+				"cape": { "rotation": ["2 + math.sin(q.life_time * 70) * 4", 0, "math.sin(q.life_time * 50) * 2"] },
+				"collar": { "rotation": ["math.sin(q.life_time * 90) * 2", 0, 0] },
+				"head": { "rotation": ["math.sin(q.life_time * 60 + 30) * 2.5", 0, "math.sin(q.life_time * 40) * 3"] },
+				"crown": {
+					"rotation": [0, "q.life_time * 30", 0],
+					"position": [0, "math.sin(q.life_time * 100) * 0.5", 0]
+				},
+				"arm_r": { "rotation": ["math.sin(q.life_time * 72) * 5", 0, "math.sin(q.life_time * 54) * 3"] },
+				"arm_l": { "rotation": ["math.sin(q.life_time * 72 + 60) * 5", 0, "math.sin(q.life_time * 54 + 60) * -3"] },
+				"forearm_r": { "rotation": ["math.sin(q.life_time * 72 + 40) * 7", 0, 0] },
+				"forearm_l": { "rotation": ["math.sin(q.life_time * 72 + 100) * 7", 0, 0] },
+				"hand_r": { "rotation": ["math.sin(q.life_time * 150) * 6", 0, 0] },
+				"hand_l": { "rotation": ["math.sin(q.life_time * 150 + 90) * 6", 0, 0] },
+				"souls": {
+					"rotation": [0, "q.life_time * 70", 0],
+					"position": [0, "math.sin(q.life_time * 80)", 0]
+				}
+			},
+			"particle_effects": {
+				"0.0": { "effect": "mist", "locator": "mist_loc" },
+				"1.0": { "effect": "mist", "locator": "mist_loc" }
+			}
+		},
+		"animation.sg_wraith.fly": {
+			"loop": true,
+			"bones": {
+				"body": { "rotation": [14, 0, 0] },
+				"mist": { "rotation": [22, 0, 0] },
+				"hem_f": { "rotation": [10, 0, 0] },
+				"hem_b": { "rotation": [12, 0, 0] },
+				"tabard": { "rotation": [14, 0, 0] },
+				"cape": { "rotation": ["20 + math.sin(q.life_time * 300) * 5", 0, 0] },
+				"head": { "rotation": [-10, 0, 0] },
+				"arm_r": { "rotation": [24, 0, 4] },
+				"arm_l": { "rotation": [24, 0, -4] },
+				"forearm_r": { "rotation": [18, 0, 0] },
+				"forearm_l": { "rotation": [18, 0, 0] }
+			}
+		},
+		"animation.sg_wraith.look": {
+			"loop": true,
+			"bones": {
+				"head": { "rotation": ["math.clamp(q.target_x_rotation, -30, 30) * 0.7", "math.clamp(q.target_y_rotation, -50, 50) * 0.7", 0] }
+			}
+		},
+		"animation.sg_wraith.claw": {
+			"animation_length": 0.7,
+			"bones": {
+				"body": {
+					"rotation": { "0.0": [0, 0, 0], "0.22": [-6, -16, 0], "0.38": [10, 20, 0], "0.7": [0, 0, 0] }
+				},
+				"head": {
+					"rotation": { "0.0": [0, 0, 0], "0.22": [-8, 0, 0], "0.38": [6, 0, 0], "0.7": [0, 0, 0] }
+				},
+				"arm_r": {
+					"rotation": { "0.0": [0, 0, 0], "0.22": [-80, -20, 35], "0.38": [-45, 35, -25], "0.7": [0, 0, 0] }
+				},
+				"forearm_r": {
+					"rotation": { "0.0": [0, 0, 0], "0.22": [-30, 0, 0], "0.38": [10, 0, 0], "0.7": [0, 0, 0] }
+				},
+				"hand_r": {
+					"rotation": { "0.0": [0, 0, 0], "0.22": [-25, 0, 0], "0.38": [30, 0, 0], "0.7": [0, 0, 0] }
+				},
+				"arm_l": {
+					"rotation": { "0.0": [0, 0, 0], "0.38": [-30, 0, -10], "0.7": [0, 0, 0] }
+				}
+			},
+			"sound_effects": {
+				"0.2": { "effect": "swoop" }
+			}
+		},
+		"animation.sg_wraith.volley": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 0.3,
+			"bones": {
+				"body": { "rotation": { "0.0": [0, 0, 0], "0.3": [-5, 0, 0] } },
+				"head": { "rotation": { "0.0": [0, 0, 0], "0.3": [-6, 0, 0] } },
+				"arm_r": { "rotation": { "0.0": [0, 0, 0], "0.3": [-72, 14, 8] } },
+				"arm_l": { "rotation": { "0.0": [0, 0, 0], "0.3": [-72, -14, -8] } },
+				"forearm_r": { "rotation": { "0.0": [0, 0, 0], "0.3": [18, 0, 6] } },
+				"forearm_l": { "rotation": { "0.0": [0, 0, 0], "0.3": [18, 0, -6] } },
+				"hand_r": { "rotation": { "0.0": [0, 0, 0], "0.3": [-40, 0, 0] } },
+				"hand_l": { "rotation": { "0.0": [0, 0, 0], "0.3": [-40, 0, 0] } },
+				"crown": { "rotation": [0, "q.life_time * 240", 0] },
+				"mist": { "scale": 1.15 }
+			},
+			"sound_effects": {
+				"0.0": { "effect": "charge" }
+			}
+		},
+		"animation.sg_wraith.summon": {
+			"animation_length": 2.5,
+			"bones": {
+				"body": {
+					"position": { "0.0": [0, 0, 0], "0.5": [0, 3, 0], "1.9": [0, 3.5, 0], "2.5": [0, 0, 0] },
+					"rotation": { "0.0": [0, 0, 0], "0.5": [-8, 0, 0], "1.9": [-8, 0, 0], "2.2": [8, 0, 0], "2.5": [0, 0, 0] }
+				},
+				"head": {
+					"rotation": { "0.0": [0, 0, 0], "0.5": [-22, 0, 0], "1.9": [-22, 0, 0], "2.2": [10, 0, 0], "2.5": [0, 0, 0] }
+				},
+				"arm_r": {
+					"rotation": { "0.0": [0, 0, 0], "0.5": [-140, 0, 38], "1.2": [-146, 0, 42], "1.9": [-140, 0, 38], "2.2": [-40, 0, 60], "2.5": [0, 0, 0] }
+				},
+				"arm_l": {
+					"rotation": { "0.0": [0, 0, 0], "0.5": [-140, 0, -38], "1.2": [-146, 0, -42], "1.9": [-140, 0, -38], "2.2": [-40, 0, -60], "2.5": [0, 0, 0] }
+				},
+				"forearm_r": { "rotation": { "0.0": [0, 0, 0], "0.5": [-20, 0, 0], "2.2": [0, 0, 0] } },
+				"forearm_l": { "rotation": { "0.0": [0, 0, 0], "0.5": [-20, 0, 0], "2.2": [0, 0, 0] } },
+				"hand_r": { "rotation": { "0.0": [0, 0, 0], "0.5": [-30, 0, 0], "2.5": [0, 0, 0] } },
+				"hand_l": { "rotation": { "0.0": [0, 0, 0], "0.5": [-30, 0, 0], "2.5": [0, 0, 0] } },
+				"collar": { "rotation": { "0.0": [0, 0, 0], "0.5": [-16, 0, 0], "1.9": [-16, 0, 0], "2.5": [0, 0, 0] } },
+				"crown": {
+					"position": { "0.0": [0, 0, 0], "0.5": [0, 2.5, 0], "1.9": [0, 3, 0], "2.5": [0, 0, 0] },
+					"rotation": [0, "q.life_time * 400", 0]
+				},
+				"mist": { "scale": { "0.0": [1, 1, 1], "0.5": [1.35, 1.35, 1.35], "1.9": [1.35, 1.35, 1.35], "2.5": [1, 1, 1] } },
+				"souls": {
+					"rotation": [0, "q.life_time * 360", 0],
+					"scale": { "0.0": [1, 1, 1], "0.5": [1.4, 1.4, 1.4], "1.9": [1.4, 1.4, 1.4], "2.5": [1, 1, 1] }
+				}
+			},
+			"particle_effects": {
+				"0.5": { "effect": "spell", "locator": "hand_r_loc" },
+				"0.51": { "effect": "spell", "locator": "hand_l_loc" },
+				"1.2": { "effect": "spell", "locator": "crown_loc" },
+				"1.9": { "effect": "mist", "locator": "mist_loc" }
+			},
+			"sound_effects": {
+				"0.0": { "effect": "cast" },
+				"1.2": { "effect": "summon" }
+			}
+		},
+		"animation.sg_wraith.death": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 1.0,
+			"bones": {
+				"body": {
+					"position": { "0.0": [0, 0, 0], "0.3": [0, 4, 0], "1.0": [0, -6, 0] },
+					"rotation": { "0.0": [0, 0, 0], "0.3": [-16, 0, 0], "1.0": [10, 0, 0] },
+					"scale": { "0.0": [1, 1, 1], "0.4": [1, 1, 1], "1.0": [0.15, 0.15, 0.15] }
+				},
+				"head": { "rotation": { "0.0": [0, 0, 0], "0.3": [-38, 0, 0], "1.0": [30, 0, 0] } },
+				"arm_r": { "rotation": { "0.0": [0, 0, 0], "0.3": [-125, 0, 60], "1.0": [-20, 0, 20] } },
+				"arm_l": { "rotation": { "0.0": [0, 0, 0], "0.3": [-125, 0, -60], "1.0": [-20, 0, -20] } },
+				"crown": {
+					"position": { "0.0": [0, 0, 0], "0.3": [0, 4, 0], "1.0": [0, 14, 0] },
+					"rotation": [0, "q.life_time * 500", 0],
+					"scale": { "0.0": [1, 1, 1], "0.3": [1.4, 1.4, 1.4], "1.0": [0.2, 0.2, 0.2] }
+				},
+				"souls": { "scale": { "0.0": [1, 1, 1], "1.0": [2.2, 2.2, 2.2] } },
+				"mist": { "scale": { "0.0": [1, 1, 1], "0.3": [1.5, 1.5, 1.5], "1.0": [2, 0.5, 2] } }
+			},
+			"particle_effects": {
+				"0.0": { "effect": "spell", "locator": "heart_loc" },
+				"0.3": { "effect": "mist", "locator": "crown_loc" },
+				"0.6": { "effect": "mist", "locator": "mist_loc" }
+			},
+			"sound_effects": {
+				"0.0": { "effect": "wail" }
+			}
+		},
+
+		"animation.sg_wraith_shade.idle": {
+			"loop": true,
+			"bones": {
+				"body": {
+					"position": [0, "math.sin(q.life_time * 160) * 0.8", 0],
+					"rotation": [0, 0, "math.sin(q.life_time * 90) * 4"]
+				},
+				"tail": { "rotation": ["math.sin(q.life_time * 200) * 10", "q.life_time * -120", 0] },
+				"arm_r": { "rotation": ["math.sin(q.life_time * 140) * 10", 0, 0] },
+				"arm_l": { "rotation": ["math.sin(q.life_time * 140 + 90) * 10", 0, 0] }
+			}
+		},
+		"animation.sg_wraith_shade.look": {
+			"loop": true,
+			"bones": {
+				"head": { "rotation": ["math.clamp(q.target_x_rotation, -40, 40)", "math.clamp(q.target_y_rotation, -60, 60)", 0] }
+			}
+		},
+		"animation.sg_wraith_shade.hunt": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 0.2,
+			"bones": {
+				"body": { "rotation": { "0.0": [0, 0, 0], "0.2": [24, 0, 0] } },
+				"tail": { "rotation": { "0.0": [0, 0, 0], "0.2": [30, 0, 0] } },
+				"arm_r": { "rotation": { "0.0": [0, 0, 0], "0.2": [-70, 0, 0] } },
+				"arm_l": { "rotation": { "0.0": [0, 0, 0], "0.2": [-70, 0, 0] } }
+			}
+		},
+
+		"animation.sg_wraith_bolt.spin": {
+			"loop": true,
+			"bones": {
+				"bolt": {
+					"rotation": ["q.life_time * 720", "q.life_time * 540", 0],
+					"scale": "1 + math.sin(q.life_time * 1440) * 0.12"
+				}
+			}
+		}
+	}
+}

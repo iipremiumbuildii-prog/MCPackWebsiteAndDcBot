@@ -1,0 +1,1 @@
+{"format_version":"1.21.60","minecraft:item":{"description":{"identifier":"tnt:invocar_boss_golem_shadow","menu_category":{"category":"items"}},"components":{"minecraft:icon":{"textures":{"default":"tnt_invocar_boss_golem_shadow"}},"minecraft:display_name":{"value":"§dSummon Shadow Golem"},"minecraft:max_stack_size":1}}}

@@ -1,0 +1,32 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "tnt:sword_shadow_drop",
+			"materials": {
+				"default": "enderman"
+			},
+			"textures": {
+				"camada_1": "textures/bosses/tudo/sword_shadow/sword_shadow"
+			},
+			"geometry": {
+				"camada_1": "geometry.sword_shadow_drop"
+			},
+			"particle_effects": {
+				"sword_shadow_drop": "tnt:sword_shadow_drop",
+				"sword_shadow_drop_1": "tnt:sword_shadow_drop_1"
+			},
+			"render_controllers": [
+				"controller.render.camada_1"
+			],
+			"animations": {
+				"test": "animation.sword_shadow_drop"
+			},
+			"scripts": {
+				"animate": [
+					"test"
+				]
+			}
+		}
+	}
+}

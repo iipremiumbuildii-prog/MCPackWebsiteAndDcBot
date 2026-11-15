@@ -1,0 +1,48 @@
+{
+	"format_version": "1.16.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "tnt:lord_demon",
+			"materials": {
+				"default": "enderman",
+				"default2": "enderman"
+			},
+			"textures": {
+				"default": "textures/bosses/tudo/lord_demon",
+				"default2": "textures/bosses/tudo/katana"
+			},
+			"geometry": {
+				"default": "geometry.lord_demon",
+				"default2": "geometry.katana"
+			},
+			"scripts": {
+				"pre_animation": [
+					"variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;"
+				],
+				"animate": [
+					"mob_controller",
+					"ataque_boss"
+				]
+			},
+			"animations": {
+				"ataque_boss": "controller.animation.ataque_boss",
+				"ataque_1": "animation.ataque_1",
+				"ataque_2": "animation.ataque_2",
+				"ataque_3": "animation.ataque_3",
+				"parado": "animation.boss_pose",
+				"andando": "animation.boss_andar",
+				"correndo": "animation.boss_corendo",
+				"mob_controller": "controller.animation.mob_controller"
+			},
+			"spawn_egg": {
+				"texture": "spawn_egg",
+				"texture_index": 7
+			},
+			"render_controllers": [
+				"controller.render.true_zombie",
+				"controller.render.segundo"
+			],
+			"enable_attachables": true
+		}
+	}
+}

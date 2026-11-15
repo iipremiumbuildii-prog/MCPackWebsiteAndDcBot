@@ -1,0 +1,12 @@
+{
+  "id": "sg:sorc_axe",
+  "name": "Skyshear",
+  "iconKey": "sg_sorc_axe",
+  "iconPath": "textures/items/sorc/sorc_axe",
+  "lore": [
+    "Wynne's shears, reforged to cut the wind.",
+    "Swing it, and the Updraft swings with you."
+  ],
+  "class": "galeborn",
+  "look": "A light storm-steel axe with a slim crescent blade whose rune edge and bolt rune glow lightning-blue, a swept-back feathered wing with storm-charged tips on the back of the head, a rune-gem socket banded in weathered verdigris copper under a little lightning-rod finial, and a short ash haft with an undyed-wool grip above a hanging blue storm-crystal pommel."
+}

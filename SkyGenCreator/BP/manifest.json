@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "SkyGen Creator BP",
+    "description": "Created by l0oJ0RDANo0l (Xbox) j0rdan.4949 (Discord) ",
+    "uuid": "276b941b-8149-42a2-9efa-656513386ecd",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 100]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "33cae582-78d7-4bc2-b4ca-0bf97bfdda14",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "2b0fbe34-f146-437a-ae97-1382b4b52b6e",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    { "uuid": "9e9eca12-1d30-4d49-86bf-ff4bd34accc9", "version": [1, 0, 0] },
+    { "module_name": "@minecraft/server", "version": "2.11.0-beta" },
+    { "module_name": "@minecraft/server-ui", "version": "2.3.0-beta" }
+  ],
+  "metadata": {
+    "authors": ["l0oJ0RDANo0l (Xbox)", "j0rdan.4949 (Discord)"]
+  }
+}

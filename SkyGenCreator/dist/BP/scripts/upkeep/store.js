@@ -1,0 +1,7 @@
+import{Store as e}from"../core/db.js"
+export const CLEARLAG_DEFAULTS={enabled:!0,intervalMinutes:10,keepAgeSeconds:30,keepGenItems:!1,clearXp:!1,clearArrows:!1,clearHostileMobs:!1,respectZones:!0}
+export const ITEM_STACKER_DEFAULTS={enabled:!0,radius:4,intervalSeconds:5,labelCounts:!0}
+export const MOB_STACKER_DEFAULTS={enabled:!1,radius:6,intervalSeconds:8,maxStack:20,allowTypes:[],denyTypes:[]}
+const t=new e("upkeep_settings",()=>({}))
+function r(e,r){const n=t.data[e]
+return{...r,...n&&"object"==typeof n?n:{}}}function n(e,n,o){return t.data[e]={...r(e,n),...o},t.save(),t.data[e]}export function clearlagSettings(){return r("clearlag",CLEARLAG_DEFAULTS)}export function setClearlag(e){return n("clearlag",CLEARLAG_DEFAULTS,e)}export function itemStackerSettings(){return r("itemStacker",ITEM_STACKER_DEFAULTS)}export function setItemStacker(e){return n("itemStacker",ITEM_STACKER_DEFAULTS,e)}export function mobStackerSettings(){return r("mobStacker",MOB_STACKER_DEFAULTS)}export function setMobStacker(e){return n("mobStacker",MOB_STACKER_DEFAULTS,e)}export function parseTypeList(e){return String(e??"").split(",").map(e=>e.trim().toLowerCase()).filter(Boolean).map(e=>e.includes(":")?e:`minecraft:${e}`)}

@@ -1,0 +1,32 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "tnt:daga_projetil_1",
+			"materials": {
+				"default": "enderman"
+			},
+			"textures": {
+				"default": "textures/bosses/tudo/daga"
+			},
+			"geometry": {
+				"default": "geometry.daga_projetil_1"
+			},
+			"particle_effects": {
+				"daga_projetil_1": "tnt:daga_projetil_1"
+			},
+			"render_controllers": [
+				"controller.render.true_zombie",
+				"controller.render.item_sprite"
+			],
+			"animations": {
+				"look": "animation.look.projetil2"
+			},
+			"scripts": {
+				"animate": [
+					"look"
+				]
+			}
+		}
+	}
+}

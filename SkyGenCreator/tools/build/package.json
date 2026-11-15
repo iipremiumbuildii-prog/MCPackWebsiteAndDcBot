@@ -1,0 +1,13 @@
+{
+  "name": "skygen-build",
+  "private": true,
+  "description": "Dev-only dependencies for tools/build_dist.mjs and tools/verify_dist.mjs (never shipped in the packs).",
+  "type": "module",
+  "devDependencies": {
+    "acorn": "8.18.0",
+    "acorn-walk": "8.3.5",
+    "javascript-obfuscator": "5.8.0",
+    "jsonc-parser": "3.3.1",
+    "terser": "5.51.2"
+  }
+}

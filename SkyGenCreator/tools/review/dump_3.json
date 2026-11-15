@@ -1,0 +1,4891 @@
+[
+ {
+  "id": "redstone_torch",
+  "name": "Redstone Torch",
+  "lang": "Redstone Torch Generator",
+  "rarity": "rare",
+  "rung": 196,
+  "legacy": false,
+  "block": "minecraft:redstone_torch",
+  "product": "minecraft:redstone_torch",
+  "hardness": 0,
+  "price": 12800,
+  "vpb": 15.85,
+  "usg": "skygenhub:generator_redstonetorchv4",
+  "drop": {
+   "block": "minecraft:redstone_torch",
+   "item": "minecraft:redstone_torch",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 15.85,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_redstone_torch",
+   "secs": 0,
+   "tags": [],
+   "light": 7,
+   "up": "sg_gen_redstone_torch_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Redstone Torch",
+   "block": "minecraft:redstone_torch",
+   "item": "minecraft:redstone_torch",
+   "command": "setblock ~~1~ redstone_torch",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:redstone_torch",
+   "product": "minecraft:redstone_torch",
+   "kind": "sprite",
+   "source": "terrain:redstone_torch_on|kind:sprite"
+  }
+ },
+ {
+  "id": "tripwire_hook",
+  "name": "Tripwire Hook",
+  "lang": "Tripwire Hook Generator",
+  "rarity": "rare",
+  "rung": 197,
+  "legacy": false,
+  "block": "minecraft:tripwire_hook",
+  "product": "minecraft:tripwire_hook",
+  "hardness": 0,
+  "price": 13100,
+  "vpb": 16.25,
+  "usg": "skygenhub:generator_tripwirehookv4",
+  "drop": {
+   "block": "minecraft:tripwire_hook",
+   "item": "minecraft:tripwire_hook",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 16.25,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_tripwire_hook",
+   "secs": 0,
+   "tags": [],
+   "up": "sg_gen_tripwire_hook_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Tripwire Hook",
+   "block": "minecraft:tripwire_hook",
+   "item": "minecraft:tripwire_hook",
+   "command": "setblock ~~1~ tripwire_hook",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:tripwire_hook",
+   "product": "minecraft:tripwire_hook",
+   "kind": "sprite",
+   "source": "terrain:trip_wire_source|kind:sprite"
+  }
+ },
+ {
+  "id": "trip_wire",
+  "name": "Tripwire",
+  "lang": "Tripwire Generator",
+  "rarity": "epic",
+  "rung": 198,
+  "legacy": false,
+  "block": "minecraft:trip_wire",
+  "product": "minecraft:string",
+  "hardness": 0,
+  "price": 13500,
+  "vpb": 16.65,
+  "usg": "skygenhub:generator_tripwirev4",
+  "drop": {
+   "block": "minecraft:trip_wire",
+   "item": "minecraft:string",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 16.65,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_trip_wire",
+   "secs": 0,
+   "tags": [],
+   "up": "sg_gen_trip_wire_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Tripwire",
+   "block": "minecraft:trip_wire",
+   "item": "minecraft:string",
+   "command": "setblock ~~1~ tripwire",
+   "kind": "shape",
+   "notes": "ORIGINAL BROKEN: (probable, untested) the pack uses \"tripwire\", but the legacy Bedrock id was \"tripWire\" (lang key tile.tripWire; now minecraft:trip_wire), so unless the command parser ignored case the original failed. Tripwire has no item of its own; string places it.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:trip_wire",
+   "product": "minecraft:string",
+   "kind": "sprite",
+   "source": "item:string"
+  }
+ },
+ {
+  "id": "web",
+  "name": "Cobweb",
+  "lang": "Cobweb Generator",
+  "rarity": "epic",
+  "rung": 199,
+  "legacy": false,
+  "block": "minecraft:web",
+  "product": "minecraft:web",
+  "hardness": 4,
+  "price": 13800,
+  "vpb": 17.05,
+  "usg": "skygenhub:generator_cobwebv4",
+  "drop": {
+   "block": "minecraft:web",
+   "item": "minecraft:web",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 17.05,
+  "toolFor": "shears",
+  "required": "shears",
+  "blk": {
+   "ident": "sg:genblock_web",
+   "secs": 4,
+   "tags": [
+    "is_shears_item_destructible"
+   ],
+   "up": "sg_gen_web_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Cobweb",
+   "block": "minecraft:web",
+   "item": "minecraft:web",
+   "command": "setblock ~~1~ web",
+   "kind": "shape",
+   "notes": "Modern id is still minecraft:web. Breaking without shears/silk touch drops string.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:web",
+   "product": "minecraft:web",
+   "kind": "sprite",
+   "source": "terrain:web|kind:sprite"
+  }
+ },
+ {
+  "id": "activator_rail",
+  "name": "Activator Rail",
+  "lang": "Activator Rail Generator",
+  "rarity": "epic",
+  "rung": 200,
+  "legacy": false,
+  "block": "minecraft:activator_rail",
+  "product": "minecraft:activator_rail",
+  "hardness": 0.7,
+  "price": 14200,
+  "vpb": 17.5,
+  "usg": "skygenhub:generator_activatorrailv4",
+  "drop": {
+   "block": "minecraft:activator_rail",
+   "item": "minecraft:activator_rail",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 17.5,
+  "toolFor": "pickaxe",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_activator_rail",
+   "secs": 0.7,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_activator_rail_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Activator Rail",
+   "block": "minecraft:activator_rail",
+   "item": "minecraft:activator_rail",
+   "command": "setblock ~~1~ activator_rail",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:activator_rail",
+   "product": "minecraft:activator_rail",
+   "kind": "sprite",
+   "source": "terrain:rail_activator|kind:sprite"
+  }
+ },
+ {
+  "id": "detector_rail",
+  "name": "Detector Rail",
+  "lang": "Detector Rail Generator",
+  "rarity": "epic",
+  "rung": 201,
+  "legacy": false,
+  "block": "minecraft:detector_rail",
+  "product": "minecraft:detector_rail",
+  "hardness": 0.7,
+  "price": 14600,
+  "vpb": 17.95,
+  "usg": "skygenhub:generator_detectorrailv4",
+  "drop": {
+   "block": "minecraft:detector_rail",
+   "item": "minecraft:detector_rail",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 17.95,
+  "toolFor": "pickaxe",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_detector_rail",
+   "secs": 0.7,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_detector_rail_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Detector Rail",
+   "block": "minecraft:detector_rail",
+   "item": "minecraft:detector_rail",
+   "command": "setblock ~~1~ detector_rail",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:detector_rail",
+   "product": "minecraft:detector_rail",
+   "kind": "sprite",
+   "source": "terrain:rail_detector|kind:sprite"
+  }
+ },
+ {
+  "id": "golden_rail",
+  "name": "Powered Rail",
+  "lang": "Powered Rail Generator",
+  "rarity": "epic",
+  "rung": 202,
+  "legacy": false,
+  "block": "minecraft:golden_rail",
+  "product": "minecraft:golden_rail",
+  "hardness": 0.7,
+  "price": 15000,
+  "vpb": 18.4,
+  "usg": "skygenhub:generator_poweredrailv4",
+  "drop": {
+   "block": "minecraft:golden_rail",
+   "item": "minecraft:golden_rail",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 18.4,
+  "toolFor": "pickaxe",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_golden_rail",
+   "secs": 0.7,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_golden_rail_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Powered Rail",
+   "block": "minecraft:golden_rail",
+   "item": "minecraft:golden_rail",
+   "command": "setblock ~~1~ golden_rail",
+   "kind": "shape",
+   "notes": "modern id is still minecraft:golden_rail.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:golden_rail",
+   "product": "minecraft:golden_rail",
+   "kind": "sprite",
+   "source": "terrain:rail_golden|kind:sprite"
+  }
+ },
+ {
+  "id": "redstone_wire",
+  "name": "Redstone Dust",
+  "lang": "Redstone Dust Generator",
+  "rarity": "epic",
+  "rung": 203,
+  "legacy": false,
+  "block": "minecraft:redstone_wire",
+  "product": "minecraft:redstone",
+  "hardness": 0,
+  "price": 15400,
+  "vpb": 18.85,
+  "usg": "skygenhub:generator_redstonewirev4",
+  "drop": {
+   "block": "minecraft:redstone_wire",
+   "item": "minecraft:redstone",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [
+   "redstone"
+  ],
+  "sell": 18.85,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_redstone_wire",
+   "secs": 0,
+   "tags": [],
+   "up": "sg_gen_redstone_wire_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Redstone Dust",
+   "block": "minecraft:redstone_wire",
+   "item": "minecraft:redstone",
+   "command": "setblock ~~1~ redstone_wire",
+   "kind": "shape",
+   "notes": "wire block has no item; the redstone (Redstone Dust) item places it.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:redstone_wire",
+   "product": "minecraft:redstone",
+   "kind": "sprite",
+   "source": "item:redstone_dust"
+  }
+ },
+ {
+  "id": "noteblock",
+  "name": "Note Block",
+  "lang": "Note Block Generator",
+  "rarity": "epic",
+  "rung": 204,
+  "legacy": false,
+  "block": "minecraft:noteblock",
+  "product": "minecraft:noteblock",
+  "hardness": 0.8,
+  "price": 15800,
+  "vpb": 19.3,
+  "usg": "skygenhub:generator_noteblockv4",
+  "drop": {
+   "block": "minecraft:noteblock",
+   "item": "minecraft:noteblock",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 19.3,
+  "toolFor": "axe",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_noteblock",
+   "secs": 0.8,
+   "tags": [
+    "is_axe_item_destructible"
+   ],
+   "up": "sg_gen_noteblock_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Note Block",
+   "block": "minecraft:noteblock",
+   "item": "minecraft:noteblock",
+   "command": "setblock ~~1~ noteblock",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:noteblock",
+   "product": "minecraft:noteblock",
+   "kind": "block",
+   "source": "block:noteblock:up"
+  }
+ },
+ {
+  "id": "jukebox",
+  "name": "Jukebox",
+  "lang": "Jukebox Generator",
+  "rarity": "epic",
+  "rung": 205,
+  "legacy": false,
+  "block": "minecraft:jukebox",
+  "product": "minecraft:jukebox",
+  "hardness": 2,
+  "price": 16200,
+  "vpb": 19.8,
+  "usg": "skygenhub:generator_jukeboxv4",
+  "drop": {
+   "block": "minecraft:jukebox",
+   "item": "minecraft:jukebox",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 19.8,
+  "toolFor": "axe",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_jukebox",
+   "secs": 2,
+   "tags": [
+    "is_axe_item_destructible"
+   ],
+   "up": "sg_gen_jukebox_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Jukebox",
+   "block": "minecraft:jukebox",
+   "item": "minecraft:jukebox",
+   "command": "setblock ~~1~ jukebox",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:jukebox",
+   "product": "minecraft:jukebox",
+   "kind": "block",
+   "source": "block:jukebox:up"
+  }
+ },
+ {
+  "id": "bone_block",
+  "name": "Bone Block",
+  "lang": "Bone Block Generator",
+  "rarity": "epic",
+  "rung": 206,
+  "legacy": false,
+  "block": "minecraft:bone_block",
+  "product": "minecraft:bone_block",
+  "hardness": 2,
+  "price": 16600,
+  "vpb": 20.3,
+  "usg": "skygenhub:generator_boneblockv4",
+  "drop": {
+   "block": "minecraft:bone_block",
+   "item": "minecraft:bone_block",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 20.3,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_bone_block",
+   "secs": 2,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_bone_block_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Bone Block",
+   "block": "minecraft:bone_block",
+   "item": "minecraft:bone_block",
+   "command": "setblock ~~1~ bone_block",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:bone_block",
+   "product": "minecraft:bone_block",
+   "kind": "block",
+   "source": "block:bone_block:up"
+  }
+ },
+ {
+  "id": "sponge",
+  "name": "Sponge",
+  "lang": "Sponge Generator",
+  "rarity": "epic",
+  "rung": 207,
+  "legacy": false,
+  "block": "minecraft:sponge",
+  "product": "minecraft:sponge",
+  "hardness": 0.6,
+  "price": 17100,
+  "vpb": 20.8,
+  "usg": "skygenhub:generator_spongev4",
+  "drop": {
+   "block": "minecraft:sponge",
+   "item": "minecraft:sponge",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 20.8,
+  "toolFor": "hoe",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_sponge",
+   "secs": 0.6,
+   "tags": [
+    "is_hoe_item_destructible"
+   ],
+   "up": "sg_gen_sponge_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Sponge",
+   "block": "minecraft:sponge",
+   "item": "minecraft:sponge",
+   "command": "setblock ~~1~ sponge",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:sponge",
+   "product": "minecraft:sponge",
+   "kind": "block",
+   "source": "block:sponge:up"
+  }
+ },
+ {
+  "id": "wet_sponge",
+  "name": "Wet Sponge",
+  "lang": "Wet Sponge Generator",
+  "rarity": "epic",
+  "rung": 208,
+  "legacy": false,
+  "block": "minecraft:wet_sponge",
+  "product": "minecraft:wet_sponge",
+  "hardness": 0.6,
+  "price": 17500,
+  "vpb": 21.3,
+  "usg": "skygenhub:generator_wetspongev4",
+  "drop": {
+   "block": "minecraft:wet_sponge",
+   "item": "minecraft:wet_sponge",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 21.3,
+  "toolFor": "hoe",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_wet_sponge",
+   "secs": 0.6,
+   "tags": [
+    "is_hoe_item_destructible"
+   ],
+   "up": "sg_gen_wet_sponge_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Wet Sponge",
+   "block": "minecraft:wet_sponge",
+   "item": "minecraft:wet_sponge",
+   "command": "setblock ~~1~ sponge 1",
+   "kind": "full",
+   "notes": "legacy sponge 1.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:wet_sponge",
+   "product": "minecraft:wet_sponge",
+   "kind": "block",
+   "source": "block:wet_sponge:up"
+  }
+ },
+ {
+  "id": "hardened_clay",
+  "name": "Terracotta",
+  "lang": "Terracotta Generator",
+  "rarity": "epic",
+  "rung": 209,
+  "legacy": false,
+  "block": "minecraft:hardened_clay",
+  "product": "minecraft:hardened_clay",
+  "hardness": 1.25,
+  "price": 18000,
+  "vpb": 21.85,
+  "usg": "skygenhub:generator_hardenedclayv4",
+  "drop": {
+   "block": "minecraft:hardened_clay",
+   "item": "minecraft:hardened_clay",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 21.85,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_hardened_clay",
+   "secs": 1.25,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_hardened_clay_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Terracotta",
+   "block": "minecraft:hardened_clay",
+   "item": "minecraft:hardened_clay",
+   "command": "setblock ~~1~ hardened_clay",
+   "kind": "full",
+   "notes": "Modern id is still minecraft:hardened_clay (display name \"Terracotta\").",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:hardened_clay",
+   "product": "minecraft:hardened_clay",
+   "kind": "block",
+   "source": "block:hardened_clay:up"
+  }
+ },
+ {
+  "id": "white_terracotta",
+  "name": "White Terracotta",
+  "lang": "White Terracotta Generator",
+  "rarity": "epic",
+  "rung": 210,
+  "legacy": false,
+  "block": "minecraft:white_terracotta",
+  "product": "minecraft:white_terracotta",
+  "hardness": 1.25,
+  "price": 18500,
+  "vpb": 22.4,
+  "usg": "skygenhub:generator_whitehardenedclayv4",
+  "drop": {
+   "block": "minecraft:white_terracotta",
+   "item": "minecraft:white_terracotta",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 22.4,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_white_terracotta",
+   "secs": 1.25,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_white_terracotta_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "White Terracotta",
+   "block": "minecraft:white_terracotta",
+   "item": "minecraft:white_terracotta",
+   "command": "setblock ~~1~ stained_hardened_clay",
+   "kind": "full",
+   "notes": "legacy stained_hardened_clay 0 (\"Hardened Clay\" is the old name of Terracotta).",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:white_terracotta",
+   "product": "minecraft:white_terracotta",
+   "kind": "block",
+   "source": "block:white_terracotta:up"
+  }
+ },
+ {
+  "id": "white_concrete_powder",
+  "name": "White Concrete Powder",
+  "lang": "White Concrete Powder Generator",
+  "rarity": "epic",
+  "rung": 211,
+  "legacy": false,
+  "block": "minecraft:white_concrete_powder",
+  "product": "minecraft:white_concrete_powder",
+  "hardness": 0.5,
+  "price": 19000,
+  "vpb": 22.95,
+  "usg": "skygenhub:generator_whiteconcretepowderv4",
+  "drop": {
+   "block": "minecraft:white_concrete_powder",
+   "item": "minecraft:white_concrete_powder",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 22.95,
+  "toolFor": "shovel",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_white_concrete_powder",
+   "secs": 0.5,
+   "tags": [
+    "is_shovel_item_destructible"
+   ],
+   "up": "sg_gen_white_concrete_powder_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "White Concrete Powder",
+   "block": "minecraft:white_concrete_powder",
+   "item": "minecraft:white_concrete_powder",
+   "command": "setblock ~~1~ concrete_powder",
+   "kind": "full",
+   "notes": "legacy concrete_powder 0.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:white_concrete_powder",
+   "product": "minecraft:white_concrete_powder",
+   "kind": "block",
+   "source": "block:white_concrete_powder:up"
+  }
+ },
+ {
+  "id": "orange_terracotta",
+  "name": "Orange Terracotta",
+  "lang": "Orange Terracotta Generator",
+  "rarity": "epic",
+  "rung": 212,
+  "legacy": false,
+  "block": "minecraft:orange_terracotta",
+  "product": "minecraft:orange_terracotta",
+  "hardness": 1.25,
+  "price": 19500,
+  "vpb": 23.5,
+  "usg": "skygenhub:generator_orangehardenedclayv4",
+  "drop": {
+   "block": "minecraft:orange_terracotta",
+   "item": "minecraft:orange_terracotta",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 23.5,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_orange_terracotta",
+   "secs": 1.25,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_orange_terracotta_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Orange Terracotta",
+   "block": "minecraft:orange_terracotta",
+   "item": "minecraft:orange_terracotta",
+   "command": "setblock ~~1~ stained_hardened_clay 1",
+   "kind": "full",
+   "notes": "legacy stained_hardened_clay 1 (\"Hardened Clay\" is the old name of Terracotta).",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:orange_terracotta",
+   "product": "minecraft:orange_terracotta",
+   "kind": "block",
+   "source": "block:orange_terracotta:up"
+  }
+ },
+ {
+  "id": "orange_concrete_powder",
+  "name": "Orange Concrete Powder",
+  "lang": "Orange Concrete Powder Generator",
+  "rarity": "epic",
+  "rung": 213,
+  "legacy": false,
+  "block": "minecraft:orange_concrete_powder",
+  "product": "minecraft:orange_concrete_powder",
+  "hardness": 0.5,
+  "price": 20000,
+  "vpb": 24.1,
+  "usg": "skygenhub:generator_orangeconcretepowderv4",
+  "drop": {
+   "block": "minecraft:orange_concrete_powder",
+   "item": "minecraft:orange_concrete_powder",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 24.1,
+  "toolFor": "shovel",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_orange_concrete_powder",
+   "secs": 0.5,
+   "tags": [
+    "is_shovel_item_destructible"
+   ],
+   "up": "sg_gen_orange_concrete_powder_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Orange Concrete Powder",
+   "block": "minecraft:orange_concrete_powder",
+   "item": "minecraft:orange_concrete_powder",
+   "command": "setblock ~~1~ concrete_powder 1",
+   "kind": "full",
+   "notes": "legacy concrete_powder 1.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:orange_concrete_powder",
+   "product": "minecraft:orange_concrete_powder",
+   "kind": "block",
+   "source": "block:orange_concrete_powder:up"
+  }
+ },
+ {
+  "id": "magenta_terracotta",
+  "name": "Magenta Terracotta",
+  "lang": "Magenta Terracotta Generator",
+  "rarity": "epic",
+  "rung": 214,
+  "legacy": false,
+  "block": "minecraft:magenta_terracotta",
+  "product": "minecraft:magenta_terracotta",
+  "hardness": 1.25,
+  "price": 20500,
+  "vpb": 24.7,
+  "usg": "skygenhub:generator_magentahardenedclayv4",
+  "drop": {
+   "block": "minecraft:magenta_terracotta",
+   "item": "minecraft:magenta_terracotta",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 24.7,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_magenta_terracotta",
+   "secs": 1.25,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_magenta_terracotta_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Magenta Terracotta",
+   "block": "minecraft:magenta_terracotta",
+   "item": "minecraft:magenta_terracotta",
+   "command": "setblock ~~1~ stained_hardened_clay 2",
+   "kind": "full",
+   "notes": "legacy stained_hardened_clay 2 (\"Hardened Clay\" is the old name of Terracotta).",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:magenta_terracotta",
+   "product": "minecraft:magenta_terracotta",
+   "kind": "block",
+   "source": "block:magenta_terracotta:up"
+  }
+ },
+ {
+  "id": "magenta_concrete_powder",
+  "name": "Magenta Concrete Powder",
+  "lang": "Magenta Concrete Powder Generator",
+  "rarity": "epic",
+  "rung": 215,
+  "legacy": false,
+  "block": "minecraft:magenta_concrete_powder",
+  "product": "minecraft:magenta_concrete_powder",
+  "hardness": 0.5,
+  "price": 21000,
+  "vpb": 25.35,
+  "usg": "skygenhub:generator_magentaconcretepowderv4",
+  "drop": {
+   "block": "minecraft:magenta_concrete_powder",
+   "item": "minecraft:magenta_concrete_powder",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 25.35,
+  "toolFor": "shovel",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_magenta_concrete_powder",
+   "secs": 0.5,
+   "tags": [
+    "is_shovel_item_destructible"
+   ],
+   "up": "sg_gen_magenta_concrete_powder_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Magenta Concrete Powder",
+   "block": "minecraft:magenta_concrete_powder",
+   "item": "minecraft:magenta_concrete_powder",
+   "command": "setblock ~~1~ concrete_powder 2",
+   "kind": "full",
+   "notes": "legacy concrete_powder 2.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:magenta_concrete_powder",
+   "product": "minecraft:magenta_concrete_powder",
+   "kind": "block",
+   "source": "block:magenta_concrete_powder:up"
+  }
+ },
+ {
+  "id": "light_blue_terracotta",
+  "name": "Light Blue Terracotta",
+  "lang": "Light Blue Terracotta Generator",
+  "rarity": "epic",
+  "rung": 216,
+  "legacy": false,
+  "block": "minecraft:light_blue_terracotta",
+  "product": "minecraft:light_blue_terracotta",
+  "hardness": 1.25,
+  "price": 21600,
+  "vpb": 25.95,
+  "usg": "skygenhub:generator_lightbluehardenedclayv4",
+  "drop": {
+   "block": "minecraft:light_blue_terracotta",
+   "item": "minecraft:light_blue_terracotta",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 25.95,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_light_blue_terracotta",
+   "secs": 1.25,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_light_blue_terracotta_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Light Blue Terracotta",
+   "block": "minecraft:light_blue_terracotta",
+   "item": "minecraft:light_blue_terracotta",
+   "command": "setblock ~~1~ stained_hardened_clay 3",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:light_blue_terracotta",
+   "product": "minecraft:light_blue_terracotta",
+   "kind": "block",
+   "source": "block:light_blue_terracotta:up"
+  }
+ },
+ {
+  "id": "light_blue_concrete_powder",
+  "name": "Lt Blue Concrete Powder",
+  "lang": "Lt Blue Concrete Powder Generator",
+  "rarity": "epic",
+  "rung": 217,
+  "legacy": false,
+  "block": "minecraft:light_blue_concrete_powder",
+  "product": "minecraft:light_blue_concrete_powder",
+  "hardness": 0.5,
+  "price": 22200,
+  "vpb": 26.6,
+  "usg": "skygenhub:generator_lightblueconcretepowderv4",
+  "drop": {
+   "block": "minecraft:light_blue_concrete_powder",
+   "item": "minecraft:light_blue_concrete_powder",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 26.6,
+  "toolFor": "shovel",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_light_blue_concrete_powder",
+   "secs": 0.5,
+   "tags": [
+    "is_shovel_item_destructible"
+   ],
+   "up": "sg_gen_light_blue_concrete_powder_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Light Blue Concrete Powder",
+   "block": "minecraft:light_blue_concrete_powder",
+   "item": "minecraft:light_blue_concrete_powder",
+   "command": "setblock ~~1~ concrete_powder 3",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:light_blue_concrete_powder",
+   "product": "minecraft:light_blue_concrete_powder",
+   "kind": "block",
+   "source": "block:light_blue_concrete_powder:up"
+  }
+ },
+ {
+  "id": "yellow_terracotta",
+  "name": "Yellow Terracotta",
+  "lang": "Yellow Terracotta Generator",
+  "rarity": "epic",
+  "rung": 218,
+  "legacy": false,
+  "block": "minecraft:yellow_terracotta",
+  "product": "minecraft:yellow_terracotta",
+  "hardness": 1.25,
+  "price": 22800,
+  "vpb": 27.3,
+  "usg": "skygenhub:generator_yellowhardenedclayv4",
+  "drop": {
+   "block": "minecraft:yellow_terracotta",
+   "item": "minecraft:yellow_terracotta",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 27.3,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_yellow_terracotta",
+   "secs": 1.25,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_yellow_terracotta_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Yellow Terracotta",
+   "block": "minecraft:yellow_terracotta",
+   "item": "minecraft:yellow_terracotta",
+   "command": "setblock ~~1~ stained_hardened_clay 4",
+   "kind": "full",
+   "notes": "legacy stained_hardened_clay 4 (\"Hardened Clay\" is the old name of Terracotta).",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:yellow_terracotta",
+   "product": "minecraft:yellow_terracotta",
+   "kind": "block",
+   "source": "block:yellow_terracotta:up"
+  }
+ },
+ {
+  "id": "yellow_concrete_powder",
+  "name": "Yellow Concrete Powder",
+  "lang": "Yellow Concrete Powder Generator",
+  "rarity": "epic",
+  "rung": 219,
+  "legacy": false,
+  "block": "minecraft:yellow_concrete_powder",
+  "product": "minecraft:yellow_concrete_powder",
+  "hardness": 0.5,
+  "price": 23400,
+  "vpb": 27.95,
+  "usg": "skygenhub:generator_yellowconcretepowderv4",
+  "drop": {
+   "block": "minecraft:yellow_concrete_powder",
+   "item": "minecraft:yellow_concrete_powder",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 27.95,
+  "toolFor": "shovel",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_yellow_concrete_powder",
+   "secs": 0.5,
+   "tags": [
+    "is_shovel_item_destructible"
+   ],
+   "up": "sg_gen_yellow_concrete_powder_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Yellow Concrete Powder",
+   "block": "minecraft:yellow_concrete_powder",
+   "item": "minecraft:yellow_concrete_powder",
+   "command": "setblock ~~1~ concrete_powder 4",
+   "kind": "full",
+   "notes": "legacy concrete_powder 4.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:yellow_concrete_powder",
+   "product": "minecraft:yellow_concrete_powder",
+   "kind": "block",
+   "source": "block:yellow_concrete_powder:up"
+  }
+ },
+ {
+  "id": "lime_terracotta",
+  "name": "Lime Terracotta",
+  "lang": "Lime Terracotta Generator",
+  "rarity": "epic",
+  "rung": 220,
+  "legacy": false,
+  "block": "minecraft:lime_terracotta",
+  "product": "minecraft:lime_terracotta",
+  "hardness": 1.25,
+  "price": 24000,
+  "vpb": 28.65,
+  "usg": "skygenhub:generator_limehardenedclayv4",
+  "drop": {
+   "block": "minecraft:lime_terracotta",
+   "item": "minecraft:lime_terracotta",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 28.65,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_lime_terracotta",
+   "secs": 1.25,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_lime_terracotta_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Lime Terracotta",
+   "block": "minecraft:lime_terracotta",
+   "item": "minecraft:lime_terracotta",
+   "command": "setblock ~~1~ stained_hardened_clay 5",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:lime_terracotta",
+   "product": "minecraft:lime_terracotta",
+   "kind": "block",
+   "source": "block:lime_terracotta:up"
+  }
+ },
+ {
+  "id": "lime_concrete_powder",
+  "name": "Lime Concrete Powder",
+  "lang": "Lime Concrete Powder Generator",
+  "rarity": "epic",
+  "rung": 221,
+  "legacy": false,
+  "block": "minecraft:lime_concrete_powder",
+  "product": "minecraft:lime_concrete_powder",
+  "hardness": 0.5,
+  "price": 24600,
+  "vpb": 29.4,
+  "usg": "skygenhub:generator_limeconcretepowderv4",
+  "drop": {
+   "block": "minecraft:lime_concrete_powder",
+   "item": "minecraft:lime_concrete_powder",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 29.4,
+  "toolFor": "shovel",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_lime_concrete_powder",
+   "secs": 0.5,
+   "tags": [
+    "is_shovel_item_destructible"
+   ],
+   "up": "sg_gen_lime_concrete_powder_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Lime Concrete Powder",
+   "block": "minecraft:lime_concrete_powder",
+   "item": "minecraft:lime_concrete_powder",
+   "command": "setblock ~~1~ concrete_powder 5",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:lime_concrete_powder",
+   "product": "minecraft:lime_concrete_powder",
+   "kind": "block",
+   "source": "block:lime_concrete_powder:up"
+  }
+ },
+ {
+  "id": "pink_terracotta",
+  "name": "Pink Terracotta",
+  "lang": "Pink Terracotta Generator",
+  "rarity": "epic",
+  "rung": 222,
+  "legacy": false,
+  "block": "minecraft:pink_terracotta",
+  "product": "minecraft:pink_terracotta",
+  "hardness": 1.25,
+  "price": 25300,
+  "vpb": 30.1,
+  "usg": "skygenhub:generator_pinkhardenedclayv4",
+  "drop": {
+   "block": "minecraft:pink_terracotta",
+   "item": "minecraft:pink_terracotta",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 30.1,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_pink_terracotta",
+   "secs": 1.25,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_pink_terracotta_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Pink Terracotta",
+   "block": "minecraft:pink_terracotta",
+   "item": "minecraft:pink_terracotta",
+   "command": "setblock ~~1~ stained_hardened_clay 6",
+   "kind": "full",
+   "notes": "legacy stained_hardened_clay 6 (\"Hardened Clay\" is the old name of Terracotta).",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:pink_terracotta",
+   "product": "minecraft:pink_terracotta",
+   "kind": "block",
+   "source": "block:pink_terracotta:up"
+  }
+ },
+ {
+  "id": "pink_concrete_powder",
+  "name": "Pink Concrete Powder",
+  "lang": "Pink Concrete Powder Generator",
+  "rarity": "epic",
+  "rung": 223,
+  "legacy": false,
+  "block": "minecraft:pink_concrete_powder",
+  "product": "minecraft:pink_concrete_powder",
+  "hardness": 0.5,
+  "price": 26000,
+  "vpb": 30.85,
+  "usg": "skygenhub:generator_pinkconcretepowderv4",
+  "drop": {
+   "block": "minecraft:pink_concrete_powder",
+   "item": "minecraft:pink_concrete_powder",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 30.85,
+  "toolFor": "shovel",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_pink_concrete_powder",
+   "secs": 0.5,
+   "tags": [
+    "is_shovel_item_destructible"
+   ],
+   "up": "sg_gen_pink_concrete_powder_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Pink Concrete Powder",
+   "block": "minecraft:pink_concrete_powder",
+   "item": "minecraft:pink_concrete_powder",
+   "command": "setblock ~~1~ concrete_powder 6",
+   "kind": "full",
+   "notes": "legacy concrete_powder 6.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:pink_concrete_powder",
+   "product": "minecraft:pink_concrete_powder",
+   "kind": "block",
+   "source": "block:pink_concrete_powder:up"
+  }
+ },
+ {
+  "id": "gray_terracotta",
+  "name": "Gray Terracotta",
+  "lang": "Gray Terracotta Generator",
+  "rarity": "epic",
+  "rung": 224,
+  "legacy": false,
+  "block": "minecraft:gray_terracotta",
+  "product": "minecraft:gray_terracotta",
+  "hardness": 1.25,
+  "price": 26700,
+  "vpb": 31.65,
+  "usg": "skygenhub:generator_grayhardenedclayv4",
+  "drop": {
+   "block": "minecraft:gray_terracotta",
+   "item": "minecraft:gray_terracotta",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 31.65,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_gray_terracotta",
+   "secs": 1.25,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_gray_terracotta_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Gray Terracotta",
+   "block": "minecraft:gray_terracotta",
+   "item": "minecraft:gray_terracotta",
+   "command": "setblock ~~1~ stained_hardened_clay 7",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:gray_terracotta",
+   "product": "minecraft:gray_terracotta",
+   "kind": "block",
+   "source": "block:gray_terracotta:up"
+  }
+ },
+ {
+  "id": "gray_concrete_powder",
+  "name": "Gray Concrete Powder",
+  "lang": "Gray Concrete Powder Generator",
+  "rarity": "epic",
+  "rung": 225,
+  "legacy": false,
+  "block": "minecraft:gray_concrete_powder",
+  "product": "minecraft:gray_concrete_powder",
+  "hardness": 0.5,
+  "price": 27400,
+  "vpb": 32.45,
+  "usg": "skygenhub:generator_grayconcretepowderv4",
+  "drop": {
+   "block": "minecraft:gray_concrete_powder",
+   "item": "minecraft:gray_concrete_powder",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 32.45,
+  "toolFor": "shovel",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_gray_concrete_powder",
+   "secs": 0.5,
+   "tags": [
+    "is_shovel_item_destructible"
+   ],
+   "up": "sg_gen_gray_concrete_powder_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Gray Concrete Powder",
+   "block": "minecraft:gray_concrete_powder",
+   "item": "minecraft:gray_concrete_powder",
+   "command": "setblock ~~1~ concrete_powder 7",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:gray_concrete_powder",
+   "product": "minecraft:gray_concrete_powder",
+   "kind": "block",
+   "source": "block:gray_concrete_powder:up"
+  }
+ },
+ {
+  "id": "light_gray_terracotta",
+  "name": "Light Gray Terracotta",
+  "lang": "Light Gray Terracotta Generator",
+  "rarity": "epic",
+  "rung": 226,
+  "legacy": false,
+  "block": "minecraft:light_gray_terracotta",
+  "product": "minecraft:light_gray_terracotta",
+  "hardness": 1.25,
+  "price": 28100,
+  "vpb": 33.25,
+  "usg": "skygenhub:generator_lightgrayhardenedclayv4",
+  "drop": {
+   "block": "minecraft:light_gray_terracotta",
+   "item": "minecraft:light_gray_terracotta",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 33.25,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_light_gray_terracotta",
+   "secs": 1.25,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_light_gray_terracotta_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Light Gray Terracotta",
+   "block": "minecraft:light_gray_terracotta",
+   "item": "minecraft:light_gray_terracotta",
+   "command": "setblock ~~1~ stained_hardened_clay 8",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:light_gray_terracotta",
+   "product": "minecraft:light_gray_terracotta",
+   "kind": "block",
+   "source": "block:light_gray_terracotta:up"
+  }
+ },
+ {
+  "id": "light_gray_concrete_powder",
+  "name": "Lt Gray Concrete Powder",
+  "lang": "Lt Gray Concrete Powder Generator",
+  "rarity": "epic",
+  "rung": 227,
+  "legacy": false,
+  "block": "minecraft:light_gray_concrete_powder",
+  "product": "minecraft:light_gray_concrete_powder",
+  "hardness": 0.5,
+  "price": 28900,
+  "vpb": 34.05,
+  "usg": "skygenhub:generator_lightgrayconcretepowderv4",
+  "drop": {
+   "block": "minecraft:light_gray_concrete_powder",
+   "item": "minecraft:light_gray_concrete_powder",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 34.05,
+  "toolFor": "shovel",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_light_gray_concrete_powder",
+   "secs": 0.5,
+   "tags": [
+    "is_shovel_item_destructible"
+   ],
+   "up": "sg_gen_light_gray_concrete_powder_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Light Gray Concrete Powder",
+   "block": "minecraft:light_gray_concrete_powder",
+   "item": "minecraft:light_gray_concrete_powder",
+   "command": "setblock ~~1~ concrete_powder 8",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:light_gray_concrete_powder",
+   "product": "minecraft:light_gray_concrete_powder",
+   "kind": "block",
+   "source": "block:light_gray_concrete_powder:up"
+  }
+ },
+ {
+  "id": "cyan_terracotta",
+  "name": "Cyan Terracotta",
+  "lang": "Cyan Terracotta Generator",
+  "rarity": "epic",
+  "rung": 228,
+  "legacy": false,
+  "block": "minecraft:cyan_terracotta",
+  "product": "minecraft:cyan_terracotta",
+  "hardness": 1.25,
+  "price": 29600,
+  "vpb": 34.9,
+  "usg": "skygenhub:generator_cyanhardenedclayv4",
+  "drop": {
+   "block": "minecraft:cyan_terracotta",
+   "item": "minecraft:cyan_terracotta",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 34.9,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_cyan_terracotta",
+   "secs": 1.25,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_cyan_terracotta_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Cyan Terracotta",
+   "block": "minecraft:cyan_terracotta",
+   "item": "minecraft:cyan_terracotta",
+   "command": "setblock ~~1~ stained_hardened_clay 9",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:cyan_terracotta",
+   "product": "minecraft:cyan_terracotta",
+   "kind": "block",
+   "source": "block:cyan_terracotta:up"
+  }
+ },
+ {
+  "id": "cyan_concrete_powder",
+  "name": "Cyan Concrete Powder",
+  "lang": "Cyan Concrete Powder Generator",
+  "rarity": "epic",
+  "rung": 229,
+  "legacy": false,
+  "block": "minecraft:cyan_concrete_powder",
+  "product": "minecraft:cyan_concrete_powder",
+  "hardness": 0.5,
+  "price": 30400,
+  "vpb": 35.8,
+  "usg": "skygenhub:generator_cyanconcretepowderv4",
+  "drop": {
+   "block": "minecraft:cyan_concrete_powder",
+   "item": "minecraft:cyan_concrete_powder",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 35.8,
+  "toolFor": "shovel",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_cyan_concrete_powder",
+   "secs": 0.5,
+   "tags": [
+    "is_shovel_item_destructible"
+   ],
+   "up": "sg_gen_cyan_concrete_powder_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Cyan Concrete Powder",
+   "block": "minecraft:cyan_concrete_powder",
+   "item": "minecraft:cyan_concrete_powder",
+   "command": "setblock ~~1~ concrete_powder 8",
+   "kind": "full",
+   "notes": "ORIGINAL MISMATCH: command uses concrete_powder data 8 = LIGHT GRAY (cyan is 9), so the original Cyan gen made the same block as LightGrayConcretepowder. Mapped to cyan by name so the two gens stay distinct.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:cyan_concrete_powder",
+   "product": "minecraft:cyan_concrete_powder",
+   "kind": "block",
+   "source": "block:cyan_concrete_powder:up"
+  }
+ },
+ {
+  "id": "purple_terracotta",
+  "name": "Purple Terracotta",
+  "lang": "Purple Terracotta Generator",
+  "rarity": "epic",
+  "rung": 230,
+  "legacy": false,
+  "block": "minecraft:purple_terracotta",
+  "product": "minecraft:purple_terracotta",
+  "hardness": 1.25,
+  "price": 31200,
+  "vpb": 36.7,
+  "usg": "skygenhub:generator_purplehardenedclayv4",
+  "drop": {
+   "block": "minecraft:purple_terracotta",
+   "item": "minecraft:purple_terracotta",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 36.7,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_purple_terracotta",
+   "secs": 1.25,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_purple_terracotta_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Purple Terracotta",
+   "block": "minecraft:purple_terracotta",
+   "item": "minecraft:purple_terracotta",
+   "command": "setblock ~~1~ stained_hardened_clay 10",
+   "kind": "full",
+   "notes": "legacy stained_hardened_clay 10 (\"Hardened Clay\" is the old name of Terracotta).",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:purple_terracotta",
+   "product": "minecraft:purple_terracotta",
+   "kind": "block",
+   "source": "block:purple_terracotta:up"
+  }
+ },
+ {
+  "id": "purple_concrete_powder",
+  "name": "Purple Concrete Powder",
+  "lang": "Purple Concrete Powder Generator",
+  "rarity": "epic",
+  "rung": 231,
+  "legacy": false,
+  "block": "minecraft:purple_concrete_powder",
+  "product": "minecraft:purple_concrete_powder",
+  "hardness": 0.5,
+  "price": 32100,
+  "vpb": 37.6,
+  "usg": "skygenhub:generator_purpleconcretepowderv4",
+  "drop": {
+   "block": "minecraft:purple_concrete_powder",
+   "item": "minecraft:purple_concrete_powder",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 37.6,
+  "toolFor": "shovel",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_purple_concrete_powder",
+   "secs": 0.5,
+   "tags": [
+    "is_shovel_item_destructible"
+   ],
+   "up": "sg_gen_purple_concrete_powder_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Purple Concrete Powder",
+   "block": "minecraft:purple_concrete_powder",
+   "item": "minecraft:purple_concrete_powder",
+   "command": "setblock ~~1~ concrete_powder 10",
+   "kind": "full",
+   "notes": "legacy concrete_powder 10.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:purple_concrete_powder",
+   "product": "minecraft:purple_concrete_powder",
+   "kind": "block",
+   "source": "block:purple_concrete_powder:up"
+  }
+ },
+ {
+  "id": "blue_terracotta",
+  "name": "Blue Terracotta",
+  "lang": "Blue Terracotta Generator",
+  "rarity": "epic",
+  "rung": 232,
+  "legacy": false,
+  "block": "minecraft:blue_terracotta",
+  "product": "minecraft:blue_terracotta",
+  "hardness": 1.25,
+  "price": 32900,
+  "vpb": 38.55,
+  "usg": "skygenhub:generator_bluehardenedclayv4",
+  "drop": {
+   "block": "minecraft:blue_terracotta",
+   "item": "minecraft:blue_terracotta",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 38.55,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_blue_terracotta",
+   "secs": 1.25,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_blue_terracotta_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Blue Terracotta",
+   "block": "minecraft:blue_terracotta",
+   "item": "minecraft:blue_terracotta",
+   "command": "setblock ~~1~ stained_hardened_clay 11",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:blue_terracotta",
+   "product": "minecraft:blue_terracotta",
+   "kind": "block",
+   "source": "block:blue_terracotta:up"
+  }
+ },
+ {
+  "id": "blue_concrete_powder",
+  "name": "Blue Concrete Powder",
+  "lang": "Blue Concrete Powder Generator",
+  "rarity": "epic",
+  "rung": 233,
+  "legacy": false,
+  "block": "minecraft:blue_concrete_powder",
+  "product": "minecraft:blue_concrete_powder",
+  "hardness": 0.5,
+  "price": 33800,
+  "vpb": 39.5,
+  "usg": "skygenhub:generator_blueconcretepowderv4",
+  "drop": {
+   "block": "minecraft:blue_concrete_powder",
+   "item": "minecraft:blue_concrete_powder",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 39.5,
+  "toolFor": "shovel",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_blue_concrete_powder",
+   "secs": 0.5,
+   "tags": [
+    "is_shovel_item_destructible"
+   ],
+   "up": "sg_gen_blue_concrete_powder_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Blue Concrete Powder",
+   "block": "minecraft:blue_concrete_powder",
+   "item": "minecraft:blue_concrete_powder",
+   "command": "setblock ~~1~ concrete_powder 11",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:blue_concrete_powder",
+   "product": "minecraft:blue_concrete_powder",
+   "kind": "block",
+   "source": "block:blue_concrete_powder:up"
+  }
+ },
+ {
+  "id": "brown_terracotta",
+  "name": "Brown Terracotta",
+  "lang": "Brown Terracotta Generator",
+  "rarity": "epic",
+  "rung": 234,
+  "legacy": false,
+  "block": "minecraft:brown_terracotta",
+  "product": "minecraft:brown_terracotta",
+  "hardness": 1.25,
+  "price": 34700,
+  "vpb": 40.5,
+  "usg": "skygenhub:generator_brownhardenedclayv4",
+  "drop": {
+   "block": "minecraft:brown_terracotta",
+   "item": "minecraft:brown_terracotta",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 40.5,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_brown_terracotta",
+   "secs": 1.25,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_brown_terracotta_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Brown Terracotta",
+   "block": "minecraft:brown_terracotta",
+   "item": "minecraft:brown_terracotta",
+   "command": "setblock ~~1~ stained_hardened_clay 12",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:brown_terracotta",
+   "product": "minecraft:brown_terracotta",
+   "kind": "block",
+   "source": "block:brown_terracotta:up"
+  }
+ },
+ {
+  "id": "brown_concrete_powder",
+  "name": "Brown Concrete Powder",
+  "lang": "Brown Concrete Powder Generator",
+  "rarity": "epic",
+  "rung": 235,
+  "legacy": false,
+  "block": "minecraft:brown_concrete_powder",
+  "product": "minecraft:brown_concrete_powder",
+  "hardness": 0.5,
+  "price": 35600,
+  "vpb": 41.5,
+  "usg": "skygenhub:generator_brownconcretepowderv4",
+  "drop": {
+   "block": "minecraft:brown_concrete_powder",
+   "item": "minecraft:brown_concrete_powder",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 41.5,
+  "toolFor": "shovel",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_brown_concrete_powder",
+   "secs": 0.5,
+   "tags": [
+    "is_shovel_item_destructible"
+   ],
+   "up": "sg_gen_brown_concrete_powder_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Brown Concrete Powder",
+   "block": "minecraft:brown_concrete_powder",
+   "item": "minecraft:brown_concrete_powder",
+   "command": "setblock ~~1~ concrete_powder 12",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:brown_concrete_powder",
+   "product": "minecraft:brown_concrete_powder",
+   "kind": "block",
+   "source": "block:brown_concrete_powder:up"
+  }
+ },
+ {
+  "id": "green_terracotta",
+  "name": "Green Terracotta",
+  "lang": "Green Terracotta Generator",
+  "rarity": "epic",
+  "rung": 236,
+  "legacy": false,
+  "block": "minecraft:green_terracotta",
+  "product": "minecraft:green_terracotta",
+  "hardness": 1.25,
+  "price": 36600,
+  "vpb": 42.55,
+  "usg": "skygenhub:generator_greenhardenedclayv4",
+  "drop": {
+   "block": "minecraft:green_terracotta",
+   "item": "minecraft:green_terracotta",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 42.55,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_green_terracotta",
+   "secs": 1.25,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_green_terracotta_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Green Terracotta",
+   "block": "minecraft:green_terracotta",
+   "item": "minecraft:green_terracotta",
+   "command": "setblock ~~1~ stained_hardened_clay 13",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:green_terracotta",
+   "product": "minecraft:green_terracotta",
+   "kind": "block",
+   "source": "block:green_terracotta:up"
+  }
+ },
+ {
+  "id": "green_concrete_powder",
+  "name": "Green Concrete Powder",
+  "lang": "Green Concrete Powder Generator",
+  "rarity": "epic",
+  "rung": 237,
+  "legacy": false,
+  "block": "minecraft:green_concrete_powder",
+  "product": "minecraft:green_concrete_powder",
+  "hardness": 0.5,
+  "price": 37600,
+  "vpb": 43.6,
+  "usg": "skygenhub:generator_greenconcretepowderv4",
+  "drop": {
+   "block": "minecraft:green_concrete_powder",
+   "item": "minecraft:green_concrete_powder",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 43.6,
+  "toolFor": "shovel",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_green_concrete_powder",
+   "secs": 0.5,
+   "tags": [
+    "is_shovel_item_destructible"
+   ],
+   "up": "sg_gen_green_concrete_powder_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Green Concrete Powder",
+   "block": "minecraft:green_concrete_powder",
+   "item": "minecraft:green_concrete_powder",
+   "command": "setblock ~~1~ concrete_powder 13",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:green_concrete_powder",
+   "product": "minecraft:green_concrete_powder",
+   "kind": "block",
+   "source": "block:green_concrete_powder:up"
+  }
+ },
+ {
+  "id": "red_terracotta",
+  "name": "Red Terracotta",
+  "lang": "Red Terracotta Generator",
+  "rarity": "epic",
+  "rung": 238,
+  "legacy": false,
+  "block": "minecraft:red_terracotta",
+  "product": "minecraft:red_terracotta",
+  "hardness": 1.25,
+  "price": 38600,
+  "vpb": 44.7,
+  "usg": "skygenhub:generator_redhardenedclayv4",
+  "drop": {
+   "block": "minecraft:red_terracotta",
+   "item": "minecraft:red_terracotta",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 44.7,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_red_terracotta",
+   "secs": 1.25,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_red_terracotta_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Red Terracotta",
+   "block": "minecraft:red_terracotta",
+   "item": "minecraft:red_terracotta",
+   "command": "setblock ~~1~ stained_hardened_clay 14",
+   "kind": "full",
+   "notes": "legacy stained_hardened_clay 14 (\"Hardened Clay\" is the old name of Terracotta).",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:red_terracotta",
+   "product": "minecraft:red_terracotta",
+   "kind": "block",
+   "source": "block:red_terracotta:up"
+  }
+ },
+ {
+  "id": "red_concrete_powder",
+  "name": "Red Concrete Powder",
+  "lang": "Red Concrete Powder Generator",
+  "rarity": "epic",
+  "rung": 239,
+  "legacy": false,
+  "block": "minecraft:red_concrete_powder",
+  "product": "minecraft:red_concrete_powder",
+  "hardness": 0.5,
+  "price": 39600,
+  "vpb": 45.8,
+  "usg": "skygenhub:generator_redconcretepowderv4",
+  "drop": {
+   "block": "minecraft:red_concrete_powder",
+   "item": "minecraft:red_concrete_powder",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 45.8,
+  "toolFor": "shovel",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_red_concrete_powder",
+   "secs": 0.5,
+   "tags": [
+    "is_shovel_item_destructible"
+   ],
+   "up": "sg_gen_red_concrete_powder_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Red Concrete Powder",
+   "block": "minecraft:red_concrete_powder",
+   "item": "minecraft:red_concrete_powder",
+   "command": "setblock ~~1~ concrete_powder 14",
+   "kind": "full",
+   "notes": "legacy concrete_powder 14.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:red_concrete_powder",
+   "product": "minecraft:red_concrete_powder",
+   "kind": "block",
+   "source": "block:red_concrete_powder:up"
+  }
+ },
+ {
+  "id": "black_terracotta",
+  "name": "Black Terracotta",
+  "lang": "Black Terracotta Generator",
+  "rarity": "epic",
+  "rung": 240,
+  "legacy": false,
+  "block": "minecraft:black_terracotta",
+  "product": "minecraft:black_terracotta",
+  "hardness": 1.25,
+  "price": 40600,
+  "vpb": 46.95,
+  "usg": "skygenhub:generator_blackhardenedclayv4",
+  "drop": {
+   "block": "minecraft:black_terracotta",
+   "item": "minecraft:black_terracotta",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 46.95,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_black_terracotta",
+   "secs": 1.25,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_black_terracotta_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Black Terracotta",
+   "block": "minecraft:black_terracotta",
+   "item": "minecraft:black_terracotta",
+   "command": "setblock ~~1~ stained_hardened_clay 15",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:black_terracotta",
+   "product": "minecraft:black_terracotta",
+   "kind": "block",
+   "source": "block:black_terracotta:up"
+  }
+ },
+ {
+  "id": "black_concrete_powder",
+  "name": "Black Concrete Powder",
+  "lang": "Black Concrete Powder Generator",
+  "rarity": "epic",
+  "rung": 241,
+  "legacy": false,
+  "block": "minecraft:black_concrete_powder",
+  "product": "minecraft:black_concrete_powder",
+  "hardness": 0.5,
+  "price": 41700,
+  "vpb": 48.15,
+  "usg": "skygenhub:generator_blackconcretepowderv4",
+  "drop": {
+   "block": "minecraft:black_concrete_powder",
+   "item": "minecraft:black_concrete_powder",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 48.15,
+  "toolFor": "shovel",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_black_concrete_powder",
+   "secs": 0.5,
+   "tags": [
+    "is_shovel_item_destructible"
+   ],
+   "up": "sg_gen_black_concrete_powder_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Black Concrete Powder",
+   "block": "minecraft:black_concrete_powder",
+   "item": "minecraft:black_concrete_powder",
+   "command": "setblock ~~1~ concrete_powder 15",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:black_concrete_powder",
+   "product": "minecraft:black_concrete_powder",
+   "kind": "block",
+   "source": "block:black_concrete_powder:up"
+  }
+ },
+ {
+  "id": "gold",
+  "name": "Gold",
+  "lang": "Gold Generator",
+  "rarity": "epic",
+  "rung": 242,
+  "legacy": false,
+  "block": "minecraft:gold_ore",
+  "product": "minecraft:raw_gold",
+  "hardness": 3,
+  "price": 42800,
+  "vpb": 49.35,
+  "usg": "skygenhub:generator_goldorev4",
+  "drop": {
+   "block": "minecraft:gold_ore",
+   "item": "minecraft:raw_gold",
+   "min": 1,
+   "max": 1,
+   "fortune": "ore"
+  },
+  "dropShared": [],
+  "sell": 49.35,
+  "toolFor": "pickaxe/3",
+  "required": "pickaxe/3",
+  "blk": {
+   "ident": "sg:genblock_gold",
+   "secs": 3,
+   "tags": [
+    "is_pickaxe_item_destructible",
+    "iron_tier_destructible"
+   ],
+   "up": "sg_gen_gold_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Gold Ore",
+   "block": "minecraft:gold_ore",
+   "item": "minecraft:gold_ore",
+   "command": "setblock ~~1~ gold_ore",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:gold_ore",
+   "product": "minecraft:raw_gold",
+   "kind": "block",
+   "source": "block:gold_ore:up"
+  }
+ },
+ {
+  "id": "lapis",
+  "name": "Lapis",
+  "lang": "Lapis Generator",
+  "rarity": "epic",
+  "rung": 243,
+  "legacy": false,
+  "block": "minecraft:lapis_ore",
+  "product": "minecraft:lapis_lazuli",
+  "productAmount": 6,
+  "hardness": 3,
+  "price": 44000,
+  "vpb": 50.57,
+  "usg": "skygenhub:generator_lapislazuliorev4",
+  "drop": {
+   "block": "minecraft:lapis_ore",
+   "item": "minecraft:lapis_lazuli",
+   "min": 4,
+   "max": 9,
+   "fortune": "ore"
+  },
+  "dropShared": [],
+  "sell": 7.78,
+  "toolFor": "pickaxe/2",
+  "required": "pickaxe/2",
+  "blk": {
+   "ident": "sg:genblock_lapis",
+   "secs": 3,
+   "tags": [
+    "is_pickaxe_item_destructible",
+    "stone_tier_destructible"
+   ],
+   "up": "sg_gen_lapis_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Lapis Lazuli Ore",
+   "block": "minecraft:lapis_ore",
+   "item": "minecraft:lapis_ore",
+   "command": "setblock ~~1~ lapis_ore",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:lapis_ore",
+   "product": "minecraft:lapis_lazuli",
+   "kind": "block",
+   "source": "block:lapis_ore:up"
+  }
+ },
+ {
+  "id": "coal_dropper",
+  "name": "Coal Block",
+  "lang": "Coal Block Generator",
+  "rarity": "epic",
+  "rung": 244,
+  "legacy": false,
+  "block": "minecraft:coal_block",
+  "product": "minecraft:coal_block",
+  "hardness": 5,
+  "price": 45100,
+  "vpb": 51.85,
+  "usg": "skygenhub:generator_blockofcoalv4",
+  "drop": {
+   "block": "minecraft:coal_block",
+   "item": "minecraft:coal_block",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 51.85,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_coal_dropper",
+   "secs": 5,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_coal_dropper_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Block of Coal",
+   "block": "minecraft:coal_block",
+   "item": "minecraft:coal_block",
+   "command": "setblock ~~1~ coal_block",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:coal_block",
+   "product": "minecraft:coal_block",
+   "kind": "block",
+   "source": "block:coal_block:up"
+  }
+ },
+ {
+  "id": "netherrack",
+  "name": "Netherrack",
+  "lang": "Netherrack Generator",
+  "rarity": "epic",
+  "rung": 245,
+  "legacy": false,
+  "block": "minecraft:netherrack",
+  "product": "minecraft:netherrack",
+  "hardness": 0.4,
+  "price": 46400,
+  "vpb": 53.15,
+  "usg": "skygenhub:generator_netherrackv4",
+  "drop": {
+   "block": "minecraft:netherrack",
+   "item": "minecraft:netherrack",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 53.15,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_netherrack",
+   "secs": 0.4,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_netherrack_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Netherrack",
+   "block": "minecraft:netherrack",
+   "item": "minecraft:netherrack",
+   "command": "setblock ~~1~ netherrack",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:netherrack",
+   "product": "minecraft:netherrack",
+   "kind": "block",
+   "source": "block:netherrack:up"
+  }
+ },
+ {
+  "id": "soul_sand",
+  "name": "Soul Sand",
+  "lang": "Soul Sand Generator",
+  "rarity": "epic",
+  "rung": 246,
+  "legacy": false,
+  "block": "minecraft:soul_sand",
+  "product": "minecraft:soul_sand",
+  "hardness": 0.5,
+  "price": 47600,
+  "vpb": 54.45,
+  "usg": "skygenhub:generator_soulsandv4",
+  "drop": {
+   "block": "minecraft:soul_sand",
+   "item": "minecraft:soul_sand",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 54.45,
+  "toolFor": "shovel",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_soul_sand",
+   "secs": 0.5,
+   "tags": [
+    "is_shovel_item_destructible"
+   ],
+   "up": "sg_gen_soul_sand_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Soul Sand",
+   "block": "minecraft:soul_sand",
+   "item": "minecraft:soul_sand",
+   "command": "setblock ~~1~ soul_sand",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:soul_sand",
+   "product": "minecraft:soul_sand",
+   "kind": "block",
+   "source": "block:soul_sand:up"
+  }
+ },
+ {
+  "id": "nether_wart",
+  "name": "Nether Wart",
+  "lang": "Nether Wart Generator",
+  "rarity": "epic",
+  "rung": 247,
+  "legacy": false,
+  "block": "minecraft:nether_wart",
+  "product": "minecraft:nether_wart",
+  "hardness": 0,
+  "price": 48800,
+  "vpb": 55.85,
+  "usg": "skygenhub:generator_netherwartv4",
+  "drop": {
+   "block": "minecraft:nether_wart",
+   "item": "minecraft:nether_wart",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 55.85,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_nether_wart",
+   "secs": 0,
+   "tags": [],
+   "up": "sg_gen_nether_wart_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Nether Wart",
+   "block": "minecraft:nether_wart",
+   "item": "minecraft:nether_wart",
+   "command": "setblock ~~1~ nether_wart",
+   "kind": "shape",
+   "notes": "crop block; the nether_wart item is also its planter (plant on soul sand).",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:nether_wart",
+   "product": "minecraft:nether_wart",
+   "kind": "sprite",
+   "source": "item:nether_wart"
+  }
+ },
+ {
+  "id": "glowstone",
+  "name": "Glowstone",
+  "lang": "Glowstone Generator",
+  "rarity": "epic",
+  "rung": 248,
+  "legacy": false,
+  "block": "minecraft:glowstone",
+  "product": "minecraft:glowstone",
+  "hardness": 0.3,
+  "price": 50200,
+  "vpb": 57.2,
+  "usg": "skygenhub:generator_glowstonev4",
+  "drop": {
+   "block": "minecraft:glowstone",
+   "item": "minecraft:glowstone",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 57.2,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_glowstone",
+   "secs": 0.3,
+   "tags": [],
+   "light": 15,
+   "up": "sg_gen_glowstone_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Glowstone",
+   "block": "minecraft:glowstone",
+   "item": "minecraft:glowstone",
+   "command": "setblock ~~1~ glowstone",
+   "kind": "full",
+   "notes": "Breaking it drops glowstone_dust; the block item is minecraft:glowstone.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:glowstone",
+   "product": "minecraft:glowstone",
+   "kind": "block",
+   "source": "block:glowstone:up"
+  }
+ },
+ {
+  "id": "magma",
+  "name": "Magma Block",
+  "lang": "Magma Block Generator",
+  "rarity": "epic",
+  "rung": 249,
+  "legacy": false,
+  "block": "minecraft:magma",
+  "product": "minecraft:magma",
+  "hardness": 0.5,
+  "price": 51500,
+  "vpb": 58.65,
+  "usg": "skygenhub:generator_magmablockv4",
+  "drop": {
+   "block": "minecraft:magma",
+   "item": "minecraft:magma",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 58.65,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_magma",
+   "secs": 0.5,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "light": 3,
+   "up": "sg_gen_magma_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Magma Block",
+   "block": "minecraft:magma",
+   "item": "minecraft:magma",
+   "command": "setblock ~~1~ magma",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:magma",
+   "product": "minecraft:magma",
+   "kind": "block",
+   "source": "block:magma:up"
+  }
+ },
+ {
+  "id": "nether_bricks",
+  "name": "Nether Bricks",
+  "lang": "Nether Bricks Generator",
+  "rarity": "epic",
+  "rung": 250,
+  "legacy": false,
+  "block": "minecraft:nether_brick",
+  "product": "minecraft:nether_brick",
+  "hardness": 2,
+  "price": 52900,
+  "vpb": 60.1,
+  "usg": "skygenhub:generator_netherbrickv4",
+  "drop": {
+   "block": "minecraft:nether_brick",
+   "item": "minecraft:nether_brick",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 60.1,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_nether_bricks",
+   "secs": 2,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_nether_bricks_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Nether Bricks",
+   "block": "minecraft:nether_brick",
+   "item": "minecraft:nether_brick",
+   "command": "setblock ~~1~ nether_brick",
+   "kind": "full",
+   "notes": "the block minecraft:nether_brick (lang \"Nether Bricks\"); not minecraft:netherbrick, which is the Nether Brick ingot item.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:nether_brick",
+   "product": "minecraft:nether_brick",
+   "kind": "block",
+   "source": "block:nether_brick:up"
+  }
+ },
+ {
+  "id": "nether_brick_fence",
+  "name": "Nether Brick Fence",
+  "lang": "Nether Brick Fence Generator",
+  "rarity": "epic",
+  "rung": 251,
+  "legacy": false,
+  "block": "minecraft:nether_brick_fence",
+  "product": "minecraft:nether_brick_fence",
+  "hardness": 2,
+  "price": 54300,
+  "vpb": 61.6,
+  "usg": "skygenhub:generator_netherbrickfencev4",
+  "drop": {
+   "block": "minecraft:nether_brick_fence",
+   "item": "minecraft:nether_brick_fence",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 61.6,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_nether_brick_fence",
+   "secs": 2,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_nether_brick_fence_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Nether Brick Fence",
+   "block": "minecraft:nether_brick_fence",
+   "item": "minecraft:nether_brick_fence",
+   "command": "setblock ~~1~ nether_brick_fence",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:nether_brick_fence",
+   "product": "minecraft:nether_brick_fence",
+   "kind": "shape",
+   "shape": "fence",
+   "source": "shape:fence:nether_brick_fence"
+  }
+ },
+ {
+  "id": "nether_brick_slab",
+  "name": "Nether Brick Slab",
+  "lang": "Nether Brick Slab Generator",
+  "rarity": "epic",
+  "rung": 252,
+  "legacy": false,
+  "block": "minecraft:nether_brick_slab",
+  "product": "minecraft:nether_brick_slab",
+  "hardness": 2,
+  "price": 55700,
+  "vpb": 63.15,
+  "usg": "skygenhub:generator_netherbrickslabv4",
+  "drop": {
+   "block": "minecraft:nether_brick_slab",
+   "item": "minecraft:nether_brick_slab",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [
+   "nether_brick_double_slab"
+  ],
+  "sell": 63.15,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_nether_brick_slab",
+   "secs": 2,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_nether_brick_slab_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Nether Brick Slab",
+   "block": "minecraft:nether_brick_slab",
+   "item": "minecraft:nether_brick_slab",
+   "command": "setblock ~~1~ stone_block_slab 6",
+   "kind": "shape",
+   "notes": "ORIGINAL MISMATCH: Bedrock legacy stone_block_slab 6 = QUARTZ slab (7 = nether brick); the pack used the Java order. Mapped by name; the original gen actually placed a quartz slab.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:nether_brick_slab",
+   "product": "minecraft:nether_brick_slab",
+   "kind": "shape",
+   "shape": "slab",
+   "source": "shape:slab:nether_brick_slab"
+  }
+ },
+ {
+  "id": "nether_brick_stairs",
+  "name": "Nether Brick Stairs",
+  "lang": "Nether Brick Stairs Generator",
+  "rarity": "epic",
+  "rung": 253,
+  "legacy": false,
+  "block": "minecraft:nether_brick_stairs",
+  "product": "minecraft:nether_brick_stairs",
+  "hardness": 2,
+  "price": 57200,
+  "vpb": 64.75,
+  "usg": "skygenhub:generator_netherbrickstairsv4",
+  "drop": {
+   "block": "minecraft:nether_brick_stairs",
+   "item": "minecraft:nether_brick_stairs",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 64.75,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_nether_brick_stairs",
+   "secs": 2,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_nether_brick_stairs_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Nether Brick Stairs",
+   "block": "minecraft:nether_brick_stairs",
+   "item": "minecraft:nether_brick_stairs",
+   "command": "setblock ~~1~ nether_brick_stairs",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:nether_brick_stairs",
+   "product": "minecraft:nether_brick_stairs",
+   "kind": "shape",
+   "shape": "stairs",
+   "source": "shape:stairs:nether_brick_stairs"
+  }
+ },
+ {
+  "id": "nether_wart_block",
+  "name": "Nether Wart Block",
+  "lang": "Nether Wart Block Generator",
+  "rarity": "epic",
+  "rung": 254,
+  "legacy": false,
+  "block": "minecraft:nether_wart_block",
+  "product": "minecraft:nether_wart_block",
+  "hardness": 1,
+  "price": 58800,
+  "vpb": 66.35,
+  "usg": "skygenhub:generator_netherwartblockv4",
+  "drop": {
+   "block": "minecraft:nether_wart_block",
+   "item": "minecraft:nether_wart_block",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 66.35,
+  "toolFor": "hoe",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_nether_wart_block",
+   "secs": 1,
+   "tags": [
+    "is_hoe_item_destructible"
+   ],
+   "up": "sg_gen_nether_wart_block_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Nether Wart Block",
+   "block": "minecraft:nether_wart_block",
+   "item": "minecraft:nether_wart_block",
+   "command": "setblock ~~1~ nether_wart_block",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:nether_wart_block",
+   "product": "minecraft:nether_wart_block",
+   "kind": "block",
+   "source": "block:nether_wart_block:up"
+  }
+ },
+ {
+  "id": "red_nether_bricks",
+  "name": "Red Nether Bricks",
+  "lang": "Red Nether Bricks Generator",
+  "rarity": "epic",
+  "rung": 255,
+  "legacy": false,
+  "block": "minecraft:red_nether_brick",
+  "product": "minecraft:red_nether_brick",
+  "hardness": 2,
+  "price": 60300,
+  "vpb": 68,
+  "usg": "skygenhub:generator_rednetherbrickv4",
+  "drop": {
+   "block": "minecraft:red_nether_brick",
+   "item": "minecraft:red_nether_brick",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 68,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_red_nether_bricks",
+   "secs": 2,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_red_nether_bricks_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Red Nether Bricks",
+   "block": "minecraft:red_nether_brick",
+   "item": "minecraft:red_nether_brick",
+   "command": "setblock ~~1~ red_nether_brick",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:red_nether_brick",
+   "product": "minecraft:red_nether_brick",
+   "kind": "block",
+   "source": "block:red_nether_brick:up"
+  }
+ },
+ {
+  "id": "quartz",
+  "name": "Quartz",
+  "lang": "Quartz Generator",
+  "rarity": "epic",
+  "rung": 256,
+  "legacy": false,
+  "block": "minecraft:quartz_ore",
+  "product": "minecraft:quartz",
+  "hardness": 3,
+  "price": 61900,
+  "vpb": 69.7,
+  "usg": "skygenhub:generator_netherquartzorev4",
+  "drop": {
+   "block": "minecraft:quartz_ore",
+   "item": "minecraft:quartz",
+   "min": 1,
+   "max": 1,
+   "fortune": "ore"
+  },
+  "dropShared": [],
+  "sell": 69.7,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_quartz",
+   "secs": 3,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_quartz_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Nether Quartz Ore",
+   "block": "minecraft:quartz_ore",
+   "item": "minecraft:quartz_ore",
+   "command": "setblock ~~1~ quartz_ore",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:quartz_ore",
+   "product": "minecraft:quartz",
+   "kind": "block",
+   "source": "block:quartz_ore:up"
+  }
+ },
+ {
+  "id": "redstone_lamp",
+  "name": "Redstone Lamp",
+  "lang": "Redstone Lamp Generator",
+  "rarity": "epic",
+  "rung": 257,
+  "legacy": false,
+  "block": "minecraft:redstone_lamp",
+  "product": "minecraft:redstone_lamp",
+  "hardness": 0.3,
+  "price": 63500,
+  "vpb": 71.45,
+  "usg": "skygenhub:generator_redstonelampv4",
+  "drop": {
+   "block": "minecraft:redstone_lamp",
+   "item": "minecraft:redstone_lamp",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 71.45,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_redstone_lamp",
+   "secs": 0.3,
+   "tags": [],
+   "up": "sg_gen_redstone_lamp_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Redstone Lamp",
+   "block": "minecraft:redstone_lamp",
+   "item": "minecraft:redstone_lamp",
+   "command": "setblock ~~1~ redstone_lamp",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:redstone_lamp",
+   "product": "minecraft:redstone_lamp",
+   "kind": "block",
+   "source": "block:redstone_lamp:up"
+  }
+ },
+ {
+  "id": "unpowered_repeater",
+  "name": "Redstone Repeater",
+  "lang": "Redstone Repeater Generator",
+  "rarity": "epic",
+  "rung": 258,
+  "legacy": false,
+  "block": "minecraft:unpowered_repeater",
+  "product": "minecraft:repeater",
+  "hardness": 0,
+  "price": 65200,
+  "vpb": 73.25,
+  "usg": "skygenhub:generator_redstonerepeaterv4",
+  "drop": {
+   "block": "minecraft:unpowered_repeater",
+   "item": "minecraft:repeater",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 73.25,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_unpowered_repeater",
+   "secs": 0,
+   "tags": [],
+   "up": "sg_gen_unpowered_repeater_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Redstone Repeater",
+   "block": "minecraft:unpowered_repeater",
+   "item": "minecraft:repeater",
+   "command": "setblock ~~1~ unpowered_repeater",
+   "kind": "shape",
+   "notes": "block unpowered_repeater has no item; the repeater item places it.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:unpowered_repeater",
+   "product": "minecraft:repeater",
+   "kind": "sprite",
+   "source": "item:repeater"
+  }
+ },
+ {
+  "id": "unpowered_comparator",
+  "name": "Redstone Comparator",
+  "lang": "Redstone Comparator Generator",
+  "rarity": "legendary",
+  "rung": 259,
+  "legacy": false,
+  "block": "minecraft:unpowered_comparator",
+  "product": "minecraft:comparator",
+  "hardness": 0,
+  "price": 67000,
+  "vpb": 75.1,
+  "usg": "skygenhub:generator_redstonecomparatorv4",
+  "drop": {
+   "block": "minecraft:unpowered_comparator",
+   "item": "minecraft:comparator",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 75.1,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_unpowered_comparator",
+   "secs": 0,
+   "tags": [],
+   "up": "sg_gen_unpowered_comparator_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Redstone Comparator",
+   "block": "minecraft:unpowered_comparator",
+   "item": "minecraft:comparator",
+   "command": "setblock ~~1~ unpowered_comparator",
+   "kind": "shape",
+   "notes": "block unpowered_comparator has no item; the comparator item places it (item lang \"Comparator\").",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:unpowered_comparator",
+   "product": "minecraft:comparator",
+   "kind": "sprite",
+   "source": "item:comparator"
+  }
+ },
+ {
+  "id": "daylight_detector",
+  "name": "Daylight Sensor",
+  "lang": "Daylight Sensor Generator",
+  "rarity": "legendary",
+  "rung": 260,
+  "legacy": false,
+  "block": "minecraft:daylight_detector",
+  "product": "minecraft:daylight_detector",
+  "hardness": 0.2,
+  "price": 68800,
+  "vpb": 76.95,
+  "usg": "skygenhub:generator_daylightsensorv4",
+  "drop": {
+   "block": "minecraft:daylight_detector",
+   "item": "minecraft:daylight_detector",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [
+   "daylight_detector_inverted"
+  ],
+  "sell": 76.95,
+  "toolFor": "axe",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_daylight_detector",
+   "secs": 0.2,
+   "tags": [
+    "is_axe_item_destructible"
+   ],
+   "up": "sg_gen_daylight_detector_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Daylight Detector",
+   "block": "minecraft:daylight_detector",
+   "item": "minecraft:daylight_detector",
+   "command": "setblock ~~1~ daylight_detector",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:daylight_detector",
+   "product": "minecraft:daylight_detector",
+   "kind": "block",
+   "source": "block:daylight_detector:up"
+  }
+ },
+ {
+  "id": "dropper",
+  "name": "Dropper",
+  "lang": "Dropper Generator",
+  "rarity": "legendary",
+  "rung": 261,
+  "legacy": false,
+  "block": "minecraft:dropper",
+  "product": "minecraft:dropper",
+  "hardness": 3.5,
+  "price": 70600,
+  "vpb": 78.9,
+  "usg": "skygenhub:generator_dropperv4",
+  "drop": {
+   "block": "minecraft:dropper",
+   "item": "minecraft:dropper",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 78.9,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_dropper",
+   "secs": 3.5,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_dropper_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Dropper",
+   "block": "minecraft:dropper",
+   "item": "minecraft:dropper",
+   "command": "setblock ~~1~ dropper",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:dropper",
+   "product": "minecraft:dropper",
+   "kind": "block",
+   "source": "terrain:dropper_front_horizontal|kind:block"
+  }
+ },
+ {
+  "id": "dispenser",
+  "name": "Dispenser",
+  "lang": "Dispenser Generator",
+  "rarity": "legendary",
+  "rung": 262,
+  "legacy": false,
+  "block": "minecraft:dispenser",
+  "product": "minecraft:dispenser",
+  "hardness": 3.5,
+  "price": 72500,
+  "vpb": 80.85,
+  "usg": "skygenhub:generator_dispenserv4",
+  "drop": {
+   "block": "minecraft:dispenser",
+   "item": "minecraft:dispenser",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 80.85,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_dispenser",
+   "secs": 3.5,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_dispenser_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Dispenser",
+   "block": "minecraft:dispenser",
+   "item": "minecraft:dispenser",
+   "command": "setblock ~~1~ dispenser",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:dispenser",
+   "product": "minecraft:dispenser",
+   "kind": "block",
+   "source": "terrain:dispenser_front_horizontal|kind:block"
+  }
+ },
+ {
+  "id": "observer",
+  "name": "Observer",
+  "lang": "Observer Generator",
+  "rarity": "legendary",
+  "rung": 263,
+  "legacy": false,
+  "block": "minecraft:observer",
+  "product": "minecraft:observer",
+  "hardness": 3,
+  "price": 74400,
+  "vpb": 82.85,
+  "usg": "skygenhub:generator_observerv4",
+  "drop": {
+   "block": "minecraft:observer",
+   "item": "minecraft:observer",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 82.85,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_observer",
+   "secs": 3,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_observer_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Observer",
+   "block": "minecraft:observer",
+   "item": "minecraft:observer",
+   "command": "setblock ~~1~ observer",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:observer",
+   "product": "minecraft:observer",
+   "kind": "block",
+   "source": "terrain:observer_north|kind:block"
+  }
+ },
+ {
+  "id": "redstone",
+  "name": "Redstone",
+  "lang": "Redstone Generator",
+  "rarity": "legendary",
+  "rung": 264,
+  "legacy": false,
+  "block": "minecraft:redstone_ore",
+  "product": "minecraft:redstone",
+  "productAmount": 4,
+  "hardness": 3,
+  "price": 76400,
+  "vpb": 84.825,
+  "usg": "skygenhub:generator_redstoneorev4",
+  "drop": {
+   "block": "minecraft:redstone_ore",
+   "item": "minecraft:redstone",
+   "min": 4,
+   "max": 5,
+   "fortune": "add"
+  },
+  "dropShared": [
+   "redstone_wire"
+  ],
+  "sell": 18.85,
+  "toolFor": "pickaxe/3",
+  "required": "pickaxe/3",
+  "blk": {
+   "ident": "sg:genblock_redstone",
+   "secs": 3,
+   "tags": [
+    "is_pickaxe_item_destructible",
+    "iron_tier_destructible"
+   ],
+   "up": "sg_gen_redstone_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Redstone Ore",
+   "block": "minecraft:redstone_ore",
+   "item": "minecraft:redstone_ore",
+   "command": "setblock ~~1~ redstone_ore",
+   "kind": "full",
+   "notes": "item = the ore block itself (silk-touch form); mined normally it drops redstone, the RedstoneWire gen product.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:redstone_ore",
+   "product": "minecraft:redstone",
+   "kind": "block",
+   "source": "block:redstone_ore:up"
+  }
+ },
+ {
+  "id": "piston",
+  "name": "Piston",
+  "lang": "Piston Generator",
+  "rarity": "legendary",
+  "rung": 265,
+  "legacy": false,
+  "block": "minecraft:piston",
+  "product": "minecraft:piston",
+  "hardness": 0.5,
+  "price": 78300,
+  "vpb": 84.95,
+  "usg": "skygenhub:generator_pistonv4",
+  "drop": {
+   "block": "minecraft:piston",
+   "item": "minecraft:piston",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 84.95,
+  "toolFor": "pickaxe",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_piston",
+   "secs": 0.5,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_piston_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Piston",
+   "block": "minecraft:piston",
+   "item": "minecraft:piston",
+   "command": "setblock ~~1~ piston",
+   "kind": "full",
+   "notes": "full cube while retracted.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:piston",
+   "product": "minecraft:piston",
+   "kind": "block",
+   "source": "block:piston:up"
+  }
+ },
+ {
+  "id": "sticky_piston",
+  "name": "Sticky Piston",
+  "lang": "Sticky Piston Generator",
+  "rarity": "legendary",
+  "rung": 266,
+  "legacy": false,
+  "block": "minecraft:sticky_piston",
+  "product": "minecraft:sticky_piston",
+  "hardness": 0.5,
+  "price": 78600,
+  "vpb": 87.05,
+  "usg": "skygenhub:generator_stickypistonv4",
+  "drop": {
+   "block": "minecraft:sticky_piston",
+   "item": "minecraft:sticky_piston",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 87.05,
+  "toolFor": "pickaxe",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_sticky_piston",
+   "secs": 0.5,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_sticky_piston_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Sticky Piston",
+   "block": "minecraft:sticky_piston",
+   "item": "minecraft:sticky_piston",
+   "command": "setblock ~~1~ sticky_piston",
+   "kind": "full",
+   "notes": "full cube while retracted.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:sticky_piston",
+   "product": "minecraft:sticky_piston",
+   "kind": "block",
+   "source": "block:sticky_piston:up"
+  }
+ },
+ {
+  "id": "light_weighted_pressure_plate",
+  "name": "Light Pressure Plate",
+  "lang": "Light Pressure Plate Generator",
+  "rarity": "legendary",
+  "rung": 267,
+  "legacy": false,
+  "block": "minecraft:light_weighted_pressure_plate",
+  "product": "minecraft:light_weighted_pressure_plate",
+  "hardness": 0.5,
+  "price": 80700,
+  "vpb": 89.25,
+  "usg": "skygenhub:generator_weightedpressureplatelightv4",
+  "drop": {
+   "block": "minecraft:light_weighted_pressure_plate",
+   "item": "minecraft:light_weighted_pressure_plate",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 89.25,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_light_weighted_pressure_plate",
+   "secs": 0.5,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_light_weighted_pressure_plate_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Light Weighted Pressure Plate",
+   "block": "minecraft:light_weighted_pressure_plate",
+   "item": "minecraft:light_weighted_pressure_plate",
+   "command": "setblock ~~1~ light_weighted_pressure_plate",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:light_weighted_pressure_plate",
+   "product": "minecraft:light_weighted_pressure_plate",
+   "kind": "shape",
+   "shape": "plate",
+   "source": "shape:plate:gold_block"
+  }
+ },
+ {
+  "id": "white_concrete",
+  "name": "White Concrete",
+  "lang": "White Concrete Generator",
+  "rarity": "legendary",
+  "rung": 268,
+  "legacy": false,
+  "block": "minecraft:white_concrete",
+  "product": "minecraft:white_concrete",
+  "hardness": 1.8,
+  "price": 82800,
+  "vpb": 91.5,
+  "usg": "skygenhub:generator_whiteconcretev4",
+  "drop": {
+   "block": "minecraft:white_concrete",
+   "item": "minecraft:white_concrete",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 91.5,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_white_concrete",
+   "secs": 1.8,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_white_concrete_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "White Concrete",
+   "block": "minecraft:white_concrete",
+   "item": "minecraft:white_concrete",
+   "command": "setblock ~~1~ white_concrete",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:white_concrete",
+   "product": "minecraft:white_concrete",
+   "kind": "block",
+   "source": "block:white_concrete:up"
+  }
+ },
+ {
+  "id": "white_stained_glass",
+  "name": "White Stained Glass",
+  "lang": "White Stained Glass Generator",
+  "rarity": "legendary",
+  "rung": 269,
+  "legacy": false,
+  "block": "minecraft:white_stained_glass",
+  "product": "minecraft:white_stained_glass",
+  "hardness": 0.3,
+  "price": 85100,
+  "vpb": 93.75,
+  "usg": "skygenhub:generator_whitestainedglassv4",
+  "drop": {
+   "block": "minecraft:white_stained_glass",
+   "item": "minecraft:white_stained_glass",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 93.75,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_white_stained_glass",
+   "secs": 0.3,
+   "tags": [],
+   "up": "sg_gen_white_stained_glass_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "White Stained Glass",
+   "block": "minecraft:white_stained_glass",
+   "item": "minecraft:white_stained_glass",
+   "command": "setblock ~~1~ stained_glass",
+   "kind": "full",
+   "notes": "legacy stained_glass 0.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:white_stained_glass",
+   "product": "minecraft:white_stained_glass",
+   "kind": "glass",
+   "source": "block:white_stained_glass:up"
+  }
+ },
+ {
+  "id": "white_stained_glass_pane",
+  "name": "White Glass Pane",
+  "lang": "White Glass Pane Generator",
+  "rarity": "legendary",
+  "rung": 270,
+  "legacy": false,
+  "block": "minecraft:white_stained_glass_pane",
+  "product": "minecraft:white_stained_glass_pane",
+  "hardness": 0.3,
+  "price": 87300,
+  "vpb": 96.1,
+  "usg": "skygenhub:generator_whitestainedglasspanev4",
+  "drop": {
+   "block": "minecraft:white_stained_glass_pane",
+   "item": "minecraft:white_stained_glass_pane",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 96.1,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_white_stained_glass_pane",
+   "secs": 0.3,
+   "tags": [],
+   "up": "sg_gen_white_stained_glass_pane_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "White Stained Glass Pane",
+   "block": "minecraft:white_stained_glass_pane",
+   "item": "minecraft:white_stained_glass_pane",
+   "command": "setblock ~~1~ stained_glass_pane",
+   "kind": "shape",
+   "notes": "legacy stained_glass_pane 0.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:white_stained_glass_pane",
+   "product": "minecraft:white_stained_glass_pane",
+   "kind": "glass",
+   "badge": "cross",
+   "source": "glass::white_stained_glass"
+  }
+ },
+ {
+  "id": "orange_concrete",
+  "name": "Orange Concrete",
+  "lang": "Orange Concrete Generator",
+  "rarity": "legendary",
+  "rung": 271,
+  "legacy": false,
+  "block": "minecraft:orange_concrete",
+  "product": "minecraft:orange_concrete",
+  "hardness": 1.8,
+  "price": 89600,
+  "vpb": 98.5,
+  "usg": "skygenhub:generator_orangeconcretev4",
+  "drop": {
+   "block": "minecraft:orange_concrete",
+   "item": "minecraft:orange_concrete",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 98.5,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_orange_concrete",
+   "secs": 1.8,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_orange_concrete_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Orange Concrete",
+   "block": "minecraft:orange_concrete",
+   "item": "minecraft:orange_concrete",
+   "command": "setblock ~~1~ orange_concrete",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:orange_concrete",
+   "product": "minecraft:orange_concrete",
+   "kind": "block",
+   "source": "block:orange_concrete:up"
+  }
+ },
+ {
+  "id": "orange_stained_glass",
+  "name": "Orange Stained Glass",
+  "lang": "Orange Stained Glass Generator",
+  "rarity": "legendary",
+  "rung": 272,
+  "legacy": false,
+  "block": "minecraft:orange_stained_glass",
+  "product": "minecraft:orange_stained_glass",
+  "hardness": 0.3,
+  "price": 92000,
+  "vpb": 101,
+  "usg": "skygenhub:generator_orangestainedglassv4",
+  "drop": {
+   "block": "minecraft:orange_stained_glass",
+   "item": "minecraft:orange_stained_glass",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 101,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_orange_stained_glass",
+   "secs": 0.3,
+   "tags": [],
+   "up": "sg_gen_orange_stained_glass_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Orange Stained Glass",
+   "block": "minecraft:orange_stained_glass",
+   "item": "minecraft:orange_stained_glass",
+   "command": "setblock ~~1~ stained_glass 1",
+   "kind": "full",
+   "notes": "legacy stained_glass 1.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:orange_stained_glass",
+   "product": "minecraft:orange_stained_glass",
+   "kind": "glass",
+   "source": "block:orange_stained_glass:up"
+  }
+ },
+ {
+  "id": "orange_stained_glass_pane",
+  "name": "Orange Glass Pane",
+  "lang": "Orange Glass Pane Generator",
+  "rarity": "legendary",
+  "rung": 273,
+  "legacy": false,
+  "block": "minecraft:orange_stained_glass_pane",
+  "product": "minecraft:orange_stained_glass_pane",
+  "hardness": 0.3,
+  "price": 94500,
+  "vpb": 103,
+  "usg": "skygenhub:generator_orangestainedglasspanev4",
+  "drop": {
+   "block": "minecraft:orange_stained_glass_pane",
+   "item": "minecraft:orange_stained_glass_pane",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 103,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_orange_stained_glass_pane",
+   "secs": 0.3,
+   "tags": [],
+   "up": "sg_gen_orange_stained_glass_pane_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Orange Stained Glass Pane",
+   "block": "minecraft:orange_stained_glass_pane",
+   "item": "minecraft:orange_stained_glass_pane",
+   "command": "setblock ~~1~ stained_glass_pane 1",
+   "kind": "shape",
+   "notes": "legacy stained_glass_pane 1.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:orange_stained_glass_pane",
+   "product": "minecraft:orange_stained_glass_pane",
+   "kind": "glass",
+   "badge": "cross",
+   "source": "glass::orange_stained_glass"
+  }
+ },
+ {
+  "id": "magenta_concrete",
+  "name": "Magenta Concrete",
+  "lang": "Magenta Concrete Generator",
+  "rarity": "legendary",
+  "rung": 274,
+  "legacy": false,
+  "block": "minecraft:magenta_concrete",
+  "product": "minecraft:magenta_concrete",
+  "hardness": 1.8,
+  "price": 96500,
+  "vpb": 106,
+  "usg": "skygenhub:generator_magentaconcretev4",
+  "drop": {
+   "block": "minecraft:magenta_concrete",
+   "item": "minecraft:magenta_concrete",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 106,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_magenta_concrete",
+   "secs": 1.8,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_magenta_concrete_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Magenta Concrete",
+   "block": "minecraft:magenta_concrete",
+   "item": "minecraft:magenta_concrete",
+   "command": "setblock ~~1~ magenta_concrete",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:magenta_concrete",
+   "product": "minecraft:magenta_concrete",
+   "kind": "block",
+   "source": "block:magenta_concrete:up"
+  }
+ },
+ {
+  "id": "magenta_stained_glass",
+  "name": "Magenta Stained Glass",
+  "lang": "Magenta Stained Glass Generator",
+  "rarity": "legendary",
+  "rung": 275,
+  "legacy": false,
+  "block": "minecraft:magenta_stained_glass",
+  "product": "minecraft:magenta_stained_glass",
+  "hardness": 0.3,
+  "price": 99500,
+  "vpb": 109,
+  "usg": "skygenhub:generator_magentastainedglassv4",
+  "drop": {
+   "block": "minecraft:magenta_stained_glass",
+   "item": "minecraft:magenta_stained_glass",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 109,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_magenta_stained_glass",
+   "secs": 0.3,
+   "tags": [],
+   "up": "sg_gen_magenta_stained_glass_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Magenta Stained Glass",
+   "block": "minecraft:magenta_stained_glass",
+   "item": "minecraft:magenta_stained_glass",
+   "command": "setblock ~~1~ stained_glass 2",
+   "kind": "full",
+   "notes": "legacy stained_glass 2.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:magenta_stained_glass",
+   "product": "minecraft:magenta_stained_glass",
+   "kind": "glass",
+   "source": "block:magenta_stained_glass:up"
+  }
+ },
+ {
+  "id": "magenta_stained_glass_pane",
+  "name": "Magenta Glass Pane",
+  "lang": "Magenta Glass Pane Generator",
+  "rarity": "legendary",
+  "rung": 276,
+  "legacy": false,
+  "block": "minecraft:magenta_stained_glass_pane",
+  "product": "minecraft:magenta_stained_glass_pane",
+  "hardness": 0.3,
+  "price": 102000,
+  "vpb": 111,
+  "usg": "skygenhub:generator_magentastainedglasspanev4",
+  "drop": {
+   "block": "minecraft:magenta_stained_glass_pane",
+   "item": "minecraft:magenta_stained_glass_pane",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 111,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_magenta_stained_glass_pane",
+   "secs": 0.3,
+   "tags": [],
+   "up": "sg_gen_magenta_stained_glass_pane_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Magenta Stained Glass Pane",
+   "block": "minecraft:magenta_stained_glass_pane",
+   "item": "minecraft:magenta_stained_glass_pane",
+   "command": "setblock ~~1~ stained_glass_pane 2",
+   "kind": "shape",
+   "notes": "legacy stained_glass_pane 2.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:magenta_stained_glass_pane",
+   "product": "minecraft:magenta_stained_glass_pane",
+   "kind": "glass",
+   "badge": "cross",
+   "source": "glass::magenta_stained_glass"
+  }
+ },
+ {
+  "id": "light_blue_concrete",
+  "name": "Light Blue Concrete",
+  "lang": "Light Blue Concrete Generator",
+  "rarity": "legendary",
+  "rung": 277,
+  "legacy": false,
+  "block": "minecraft:light_blue_concrete",
+  "product": "minecraft:light_blue_concrete",
+  "hardness": 1.8,
+  "price": 105000,
+  "vpb": 114,
+  "usg": "skygenhub:generator_lightblueconcretev4",
+  "drop": {
+   "block": "minecraft:light_blue_concrete",
+   "item": "minecraft:light_blue_concrete",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 114,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_light_blue_concrete",
+   "secs": 1.8,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_light_blue_concrete_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Light Blue Concrete",
+   "block": "minecraft:light_blue_concrete",
+   "item": "minecraft:light_blue_concrete",
+   "command": "setblock ~~1~ light_blue_concrete",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:light_blue_concrete",
+   "product": "minecraft:light_blue_concrete",
+   "kind": "block",
+   "source": "block:light_blue_concrete:up"
+  }
+ },
+ {
+  "id": "light_blue_stained_glass",
+  "name": "Light Blue Stained Glass",
+  "lang": "Light Blue Stained Glass Generator",
+  "rarity": "legendary",
+  "rung": 278,
+  "legacy": false,
+  "block": "minecraft:light_blue_stained_glass",
+  "product": "minecraft:light_blue_stained_glass",
+  "hardness": 0.3,
+  "price": 108000,
+  "vpb": 117,
+  "usg": "skygenhub:generator_lightbluestainedglassv4",
+  "drop": {
+   "block": "minecraft:light_blue_stained_glass",
+   "item": "minecraft:light_blue_stained_glass",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 117,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_light_blue_stained_glass",
+   "secs": 0.3,
+   "tags": [],
+   "up": "sg_gen_light_blue_stained_glass_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Light Blue Stained Glass",
+   "block": "minecraft:light_blue_stained_glass",
+   "item": "minecraft:light_blue_stained_glass",
+   "command": "setblock ~~1~ stained_glass 3",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:light_blue_stained_glass",
+   "product": "minecraft:light_blue_stained_glass",
+   "kind": "glass",
+   "source": "block:light_blue_stained_glass:up"
+  }
+ },
+ {
+  "id": "light_blue_stained_glass_pane",
+  "name": "Light Blue Glass Pane",
+  "lang": "Light Blue Glass Pane Generator",
+  "rarity": "legendary",
+  "rung": 279,
+  "legacy": false,
+  "block": "minecraft:light_blue_stained_glass_pane",
+  "product": "minecraft:light_blue_stained_glass_pane",
+  "hardness": 0.3,
+  "price": 111000,
+  "vpb": 120,
+  "usg": "skygenhub:generator_lightbluestainedglasspanev4",
+  "drop": {
+   "block": "minecraft:light_blue_stained_glass_pane",
+   "item": "minecraft:light_blue_stained_glass_pane",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 120,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_light_blue_stained_glass_pane",
+   "secs": 0.3,
+   "tags": [],
+   "up": "sg_gen_light_blue_stained_glass_pane_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Light Blue Stained Glass Pane",
+   "block": "minecraft:light_blue_stained_glass_pane",
+   "item": "minecraft:light_blue_stained_glass_pane",
+   "command": "setblock ~~1~ stained_glass_pane 3",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:light_blue_stained_glass_pane",
+   "product": "minecraft:light_blue_stained_glass_pane",
+   "kind": "glass",
+   "badge": "cross",
+   "source": "glass::light_blue_stained_glass"
+  }
+ },
+ {
+  "id": "yellow_concrete",
+  "name": "Yellow Concrete",
+  "lang": "Yellow Concrete Generator",
+  "rarity": "legendary",
+  "rung": 280,
+  "legacy": false,
+  "block": "minecraft:yellow_concrete",
+  "product": "minecraft:yellow_concrete",
+  "hardness": 1.8,
+  "price": 114000,
+  "vpb": 123,
+  "usg": "skygenhub:generator_yellowconcretev4",
+  "drop": {
+   "block": "minecraft:yellow_concrete",
+   "item": "minecraft:yellow_concrete",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 123,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_yellow_concrete",
+   "secs": 1.8,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_yellow_concrete_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Yellow Concrete",
+   "block": "minecraft:yellow_concrete",
+   "item": "minecraft:yellow_concrete",
+   "command": "setblock ~~1~ yellow_concrete",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:yellow_concrete",
+   "product": "minecraft:yellow_concrete",
+   "kind": "block",
+   "source": "block:yellow_concrete:up"
+  }
+ },
+ {
+  "id": "yellow_stained_glass",
+  "name": "Yellow Stained Glass",
+  "lang": "Yellow Stained Glass Generator",
+  "rarity": "legendary",
+  "rung": 281,
+  "legacy": false,
+  "block": "minecraft:yellow_stained_glass",
+  "product": "minecraft:yellow_stained_glass",
+  "hardness": 0.3,
+  "price": 117000,
+  "vpb": 126,
+  "usg": "skygenhub:generator_yellowstainedglassv4",
+  "drop": {
+   "block": "minecraft:yellow_stained_glass",
+   "item": "minecraft:yellow_stained_glass",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 126,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_yellow_stained_glass",
+   "secs": 0.3,
+   "tags": [],
+   "up": "sg_gen_yellow_stained_glass_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Yellow Stained Glass",
+   "block": "minecraft:yellow_stained_glass",
+   "item": "minecraft:yellow_stained_glass",
+   "command": "setblock ~~1~ stained_glass 4",
+   "kind": "full",
+   "notes": "legacy stained_glass 4.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:yellow_stained_glass",
+   "product": "minecraft:yellow_stained_glass",
+   "kind": "glass",
+   "source": "block:yellow_stained_glass:up"
+  }
+ },
+ {
+  "id": "nether_brick_double_slab",
+  "name": "Nether Brick Double Slab",
+  "lang": "Nether Brick Double Slab Generator",
+  "rarity": "legendary",
+  "rung": 282,
+  "legacy": false,
+  "block": "minecraft:nether_brick_double_slab",
+  "product": "minecraft:nether_brick_slab",
+  "productAmount": 2,
+  "hardness": 2,
+  "price": 120000,
+  "vpb": 126.3,
+  "usg": "skygenhub:generator_doublenetherbrickslabv4",
+  "drop": {
+   "block": "minecraft:nether_brick_double_slab",
+   "item": "minecraft:nether_brick_slab",
+   "min": 2,
+   "max": 2
+  },
+  "dropShared": [
+   "nether_brick_slab"
+  ],
+  "sell": 63.15,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_nether_brick_double_slab",
+   "secs": 2,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_nether_brick_double_slab_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Nether Brick Double Slab",
+   "block": "minecraft:nether_brick_double_slab",
+   "item": "minecraft:nether_brick_slab",
+   "command": "setblock ~~1~ double_stone_block_slab 6",
+   "kind": "full",
+   "notes": "ORIGINAL MISMATCH: double_stone_block_slab data 6 is QUARTZ in Bedrock (the pack used Java order where 6 = nether brick), so the original gen made quartz double slabs. Mapped by name. No double-slab item exists; item = the single Nether Brick Slab (breaking a double slab drops 2 slabs, so consider giving 2).",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:nether_brick_double_slab",
+   "product": "minecraft:nether_brick_slab",
+   "kind": "shape",
+   "shape": "double_slab",
+   "source": "shape:double_slab:nether_brick_double_slab"
+  }
+ },
+ {
+  "id": "yellow_stained_glass_pane",
+  "name": "Yellow Glass Pane",
+  "lang": "Yellow Glass Pane Generator",
+  "rarity": "legendary",
+  "rung": 283,
+  "legacy": false,
+  "block": "minecraft:yellow_stained_glass_pane",
+  "product": "minecraft:yellow_stained_glass_pane",
+  "hardness": 0.3,
+  "price": 120000,
+  "vpb": 129,
+  "usg": "skygenhub:generator_yellowstainedglasspanev4",
+  "drop": {
+   "block": "minecraft:yellow_stained_glass_pane",
+   "item": "minecraft:yellow_stained_glass_pane",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 129,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_yellow_stained_glass_pane",
+   "secs": 0.3,
+   "tags": [],
+   "up": "sg_gen_yellow_stained_glass_pane_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Yellow Stained Glass Pane",
+   "block": "minecraft:yellow_stained_glass_pane",
+   "item": "minecraft:yellow_stained_glass_pane",
+   "command": "setblock ~~1~ stained_glass_pane 4",
+   "kind": "shape",
+   "notes": "legacy stained_glass_pane 4.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:yellow_stained_glass_pane",
+   "product": "minecraft:yellow_stained_glass_pane",
+   "kind": "glass",
+   "badge": "cross",
+   "source": "glass::yellow_stained_glass"
+  }
+ },
+ {
+  "id": "lime_concrete",
+  "name": "Lime Concrete",
+  "lang": "Lime Concrete Generator",
+  "rarity": "legendary",
+  "rung": 284,
+  "legacy": false,
+  "block": "minecraft:lime_concrete",
+  "product": "minecraft:lime_concrete",
+  "hardness": 1.8,
+  "price": 123000,
+  "vpb": 132,
+  "usg": "skygenhub:generator_limeconcretev4",
+  "drop": {
+   "block": "minecraft:lime_concrete",
+   "item": "minecraft:lime_concrete",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 132,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_lime_concrete",
+   "secs": 1.8,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_lime_concrete_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Lime Concrete",
+   "block": "minecraft:lime_concrete",
+   "item": "minecraft:lime_concrete",
+   "command": "setblock ~~1~ lime_concrete",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:lime_concrete",
+   "product": "minecraft:lime_concrete",
+   "kind": "block",
+   "source": "block:lime_concrete:up"
+  }
+ },
+ {
+  "id": "lime_stained_glass",
+  "name": "Lime Stained Glass",
+  "lang": "Lime Stained Glass Generator",
+  "rarity": "legendary",
+  "rung": 285,
+  "legacy": false,
+  "block": "minecraft:lime_stained_glass",
+  "product": "minecraft:lime_stained_glass",
+  "hardness": 0.3,
+  "price": 126000,
+  "vpb": 136,
+  "usg": "skygenhub:generator_limestainedglassv4",
+  "drop": {
+   "block": "minecraft:lime_stained_glass",
+   "item": "minecraft:lime_stained_glass",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 136,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_lime_stained_glass",
+   "secs": 0.3,
+   "tags": [],
+   "up": "sg_gen_lime_stained_glass_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Lime Stained Glass",
+   "block": "minecraft:lime_stained_glass",
+   "item": "minecraft:lime_stained_glass",
+   "command": "setblock ~~1~ stained_glass 5",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:lime_stained_glass",
+   "product": "minecraft:lime_stained_glass",
+   "kind": "glass",
+   "source": "block:lime_stained_glass:up"
+  }
+ },
+ {
+  "id": "lime_stained_glass_pane",
+  "name": "Lime Glass Pane",
+  "lang": "Lime Glass Pane Generator",
+  "rarity": "legendary",
+  "rung": 286,
+  "legacy": false,
+  "block": "minecraft:lime_stained_glass_pane",
+  "product": "minecraft:lime_stained_glass_pane",
+  "hardness": 0.3,
+  "price": 130000,
+  "vpb": 139,
+  "usg": "skygenhub:generator_limestainedglasspanev4",
+  "drop": {
+   "block": "minecraft:lime_stained_glass_pane",
+   "item": "minecraft:lime_stained_glass_pane",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 139,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_lime_stained_glass_pane",
+   "secs": 0.3,
+   "tags": [],
+   "up": "sg_gen_lime_stained_glass_pane_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Lime Stained Glass Pane",
+   "block": "minecraft:lime_stained_glass_pane",
+   "item": "minecraft:lime_stained_glass_pane",
+   "command": "setblock ~~1~ stained_glass_pane 5",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:lime_stained_glass_pane",
+   "product": "minecraft:lime_stained_glass_pane",
+   "kind": "glass",
+   "badge": "cross",
+   "source": "glass::lime_stained_glass"
+  }
+ },
+ {
+  "id": "pink_concrete",
+  "name": "Pink Concrete",
+  "lang": "Pink Concrete Generator",
+  "rarity": "legendary",
+  "rung": 287,
+  "legacy": false,
+  "block": "minecraft:pink_concrete",
+  "product": "minecraft:pink_concrete",
+  "hardness": 1.8,
+  "price": 133000,
+  "vpb": 143,
+  "usg": "skygenhub:generator_pinkconcretev4",
+  "drop": {
+   "block": "minecraft:pink_concrete",
+   "item": "minecraft:pink_concrete",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 143,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_pink_concrete",
+   "secs": 1.8,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_pink_concrete_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Pink Concrete",
+   "block": "minecraft:pink_concrete",
+   "item": "minecraft:pink_concrete",
+   "command": "setblock ~~1~ pink_concrete",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:pink_concrete",
+   "product": "minecraft:pink_concrete",
+   "kind": "block",
+   "source": "block:pink_concrete:up"
+  }
+ },
+ {
+  "id": "pink_stained_glass",
+  "name": "Pink Stained Glass",
+  "lang": "Pink Stained Glass Generator",
+  "rarity": "legendary",
+  "rung": 288,
+  "legacy": false,
+  "block": "minecraft:pink_stained_glass",
+  "product": "minecraft:pink_stained_glass",
+  "hardness": 0.3,
+  "price": 137000,
+  "vpb": 146,
+  "usg": "skygenhub:generator_pinkstainedglassv4",
+  "drop": {
+   "block": "minecraft:pink_stained_glass",
+   "item": "minecraft:pink_stained_glass",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 146,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_pink_stained_glass",
+   "secs": 0.3,
+   "tags": [],
+   "up": "sg_gen_pink_stained_glass_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Pink Stained Glass",
+   "block": "minecraft:pink_stained_glass",
+   "item": "minecraft:pink_stained_glass",
+   "command": "setblock ~~1~ stained_glass 6",
+   "kind": "full",
+   "notes": "legacy stained_glass 6.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:pink_stained_glass",
+   "product": "minecraft:pink_stained_glass",
+   "kind": "glass",
+   "source": "block:pink_stained_glass:up"
+  }
+ },
+ {
+  "id": "pink_stained_glass_pane",
+  "name": "Pink Glass Pane",
+  "lang": "Pink Glass Pane Generator",
+  "rarity": "legendary",
+  "rung": 289,
+  "legacy": false,
+  "block": "minecraft:pink_stained_glass_pane",
+  "product": "minecraft:pink_stained_glass_pane",
+  "hardness": 0.3,
+  "price": 140000,
+  "vpb": 150,
+  "usg": "skygenhub:generator_pinkstainedglasspanev4",
+  "drop": {
+   "block": "minecraft:pink_stained_glass_pane",
+   "item": "minecraft:pink_stained_glass_pane",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 150,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_pink_stained_glass_pane",
+   "secs": 0.3,
+   "tags": [],
+   "up": "sg_gen_pink_stained_glass_pane_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Pink Stained Glass Pane",
+   "block": "minecraft:pink_stained_glass_pane",
+   "item": "minecraft:pink_stained_glass_pane",
+   "command": "setblock ~~1~ stained_glass_pane 6",
+   "kind": "shape",
+   "notes": "legacy stained_glass_pane 6.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:pink_stained_glass_pane",
+   "product": "minecraft:pink_stained_glass_pane",
+   "kind": "glass",
+   "badge": "cross",
+   "source": "glass::pink_stained_glass"
+  }
+ },
+ {
+  "id": "daylight_detector_inverted",
+  "name": "Inverted Daylight Sensor",
+  "lang": "Inverted Daylight Sensor Generator",
+  "rarity": "legendary",
+  "rung": 290,
+  "legacy": false,
+  "block": "minecraft:daylight_detector_inverted",
+  "product": "minecraft:daylight_detector",
+  "productAmount": 2,
+  "hardness": 0.2,
+  "price": 144000,
+  "vpb": 153.9,
+  "usg": "skygenhub:generator_inverteddaylightsensorv4",
+  "drop": {
+   "block": "minecraft:daylight_detector_inverted",
+   "item": "minecraft:daylight_detector",
+   "min": 2,
+   "max": 2
+  },
+  "dropShared": [
+   "daylight_detector"
+  ],
+  "sell": 76.95,
+  "toolFor": "axe",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_daylight_detector_inverted",
+   "secs": 0.2,
+   "tags": [
+    "is_axe_item_destructible"
+   ],
+   "up": "sg_gen_daylight_detector_inverted_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Inverted Daylight Detector",
+   "block": "minecraft:daylight_detector_inverted",
+   "item": "minecraft:daylight_detector",
+   "command": "setblock ~~1~ daylight_detector_inverted",
+   "kind": "shape",
+   "notes": "SHARED ITEM: daylight_detector_inverted has no item; it is a Daylight Detector toggled by interacting, so item = minecraft:daylight_detector (same product as DaylightSensor). Vanilla lang name \"Daylight Detector Inverted\".",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:daylight_detector_inverted",
+   "product": "minecraft:daylight_detector",
+   "kind": "block",
+   "source": "terrain:daylight_detector_top#1|kind:block"
+  }
+ },
+ {
+  "id": "gray_concrete",
+  "name": "Gray Concrete",
+  "lang": "Gray Concrete Generator",
+  "rarity": "legendary",
+  "rung": 291,
+  "legacy": false,
+  "block": "minecraft:gray_concrete",
+  "product": "minecraft:gray_concrete",
+  "hardness": 1.8,
+  "price": 148000,
+  "vpb": 154,
+  "usg": "skygenhub:generator_grayconcretev4",
+  "drop": {
+   "block": "minecraft:gray_concrete",
+   "item": "minecraft:gray_concrete",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 154,
+  "toolFor": "pickaxe",
+  "required": "pickaxe",
+  "blk": {
+   "ident": "sg:genblock_gray_concrete",
+   "secs": 1.8,
+   "tags": [
+    "is_pickaxe_item_destructible"
+   ],
+   "up": "sg_gen_gray_concrete_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Gray Concrete",
+   "block": "minecraft:gray_concrete",
+   "item": "minecraft:gray_concrete",
+   "command": "setblock ~~1~ gray_concrete",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:gray_concrete",
+   "product": "minecraft:gray_concrete",
+   "kind": "block",
+   "source": "block:gray_concrete:up"
+  }
+ },
+ {
+  "id": "gray_stained_glass",
+  "name": "Gray Stained Glass",
+  "lang": "Gray Stained Glass Generator",
+  "rarity": "legendary",
+  "rung": 292,
+  "legacy": false,
+  "block": "minecraft:gray_stained_glass",
+  "product": "minecraft:gray_stained_glass",
+  "hardness": 0.3,
+  "price": 149000,
+  "vpb": 157,
+  "usg": "skygenhub:generator_graystainedglassv4",
+  "drop": {
+   "block": "minecraft:gray_stained_glass",
+   "item": "minecraft:gray_stained_glass",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 157,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_gray_stained_glass",
+   "secs": 0.3,
+   "tags": [],
+   "up": "sg_gen_gray_stained_glass_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Gray Stained Glass",
+   "block": "minecraft:gray_stained_glass",
+   "item": "minecraft:gray_stained_glass",
+   "command": "setblock ~~1~ stained_glass 7",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:gray_stained_glass",
+   "product": "minecraft:gray_stained_glass",
+   "kind": "glass",
+   "source": "block:gray_stained_glass:up"
+  }
+ },
+ {
+  "id": "gray_stained_glass_pane",
+  "name": "Gray Glass Pane",
+  "lang": "Gray Glass Pane Generator",
+  "rarity": "legendary",
+  "rung": 293,
+  "legacy": false,
+  "block": "minecraft:gray_stained_glass_pane",
+  "product": "minecraft:gray_stained_glass_pane",
+  "hardness": 0.3,
+  "price": 152000,
+  "vpb": 161,
+  "usg": "skygenhub:generator_graystainedglasspanev4",
+  "drop": {
+   "block": "minecraft:gray_stained_glass_pane",
+   "item": "minecraft:gray_stained_glass_pane",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": [],
+  "sell": 161,
+  "toolFor": "-",
+  "required": "-",
+  "blk": {
+   "ident": "sg:genblock_gray_stained_glass_pane",
+   "secs": 0.3,
+   "tags": [],
+   "up": "sg_gen_gray_stained_glass_pane_top",
+   "side": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": true,
+  "cat": {
+   "name": "Gray Stained Glass Pane",
+   "block": "minecraft:gray_stained_glass_pane",
+   "item": "minecraft:gray_stained_glass_pane",
+   "command": "setblock ~~1~ stained_glass_pane 7",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:gray_stained_glass_pane",
+   "product": "minecraft:gray_stained_glass_pane",
+   "kind": "glass",
+   "badge": "cross",
+   "source": "glass::gray_stained_glass"
+  }
+ }
+]

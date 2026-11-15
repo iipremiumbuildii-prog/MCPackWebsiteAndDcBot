@@ -1,0 +1,6572 @@
+[
+ {
+  "i": 0,
+  "id": "purpur_double_slab",
+  "name": "Purpur Double Slab",
+  "rarity": "secret",
+  "block": "minecraft:purpur_double_slab",
+  "product": "minecraft:purpur_slab",
+  "productAmount": 2,
+  "hardness": 2,
+  "price": 2010000,
+  "valuePerBreak": 1774,
+  "rung": 392,
+  "legacy": false,
+  "usg": "skygenhub:generator_purpurdoubleslabv4",
+  "next": "cyan_shulker_box",
+  "upgradeCost": 402000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:purpur_double_slab",
+   "item": "minecraft:purpur_slab",
+   "min": 2,
+   "max": 2
+  },
+  "itemPrice": 887,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 2,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#aa7eaa"
+  },
+  "lang": "Purpur Double Slab Generator",
+  "art": {
+   "block": "minecraft:purpur_double_slab",
+   "product": "minecraft:purpur_slab",
+   "kind": "shape",
+   "shape": "double_slab",
+   "source": "shape:double_slab:purpur_double_slab"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 39,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "PurpurDoubleSlab",
+   "name": "Purpur Double Slab",
+   "block": "minecraft:purpur_double_slab",
+   "item": "minecraft:purpur_slab",
+   "command": "setblock ~~1~ double_stone_block_slab2 4",
+   "notes": "ORIGINAL MISMATCH: Bedrock legacy double_stone_block_slab2 4 = PRISMARINE BRICK double slab (1 = purpur). Mapped by name; the original gen actually placed a prismarine brick double slab. double slab has no item form; item = the single slab (breaking a double slab drops 2). Same item as the PurpurSlab gen."
+  },
+  "nextInfo": {
+   "id": "cyan_shulker_box",
+   "legacy": false,
+   "price": 2010000,
+   "vpb": 1820,
+   "ratio": 1.026
+  },
+  "ladder": {
+   "id": "purpur_double_slab",
+   "rung": 392,
+   "product": "minecraft:purpur_slab",
+   "E": 2,
+   "hf": 1,
+   "v": 1774,
+   "u": 1774,
+   "price": 2010000,
+   "B": 1135.593
+  },
+  "auto": [
+   "item shared with purpur_slab"
+  ]
+ },
+ {
+  "i": 1,
+  "id": "cyan_shulker_box",
+  "name": "Cyan Shulker Box",
+  "rarity": "secret",
+  "block": "minecraft:cyan_shulker_box",
+  "product": "minecraft:cyan_shulker_box",
+  "productAmount": 1,
+  "hardness": 2,
+  "price": 2010000,
+  "valuePerBreak": 1820,
+  "rung": 393,
+  "legacy": false,
+  "usg": "skygenhub:generator_cyanshulkerblockv4",
+  "next": "purple_shulker_box",
+  "upgradeCost": 414000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:cyan_shulker_box",
+   "item": "minecraft:cyan_shulker_box",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 1820,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 2,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#147987"
+  },
+  "lang": "Cyan Shulker Box Generator",
+  "art": {
+   "block": "minecraft:cyan_shulker_box",
+   "product": "minecraft:cyan_shulker_box",
+   "kind": "block",
+   "source": "block:cyan_shulker_box:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 29,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "CyanShulkerBlock",
+   "name": "Cyan Shulker Box",
+   "block": "minecraft:cyan_shulker_box",
+   "item": "minecraft:cyan_shulker_box",
+   "command": "setblock ~~1~ cyan_shulker_box",
+   "notes": ""
+  },
+  "nextInfo": {
+   "id": "purple_shulker_box",
+   "legacy": false,
+   "price": 2070000,
+   "vpb": 1860,
+   "ratio": 1.022
+  },
+  "ladder": {
+   "id": "cyan_shulker_box",
+   "rung": 393,
+   "product": "minecraft:cyan_shulker_box",
+   "E": 1,
+   "hf": 1,
+   "v": 1820,
+   "u": 1820,
+   "price": 2010000,
+   "B": 1133.033
+  },
+  "auto": []
+ },
+ {
+  "i": 2,
+  "id": "purple_shulker_box",
+  "name": "Purple Shulker Box",
+  "rarity": "secret",
+  "block": "minecraft:purple_shulker_box",
+  "product": "minecraft:purple_shulker_box",
+  "productAmount": 1,
+  "hardness": 2,
+  "price": 2070000,
+  "valuePerBreak": 1860,
+  "rung": 394,
+  "legacy": false,
+  "usg": "skygenhub:generator_purpleshulkerblockv4",
+  "next": "blue_shulker_box",
+  "upgradeCost": 424000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:purple_shulker_box",
+   "item": "minecraft:purple_shulker_box",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 1860,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 2,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#67209c"
+  },
+  "lang": "Purple Shulker Box Generator",
+  "art": {
+   "block": "minecraft:purple_shulker_box",
+   "product": "minecraft:purple_shulker_box",
+   "kind": "block",
+   "source": "block:purple_shulker_box:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 30,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "PurpleShulkerBlock",
+   "name": "Purple Shulker Box",
+   "block": "minecraft:purple_shulker_box",
+   "item": "minecraft:purple_shulker_box",
+   "command": "setblock ~~1~ purple_shulker_box",
+   "notes": "placed empty."
+  },
+  "nextInfo": {
+   "id": "blue_shulker_box",
+   "legacy": false,
+   "price": 2120000,
+   "vpb": 1910,
+   "ratio": 1.027
+  },
+  "ladder": {
+   "id": "purple_shulker_box",
+   "rung": 394,
+   "product": "minecraft:purple_shulker_box",
+   "E": 1,
+   "hf": 1,
+   "v": 1860,
+   "u": 1860,
+   "price": 2070000,
+   "B": 1137.363
+  },
+  "auto": []
+ },
+ {
+  "i": 3,
+  "id": "blue_shulker_box",
+  "name": "Blue Shulker Box",
+  "rarity": "secret",
+  "block": "minecraft:blue_shulker_box",
+  "product": "minecraft:blue_shulker_box",
+  "productAmount": 1,
+  "hardness": 2,
+  "price": 2120000,
+  "valuePerBreak": 1910,
+  "rung": 395,
+  "legacy": false,
+  "usg": "skygenhub:generator_blueshulkerblockv4",
+  "next": "brown_shulker_box",
+  "upgradeCost": 436000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:blue_shulker_box",
+   "item": "minecraft:blue_shulker_box",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 1910,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 2,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#2c2e8c"
+  },
+  "lang": "Blue Shulker Box Generator",
+  "art": {
+   "block": "minecraft:blue_shulker_box",
+   "product": "minecraft:blue_shulker_box",
+   "kind": "block",
+   "source": "block:blue_shulker_box:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 29,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "BlueShulkerBlock",
+   "name": "Blue Shulker Box",
+   "block": "minecraft:blue_shulker_box",
+   "item": "minecraft:blue_shulker_box",
+   "command": "setblock ~~1~ blue_shulker_box",
+   "notes": ""
+  },
+  "nextInfo": {
+   "id": "brown_shulker_box",
+   "legacy": false,
+   "price": 2180000,
+   "vpb": 1950,
+   "ratio": 1.021
+  },
+  "ladder": {
+   "id": "blue_shulker_box",
+   "rung": 395,
+   "product": "minecraft:blue_shulker_box",
+   "E": 1,
+   "hf": 1,
+   "v": 1910,
+   "u": 1910,
+   "price": 2120000,
+   "B": 1139.785
+  },
+  "auto": []
+ },
+ {
+  "i": 4,
+  "id": "brown_shulker_box",
+  "name": "Brown Shulker Box",
+  "rarity": "secret",
+  "block": "minecraft:brown_shulker_box",
+  "product": "minecraft:brown_shulker_box",
+  "productAmount": 1,
+  "hardness": 2,
+  "price": 2180000,
+  "valuePerBreak": 1950,
+  "rung": 396,
+  "legacy": false,
+  "usg": "skygenhub:generator_brownshulkerblockv4",
+  "next": "green_shulker_box",
+  "upgradeCost": 446000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:brown_shulker_box",
+   "item": "minecraft:brown_shulker_box",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 1950,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 2,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#6a4224"
+  },
+  "lang": "Brown Shulker Box Generator",
+  "art": {
+   "block": "minecraft:brown_shulker_box",
+   "product": "minecraft:brown_shulker_box",
+   "kind": "block",
+   "source": "block:brown_shulker_box:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 30,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "BrownShulkerBlock",
+   "name": "Brown Shulker Box",
+   "block": "minecraft:brown_shulker_box",
+   "item": "minecraft:brown_shulker_box",
+   "command": "setblock ~~1~ brown_shulker_box",
+   "notes": ""
+  },
+  "nextInfo": {
+   "id": "green_shulker_box",
+   "legacy": false,
+   "price": 2230000,
+   "vpb": 2000,
+   "ratio": 1.026
+  },
+  "ladder": {
+   "id": "brown_shulker_box",
+   "rung": 396,
+   "product": "minecraft:brown_shulker_box",
+   "E": 1,
+   "hf": 1,
+   "v": 1950,
+   "u": 1950,
+   "price": 2180000,
+   "B": 1141.361
+  },
+  "auto": []
+ },
+ {
+  "i": 5,
+  "id": "green_shulker_box",
+  "name": "Green Shulker Box",
+  "rarity": "secret",
+  "block": "minecraft:green_shulker_box",
+  "product": "minecraft:green_shulker_box",
+  "productAmount": 1,
+  "hardness": 2,
+  "price": 2230000,
+  "valuePerBreak": 2000,
+  "rung": 397,
+  "legacy": false,
+  "usg": "skygenhub:generator_greenshulkerblockv4",
+  "next": "red_shulker_box",
+  "upgradeCost": 458000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:green_shulker_box",
+   "item": "minecraft:green_shulker_box",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 2000,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 2,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#52691e"
+  },
+  "lang": "Green Shulker Box Generator",
+  "art": {
+   "block": "minecraft:green_shulker_box",
+   "product": "minecraft:green_shulker_box",
+   "kind": "block",
+   "source": "block:green_shulker_box:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 31,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "GreenShulkerBlock",
+   "name": "Green Shulker Box",
+   "block": "minecraft:green_shulker_box",
+   "item": "minecraft:green_shulker_box",
+   "command": "setblock ~~1~ green_shulker_box",
+   "notes": ""
+  },
+  "nextInfo": {
+   "id": "red_shulker_box",
+   "legacy": false,
+   "price": 2290000,
+   "vpb": 2050,
+   "ratio": 1.025
+  },
+  "ladder": {
+   "id": "green_shulker_box",
+   "rung": 397,
+   "product": "minecraft:green_shulker_box",
+   "E": 1,
+   "hf": 1,
+   "v": 2000,
+   "u": 2000,
+   "price": 2230000,
+   "B": 1143.59
+  },
+  "auto": []
+ },
+ {
+  "i": 6,
+  "id": "red_shulker_box",
+  "name": "Red Shulker Box",
+  "rarity": "secret",
+  "block": "minecraft:red_shulker_box",
+  "product": "minecraft:red_shulker_box",
+  "productAmount": 1,
+  "hardness": 2,
+  "price": 2290000,
+  "valuePerBreak": 2050,
+  "rung": 398,
+  "legacy": false,
+  "usg": "skygenhub:generator_redshulkerblockv4",
+  "next": "black_shulker_box",
+  "upgradeCost": 470000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:red_shulker_box",
+   "item": "minecraft:red_shulker_box",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 2050,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 2,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#8c1f1e"
+  },
+  "lang": "Red Shulker Box Generator",
+  "art": {
+   "block": "minecraft:red_shulker_box",
+   "product": "minecraft:red_shulker_box",
+   "kind": "block",
+   "source": "block:red_shulker_box:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 30,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "RedShulkerBlock",
+   "name": "Red Shulker Box",
+   "block": "minecraft:red_shulker_box",
+   "item": "minecraft:red_shulker_box",
+   "command": "setblock ~~1~ red_shulker_box",
+   "notes": "placed empty."
+  },
+  "nextInfo": {
+   "id": "black_shulker_box",
+   "legacy": false,
+   "price": 2350000,
+   "vpb": 2100,
+   "ratio": 1.024
+  },
+  "ladder": {
+   "id": "red_shulker_box",
+   "rung": 398,
+   "product": "minecraft:red_shulker_box",
+   "E": 1,
+   "hf": 1,
+   "v": 2050,
+   "u": 2050,
+   "price": 2290000,
+   "B": 1145
+  },
+  "auto": []
+ },
+ {
+  "i": 7,
+  "id": "black_shulker_box",
+  "name": "Black Shulker Box",
+  "rarity": "secret",
+  "block": "minecraft:black_shulker_box",
+  "product": "minecraft:black_shulker_box",
+  "productAmount": 1,
+  "hardness": 2,
+  "price": 2350000,
+  "valuePerBreak": 2100,
+  "rung": 399,
+  "legacy": false,
+  "usg": "skygenhub:generator_blackshulkerblockv4",
+  "next": "diamond_dropper",
+  "upgradeCost": 482000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:black_shulker_box",
+   "item": "minecraft:black_shulker_box",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 2100,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 2,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#19191e"
+  },
+  "lang": "Black Shulker Box Generator",
+  "art": {
+   "block": "minecraft:black_shulker_box",
+   "product": "minecraft:black_shulker_box",
+   "kind": "block",
+   "source": "block:black_shulker_box:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 28,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "BlackShulkerBlock",
+   "name": "Black Shulker Box",
+   "block": "minecraft:black_shulker_box",
+   "item": "minecraft:black_shulker_box",
+   "command": "setblock ~~1~ black_shulker_box",
+   "notes": ""
+  },
+  "nextInfo": {
+   "id": "diamond_dropper",
+   "legacy": false,
+   "price": 2410000,
+   "vpb": 2160,
+   "ratio": 1.029
+  },
+  "ladder": {
+   "id": "black_shulker_box",
+   "rung": 399,
+   "product": "minecraft:black_shulker_box",
+   "E": 1,
+   "hf": 1,
+   "v": 2100,
+   "u": 2100,
+   "price": 2350000,
+   "B": 1146.341
+  },
+  "auto": []
+ },
+ {
+  "i": 8,
+  "id": "diamond_dropper",
+  "name": "Diamond Block",
+  "rarity": "secret",
+  "block": "minecraft:diamond_block",
+  "product": "minecraft:diamond_block",
+  "productAmount": 1,
+  "hardness": 5,
+  "price": 2410000,
+  "valuePerBreak": 2160,
+  "rung": 400,
+  "legacy": false,
+  "usg": "skygenhub:generator_diamondblockv4",
+  "next": "emerald_dropper",
+  "upgradeCost": 496000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:diamond_block",
+   "item": "minecraft:diamond_block",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 2160,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 3
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 3
+  },
+  "block_json": {
+   "secs": 5,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:iron_tier_destructible"
+   ],
+   "map_color": "#5aece3"
+  },
+  "lang": "Diamond Block Generator",
+  "art": {
+   "block": "minecraft:diamond_block",
+   "product": "minecraft:diamond_block",
+   "kind": "block",
+   "source": "block:diamond_block:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 31,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "DiamondBlock",
+   "name": "Block of Diamond",
+   "block": "minecraft:diamond_block",
+   "item": "minecraft:diamond_block",
+   "command": "setblock ~~1~ diamond_block",
+   "notes": ""
+  },
+  "nextInfo": {
+   "id": "emerald_dropper",
+   "legacy": false,
+   "price": 2480000,
+   "vpb": 2210,
+   "ratio": 1.023
+  },
+  "ladder": {
+   "id": "diamond_dropper",
+   "rung": 400,
+   "product": "minecraft:diamond_block",
+   "E": 1,
+   "hf": 1,
+   "v": 2160,
+   "u": 2160,
+   "price": 2410000,
+   "B": 1147.619
+  },
+  "auto": []
+ },
+ {
+  "i": 9,
+  "id": "emerald_dropper",
+  "name": "Emerald Block",
+  "rarity": "secret",
+  "block": "minecraft:emerald_block",
+  "product": "minecraft:emerald_block",
+  "productAmount": 1,
+  "hardness": 5,
+  "price": 2480000,
+  "valuePerBreak": 2210,
+  "rung": 401,
+  "legacy": false,
+  "usg": "skygenhub:generator_emeraldblockv4",
+  "next": "air",
+  "upgradeCost": 510000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:emerald_block",
+   "item": "minecraft:emerald_block",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 2210,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 3
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 3
+  },
+  "block_json": {
+   "secs": 5,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:iron_tier_destructible"
+   ],
+   "map_color": "#2acb58"
+  },
+  "lang": "Emerald Block Generator",
+  "art": {
+   "block": "minecraft:emerald_block",
+   "product": "minecraft:emerald_block",
+   "kind": "block",
+   "source": "block:emerald_block:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 25,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "EmeraldBlock",
+   "name": "Block of Emerald",
+   "block": "minecraft:emerald_block",
+   "item": "minecraft:emerald_block",
+   "command": "setblock ~~1~ emerald_block",
+   "notes": ""
+  },
+  "nextInfo": {
+   "id": "air",
+   "legacy": false,
+   "price": 2550000,
+   "vpb": 2270,
+   "ratio": 1.027
+  },
+  "ladder": {
+   "id": "emerald_dropper",
+   "rung": 401,
+   "product": "minecraft:emerald_block",
+   "E": 1,
+   "hf": 1,
+   "v": 2210,
+   "u": 2210,
+   "price": 2480000,
+   "B": 1148.148
+  },
+  "auto": []
+ },
+ {
+  "i": 10,
+  "id": "air",
+  "name": "Air",
+  "rarity": "secret",
+  "block": "minecraft:air",
+  "product": "minecraft:glass_bottle",
+  "productAmount": 1,
+  "hardness": 0,
+  "price": 2550000,
+  "valuePerBreak": 2270,
+  "rung": 402,
+  "legacy": false,
+  "usg": "skygenhub:generator_airv4",
+  "next": "wall_banner",
+  "upgradeCost": 524000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:air",
+   "item": "minecraft:glass_bottle",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 2270,
+  "block_json": {
+   "secs": 0,
+   "light": 0,
+   "tags": [],
+   "map_color": "#8798b4"
+  },
+  "lang": "Air Generator",
+  "art": {
+   "block": "minecraft:air",
+   "product": "minecraft:glass_bottle",
+   "kind": "sprite",
+   "source": "item:potion_bottle_empty|kind:sprite"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 23,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "Air",
+   "name": "Air",
+   "block": "minecraft:air",
+   "item": null,
+   "command": "setblock ~~1~ air",
+   "notes": "Air has no item; the original gen just keeps the space above it empty."
+  },
+  "nextInfo": {
+   "id": "wall_banner",
+   "legacy": false,
+   "price": 2620000,
+   "vpb": 2320,
+   "ratio": 1.022
+  },
+  "ladder": {
+   "id": "air",
+   "rung": 402,
+   "product": "minecraft:glass_bottle",
+   "E": 1,
+   "hf": 1,
+   "v": 2270,
+   "u": 2270,
+   "price": 2550000,
+   "B": 1153.846
+  },
+  "auto": []
+ },
+ {
+  "i": 11,
+  "id": "wall_banner",
+  "name": "Wall Banner",
+  "rarity": "secret",
+  "block": "minecraft:wall_banner",
+  "product": "minecraft:banner",
+  "productAmount": 2,
+  "hardness": 1,
+  "price": 2620000,
+  "valuePerBreak": 2320,
+  "rung": 403,
+  "legacy": false,
+  "usg": "skygenhub:generator_wallmountedbannerv4",
+  "next": "fire",
+  "upgradeCost": 536000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:wall_banner",
+   "item": "minecraft:banner",
+   "min": 2,
+   "max": 2
+  },
+  "itemPrice": 1160,
+  "tool": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 1,
+   "light": 0,
+   "tags": [
+    "minecraft:is_axe_item_destructible"
+   ],
+   "map_color": "#eaeced"
+  },
+  "lang": "Wall Banner Generator",
+  "art": {
+   "block": "minecraft:wall_banner",
+   "product": "minecraft:banner",
+   "kind": "shape",
+   "shape": "wall_banner",
+   "source": "block:white_wool|shape:wall_banner"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 56,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "Wallmountedbanner",
+   "name": "Wall Banner",
+   "block": "minecraft:wall_banner",
+   "item": "minecraft:banner",
+   "command": "setblock ~~1~ wall_banned",
+   "notes": "ORIGINAL BROKEN: the command places \"wall_banned\" (typo, no such block). Intended block = minecraft:wall_banner, which has no item; the banner item (plain = White Banner) places it. Same item as the A-half FreestandingBanner gen (standing_banner). ALIAS BLOCK: skygenhub:generator_v4 (lang \"Generator WallmountedBanner\", runs \"function Wallmountedbanner\") is a second generator block for this same function, also in the give-all list; not a separate gen. Its generator block skygenhub:generator_wallmountedbannerv4 runs \"function WallmountedBanner\" but the file is \"Wallmountedbanner\" (case differs)."
+  },
+  "nextInfo": {
+   "id": "fire",
+   "legacy": false,
+   "price": 2680000,
+   "vpb": 2330,
+   "ratio": 1.004
+  },
+  "ladder": {
+   "id": "wall_banner",
+   "rung": 403,
+   "product": "minecraft:banner",
+   "E": 2,
+   "hf": 1,
+   "v": 2320,
+   "u": 2320,
+   "price": 2620000,
+   "B": 1154.185
+  },
+  "auto": [
+   "item shared with standing_banner"
+  ]
+ },
+ {
+  "i": 12,
+  "id": "fire",
+  "name": "Fire",
+  "rarity": "secret",
+  "block": "minecraft:fire",
+  "product": "minecraft:fire_charge",
+  "productAmount": 1,
+  "hardness": 0,
+  "price": 2680000,
+  "valuePerBreak": 2330,
+  "rung": 404,
+  "legacy": false,
+  "usg": "skygenhub:generator_firev4",
+  "next": "structure_void",
+  "upgradeCost": 540000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:fire",
+   "item": "minecraft:fire_charge",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 2330,
+  "block_json": {
+   "secs": 0,
+   "light": 15,
+   "tags": [],
+   "map_color": "#ce7b13"
+  },
+  "lang": "Fire Generator",
+  "art": {
+   "block": "minecraft:fire",
+   "product": "minecraft:fire_charge",
+   "kind": "sprite",
+   "source": "terrain:fire_0|kind:sprite"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 104,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "Fire",
+   "name": "Fire",
+   "block": "minecraft:fire",
+   "item": null,
+   "command": "setblock ~~1~ fire",
+   "notes": ""
+  },
+  "nextInfo": {
+   "id": "structure_void",
+   "legacy": false,
+   "price": 2700000,
+   "vpb": 2380,
+   "ratio": 1.021
+  },
+  "ladder": {
+   "id": "fire",
+   "rung": 404,
+   "product": "minecraft:fire_charge",
+   "E": 1,
+   "hf": 1,
+   "v": 2330,
+   "u": 2330,
+   "price": 2680000,
+   "B": 1155.172
+  },
+  "auto": []
+ },
+ {
+  "i": 13,
+  "id": "structure_void",
+  "name": "Structure Void",
+  "rarity": "secret",
+  "block": "minecraft:structure_void",
+  "product": "minecraft:structure_void",
+  "productAmount": 1,
+  "hardness": 0,
+  "price": 2700000,
+  "valuePerBreak": 2380,
+  "rung": 405,
+  "legacy": false,
+  "usg": "skygenhub:generator_structurevoidv4",
+  "next": "mob_spawner",
+  "upgradeCost": 552000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:structure_void",
+   "item": "minecraft:structure_void",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 2380,
+  "block_json": {
+   "secs": 0,
+   "light": 0,
+   "tags": [],
+   "map_color": "#ff0000"
+  },
+  "lang": "Structure Void Generator",
+  "art": {
+   "block": "minecraft:structure_void",
+   "product": "minecraft:structure_void",
+   "kind": "sprite",
+   "source": "terrain:structure_void|kind:sprite|scale:12"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 15,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "StructureVoid",
+   "name": "Structure Void",
+   "block": "minecraft:structure_void",
+   "item": "minecraft:structure_void",
+   "command": "setblock ~~1~ structure_void",
+   "notes": "invisible, no collision; the item is creative-only. Kind shape because it is not a visible cube."
+  },
+  "nextInfo": {
+   "id": "mob_spawner",
+   "legacy": false,
+   "price": 2760000,
+   "vpb": 2440,
+   "ratio": 1.025
+  },
+  "ladder": {
+   "id": "structure_void",
+   "rung": 405,
+   "product": "minecraft:structure_void",
+   "E": 1,
+   "hf": 1,
+   "v": 2380,
+   "u": 2380,
+   "price": 2700000,
+   "B": 1158.798
+  },
+  "auto": []
+ },
+ {
+  "i": 14,
+  "id": "mob_spawner",
+  "name": "Monster Spawner",
+  "rarity": "secret",
+  "block": "minecraft:mob_spawner",
+  "product": "minecraft:mob_spawner",
+  "productAmount": 1,
+  "hardness": 5,
+  "price": 2760000,
+  "valuePerBreak": 2440,
+  "rung": 406,
+  "legacy": false,
+  "usg": "skygenhub:generator_monsterspawnerv4",
+  "next": "dragon_egg",
+  "upgradeCost": 566000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:mob_spawner",
+   "item": "minecraft:mob_spawner",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 2440,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 5,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#242e3f"
+  },
+  "lang": "Monster Spawner Generator",
+  "art": {
+   "block": "minecraft:mob_spawner",
+   "product": "minecraft:mob_spawner",
+   "kind": "block",
+   "source": "terrain:mob_spawner|kind:block"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 26,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "MonsterSpawner",
+   "name": "Monster Spawner",
+   "block": "minecraft:mob_spawner",
+   "item": "minecraft:mob_spawner",
+   "command": "setblock ~~1~ mob_spawner",
+   "notes": "empty spawner (no mob set). The mob_spawner item exists but is creative-only in vanilla (never drops, even with silk touch)."
+  },
+  "nextInfo": {
+   "id": "dragon_egg",
+   "legacy": false,
+   "price": 2830000,
+   "vpb": 2500,
+   "ratio": 1.025
+  },
+  "ladder": {
+   "id": "mob_spawner",
+   "rung": 406,
+   "product": "minecraft:mob_spawner",
+   "E": 1,
+   "hf": 1,
+   "v": 2440,
+   "u": 2440,
+   "price": 2760000,
+   "B": 1159.664
+  },
+  "auto": []
+ },
+ {
+  "i": 15,
+  "id": "dragon_egg",
+  "name": "Dragon Egg",
+  "rarity": "secret",
+  "block": "minecraft:dragon_egg",
+  "product": "minecraft:dragon_egg",
+  "productAmount": 1,
+  "hardness": 3,
+  "price": 2830000,
+  "valuePerBreak": 2500,
+  "rung": 407,
+  "legacy": false,
+  "usg": "skygenhub:generator_dragoneggv4",
+  "next": "beacon",
+  "upgradeCost": 582000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:dragon_egg",
+   "item": "minecraft:dragon_egg",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 2500,
+  "block_json": {
+   "secs": 3,
+   "light": 1,
+   "tags": [],
+   "map_color": "#2d0133"
+  },
+  "lang": "Dragon Egg Generator",
+  "art": {
+   "block": "minecraft:dragon_egg",
+   "product": "minecraft:dragon_egg",
+   "kind": "block",
+   "source": "block:dragon_egg:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 21,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "DragonEgg",
+   "name": "Dragon Egg",
+   "block": "minecraft:dragon_egg",
+   "item": "minecraft:dragon_egg",
+   "command": "setblock ~~1~ dragon_egg",
+   "notes": "Has gravity and teleports when hit."
+  },
+  "nextInfo": {
+   "id": "beacon",
+   "legacy": false,
+   "price": 2910000,
+   "vpb": 2560,
+   "ratio": 1.024
+  },
+  "ladder": {
+   "id": "dragon_egg",
+   "rung": 407,
+   "product": "minecraft:dragon_egg",
+   "E": 1,
+   "hf": 1,
+   "v": 2500,
+   "u": 2500,
+   "price": 2830000,
+   "B": 1159.836
+  },
+  "auto": []
+ },
+ {
+  "i": 16,
+  "id": "beacon",
+  "name": "Beacon",
+  "rarity": "secret",
+  "block": "minecraft:beacon",
+  "product": "minecraft:beacon",
+  "productAmount": 1,
+  "hardness": 3,
+  "price": 2910000,
+  "valuePerBreak": 2560,
+  "rung": 408,
+  "legacy": false,
+  "usg": "skygenhub:generator_beaconv4",
+  "next": "ender_chest",
+  "upgradeCost": 596000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:beacon",
+   "item": "minecraft:beacon",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 2560,
+  "block_json": {
+   "secs": 3,
+   "light": 15,
+   "tags": [],
+   "map_color": "#4bd3ca"
+  },
+  "lang": "Beacon Generator",
+  "art": {
+   "block": "minecraft:beacon",
+   "product": "minecraft:beacon",
+   "kind": "block",
+   "source": "terrain:beacon_core|kind:block"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 24,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "Beacon",
+   "name": "Beacon",
+   "block": "minecraft:beacon",
+   "item": "minecraft:beacon",
+   "command": "setblock ~~1~ beacon",
+   "notes": ""
+  },
+  "nextInfo": {
+   "id": "ender_chest",
+   "legacy": false,
+   "price": 2980000,
+   "vpb": 6510,
+   "ratio": 2.543
+  },
+  "ladder": {
+   "id": "beacon",
+   "rung": 408,
+   "product": "minecraft:beacon",
+   "E": 1,
+   "hf": 1,
+   "v": 2560,
+   "u": 2560,
+   "price": 2910000,
+   "B": 1164
+  },
+  "auto": []
+ },
+ {
+  "i": 17,
+  "id": "ender_chest",
+  "name": "Ender Chest",
+  "rarity": "secret",
+  "block": "minecraft:ender_chest",
+  "product": "minecraft:ender_chest",
+  "productAmount": 1,
+  "hardness": 22.5,
+  "price": 2980000,
+  "valuePerBreak": 6510,
+  "rung": 409,
+  "legacy": false,
+  "usg": "skygenhub:generator_enderchestv4",
+  "next": "flowing_water",
+  "upgradeCost": 614000,
+  "delay": 495,
+  "drop": {
+   "block": "minecraft:ender_chest",
+   "item": "minecraft:ender_chest",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 6510,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 22.5,
+   "light": 7,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#1f2f2a"
+  },
+  "lang": "Ender Chest Generator",
+  "art": {
+   "block": "minecraft:ender_chest",
+   "product": "minecraft:ender_chest",
+   "kind": "block",
+   "source": "terrain:ender_chest_inventory_front|kind:block"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 66,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "EnderChest",
+   "name": "Ender Chest",
+   "block": "minecraft:ender_chest",
+   "item": "minecraft:ender_chest",
+   "command": "setblock ~~1~ ender_chest",
+   "notes": "Breaking without silk touch drops 8 obsidian."
+  },
+  "nextInfo": {
+   "id": "flowing_water",
+   "legacy": false,
+   "price": 3070000,
+   "vpb": 14800,
+   "ratio": 2.273
+  },
+  "ladder": {
+   "id": "ender_chest",
+   "rung": 409,
+   "product": "minecraft:ender_chest",
+   "E": 1,
+   "hf": 2.475,
+   "v": 6510,
+   "u": 2630.30303,
+   "price": 2980000,
+   "B": 1164.063
+  },
+  "auto": []
+ },
+ {
+  "i": 18,
+  "id": "flowing_water",
+  "name": "Flowing Water",
+  "rarity": "secret",
+  "block": "minecraft:flowing_water",
+  "product": "minecraft:water_bucket",
+  "productAmount": 1,
+  "hardness": 50,
+  "price": 3070000,
+  "valuePerBreak": 14800,
+  "rung": 410,
+  "legacy": false,
+  "usg": "skygenhub:generator_flowingwaterv4",
+  "next": "flowing_lava",
+  "upgradeCost": 630000,
+  "delay": 1100,
+  "drop": {
+   "block": "minecraft:flowing_water",
+   "item": "minecraft:water_bucket",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 14800,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "block_json": {
+   "secs": 50,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:diamond_tier_destructible"
+   ],
+   "map_color": "#2d74a2"
+  },
+  "lang": "Flowing Water Generator",
+  "art": {
+   "block": "minecraft:flowing_water",
+   "product": "minecraft:water_bucket",
+   "kind": "block",
+   "source": "terrain:flowing_water_grey|tint:#44aff5|kind:block"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 37,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "FlowingWater",
+   "name": "Water",
+   "block": "minecraft:flowing_water",
+   "item": null,
+   "command": "setblock ~~1~ flowing_water",
+   "notes": "SHARED PRODUCT: same proposal as the StillWater gen (water)."
+  },
+  "nextInfo": {
+   "id": "flowing_lava",
+   "legacy": false,
+   "price": 3150000,
+   "vpb": 15200,
+   "ratio": 1.027
+  },
+  "ladder": {
+   "id": "flowing_water",
+   "rung": 410,
+   "product": "minecraft:water_bucket",
+   "E": 1,
+   "hf": 5.5,
+   "v": 14800,
+   "u": 2690.909091,
+   "price": 3070000,
+   "B": 1167.166
+  },
+  "auto": [
+   "item shared with water"
+  ]
+ },
+ {
+  "i": 19,
+  "id": "flowing_lava",
+  "name": "Flowing Lava",
+  "rarity": "secret",
+  "block": "minecraft:flowing_lava",
+  "product": "minecraft:lava_bucket",
+  "productAmount": 1,
+  "hardness": 50,
+  "price": 3150000,
+  "valuePerBreak": 15200,
+  "rung": 411,
+  "legacy": false,
+  "usg": "skygenhub:generator_flowinglavav4",
+  "next": "obsidian",
+  "upgradeCost": 648000,
+  "delay": 1100,
+  "drop": {
+   "block": "minecraft:flowing_lava",
+   "item": "minecraft:lava_bucket",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 15200,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "block_json": {
+   "secs": 50,
+   "light": 15,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:diamond_tier_destructible"
+   ],
+   "map_color": "#cf5c15"
+  },
+  "lang": "Flowing Lava Generator",
+  "art": {
+   "block": "minecraft:flowing_lava",
+   "product": "minecraft:lava_bucket",
+   "kind": "block",
+   "source": "terrain:flowing_lava|kind:block"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 62,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "FlowingLava",
+   "name": "Lava",
+   "block": "minecraft:flowing_lava",
+   "item": null,
+   "command": "setblock ~~1~ flowing_lava",
+   "notes": "SHARED PRODUCT: same proposal as the StillLava gen (lava)."
+  },
+  "nextInfo": {
+   "id": "obsidian",
+   "legacy": false,
+   "price": 3240000,
+   "vpb": 15600,
+   "ratio": 1.026
+  },
+  "ladder": {
+   "id": "flowing_lava",
+   "rung": 411,
+   "product": "minecraft:lava_bucket",
+   "E": 1,
+   "hf": 5.5,
+   "v": 15200,
+   "u": 2763.636364,
+   "price": 3150000,
+   "B": 1170.608
+  },
+  "auto": [
+   "item shared with lava"
+  ]
+ },
+ {
+  "i": 20,
+  "id": "obsidian",
+  "name": "Obsidian",
+  "rarity": "secret",
+  "block": "minecraft:obsidian",
+  "product": "minecraft:obsidian",
+  "productAmount": 1,
+  "hardness": 50,
+  "price": 3240000,
+  "valuePerBreak": 15600,
+  "rung": 412,
+  "legacy": false,
+  "usg": "skygenhub:generator_obisidianv4",
+  "next": "bedrock",
+  "upgradeCost": 666000,
+  "delay": 1100,
+  "drop": {
+   "block": "minecraft:obsidian",
+   "item": "minecraft:obsidian",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 15600,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "block_json": {
+   "secs": 50,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:diamond_tier_destructible"
+   ],
+   "map_color": "#0f0b19"
+  },
+  "lang": "Obsidian Generator",
+  "art": {
+   "block": "minecraft:obsidian",
+   "product": "minecraft:obsidian",
+   "kind": "block",
+   "source": "block:obsidian:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 25,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "Obisidian",
+   "name": "Obsidian",
+   "block": "minecraft:obsidian",
+   "item": "minecraft:obsidian",
+   "command": "setblock ~~1~ obsidian",
+   "notes": "function/gen name is misspelled \"Obisidian\" in the pack."
+  },
+  "nextInfo": {
+   "id": "bedrock",
+   "legacy": false,
+   "price": 3330000,
+   "vpb": 16000,
+   "ratio": 1.026
+  },
+  "ladder": {
+   "id": "obsidian",
+   "rung": 412,
+   "product": "minecraft:obsidian",
+   "E": 1,
+   "hf": 5.5,
+   "v": 15600,
+   "u": 2836.363636,
+   "price": 3240000,
+   "B": 1172.368
+  },
+  "auto": []
+ },
+ {
+  "i": 21,
+  "id": "bedrock",
+  "name": "Bedrock",
+  "rarity": "secret",
+  "block": "minecraft:bedrock",
+  "product": "minecraft:bedrock",
+  "productAmount": 1,
+  "hardness": 50,
+  "price": 3330000,
+  "valuePerBreak": 16000,
+  "rung": 413,
+  "legacy": false,
+  "usg": "skygenhub:generator_bedrockv4",
+  "next": "barrier",
+  "upgradeCost": 684000,
+  "delay": 1100,
+  "drop": {
+   "block": "minecraft:bedrock",
+   "item": "minecraft:bedrock",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 16000,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "block_json": {
+   "secs": 50,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:diamond_tier_destructible"
+   ],
+   "map_color": "#555555"
+  },
+  "lang": "Bedrock Generator",
+  "art": {
+   "block": "minecraft:bedrock",
+   "product": "minecraft:bedrock",
+   "kind": "block",
+   "source": "block:bedrock:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 28,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "Bedrock",
+   "name": "Bedrock",
+   "block": "minecraft:bedrock",
+   "item": "minecraft:bedrock",
+   "command": "setblock ~~1~ bedrock",
+   "notes": "Unbreakable in survival; item obtainable only via commands/creative."
+  },
+  "nextInfo": {
+   "id": "barrier",
+   "legacy": false,
+   "price": 3420000,
+   "vpb": 16400,
+   "ratio": 1.025
+  },
+  "ladder": {
+   "id": "bedrock",
+   "rung": 413,
+   "product": "minecraft:bedrock",
+   "E": 1,
+   "hf": 5.5,
+   "v": 16000,
+   "u": 2909.090909,
+   "price": 3330000,
+   "B": 1174.038
+  },
+  "auto": []
+ },
+ {
+  "i": 22,
+  "id": "barrier",
+  "name": "Barrier",
+  "rarity": "secret",
+  "block": "minecraft:barrier",
+  "product": "minecraft:barrier",
+  "productAmount": 1,
+  "hardness": 50,
+  "price": 3420000,
+  "valuePerBreak": 16400,
+  "rung": 414,
+  "legacy": false,
+  "usg": "skygenhub:generator_barrierv4",
+  "next": "end_portal_frame",
+  "upgradeCost": 702000,
+  "delay": 1100,
+  "drop": {
+   "block": "minecraft:barrier",
+   "item": "minecraft:barrier",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 16400,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "block_json": {
+   "secs": 50,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:diamond_tier_destructible"
+   ],
+   "map_color": "#d50000"
+  },
+  "lang": "Barrier Generator",
+  "art": {
+   "block": "minecraft:barrier",
+   "product": "minecraft:barrier",
+   "kind": "sprite",
+   "source": "terrain:barrier|kind:sprite"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 17,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "Barrier",
+   "name": "Barrier",
+   "block": "minecraft:barrier",
+   "item": "minecraft:barrier",
+   "command": "setblock ~~1~ barrier",
+   "notes": "Technical block: invisible unless held, unbreakable in survival; item obtainable only via commands/creative."
+  },
+  "nextInfo": {
+   "id": "end_portal_frame",
+   "legacy": false,
+   "price": 3510000,
+   "vpb": 16800,
+   "ratio": 1.024
+  },
+  "ladder": {
+   "id": "barrier",
+   "rung": 414,
+   "product": "minecraft:barrier",
+   "E": 1,
+   "hf": 5.5,
+   "v": 16400,
+   "u": 2981.818182,
+   "price": 3420000,
+   "B": 1175.625
+  },
+  "auto": []
+ },
+ {
+  "i": 23,
+  "id": "end_portal_frame",
+  "name": "End Portal Frame",
+  "rarity": "secret",
+  "block": "minecraft:end_portal_frame",
+  "product": "minecraft:end_portal_frame",
+  "productAmount": 1,
+  "hardness": 50,
+  "price": 3510000,
+  "valuePerBreak": 16800,
+  "rung": 415,
+  "legacy": false,
+  "usg": "skygenhub:generator_endportalframev4",
+  "next": "command_block",
+  "upgradeCost": 720000,
+  "delay": 1100,
+  "drop": {
+   "block": "minecraft:end_portal_frame",
+   "item": "minecraft:end_portal_frame",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 16800,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "block_json": {
+   "secs": 50,
+   "light": 1,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:diamond_tier_destructible"
+   ],
+   "map_color": "#eaedb4"
+  },
+  "lang": "End Portal Frame Generator",
+  "art": {
+   "block": "minecraft:end_portal_frame",
+   "product": "minecraft:end_portal_frame",
+   "kind": "block",
+   "source": "terrain:endframe_top|kind:block"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 30,
+   "sameAs": [
+    "end_gateway"
+   ]
+  },
+  "catalog": {
+   "fn": "EndPortalFrame",
+   "name": "End Portal Frame",
+   "block": "minecraft:end_portal_frame",
+   "item": "minecraft:end_portal_frame",
+   "command": "setblock ~~1~ end_portal_frame",
+   "notes": "Unbreakable in survival; item obtainable only via commands/creative."
+  },
+  "nextInfo": {
+   "id": "command_block",
+   "legacy": false,
+   "price": 3600000,
+   "vpb": 17200,
+   "ratio": 1.024
+  },
+  "ladder": {
+   "id": "end_portal_frame",
+   "rung": 415,
+   "product": "minecraft:end_portal_frame",
+   "E": 1,
+   "hf": 5.5,
+   "v": 16800,
+   "u": 3054.545455,
+   "price": 3510000,
+   "B": 1177.134
+  },
+  "auto": [
+   "top identical to end_gateway"
+  ]
+ },
+ {
+  "i": 24,
+  "id": "command_block",
+  "name": "Command Block",
+  "rarity": "secret",
+  "block": "minecraft:command_block",
+  "product": "minecraft:command_block",
+  "productAmount": 1,
+  "hardness": 50,
+  "price": 3600000,
+  "valuePerBreak": 17200,
+  "rung": 416,
+  "legacy": false,
+  "usg": "skygenhub:generator_commandblockv4",
+  "next": "chain_command_block",
+  "upgradeCost": 738000,
+  "delay": 1100,
+  "drop": {
+   "block": "minecraft:command_block",
+   "item": "minecraft:command_block",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 17200,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "block_json": {
+   "secs": 50,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:diamond_tier_destructible"
+   ],
+   "map_color": "#ba8461"
+  },
+  "lang": "Command Block Generator",
+  "art": {
+   "block": "minecraft:command_block",
+   "product": "minecraft:command_block",
+   "kind": "block",
+   "source": "terrain:command_block_front|kind:block"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 50,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "CommandBlock",
+   "name": "Command Block",
+   "block": "minecraft:command_block",
+   "item": "minecraft:command_block",
+   "command": "setblock ~~1~ command_block",
+   "notes": "Operator/creative-only block; useless to survival players."
+  },
+  "nextInfo": {
+   "id": "chain_command_block",
+   "legacy": false,
+   "price": 3690000,
+   "vpb": 17600,
+   "ratio": 1.023
+  },
+  "ladder": {
+   "id": "command_block",
+   "rung": 416,
+   "product": "minecraft:command_block",
+   "E": 1,
+   "hf": 5.5,
+   "v": 17200,
+   "u": 3127.272727,
+   "price": 3600000,
+   "B": 1178.571
+  },
+  "auto": []
+ },
+ {
+  "i": 25,
+  "id": "chain_command_block",
+  "name": "Chain Command Block",
+  "rarity": "secret",
+  "block": "minecraft:chain_command_block",
+  "product": "minecraft:chain_command_block",
+  "productAmount": 1,
+  "hardness": 50,
+  "price": 3690000,
+  "valuePerBreak": 17600,
+  "rung": 417,
+  "legacy": false,
+  "usg": "skygenhub:generator_chaincommandblockv4",
+  "next": "repeating_command_block",
+  "upgradeCost": 756000,
+  "delay": 1100,
+  "drop": {
+   "block": "minecraft:chain_command_block",
+   "item": "minecraft:chain_command_block",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 17600,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "block_json": {
+   "secs": 50,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:diamond_tier_destructible"
+   ],
+   "map_color": "#829f93"
+  },
+  "lang": "Chain Command Block Generator",
+  "art": {
+   "block": "minecraft:chain_command_block",
+   "product": "minecraft:chain_command_block",
+   "kind": "block",
+   "source": "terrain:command_block_chain_front|kind:block"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 50,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "ChainCommandBlock",
+   "name": "Chain Command Block",
+   "block": "minecraft:chain_command_block",
+   "item": "minecraft:chain_command_block",
+   "command": "setblock ~~1~ chain_command_block",
+   "notes": "Operator/creative-only block; useless to survival players."
+  },
+  "nextInfo": {
+   "id": "repeating_command_block",
+   "legacy": false,
+   "price": 3780000,
+   "vpb": 18100,
+   "ratio": 1.028
+  },
+  "ladder": {
+   "id": "chain_command_block",
+   "rung": 417,
+   "product": "minecraft:chain_command_block",
+   "E": 1,
+   "hf": 5.5,
+   "v": 17600,
+   "u": 3200,
+   "price": 3690000,
+   "B": 1179.942
+  },
+  "auto": []
+ },
+ {
+  "i": 26,
+  "id": "repeating_command_block",
+  "name": "Repeating Command Block",
+  "rarity": "secret",
+  "block": "minecraft:repeating_command_block",
+  "product": "minecraft:repeating_command_block",
+  "productAmount": 1,
+  "hardness": 50,
+  "price": 3780000,
+  "valuePerBreak": 18100,
+  "rung": 418,
+  "legacy": false,
+  "usg": "skygenhub:generator_repeatingcommandblockv4",
+  "next": "structure_block",
+  "upgradeCost": 780000,
+  "delay": 1100,
+  "drop": {
+   "block": "minecraft:repeating_command_block",
+   "item": "minecraft:repeating_command_block",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 18100,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "block_json": {
+   "secs": 50,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:diamond_tier_destructible"
+   ],
+   "map_color": "#7762b7"
+  },
+  "lang": "Repeating Command Block Generator",
+  "art": {
+   "block": "minecraft:repeating_command_block",
+   "product": "minecraft:repeating_command_block",
+   "kind": "block",
+   "source": "terrain:command_block_repeating_front|kind:block"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 50,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "RepeatingCommandBlock",
+   "name": "Repeating Command Block",
+   "block": "minecraft:repeating_command_block",
+   "item": "minecraft:repeating_command_block",
+   "command": "setblock ~~1~ repeating_command_block",
+   "notes": "operator/creative-only block: the item exists but only works for operators with cheats on."
+  },
+  "nextInfo": {
+   "id": "structure_block",
+   "legacy": false,
+   "price": 3900000,
+   "vpb": 18500,
+   "ratio": 1.022
+  },
+  "ladder": {
+   "id": "repeating_command_block",
+   "rung": 418,
+   "product": "minecraft:repeating_command_block",
+   "E": 1,
+   "hf": 5.5,
+   "v": 18100,
+   "u": 3290.909091,
+   "price": 3780000,
+   "B": 1181.25
+  },
+  "auto": []
+ },
+ {
+  "i": 27,
+  "id": "structure_block",
+  "name": "Structure Block",
+  "rarity": "secret",
+  "block": "minecraft:structure_block",
+  "product": "minecraft:structure_block",
+  "productAmount": 1,
+  "hardness": 50,
+  "price": 3900000,
+  "valuePerBreak": 18500,
+  "rung": 419,
+  "legacy": false,
+  "usg": "skygenhub:generator_structureblockv4",
+  "next": "portal",
+  "upgradeCost": 798000,
+  "delay": 1100,
+  "drop": {
+   "block": "minecraft:structure_block",
+   "item": "minecraft:structure_block",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 18500,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "block_json": {
+   "secs": 50,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:diamond_tier_destructible"
+   ],
+   "map_color": "#594a5a"
+  },
+  "lang": "Structure Block Generator",
+  "art": {
+   "block": "minecraft:structure_block",
+   "product": "minecraft:structure_block",
+   "kind": "block",
+   "source": "block:structure_block:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 25,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "StructureBlock",
+   "name": "Structure Block",
+   "block": "minecraft:structure_block",
+   "item": "minecraft:structure_block",
+   "command": "setblock ~~1~ structure_block",
+   "notes": "operator/creative-only block: the item exists but only works for operators with cheats on."
+  },
+  "nextInfo": {
+   "id": "portal",
+   "legacy": false,
+   "price": 3990000,
+   "vpb": 19000,
+   "ratio": 1.027
+  },
+  "ladder": {
+   "id": "structure_block",
+   "rung": 419,
+   "product": "minecraft:structure_block",
+   "E": 1,
+   "hf": 5.5,
+   "v": 18500,
+   "u": 3363.636364,
+   "price": 3900000,
+   "B": 1185.083
+  },
+  "auto": []
+ },
+ {
+  "i": 28,
+  "id": "portal",
+  "name": "Nether Portal",
+  "rarity": "secret",
+  "block": "minecraft:portal",
+  "product": "minecraft:crying_obsidian",
+  "productAmount": 1,
+  "hardness": 50,
+  "price": 3990000,
+  "valuePerBreak": 19000,
+  "rung": 420,
+  "legacy": false,
+  "usg": "skygenhub:generator_netherportalv4",
+  "next": "end_portal",
+  "upgradeCost": 820000,
+  "delay": 1100,
+  "drop": {
+   "block": "minecraft:portal",
+   "item": "minecraft:crying_obsidian",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 19000,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "block_json": {
+   "secs": 50,
+   "light": 11,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:diamond_tier_destructible"
+   ],
+   "map_color": "#590cc0"
+  },
+  "lang": "Nether Portal Generator",
+  "art": {
+   "block": "minecraft:portal",
+   "product": "minecraft:crying_obsidian",
+   "kind": "block",
+   "source": "terrain:portal|kind:block"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 144,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "NetherPortal",
+   "name": "Nether Portal",
+   "block": "minecraft:portal",
+   "item": null,
+   "command": "setblock ~~1~ portal",
+   "notes": "portal block has no item form; a lone setblock portal block breaks on the next neighbour update (no obsidian frame). Lang calls it \"Portal\"."
+  },
+  "nextInfo": {
+   "id": "end_portal",
+   "legacy": false,
+   "price": 4100000,
+   "vpb": 19400,
+   "ratio": 1.021
+  },
+  "ladder": {
+   "id": "portal",
+   "rung": 420,
+   "product": "minecraft:crying_obsidian",
+   "E": 1,
+   "hf": 5.5,
+   "v": 19000,
+   "u": 3454.545455,
+   "price": 3990000,
+   "B": 1186.216
+  },
+  "auto": [
+   "item shared with crying_obsidian"
+  ]
+ },
+ {
+  "i": 29,
+  "id": "end_portal",
+  "name": "End Portal",
+  "rarity": "secret",
+  "block": "minecraft:end_portal",
+  "product": "minecraft:ender_eye",
+  "productAmount": 1,
+  "hardness": 50,
+  "price": 4100000,
+  "valuePerBreak": 19400,
+  "rung": 421,
+  "legacy": false,
+  "usg": "skygenhub:generator_endportalv4",
+  "next": "end_gateway",
+  "upgradeCost": 840000,
+  "delay": 1100,
+  "drop": {
+   "block": "minecraft:end_portal",
+   "item": "minecraft:ender_eye",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 19400,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "block_json": {
+   "secs": 50,
+   "light": 15,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:diamond_tier_destructible"
+   ],
+   "map_color": "#08131b"
+  },
+  "lang": "End Portal Generator",
+  "art": {
+   "block": "minecraft:end_portal",
+   "product": "minecraft:ender_eye",
+   "kind": "block",
+   "source": "terrain:end_portal|kind:block"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 39,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "EndPortal",
+   "name": "End Portal",
+   "block": "minecraft:end_portal",
+   "item": null,
+   "command": "setblock ~~1~ end_portal",
+   "notes": "End portal blocks have no item and are only made by filling 12 frames with eyes."
+  },
+  "nextInfo": {
+   "id": "end_gateway",
+   "legacy": false,
+   "price": 4200000,
+   "vpb": 19900,
+   "ratio": 1.026
+  },
+  "ladder": {
+   "id": "end_portal",
+   "rung": 421,
+   "product": "minecraft:ender_eye",
+   "E": 1,
+   "hf": 5.5,
+   "v": 19400,
+   "u": 3527.272727,
+   "price": 4100000,
+   "B": 1186.842
+  },
+  "auto": []
+ },
+ {
+  "i": 30,
+  "id": "end_gateway",
+  "name": "End Gateway",
+  "rarity": "secret",
+  "block": "minecraft:end_portal_frame",
+  "product": "minecraft:ender_pearl",
+  "productAmount": 1,
+  "hardness": 50,
+  "price": 4200000,
+  "valuePerBreak": 19900,
+  "rung": 422,
+  "legacy": false,
+  "usg": "skygenhub:generator_endgatewayv4",
+  "next": "water",
+  "upgradeCost": 862000,
+  "delay": 1100,
+  "drop": {
+   "block": "minecraft:end_portal_frame",
+   "item": "minecraft:ender_pearl",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 19900,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "block_json": {
+   "secs": 50,
+   "light": 1,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:diamond_tier_destructible"
+   ],
+   "map_color": "#eaedb4"
+  },
+  "lang": "End Gateway Generator",
+  "art": {
+   "block": "minecraft:end_portal_frame",
+   "product": "minecraft:ender_pearl",
+   "kind": "block",
+   "source": "terrain:endframe_top|kind:block"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 30,
+   "sameAs": [
+    "end_portal_frame"
+   ]
+  },
+  "catalog": {
+   "fn": "EndGateway",
+   "name": "End Gateway",
+   "block": null,
+   "item": null,
+   "command": "say endgateway generator doesnt work",
+   "notes": "ORIGINAL BROKEN: the function is only \"say endgateway generator doesnt work\" - it never placed anything. minecraft:end_gateway exists in-game (lang tile.end_gateway.name) but is NOT in vanilla-data 1.26.51 MinecraftBlockTypes and has no item, so block = null."
+  },
+  "nextInfo": {
+   "id": "water",
+   "legacy": false,
+   "price": 4310000,
+   "vpb": 29600,
+   "ratio": 1.487
+  },
+  "ladder": {
+   "id": "end_gateway",
+   "rung": 422,
+   "product": "minecraft:ender_pearl",
+   "E": 1,
+   "hf": 5.5,
+   "v": 19900,
+   "u": 3618.181818,
+   "price": 4200000,
+   "B": 1190.722
+  },
+  "auto": [
+   "top identical to end_portal_frame"
+  ]
+ },
+ {
+  "i": 31,
+  "id": "water",
+  "name": "Water",
+  "rarity": "secret",
+  "block": "minecraft:water",
+  "product": "minecraft:water_bucket",
+  "productAmount": 2,
+  "hardness": 50,
+  "price": 4310000,
+  "valuePerBreak": 29600,
+  "rung": 423,
+  "legacy": false,
+  "usg": "skygenhub:generator_stillwaterv4",
+  "next": "lava",
+  "upgradeCost": 2330000,
+  "delay": 1100,
+  "drop": {
+   "block": "minecraft:water",
+   "item": "minecraft:water_bucket",
+   "min": 2,
+   "max": 2
+  },
+  "itemPrice": 14800,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "block_json": {
+   "secs": 50,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:diamond_tier_destructible"
+   ],
+   "map_color": "#2c719e"
+  },
+  "lang": "Water Generator",
+  "art": {
+   "block": "minecraft:water",
+   "product": "minecraft:water_bucket",
+   "kind": "block",
+   "source": "terrain:still_water_grey|tint:#44aff5|kind:block"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 45,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "StillWater",
+   "name": "Water",
+   "block": "minecraft:water",
+   "item": null,
+   "command": "setblock ~~1~ water",
+   "notes": "source water block has no item form. Same proposal as the A-half FlowingWater gen (flowing_water)."
+  },
+  "nextInfo": {
+   "id": "lava",
+   "legacy": false,
+   "price": 6430000,
+   "vpb": 30400,
+   "ratio": 1.027
+  },
+  "ladder": {
+   "id": "water",
+   "rung": 423,
+   "product": "minecraft:water_bucket",
+   "E": 2,
+   "hf": 5.5,
+   "v": 29600,
+   "u": 5381.818182,
+   "price": 4310000,
+   "B": 1191.206
+  },
+  "auto": [
+   "item shared with flowing_water"
+  ]
+ },
+ {
+  "i": 32,
+  "id": "lava",
+  "name": "Lava",
+  "rarity": "secret",
+  "block": "minecraft:lava",
+  "product": "minecraft:lava_bucket",
+  "productAmount": 2,
+  "hardness": 50,
+  "price": 6430000,
+  "valuePerBreak": 30400,
+  "rung": 424,
+  "legacy": false,
+  "usg": "skygenhub:generator_stilllavav4",
+  "delay": 1100,
+  "drop": {
+   "block": "minecraft:lava",
+   "item": "minecraft:lava_bucket",
+   "min": 2,
+   "max": 2
+  },
+  "itemPrice": 15200,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "block_json": {
+   "secs": 50,
+   "light": 15,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:diamond_tier_destructible"
+   ],
+   "map_color": "#d9691a"
+  },
+  "lang": "Lava Generator",
+  "art": {
+   "block": "minecraft:lava",
+   "product": "minecraft:lava_bucket",
+   "kind": "block",
+   "source": "terrain:still_lava|kind:block"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 131,
+   "sameAs": []
+  },
+  "catalog": {
+   "fn": "StillLava",
+   "name": "Lava",
+   "block": "minecraft:lava",
+   "item": null,
+   "command": "setblock ~~1~ lava",
+   "notes": "source lava block has no item form. Same proposal as the A-half FlowingLava gen (flowing_lava)."
+  },
+  "ladder": {
+   "id": "lava",
+   "rung": 424,
+   "product": "minecraft:lava_bucket",
+   "E": 2,
+   "hf": 5.5,
+   "v": 30400,
+   "u": 5527.272727,
+   "price": 6430000,
+   "B": 1194.764
+  },
+  "auto": [
+   "item shared with flowing_lava"
+  ]
+ },
+ {
+  "i": 33,
+  "id": "smooth_stone",
+  "name": "Smooth Stone",
+  "rarity": "common",
+  "block": "minecraft:smooth_stone",
+  "product": "minecraft:smooth_stone",
+  "productAmount": 1,
+  "hardness": 2,
+  "price": 0,
+  "ladderPrice": 241,
+  "valuePerBreak": 0.4,
+  "legacy": true,
+  "next": "dead_shrub",
+  "upgradeCost": 62,
+  "delay": 60,
+  "drop": {
+   "block": "minecraft:smooth_stone",
+   "item": "minecraft:smooth_stone",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 0.4,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 2,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#9f9f9f"
+  },
+  "lang": "Smooth Stone Generator",
+  "art": {
+   "block": "minecraft:smooth_stone",
+   "product": "minecraft:smooth_stone",
+   "kind": "block",
+   "source": "block:smooth_stone:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 24,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "dead_shrub",
+   "legacy": false,
+   "price": 248,
+   "vpb": 0.4,
+   "ratio": 1,
+   "priceRatio": 0.972,
+   "rarity": "common"
+  },
+  "auto": []
+ },
+ {
+  "i": 34,
+  "id": "oak_log",
+  "name": "Oak Log",
+  "rarity": "common",
+  "block": "minecraft:oak_log",
+  "product": "minecraft:oak_log",
+  "productAmount": 1,
+  "hardness": 2,
+  "price": 0,
+  "ladderPrice": 327,
+  "valuePerBreak": 0.53,
+  "legacy": true,
+  "next": "oxeye_daisy",
+  "upgradeCost": 84.25,
+  "delay": 60,
+  "drop": {
+   "block": "minecraft:oak_log",
+   "item": "minecraft:oak_log",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 0.53,
+  "tool": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 2,
+   "light": 0,
+   "tags": [
+    "minecraft:is_axe_item_destructible"
+   ],
+   "map_color": "#ab8a53"
+  },
+  "lang": "Oak Log Generator",
+  "art": {
+   "block": "minecraft:oak_log",
+   "product": "minecraft:oak_log",
+   "kind": "block",
+   "source": "block:oak_log:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 24,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "oxeye_daisy",
+   "legacy": false,
+   "price": 337,
+   "vpb": 0.54,
+   "ratio": 1.019,
+   "priceRatio": 0.97,
+   "rarity": "common"
+  },
+  "auto": []
+ },
+ {
+  "i": 35,
+  "id": "birch_log",
+  "name": "Birch Log",
+  "rarity": "common",
+  "block": "minecraft:birch_log",
+  "product": "minecraft:birch_log",
+  "productAmount": 1,
+  "hardness": 2,
+  "price": 0,
+  "ladderPrice": 374,
+  "valuePerBreak": 0.6,
+  "legacy": true,
+  "next": "rose_bush",
+  "upgradeCost": 96.5,
+  "delay": 60,
+  "drop": {
+   "block": "minecraft:birch_log",
+   "item": "minecraft:birch_log",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 0.6,
+  "tool": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 2,
+   "light": 0,
+   "tags": [
+    "minecraft:is_axe_item_destructible"
+   ],
+   "map_color": "#cfbc7f"
+  },
+  "lang": "Birch Log Generator",
+  "art": {
+   "block": "minecraft:birch_log",
+   "product": "minecraft:birch_log",
+   "kind": "block",
+   "source": "block:birch_log:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 24,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "rose_bush",
+   "legacy": false,
+   "price": 386,
+   "vpb": 0.61,
+   "ratio": 1.017,
+   "priceRatio": 0.969,
+   "rarity": "common"
+  },
+  "auto": []
+ },
+ {
+  "i": 36,
+  "id": "dried_kelp",
+  "name": "Dried Kelp",
+  "rarity": "common",
+  "block": "minecraft:dried_kelp_block",
+  "product": "minecraft:dried_kelp_block",
+  "productAmount": 1,
+  "hardness": 0.5,
+  "price": 0,
+  "ladderPrice": 395,
+  "valuePerBreak": 0.63,
+  "legacy": true,
+  "next": "waterlily",
+  "upgradeCost": 102,
+  "delay": 60,
+  "drop": {
+   "block": "minecraft:dried_kelp_block",
+   "item": "minecraft:dried_kelp_block",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 0.63,
+  "tool": {
+   "kind": "hoe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 0.5,
+   "light": 0,
+   "tags": [
+    "minecraft:is_hoe_item_destructible"
+   ],
+   "map_color": "#323b27"
+  },
+  "lang": "Dried Kelp Generator",
+  "art": {
+   "block": "minecraft:dried_kelp_block",
+   "product": "minecraft:dried_kelp_block",
+   "kind": "block",
+   "source": "block:dried_kelp_block:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 40,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "waterlily",
+   "legacy": false,
+   "price": 407,
+   "vpb": 0.64,
+   "ratio": 1.016,
+   "priceRatio": 0.971,
+   "rarity": "common"
+  },
+  "auto": []
+ },
+ {
+  "i": 37,
+  "id": "spruce_log",
+  "name": "Spruce Log",
+  "rarity": "common",
+  "block": "minecraft:spruce_log",
+  "product": "minecraft:spruce_log",
+  "productAmount": 1,
+  "hardness": 2,
+  "price": 0,
+  "ladderPrice": 441,
+  "valuePerBreak": 0.7,
+  "legacy": true,
+  "next": "brown_mushroom_block",
+  "upgradeCost": 114,
+  "delay": 60,
+  "drop": {
+   "block": "minecraft:spruce_log",
+   "item": "minecraft:spruce_log",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 0.7,
+  "tool": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 2,
+   "light": 0,
+   "tags": [
+    "minecraft:is_axe_item_destructible"
+   ],
+   "map_color": "#7c5c35"
+  },
+  "lang": "Spruce Log Generator",
+  "art": {
+   "block": "minecraft:spruce_log",
+   "product": "minecraft:spruce_log",
+   "kind": "block",
+   "source": "block:spruce_log:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 24,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "brown_mushroom_block",
+   "legacy": false,
+   "price": 455,
+   "vpb": 0.71,
+   "ratio": 1.014,
+   "priceRatio": 0.969,
+   "rarity": "common"
+  },
+  "auto": []
+ },
+ {
+  "i": 38,
+  "id": "tuff",
+  "name": "Tuff",
+  "rarity": "uncommon",
+  "block": "minecraft:tuff",
+  "product": "minecraft:tuff",
+  "productAmount": 1,
+  "hardness": 1.5,
+  "price": 0,
+  "ladderPrice": 727,
+  "valuePerBreak": 1.11,
+  "legacy": true,
+  "next": "dark_oak_wood",
+  "upgradeCost": 187,
+  "delay": 80,
+  "drop": {
+   "block": "minecraft:tuff",
+   "item": "minecraft:tuff",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 1.11,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 1.5,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#6c6d67"
+  },
+  "lang": "Tuff Generator",
+  "art": {
+   "block": "minecraft:tuff",
+   "product": "minecraft:tuff",
+   "kind": "block",
+   "source": "block:tuff:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 28,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "dark_oak_wood",
+   "legacy": false,
+   "price": 749,
+   "vpb": 1.13,
+   "ratio": 1.018,
+   "priceRatio": 0.971,
+   "rarity": "uncommon"
+  },
+  "auto": []
+ },
+ {
+  "i": 39,
+  "id": "calcite",
+  "name": "Calcite",
+  "rarity": "uncommon",
+  "block": "minecraft:calcite",
+  "product": "minecraft:calcite",
+  "productAmount": 1,
+  "hardness": 0.75,
+  "price": 0,
+  "ladderPrice": 875,
+  "valuePerBreak": 1.33,
+  "legacy": true,
+  "next": "birch_slab",
+  "upgradeCost": 226,
+  "delay": 80,
+  "drop": {
+   "block": "minecraft:calcite",
+   "item": "minecraft:calcite",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 1.33,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 0.75,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#dfe0dd"
+  },
+  "lang": "Calcite Generator",
+  "art": {
+   "block": "minecraft:calcite",
+   "product": "minecraft:calcite",
+   "kind": "block",
+   "source": "block:calcite:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 31,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "birch_slab",
+   "legacy": false,
+   "price": 902,
+   "vpb": 1.34,
+   "ratio": 1.008,
+   "priceRatio": 0.97,
+   "rarity": "uncommon"
+  },
+  "auto": []
+ },
+ {
+  "i": 40,
+  "id": "copper",
+  "name": "Copper",
+  "rarity": "uncommon",
+  "block": "minecraft:copper_ore",
+  "product": "minecraft:raw_copper",
+  "productAmount": 3,
+  "hardness": 3,
+  "price": 0,
+  "ladderPrice": 1330,
+  "valuePerBreak": 1.96,
+  "legacy": true,
+  "next": "birch_fence_gate",
+  "upgradeCost": 343,
+  "delay": 80,
+  "drop": {
+   "block": "minecraft:copper_ore",
+   "item": "minecraft:raw_copper",
+   "min": 2,
+   "max": 5,
+   "fortune": "ore"
+  },
+  "itemPrice": 0.56,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 2
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 2
+  },
+  "block_json": {
+   "secs": 3,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:stone_tier_destructible"
+   ],
+   "map_color": "#b6805e"
+  },
+  "lang": "Copper Generator",
+  "art": {
+   "block": "minecraft:copper_ore",
+   "product": "minecraft:raw_copper",
+   "kind": "block",
+   "source": "block:copper_ore:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 36,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "birch_fence_gate",
+   "legacy": false,
+   "price": 1370,
+   "vpb": 1.99,
+   "ratio": 1.015,
+   "priceRatio": 0.971,
+   "rarity": "uncommon"
+  },
+  "auto": []
+ },
+ {
+  "i": 41,
+  "id": "dripstone",
+  "name": "Dripstone",
+  "rarity": "uncommon",
+  "block": "minecraft:dripstone_block",
+  "product": "minecraft:dripstone_block",
+  "productAmount": 1,
+  "hardness": 1.5,
+  "price": 0,
+  "ladderPrice": 1410,
+  "valuePerBreak": 2.08,
+  "legacy": true,
+  "next": "acacia_fence_gate",
+  "upgradeCost": 363,
+  "delay": 80,
+  "drop": {
+   "block": "minecraft:dripstone_block",
+   "item": "minecraft:dripstone_block",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 2.08,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 1.5,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#866c5d"
+  },
+  "lang": "Dripstone Generator",
+  "art": {
+   "block": "minecraft:dripstone_block",
+   "product": "minecraft:dripstone_block",
+   "kind": "block",
+   "source": "block:dripstone_block:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 28,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "acacia_fence_gate",
+   "legacy": false,
+   "price": 1450,
+   "vpb": 2.09,
+   "ratio": 1.005,
+   "priceRatio": 0.972,
+   "rarity": "uncommon"
+  },
+  "auto": []
+ },
+ {
+  "i": 42,
+  "id": "moss_block",
+  "name": "Moss",
+  "rarity": "uncommon",
+  "block": "minecraft:moss_block",
+  "product": "minecraft:moss_block",
+  "productAmount": 1,
+  "hardness": 0.1,
+  "price": 0,
+  "ladderPrice": 1560,
+  "valuePerBreak": 2.3,
+  "legacy": true,
+  "next": "birch_door",
+  "upgradeCost": 403,
+  "delay": 80,
+  "drop": {
+   "block": "minecraft:moss_block",
+   "item": "minecraft:moss_block",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 2.3,
+  "tool": {
+   "kind": "hoe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 0.1,
+   "light": 0,
+   "tags": [
+    "minecraft:is_hoe_item_destructible"
+   ],
+   "map_color": "#6e882f"
+  },
+  "lang": "Moss Generator",
+  "art": {
+   "block": "minecraft:moss_block",
+   "product": "minecraft:moss_block",
+   "kind": "block",
+   "source": "block:moss_block:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 30,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "birch_door",
+   "legacy": false,
+   "price": 1610,
+   "vpb": 2.31,
+   "ratio": 1.004,
+   "priceRatio": 0.969,
+   "rarity": "uncommon"
+  },
+  "auto": []
+ },
+ {
+  "i": 43,
+  "id": "deepslate",
+  "name": "Deepslate",
+  "rarity": "uncommon",
+  "block": "minecraft:deepslate",
+  "product": "minecraft:deepslate",
+  "productAmount": 1,
+  "hardness": 3,
+  "price": 0,
+  "ladderPrice": 1740,
+  "valuePerBreak": 2.53,
+  "legacy": true,
+  "next": "standing_sign",
+  "upgradeCost": 448,
+  "delay": 80,
+  "drop": {
+   "block": "minecraft:deepslate",
+   "item": "minecraft:deepslate",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 2.53,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 3,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#575759"
+  },
+  "lang": "Deepslate Generator",
+  "art": {
+   "block": "minecraft:deepslate",
+   "product": "minecraft:deepslate",
+   "kind": "block",
+   "source": "block:deepslate:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 28,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "standing_sign",
+   "legacy": false,
+   "price": 1790,
+   "vpb": 2.55,
+   "ratio": 1.008,
+   "priceRatio": 0.972,
+   "rarity": "uncommon"
+  },
+  "auto": []
+ },
+ {
+  "i": 44,
+  "id": "jungle_log",
+  "name": "Jungle Log",
+  "rarity": "uncommon",
+  "block": "minecraft:jungle_log",
+  "product": "minecraft:jungle_log",
+  "productAmount": 1,
+  "hardness": 2,
+  "price": 0,
+  "ladderPrice": 1890,
+  "valuePerBreak": 2.74,
+  "legacy": true,
+  "next": "jungle_double_slab",
+  "upgradeCost": 488,
+  "delay": 80,
+  "drop": {
+   "block": "minecraft:jungle_log",
+   "item": "minecraft:jungle_log",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 2.74,
+  "tool": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 2,
+   "light": 0,
+   "tags": [
+    "minecraft:is_axe_item_destructible"
+   ],
+   "map_color": "#9d734b"
+  },
+  "lang": "Jungle Log Generator",
+  "art": {
+   "block": "minecraft:jungle_log",
+   "product": "minecraft:jungle_log",
+   "kind": "block",
+   "source": "block:jungle_log:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 23,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "jungle_double_slab",
+   "legacy": false,
+   "price": 1950,
+   "vpb": 2.74,
+   "ratio": 1,
+   "priceRatio": 0.969,
+   "rarity": "uncommon"
+  },
+  "auto": []
+ },
+ {
+  "i": 45,
+  "id": "dark_oak_log",
+  "name": "Dark Oak Log",
+  "rarity": "uncommon",
+  "block": "minecraft:dark_oak_log",
+  "product": "minecraft:dark_oak_log",
+  "productAmount": 1,
+  "hardness": 2,
+  "price": 0,
+  "ladderPrice": 2060,
+  "valuePerBreak": 2.94,
+  "legacy": true,
+  "next": "mossy_cobblestone",
+  "upgradeCost": 530,
+  "delay": 80,
+  "drop": {
+   "block": "minecraft:dark_oak_log",
+   "item": "minecraft:dark_oak_log",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 2.94,
+  "tool": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 2,
+   "light": 0,
+   "tags": [
+    "minecraft:is_axe_item_destructible"
+   ],
+   "map_color": "#442d16"
+  },
+  "lang": "Dark Oak Log Generator",
+  "art": {
+   "block": "minecraft:dark_oak_log",
+   "product": "minecraft:dark_oak_log",
+   "kind": "block",
+   "source": "block:dark_oak_log:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 24,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "mossy_cobblestone",
+   "legacy": false,
+   "price": 2120,
+   "vpb": 2.96,
+   "ratio": 1.007,
+   "priceRatio": 0.972,
+   "rarity": "uncommon"
+  },
+  "auto": []
+ },
+ {
+  "i": 46,
+  "id": "acacia_log",
+  "name": "Acacia Log",
+  "rarity": "rare",
+  "block": "minecraft:acacia_log",
+  "product": "minecraft:acacia_log",
+  "productAmount": 1,
+  "hardness": 2,
+  "price": 0,
+  "ladderPrice": 2270,
+  "valuePerBreak": 3.24,
+  "legacy": true,
+  "next": "stone_bricks",
+  "upgradeCost": 585,
+  "delay": 100,
+  "drop": {
+   "block": "minecraft:acacia_log",
+   "item": "minecraft:acacia_log",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 3.24,
+  "tool": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 2,
+   "light": 0,
+   "tags": [
+    "minecraft:is_axe_item_destructible"
+   ],
+   "map_color": "#ab5b32"
+  },
+  "lang": "Acacia Log Generator",
+  "art": {
+   "block": "minecraft:acacia_log",
+   "product": "minecraft:acacia_log",
+   "kind": "block",
+   "source": "block:acacia_log:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 24,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "stone_bricks",
+   "legacy": false,
+   "price": 2340,
+   "vpb": 3.26,
+   "ratio": 1.006,
+   "priceRatio": 0.97,
+   "rarity": "rare"
+  },
+  "auto": []
+ },
+ {
+  "i": 47,
+  "id": "cut_sandstone",
+  "name": "Cut Sandstone",
+  "rarity": "rare",
+  "block": "minecraft:cut_sandstone",
+  "product": "minecraft:cut_sandstone",
+  "productAmount": 1,
+  "hardness": 0.8,
+  "price": 0,
+  "ladderPrice": 2520,
+  "valuePerBreak": 3.58,
+  "legacy": true,
+  "next": "polished_granite",
+  "upgradeCost": 650,
+  "delay": 100,
+  "drop": {
+   "block": "minecraft:cut_sandstone",
+   "item": "minecraft:cut_sandstone",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 3.58,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 0.8,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#cfbb87"
+  },
+  "lang": "Cut Sandstone Generator",
+  "art": {
+   "block": "minecraft:cut_sandstone",
+   "product": "minecraft:cut_sandstone",
+   "kind": "block",
+   "source": "block:cut_sandstone:north"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 29,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "polished_granite",
+   "legacy": false,
+   "price": 2600,
+   "vpb": 3.6,
+   "ratio": 1.006,
+   "priceRatio": 0.969,
+   "rarity": "rare"
+  },
+  "auto": []
+ },
+ {
+  "i": 48,
+  "id": "cherry_log",
+  "name": "Cherry Log",
+  "rarity": "rare",
+  "block": "minecraft:cherry_log",
+  "product": "minecraft:cherry_log",
+  "productAmount": 1,
+  "hardness": 2,
+  "price": 0,
+  "ladderPrice": 3110,
+  "valuePerBreak": 4.37,
+  "legacy": true,
+  "next": "sandstone_slab",
+  "upgradeCost": 803,
+  "delay": 100,
+  "drop": {
+   "block": "minecraft:cherry_log",
+   "item": "minecraft:cherry_log",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 4.37,
+  "tool": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 2,
+   "light": 0,
+   "tags": [
+    "minecraft:is_axe_item_destructible"
+   ],
+   "map_color": "#e0a8a1"
+  },
+  "lang": "Cherry Log Generator",
+  "art": {
+   "block": "minecraft:cherry_log",
+   "product": "minecraft:cherry_log",
+   "kind": "block",
+   "source": "block:cherry_log:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 24,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "sandstone_slab",
+   "legacy": false,
+   "price": 3210,
+   "vpb": 4.39,
+   "ratio": 1.005,
+   "priceRatio": 0.969,
+   "rarity": "rare"
+  },
+  "auto": []
+ },
+ {
+  "i": 49,
+  "id": "mangrove_log",
+  "name": "Mangrove Log",
+  "rarity": "rare",
+  "block": "minecraft:mangrove_log",
+  "product": "minecraft:mangrove_log",
+  "productAmount": 1,
+  "hardness": 2,
+  "price": 0,
+  "ladderPrice": 3380,
+  "valuePerBreak": 4.69,
+  "legacy": true,
+  "next": "chiseled_red_sandstone",
+  "upgradeCost": 870,
+  "delay": 100,
+  "drop": {
+   "block": "minecraft:mangrove_log",
+   "item": "minecraft:mangrove_log",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 4.69,
+  "tool": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 2,
+   "light": 0,
+   "tags": [
+    "minecraft:is_axe_item_destructible"
+   ],
+   "map_color": "#682627"
+  },
+  "lang": "Mangrove Log Generator",
+  "art": {
+   "block": "minecraft:mangrove_log",
+   "product": "minecraft:mangrove_log",
+   "kind": "block",
+   "source": "block:mangrove_log:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 23,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "chiseled_red_sandstone",
+   "legacy": false,
+   "price": 3480,
+   "vpb": 4.73,
+   "ratio": 1.009,
+   "priceRatio": 0.971,
+   "rarity": "rare"
+  },
+  "auto": []
+ },
+ {
+  "i": 50,
+  "id": "bamboo_block",
+  "name": "Bamboo Block",
+  "rarity": "rare",
+  "block": "minecraft:bamboo_block",
+  "product": "minecraft:bamboo_block",
+  "productAmount": 1,
+  "hardness": 2,
+  "price": 0,
+  "ladderPrice": 3750,
+  "valuePerBreak": 5.19,
+  "legacy": true,
+  "next": "bricks",
+  "upgradeCost": 968,
+  "delay": 100,
+  "drop": {
+   "block": "minecraft:bamboo_block",
+   "item": "minecraft:bamboo_block",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 5.19,
+  "tool": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 2,
+   "light": 0,
+   "tags": [
+    "minecraft:is_axe_item_destructible"
+   ],
+   "map_color": "#848838"
+  },
+  "lang": "Bamboo Block Generator",
+  "art": {
+   "block": "minecraft:bamboo_block",
+   "product": "minecraft:bamboo_block",
+   "kind": "block",
+   "source": "block:bamboo_block:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 28,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "bricks",
+   "legacy": false,
+   "price": 3870,
+   "vpb": 5.22,
+   "ratio": 1.006,
+   "priceRatio": 0.969,
+   "rarity": "rare"
+  },
+  "auto": []
+ },
+ {
+  "i": 51,
+  "id": "mud_bricks",
+  "name": "Mud Bricks",
+  "rarity": "rare",
+  "block": "minecraft:mud_bricks",
+  "product": "minecraft:mud_bricks",
+  "productAmount": 1,
+  "hardness": 1.5,
+  "price": 0,
+  "ladderPrice": 4170,
+  "valuePerBreak": 5.72,
+  "legacy": true,
+  "next": "cracked_stone_bricks",
+  "upgradeCost": 1080,
+  "delay": 100,
+  "drop": {
+   "block": "minecraft:mud_bricks",
+   "item": "minecraft:mud_bricks",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 5.72,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 1.5,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#89684f"
+  },
+  "lang": "Mud Bricks Generator",
+  "art": {
+   "block": "minecraft:mud_bricks",
+   "product": "minecraft:mud_bricks",
+   "kind": "block",
+   "source": "block:mud_bricks:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 34,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "cracked_stone_bricks",
+   "legacy": false,
+   "price": 4300,
+   "vpb": 5.76,
+   "ratio": 1.007,
+   "priceRatio": 0.97,
+   "rarity": "rare"
+  },
+  "auto": []
+ },
+ {
+  "i": 52,
+  "id": "packed_mud",
+  "name": "Packed Mud",
+  "rarity": "rare",
+  "block": "minecraft:packed_mud",
+  "product": "minecraft:packed_mud",
+  "productAmount": 1,
+  "hardness": 1,
+  "price": 0,
+  "ladderPrice": 4510,
+  "valuePerBreak": 6.18,
+  "legacy": true,
+  "next": "stone_brick_stairs",
+  "upgradeCost": 1160,
+  "delay": 100,
+  "drop": {
+   "block": "minecraft:packed_mud",
+   "item": "minecraft:packed_mud",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 6.18,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 1,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#8e6b50"
+  },
+  "lang": "Packed Mud Generator",
+  "art": {
+   "block": "minecraft:packed_mud",
+   "product": "minecraft:packed_mud",
+   "kind": "block",
+   "source": "block:packed_mud:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 31,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "stone_brick_stairs",
+   "legacy": false,
+   "price": 4650,
+   "vpb": 6.2,
+   "ratio": 1.003,
+   "priceRatio": 0.97,
+   "rarity": "rare"
+  },
+  "auto": []
+ },
+ {
+  "i": 53,
+  "id": "nether_gold",
+  "name": "Nether Gold",
+  "rarity": "rare",
+  "block": "minecraft:nether_gold_ore",
+  "product": "minecraft:gold_nugget",
+  "productAmount": 4,
+  "hardness": 3,
+  "price": 0,
+  "ladderPrice": 6030,
+  "valuePerBreak": 8.08,
+  "legacy": true,
+  "next": "light_blue_carpet",
+  "upgradeCost": 1560,
+  "delay": 100,
+  "drop": {
+   "block": "minecraft:nether_gold_ore",
+   "item": "minecraft:gold_nugget",
+   "min": 2,
+   "max": 6,
+   "fortune": "ore"
+  },
+  "itemPrice": 2.02,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 3,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#ac6d2d"
+  },
+  "lang": "Nether Gold Generator",
+  "art": {
+   "block": "minecraft:nether_gold_ore",
+   "product": "minecraft:gold_nugget",
+   "kind": "block",
+   "source": "block:nether_gold_ore:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 41,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "light_blue_carpet",
+   "legacy": false,
+   "price": 6220,
+   "vpb": 8.14,
+   "ratio": 1.007,
+   "priceRatio": 0.969,
+   "rarity": "rare"
+  },
+  "auto": []
+ },
+ {
+  "i": 54,
+  "id": "polished_tuff",
+  "name": "Polished Tuff",
+  "rarity": "rare",
+  "block": "minecraft:polished_tuff",
+  "product": "minecraft:polished_tuff",
+  "productAmount": 1,
+  "hardness": 1.5,
+  "price": 0,
+  "ladderPrice": 7260,
+  "valuePerBreak": 9.61,
+  "legacy": true,
+  "next": "gray_wool",
+  "upgradeCost": 1870,
+  "delay": 100,
+  "drop": {
+   "block": "minecraft:polished_tuff",
+   "item": "minecraft:polished_tuff",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 9.61,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 1.5,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#626864"
+  },
+  "lang": "Polished Tuff Generator",
+  "art": {
+   "block": "minecraft:polished_tuff",
+   "product": "minecraft:polished_tuff",
+   "kind": "block",
+   "source": "block:polished_tuff:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 24,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "gray_wool",
+   "legacy": false,
+   "price": 7480,
+   "vpb": 9.67,
+   "ratio": 1.006,
+   "priceRatio": 0.971,
+   "rarity": "rare"
+  },
+  "auto": []
+ },
+ {
+  "i": 55,
+  "id": "basalt",
+  "name": "Basalt",
+  "rarity": "rare",
+  "block": "minecraft:basalt",
+  "product": "minecraft:basalt",
+  "productAmount": 1,
+  "hardness": 1.25,
+  "price": 0,
+  "ladderPrice": 7870,
+  "valuePerBreak": 10.35,
+  "legacy": true,
+  "next": "light_gray_carpet",
+  "upgradeCost": 2030,
+  "delay": 100,
+  "drop": {
+   "block": "minecraft:basalt",
+   "item": "minecraft:basalt",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 10.35,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 1.25,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#515156"
+  },
+  "lang": "Basalt Generator",
+  "art": {
+   "block": "minecraft:basalt",
+   "product": "minecraft:basalt",
+   "kind": "block",
+   "source": "block:basalt:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 32,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "light_gray_carpet",
+   "legacy": false,
+   "price": 8110,
+   "vpb": 10.4,
+   "ratio": 1.005,
+   "priceRatio": 0.97,
+   "rarity": "rare"
+  },
+  "auto": []
+ },
+ {
+  "i": 56,
+  "id": "tuff_bricks",
+  "name": "Tuff Bricks",
+  "rarity": "rare",
+  "block": "minecraft:tuff_bricks",
+  "product": "minecraft:tuff_bricks",
+  "productAmount": 1,
+  "hardness": 1.5,
+  "price": 0,
+  "ladderPrice": 8540,
+  "valuePerBreak": 11.15,
+  "legacy": true,
+  "next": "purple_wool",
+  "upgradeCost": 2200,
+  "delay": 100,
+  "drop": {
+   "block": "minecraft:tuff_bricks",
+   "item": "minecraft:tuff_bricks",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 11.15,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 1.5,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#62675f"
+  },
+  "lang": "Tuff Bricks Generator",
+  "art": {
+   "block": "minecraft:tuff_bricks",
+   "product": "minecraft:tuff_bricks",
+   "kind": "block",
+   "source": "block:tuff_bricks:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 39,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "purple_wool",
+   "legacy": false,
+   "price": 8800,
+   "vpb": 11.2,
+   "ratio": 1.004,
+   "priceRatio": 0.97,
+   "rarity": "rare"
+  },
+  "auto": []
+ },
+ {
+  "i": 57,
+  "id": "blackstone",
+  "name": "Blackstone",
+  "rarity": "rare",
+  "block": "minecraft:blackstone",
+  "product": "minecraft:blackstone",
+  "productAmount": 1,
+  "hardness": 1.5,
+  "price": 0,
+  "ladderPrice": 9240,
+  "valuePerBreak": 11.85,
+  "legacy": true,
+  "next": "stone_brick_double_slab",
+  "upgradeCost": 2380,
+  "delay": 100,
+  "drop": {
+   "block": "minecraft:blackstone",
+   "item": "minecraft:blackstone",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 11.85,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 1.5,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#2a242a"
+  },
+  "lang": "Blackstone Generator",
+  "art": {
+   "block": "minecraft:blackstone",
+   "product": "minecraft:blackstone",
+   "kind": "block",
+   "source": "block:blackstone:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 27,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "stone_brick_double_slab",
+   "legacy": false,
+   "price": 9530,
+   "vpb": 12.1,
+   "ratio": 1.021,
+   "priceRatio": 0.97,
+   "rarity": "rare"
+  },
+  "auto": []
+ },
+ {
+  "i": 58,
+  "id": "soul_soil",
+  "name": "Soul Soil",
+  "rarity": "rare",
+  "block": "minecraft:soul_soil",
+  "product": "minecraft:soul_soil",
+  "productAmount": 1,
+  "hardness": 0.5,
+  "price": 0,
+  "ladderPrice": 9800,
+  "valuePerBreak": 12.6,
+  "legacy": true,
+  "next": "brown_carpet",
+  "upgradeCost": 2530,
+  "delay": 100,
+  "drop": {
+   "block": "minecraft:soul_soil",
+   "item": "minecraft:soul_soil",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 12.6,
+  "tool": {
+   "kind": "shovel",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 0.5,
+   "light": 0,
+   "tags": [
+    "minecraft:is_shovel_item_destructible"
+   ],
+   "map_color": "#4c3a2f"
+  },
+  "lang": "Soul Soil Generator",
+  "art": {
+   "block": "minecraft:soul_soil",
+   "product": "minecraft:soul_soil",
+   "kind": "block",
+   "source": "block:soul_soil:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 27,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "brown_carpet",
+   "legacy": false,
+   "price": 10100,
+   "vpb": 12.7,
+   "ratio": 1.008,
+   "priceRatio": 0.97,
+   "rarity": "rare"
+  },
+  "auto": []
+ },
+ {
+  "i": 59,
+  "id": "crimson_stem",
+  "name": "Crimson Stem",
+  "rarity": "rare",
+  "block": "minecraft:crimson_stem",
+  "product": "minecraft:crimson_stem",
+  "productAmount": 1,
+  "hardness": 2,
+  "price": 0,
+  "ladderPrice": 11700,
+  "valuePerBreak": 15,
+  "legacy": true,
+  "next": "bookshelf",
+  "upgradeCost": 3030,
+  "delay": 100,
+  "drop": {
+   "block": "minecraft:crimson_stem",
+   "item": "minecraft:crimson_stem",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 15,
+  "tool": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 2,
+   "light": 0,
+   "tags": [
+    "minecraft:is_axe_item_destructible"
+   ],
+   "map_color": "#781d1e"
+  },
+  "lang": "Crimson Stem Generator",
+  "art": {
+   "block": "minecraft:crimson_stem",
+   "product": "minecraft:crimson_stem",
+   "kind": "block",
+   "source": "block:crimson_stem:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 24,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "bookshelf",
+   "legacy": false,
+   "price": 12100,
+   "vpb": 15.1,
+   "ratio": 1.007,
+   "priceRatio": 0.967,
+   "rarity": "rare"
+  },
+  "auto": []
+ },
+ {
+  "i": 60,
+  "id": "polished_deepslate",
+  "name": "Polished Deepslate",
+  "rarity": "epic",
+  "block": "minecraft:polished_deepslate",
+  "product": "minecraft:polished_deepslate",
+  "productAmount": 1,
+  "hardness": 3.5,
+  "price": 0,
+  "ladderPrice": 14200,
+  "valuePerBreak": 17.85,
+  "legacy": true,
+  "next": "detector_rail",
+  "upgradeCost": 3650,
+  "delay": 120,
+  "drop": {
+   "block": "minecraft:polished_deepslate",
+   "item": "minecraft:polished_deepslate",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 17.85,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 3.5,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#484949"
+  },
+  "lang": "Polished Deepslate Generator",
+  "art": {
+   "block": "minecraft:polished_deepslate",
+   "product": "minecraft:polished_deepslate",
+   "kind": "block",
+   "source": "block:polished_deepslate:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 26,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "detector_rail",
+   "legacy": false,
+   "price": 14600,
+   "vpb": 17.95,
+   "ratio": 1.006,
+   "priceRatio": 0.973,
+   "rarity": "epic"
+  },
+  "auto": []
+ },
+ {
+  "i": 61,
+  "id": "warped_stem",
+  "name": "Warped Stem",
+  "rarity": "epic",
+  "block": "minecraft:warped_stem",
+  "product": "minecraft:warped_stem",
+  "productAmount": 1,
+  "hardness": 2,
+  "price": 0,
+  "ladderPrice": 15700,
+  "valuePerBreak": 19.7,
+  "legacy": true,
+  "next": "jukebox",
+  "upgradeCost": 4050,
+  "delay": 120,
+  "drop": {
+   "block": "minecraft:warped_stem",
+   "item": "minecraft:warped_stem",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 19.7,
+  "tool": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 2,
+   "light": 0,
+   "tags": [
+    "minecraft:is_axe_item_destructible"
+   ],
+   "map_color": "#338481"
+  },
+  "lang": "Warped Stem Generator",
+  "art": {
+   "block": "minecraft:warped_stem",
+   "product": "minecraft:warped_stem",
+   "kind": "block",
+   "source": "block:warped_stem:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 24,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "jukebox",
+   "legacy": false,
+   "price": 16200,
+   "vpb": 19.8,
+   "ratio": 1.005,
+   "priceRatio": 0.969,
+   "rarity": "epic"
+  },
+  "auto": []
+ },
+ {
+  "i": 62,
+  "id": "polished_basalt",
+  "name": "Polished Basalt",
+  "rarity": "epic",
+  "block": "minecraft:polished_basalt",
+  "product": "minecraft:polished_basalt",
+  "productAmount": 1,
+  "hardness": 1.25,
+  "price": 0,
+  "ladderPrice": 17500,
+  "valuePerBreak": 21.75,
+  "legacy": true,
+  "next": "hardened_clay",
+  "upgradeCost": 4500,
+  "delay": 120,
+  "drop": {
+   "block": "minecraft:polished_basalt",
+   "item": "minecraft:polished_basalt",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 21.75,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 1.25,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#636365"
+  },
+  "lang": "Polished Basalt Generator",
+  "art": {
+   "block": "minecraft:polished_basalt",
+   "product": "minecraft:polished_basalt",
+   "kind": "block",
+   "source": "block:polished_basalt:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 25,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "hardened_clay",
+   "legacy": false,
+   "price": 18000,
+   "vpb": 21.85,
+   "ratio": 1.005,
+   "priceRatio": 0.972,
+   "rarity": "epic"
+  },
+  "auto": []
+ },
+ {
+  "i": 63,
+  "id": "deepslate_bricks",
+  "name": "Deepslate Bricks",
+  "rarity": "epic",
+  "block": "minecraft:deepslate_bricks",
+  "product": "minecraft:deepslate_bricks",
+  "productAmount": 1,
+  "hardness": 3.5,
+  "price": 0,
+  "ladderPrice": 21500,
+  "valuePerBreak": 26.5,
+  "legacy": true,
+  "next": "light_blue_concrete_powder",
+  "upgradeCost": 5550,
+  "delay": 120,
+  "drop": {
+   "block": "minecraft:deepslate_bricks",
+   "item": "minecraft:deepslate_bricks",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 26.5,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 3.5,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#474747"
+  },
+  "lang": "Deepslate Bricks Generator",
+  "art": {
+   "block": "minecraft:deepslate_bricks",
+   "product": "minecraft:deepslate_bricks",
+   "kind": "block",
+   "source": "block:deepslate_bricks:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 31,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "light_blue_concrete_powder",
+   "legacy": false,
+   "price": 22200,
+   "vpb": 26.6,
+   "ratio": 1.004,
+   "priceRatio": 0.968,
+   "rarity": "epic"
+  },
+  "auto": []
+ },
+ {
+  "i": 64,
+  "id": "smooth_basalt",
+  "name": "Smooth Basalt",
+  "rarity": "epic",
+  "block": "minecraft:smooth_basalt",
+  "product": "minecraft:smooth_basalt",
+  "productAmount": 1,
+  "hardness": 1.25,
+  "price": 0,
+  "ladderPrice": 28700,
+  "valuePerBreak": 34.75,
+  "legacy": true,
+  "next": "cyan_terracotta",
+  "upgradeCost": 7400,
+  "delay": 120,
+  "drop": {
+   "block": "minecraft:smooth_basalt",
+   "item": "minecraft:smooth_basalt",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 34.75,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 1.25,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#49484e"
+  },
+  "lang": "Smooth Basalt Generator",
+  "art": {
+   "block": "minecraft:smooth_basalt",
+   "product": "minecraft:smooth_basalt",
+   "kind": "block",
+   "source": "block:smooth_basalt:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 27,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "cyan_terracotta",
+   "legacy": false,
+   "price": 29600,
+   "vpb": 34.9,
+   "ratio": 1.004,
+   "priceRatio": 0.97,
+   "rarity": "epic"
+  },
+  "auto": []
+ },
+ {
+  "i": 65,
+  "id": "amethyst",
+  "name": "Amethyst",
+  "rarity": "epic",
+  "block": "minecraft:amethyst_block",
+  "product": "minecraft:amethyst_block",
+  "productAmount": 1,
+  "hardness": 1.5,
+  "price": 0,
+  "ladderPrice": 31900,
+  "valuePerBreak": 38.3,
+  "legacy": true,
+  "next": "blue_terracotta",
+  "upgradeCost": 8230,
+  "delay": 120,
+  "drop": {
+   "block": "minecraft:amethyst_block",
+   "item": "minecraft:amethyst_block",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 38.3,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 1.5,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#8662bf"
+  },
+  "lang": "Amethyst Generator",
+  "art": {
+   "block": "minecraft:amethyst_block",
+   "product": "minecraft:amethyst_block",
+   "kind": "block",
+   "source": "block:amethyst_block:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 33,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "blue_terracotta",
+   "legacy": false,
+   "price": 32900,
+   "vpb": 38.55,
+   "ratio": 1.007,
+   "priceRatio": 0.97,
+   "rarity": "epic"
+  },
+  "auto": []
+ },
+ {
+  "i": 66,
+  "id": "deepslate_tiles",
+  "name": "Deepslate Tiles",
+  "rarity": "epic",
+  "block": "minecraft:deepslate_tiles",
+  "product": "minecraft:deepslate_tiles",
+  "productAmount": 1,
+  "hardness": 3.5,
+  "price": 0,
+  "ladderPrice": 35500,
+  "valuePerBreak": 42.3,
+  "legacy": true,
+  "next": "green_terracotta",
+  "upgradeCost": 9150,
+  "delay": 120,
+  "drop": {
+   "block": "minecraft:deepslate_tiles",
+   "item": "minecraft:deepslate_tiles",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 42.3,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 3.5,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#373737"
+  },
+  "lang": "Deepslate Tiles Generator",
+  "art": {
+   "block": "minecraft:deepslate_tiles",
+   "product": "minecraft:deepslate_tiles",
+   "kind": "block",
+   "source": "block:deepslate_tiles:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 27,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "green_terracotta",
+   "legacy": false,
+   "price": 36600,
+   "vpb": 42.55,
+   "ratio": 1.006,
+   "priceRatio": 0.97,
+   "rarity": "epic"
+  },
+  "auto": []
+ },
+ {
+  "i": 67,
+  "id": "polished_blackstone",
+  "name": "Polished Blackstone",
+  "rarity": "legendary",
+  "block": "minecraft:polished_blackstone",
+  "product": "minecraft:polished_blackstone",
+  "productAmount": 1,
+  "hardness": 2,
+  "price": 0,
+  "ladderPrice": 65000,
+  "valuePerBreak": 74.65,
+  "legacy": true,
+  "next": "unpowered_comparator",
+  "upgradeCost": 16800,
+  "delay": 140,
+  "drop": {
+   "block": "minecraft:polished_blackstone",
+   "item": "minecraft:polished_blackstone",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 74.65,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 2,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#353139"
+  },
+  "lang": "Polished Blackstone Generator",
+  "art": {
+   "block": "minecraft:polished_blackstone",
+   "product": "minecraft:polished_blackstone",
+   "kind": "block",
+   "source": "block:polished_blackstone:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 24,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "unpowered_comparator",
+   "legacy": false,
+   "price": 67000,
+   "vpb": 75.1,
+   "ratio": 1.006,
+   "priceRatio": 0.97,
+   "rarity": "legendary"
+  },
+  "auto": []
+ },
+ {
+  "i": 68,
+  "id": "raw_copper_block",
+  "name": "Raw Copper Block",
+  "rarity": "legendary",
+  "block": "minecraft:raw_copper_block",
+  "product": "minecraft:raw_copper_block",
+  "productAmount": 1,
+  "hardness": 5,
+  "price": 0,
+  "ladderPrice": 136000,
+  "valuePerBreak": 149,
+  "legacy": true,
+  "next": "pink_stained_glass_pane",
+  "upgradeCost": 35000,
+  "delay": 140,
+  "drop": {
+   "block": "minecraft:raw_copper_block",
+   "item": "minecraft:raw_copper_block",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 149,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 2
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 2
+  },
+  "block_json": {
+   "secs": 5,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:stone_tier_destructible"
+   ],
+   "map_color": "#af664e"
+  },
+  "lang": "Raw Copper Block Generator",
+  "art": {
+   "block": "minecraft:raw_copper_block",
+   "product": "minecraft:raw_copper_block",
+   "kind": "block",
+   "source": "block:raw_copper_block:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 48,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "pink_stained_glass_pane",
+   "legacy": false,
+   "price": 140000,
+   "vpb": 150,
+   "ratio": 1.007,
+   "priceRatio": 0.971,
+   "rarity": "legendary"
+  },
+  "auto": []
+ },
+ {
+  "i": 69,
+  "id": "blackstone_bricks",
+  "name": "Blackstone Bricks",
+  "rarity": "legendary",
+  "block": "minecraft:polished_blackstone_bricks",
+  "product": "minecraft:polished_blackstone_bricks",
+  "productAmount": 1,
+  "hardness": 1.5,
+  "price": 0,
+  "ladderPrice": 147000,
+  "valuePerBreak": 160,
+  "legacy": true,
+  "next": "gray_stained_glass_pane",
+  "upgradeCost": 38000,
+  "delay": 140,
+  "drop": {
+   "block": "minecraft:polished_blackstone_bricks",
+   "item": "minecraft:polished_blackstone_bricks",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 160,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 1.5,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#302b32"
+  },
+  "lang": "Blackstone Bricks Generator",
+  "art": {
+   "block": "minecraft:polished_blackstone_bricks",
+   "product": "minecraft:polished_blackstone_bricks",
+   "kind": "block",
+   "source": "block:polished_blackstone_bricks:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 29,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "gray_stained_glass_pane",
+   "legacy": false,
+   "price": 152000,
+   "vpb": 161,
+   "ratio": 1.006,
+   "priceRatio": 0.967,
+   "rarity": "legendary"
+  },
+  "auto": []
+ },
+ {
+  "i": 70,
+  "id": "warped_wart_block",
+  "name": "Warped Wart Block",
+  "rarity": "legendary",
+  "block": "minecraft:warped_wart_block",
+  "product": "minecraft:warped_wart_block",
+  "productAmount": 1,
+  "hardness": 1,
+  "price": 0,
+  "ladderPrice": 203000,
+  "valuePerBreak": 216,
+  "legacy": true,
+  "next": "blue_stained_glass_pane",
+  "upgradeCost": 52300,
+  "delay": 140,
+  "drop": {
+   "block": "minecraft:warped_wart_block",
+   "item": "minecraft:warped_wart_block",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 216,
+  "tool": {
+   "kind": "hoe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 1,
+   "light": 0,
+   "tags": [
+    "minecraft:is_hoe_item_destructible"
+   ],
+   "map_color": "#177879"
+  },
+  "lang": "Warped Wart Block Generator",
+  "art": {
+   "block": "minecraft:warped_wart_block",
+   "product": "minecraft:warped_wart_block",
+   "kind": "block",
+   "source": "block:warped_wart_block:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 26,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "blue_stained_glass_pane",
+   "legacy": false,
+   "price": 209000,
+   "vpb": 217,
+   "ratio": 1.005,
+   "priceRatio": 0.971,
+   "rarity": "legendary"
+  },
+  "auto": []
+ },
+ {
+  "i": 71,
+  "id": "raw_iron_block",
+  "name": "Raw Iron Block",
+  "rarity": "legendary",
+  "block": "minecraft:raw_iron_block",
+  "product": "minecraft:raw_iron_block",
+  "productAmount": 1,
+  "hardness": 5,
+  "price": 0,
+  "ladderPrice": 243000,
+  "valuePerBreak": 257,
+  "legacy": true,
+  "next": "red_concrete",
+  "upgradeCost": 62800,
+  "delay": 140,
+  "drop": {
+   "block": "minecraft:raw_iron_block",
+   "item": "minecraft:raw_iron_block",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 257,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 2
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 2
+  },
+  "block_json": {
+   "secs": 5,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:stone_tier_destructible"
+   ],
+   "map_color": "#dfb99f"
+  },
+  "lang": "Raw Iron Block Generator",
+  "art": {
+   "block": "minecraft:raw_iron_block",
+   "product": "minecraft:raw_iron_block",
+   "kind": "block",
+   "source": "block:raw_iron_block:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 32,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "red_concrete",
+   "legacy": false,
+   "price": 251000,
+   "vpb": 258,
+   "ratio": 1.004,
+   "priceRatio": 0.968,
+   "rarity": "legendary"
+  },
+  "auto": []
+ },
+ {
+  "i": 72,
+  "id": "honeycomb_block",
+  "name": "Honeycomb",
+  "rarity": "legendary",
+  "block": "minecraft:honeycomb_block",
+  "product": "minecraft:honeycomb_block",
+  "productAmount": 1,
+  "hardness": 0.6,
+  "price": 0,
+  "ladderPrice": 334000,
+  "valuePerBreak": 345,
+  "legacy": true,
+  "next": "iron_bars",
+  "upgradeCost": 86000,
+  "delay": 140,
+  "drop": {
+   "block": "minecraft:honeycomb_block",
+   "item": "minecraft:honeycomb_block",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 345,
+  "block_json": {
+   "secs": 0.6,
+   "light": 0,
+   "tags": [],
+   "map_color": "#e5941e"
+  },
+  "lang": "Honeycomb Generator",
+  "art": {
+   "block": "minecraft:honeycomb_block",
+   "product": "minecraft:honeycomb_block",
+   "kind": "block",
+   "source": "block:honeycomb_block:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 28,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "iron_bars",
+   "legacy": false,
+   "price": 344000,
+   "vpb": 347,
+   "ratio": 1.006,
+   "priceRatio": 0.971,
+   "rarity": "legendary"
+  },
+  "auto": []
+ },
+ {
+  "i": 73,
+  "id": "waxed_copper",
+  "name": "Copper Block",
+  "rarity": "mythic",
+  "block": "minecraft:waxed_copper",
+  "product": "minecraft:waxed_copper",
+  "productAmount": 1,
+  "hardness": 3,
+  "price": 0,
+  "ladderPrice": 371000,
+  "valuePerBreak": 381,
+  "legacy": true,
+  "next": "cauldron",
+  "upgradeCost": 95500,
+  "delay": 160,
+  "drop": {
+   "block": "minecraft:waxed_copper",
+   "item": "minecraft:waxed_copper",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 381,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 2
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 2
+  },
+  "block_json": {
+   "secs": 3,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:stone_tier_destructible"
+   ],
+   "map_color": "#c06c50"
+  },
+  "lang": "Copper Block Generator",
+  "art": {
+   "block": "minecraft:waxed_copper",
+   "product": "minecraft:waxed_copper",
+   "kind": "block",
+   "source": "block:waxed_copper:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 31,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "cauldron",
+   "legacy": false,
+   "price": 382000,
+   "vpb": 383,
+   "ratio": 1.005,
+   "priceRatio": 0.971,
+   "rarity": "mythic"
+  },
+  "auto": []
+ },
+ {
+  "i": 74,
+  "id": "lodestone",
+  "name": "Lodestone",
+  "rarity": "mythic",
+  "block": "minecraft:lodestone",
+  "product": "minecraft:lodestone",
+  "productAmount": 1,
+  "hardness": 3.5,
+  "price": 0,
+  "ladderPrice": 445000,
+  "valuePerBreak": 453,
+  "legacy": true,
+  "next": "packed_ice",
+  "upgradeCost": 115000,
+  "delay": 160,
+  "drop": {
+   "block": "minecraft:lodestone",
+   "item": "minecraft:lodestone",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 453,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 3.5,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#939599"
+  },
+  "lang": "Lodestone Generator",
+  "art": {
+   "block": "minecraft:lodestone",
+   "product": "minecraft:lodestone",
+   "kind": "block",
+   "source": "block:lodestone:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 19,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "packed_ice",
+   "legacy": false,
+   "price": 459000,
+   "vpb": 455,
+   "ratio": 1.004,
+   "priceRatio": 0.969,
+   "rarity": "mythic"
+  },
+  "auto": []
+ },
+ {
+  "i": 75,
+  "id": "quartz_bricks",
+  "name": "Quartz Bricks",
+  "rarity": "mythic",
+  "block": "minecraft:quartz_bricks",
+  "product": "minecraft:quartz_bricks",
+  "productAmount": 1,
+  "hardness": 0.8,
+  "price": 0,
+  "ladderPrice": 495000,
+  "valuePerBreak": 500,
+  "legacy": true,
+  "next": "magenta_glazed_terracotta",
+  "upgradeCost": 128000,
+  "delay": 160,
+  "drop": {
+   "block": "minecraft:quartz_bricks",
+   "item": "minecraft:quartz_bricks",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 500,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 0.8,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#ebe5de"
+  },
+  "lang": "Quartz Bricks Generator",
+  "art": {
+   "block": "minecraft:quartz_bricks",
+   "product": "minecraft:quartz_bricks",
+   "kind": "block",
+   "source": "block:quartz_bricks:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 30,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "magenta_glazed_terracotta",
+   "legacy": false,
+   "price": 510000,
+   "vpb": 503,
+   "ratio": 1.006,
+   "priceRatio": 0.971,
+   "rarity": "mythic"
+  },
+  "auto": []
+ },
+ {
+  "i": 76,
+  "id": "raw_gold_block",
+  "name": "Raw Gold Block",
+  "rarity": "mythic",
+  "block": "minecraft:raw_gold_block",
+  "product": "minecraft:raw_gold_block",
+  "productAmount": 1,
+  "hardness": 5,
+  "price": 0,
+  "ladderPrice": 550000,
+  "valuePerBreak": 552,
+  "legacy": true,
+  "next": "pink_glazed_terracotta",
+  "upgradeCost": 142000,
+  "delay": 160,
+  "drop": {
+   "block": "minecraft:raw_gold_block",
+   "item": "minecraft:raw_gold_block",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 552,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 3
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 3
+  },
+  "block_json": {
+   "secs": 5,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:iron_tier_destructible"
+   ],
+   "map_color": "#dea92f"
+  },
+  "lang": "Raw Gold Block Generator",
+  "art": {
+   "block": "minecraft:raw_gold_block",
+   "product": "minecraft:raw_gold_block",
+   "kind": "block",
+   "source": "block:raw_gold_block:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 31,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "pink_glazed_terracotta",
+   "legacy": false,
+   "price": 567000,
+   "vpb": 555,
+   "ratio": 1.005,
+   "priceRatio": 0.97,
+   "rarity": "mythic"
+  },
+  "auto": []
+ },
+ {
+  "i": 77,
+  "id": "exposed_copper",
+  "name": "Exposed Copper",
+  "rarity": "mythic",
+  "block": "minecraft:waxed_exposed_copper",
+  "product": "minecraft:waxed_exposed_copper",
+  "productAmount": 1,
+  "hardness": 3,
+  "price": 0,
+  "ladderPrice": 644000,
+  "valuePerBreak": 640,
+  "legacy": true,
+  "next": "brown_glazed_terracotta",
+  "upgradeCost": 166000,
+  "delay": 160,
+  "drop": {
+   "block": "minecraft:waxed_exposed_copper",
+   "item": "minecraft:waxed_exposed_copper",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 640,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 2
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 2
+  },
+  "block_json": {
+   "secs": 3,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:stone_tier_destructible"
+   ],
+   "map_color": "#ce8d83"
+  },
+  "lang": "Exposed Copper Generator",
+  "art": {
+   "block": "minecraft:waxed_exposed_copper",
+   "product": "minecraft:waxed_exposed_copper",
+   "kind": "block",
+   "source": "block:waxed_exposed_copper:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 32,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "brown_glazed_terracotta",
+   "legacy": false,
+   "price": 664000,
+   "vpb": 643,
+   "ratio": 1.005,
+   "priceRatio": 0.97,
+   "rarity": "mythic"
+  },
+  "auto": []
+ },
+ {
+  "i": 78,
+  "id": "smooth_quartz",
+  "name": "Smooth Quartz",
+  "rarity": "mythic",
+  "block": "minecraft:smooth_quartz",
+  "product": "minecraft:smooth_quartz",
+  "productAmount": 1,
+  "hardness": 2,
+  "price": 0,
+  "ladderPrice": 796000,
+  "valuePerBreak": 780,
+  "legacy": true,
+  "next": "emerald",
+  "upgradeCost": 205000,
+  "delay": 160,
+  "drop": {
+   "block": "minecraft:smooth_quartz",
+   "item": "minecraft:smooth_quartz",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 780,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 2,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#ede6e0"
+  },
+  "lang": "Smooth Quartz Generator",
+  "art": {
+   "block": "minecraft:smooth_quartz",
+   "product": "minecraft:smooth_quartz",
+   "kind": "block",
+   "source": "block:smooth_quartz:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 22,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "emerald",
+   "legacy": false,
+   "price": 821000,
+   "vpb": 784,
+   "ratio": 1.005,
+   "priceRatio": 0.97,
+   "rarity": "mythic"
+  },
+  "auto": []
+ },
+ {
+  "i": 79,
+  "id": "crying_obsidian",
+  "name": "Crying Obsidian",
+  "rarity": "secret",
+  "block": "minecraft:crying_obsidian",
+  "product": "minecraft:crying_obsidian",
+  "productAmount": 1,
+  "hardness": 50,
+  "price": 0,
+  "ladderPrice": 3870000,
+  "valuePerBreak": 19000,
+  "legacy": true,
+  "next": "portal",
+  "upgradeCost": 998000,
+  "delay": 1100,
+  "drop": {
+   "block": "minecraft:crying_obsidian",
+   "item": "minecraft:crying_obsidian",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 19000,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "block_json": {
+   "secs": 50,
+   "light": 10,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:diamond_tier_destructible"
+   ],
+   "map_color": "#4e049d"
+  },
+  "lang": "Crying Obsidian Generator",
+  "art": {
+   "block": "minecraft:crying_obsidian",
+   "product": "minecraft:crying_obsidian",
+   "kind": "block",
+   "source": "block:crying_obsidian:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 33,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "portal",
+   "legacy": false,
+   "price": 3990000,
+   "vpb": 19000,
+   "ratio": 1,
+   "priceRatio": 0.97,
+   "rarity": "secret"
+  },
+  "auto": [
+   "item shared with portal"
+  ]
+ },
+ {
+  "i": 80,
+  "id": "weathered_copper",
+  "name": "Weathered Copper",
+  "rarity": "mythic",
+  "block": "minecraft:waxed_weathered_copper",
+  "product": "minecraft:waxed_weathered_copper",
+  "productAmount": 1,
+  "hardness": 3,
+  "price": 0,
+  "ladderPrice": 1120000,
+  "valuePerBreak": 1060,
+  "legacy": true,
+  "next": "flower_pot",
+  "upgradeCost": 288000,
+  "delay": 160,
+  "drop": {
+   "block": "minecraft:waxed_weathered_copper",
+   "item": "minecraft:waxed_weathered_copper",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 1060,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 2
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 2
+  },
+  "block_json": {
+   "secs": 3,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:stone_tier_destructible"
+   ],
+   "map_color": "#6c996e"
+  },
+  "lang": "Weathered Copper Generator",
+  "art": {
+   "block": "minecraft:waxed_weathered_copper",
+   "product": "minecraft:waxed_weathered_copper",
+   "kind": "block",
+   "source": "block:waxed_weathered_copper:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 30,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "flower_pot",
+   "legacy": false,
+   "price": 1150000,
+   "vpb": 1080,
+   "ratio": 1.019,
+   "priceRatio": 0.974,
+   "rarity": "mythic"
+  },
+  "auto": []
+ },
+ {
+  "i": 81,
+  "id": "netherite",
+  "name": "Ancient Debris",
+  "rarity": "mythic",
+  "block": "minecraft:ancient_debris",
+  "product": "minecraft:ancient_debris",
+  "productAmount": 1,
+  "hardness": 30,
+  "price": 0,
+  "ladderPrice": 1310000,
+  "valuePerBreak": 4100,
+  "legacy": true,
+  "next": "infested_stone",
+  "upgradeCost": 338000,
+  "delay": 528,
+  "drop": {
+   "block": "minecraft:ancient_debris",
+   "item": "minecraft:ancient_debris",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 4100,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "block_json": {
+   "secs": 30,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:diamond_tier_destructible"
+   ],
+   "map_color": "#5f423a"
+  },
+  "lang": "Ancient Debris Generator",
+  "art": {
+   "block": "minecraft:ancient_debris",
+   "product": "minecraft:ancient_debris",
+   "kind": "block",
+   "source": "block:ancient_debris:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 32,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "infested_stone",
+   "legacy": false,
+   "price": 1350000,
+   "vpb": 1250,
+   "ratio": 0.305,
+   "priceRatio": 0.97,
+   "rarity": "mythic"
+  },
+  "auto": [
+   "next value ratio 0.305"
+  ]
+ },
+ {
+  "i": 82,
+  "id": "oxidized_copper",
+  "name": "Oxidized Copper",
+  "rarity": "secret",
+  "block": "minecraft:waxed_oxidized_copper",
+  "product": "minecraft:waxed_oxidized_copper",
+  "productAmount": 1,
+  "hardness": 3,
+  "price": 0,
+  "ladderPrice": 1490000,
+  "valuePerBreak": 1390,
+  "legacy": true,
+  "next": "infested_chiseled_stone_bricks",
+  "upgradeCost": 385000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:waxed_oxidized_copper",
+   "item": "minecraft:waxed_oxidized_copper",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 1390,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 2
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 2
+  },
+  "block_json": {
+   "secs": 3,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:stone_tier_destructible"
+   ],
+   "map_color": "#59b394"
+  },
+  "lang": "Oxidized Copper Generator",
+  "art": {
+   "block": "minecraft:waxed_oxidized_copper",
+   "product": "minecraft:waxed_oxidized_copper",
+   "kind": "block",
+   "source": "block:waxed_oxidized_copper:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 27,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "infested_chiseled_stone_bricks",
+   "legacy": false,
+   "price": 1540000,
+   "vpb": 1420,
+   "ratio": 1.022,
+   "priceRatio": 0.968,
+   "rarity": "secret"
+  },
+  "auto": []
+ },
+ {
+  "i": 83,
+  "id": "oxidized_cut_copper",
+  "name": "Cut Oxidized Copper",
+  "rarity": "secret",
+  "block": "minecraft:waxed_oxidized_cut_copper",
+  "product": "minecraft:waxed_oxidized_cut_copper",
+  "productAmount": 1,
+  "hardness": 3,
+  "price": 0,
+  "ladderPrice": 1620000,
+  "valuePerBreak": 1520,
+  "legacy": true,
+  "next": "magenta_shulker_box",
+  "upgradeCost": 418000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:waxed_oxidized_cut_copper",
+   "item": "minecraft:waxed_oxidized_cut_copper",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 1520,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 2
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 2
+  },
+  "block_json": {
+   "secs": 3,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:stone_tier_destructible"
+   ],
+   "map_color": "#66be9a"
+  },
+  "lang": "Cut Oxidized Copper Generator",
+  "art": {
+   "block": "minecraft:waxed_oxidized_cut_copper",
+   "product": "minecraft:waxed_oxidized_cut_copper",
+   "kind": "block",
+   "source": "block:waxed_oxidized_cut_copper:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 31,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "magenta_shulker_box",
+   "legacy": false,
+   "price": 1670000,
+   "vpb": 1530,
+   "ratio": 1.007,
+   "priceRatio": 0.97,
+   "rarity": "secret"
+  },
+  "auto": []
+ },
+ {
+  "i": 84,
+  "id": "copper_grate",
+  "name": "Copper Grate",
+  "rarity": "secret",
+  "block": "minecraft:waxed_oxidized_copper_grate",
+  "product": "minecraft:waxed_oxidized_copper_grate",
+  "productAmount": 1,
+  "hardness": 3,
+  "price": 0,
+  "ladderPrice": 1790000,
+  "valuePerBreak": 1680,
+  "legacy": true,
+  "next": "pink_shulker_box",
+  "upgradeCost": 463000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:waxed_oxidized_copper_grate",
+   "item": "minecraft:waxed_oxidized_copper_grate",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 1680,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 2
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 2
+  },
+  "block_json": {
+   "secs": 3,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:stone_tier_destructible"
+   ],
+   "map_color": "#5ab394"
+  },
+  "lang": "Copper Grate Generator",
+  "art": {
+   "block": "minecraft:waxed_oxidized_copper_grate",
+   "product": "minecraft:waxed_oxidized_copper_grate",
+   "kind": "block",
+   "source": "face:up|kind:block"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 28,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "pink_shulker_box",
+   "legacy": false,
+   "price": 1850000,
+   "vpb": 1690,
+   "ratio": 1.006,
+   "priceRatio": 0.968,
+   "rarity": "secret"
+  },
+  "auto": []
+ },
+ {
+  "i": 85,
+  "id": "crimson_hyphae",
+  "name": "Crimson Hyphae",
+  "rarity": "secret",
+  "block": "minecraft:crimson_hyphae",
+  "product": "minecraft:crimson_hyphae",
+  "productAmount": 1,
+  "hardness": 2,
+  "price": 0,
+  "ladderPrice": 1950000,
+  "valuePerBreak": 1780,
+  "legacy": true,
+  "next": "cyan_shulker_box",
+  "upgradeCost": 503000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:crimson_hyphae",
+   "item": "minecraft:crimson_hyphae",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 1780,
+  "tool": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 2,
+   "light": 0,
+   "tags": [
+    "minecraft:is_axe_item_destructible"
+   ],
+   "map_color": "#6b120e"
+  },
+  "lang": "Crimson Hyphae Generator",
+  "art": {
+   "block": "minecraft:crimson_hyphae",
+   "product": "minecraft:crimson_hyphae",
+   "kind": "block",
+   "source": "block:crimson_hyphae:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 35,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "cyan_shulker_box",
+   "legacy": false,
+   "price": 2010000,
+   "vpb": 1820,
+   "ratio": 1.022,
+   "priceRatio": 0.97,
+   "rarity": "secret"
+  },
+  "auto": []
+ },
+ {
+  "i": 86,
+  "id": "warped_hyphae",
+  "name": "Warped Hyphae",
+  "rarity": "secret",
+  "block": "minecraft:warped_hyphae",
+  "product": "minecraft:warped_hyphae",
+  "productAmount": 1,
+  "hardness": 2,
+  "price": 0,
+  "ladderPrice": 2110000,
+  "valuePerBreak": 1940,
+  "legacy": true,
+  "next": "brown_shulker_box",
+  "upgradeCost": 545000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:warped_hyphae",
+   "item": "minecraft:warped_hyphae",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 1940,
+  "tool": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 2,
+   "light": 0,
+   "tags": [
+    "minecraft:is_axe_item_destructible"
+   ],
+   "map_color": "#146e62"
+  },
+  "lang": "Warped Hyphae Generator",
+  "art": {
+   "block": "minecraft:warped_hyphae",
+   "product": "minecraft:warped_hyphae",
+   "kind": "block",
+   "source": "block:warped_hyphae:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 35,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "brown_shulker_box",
+   "legacy": false,
+   "price": 2180000,
+   "vpb": 1950,
+   "ratio": 1.005,
+   "priceRatio": 0.968,
+   "rarity": "secret"
+  },
+  "auto": []
+ },
+ {
+  "i": 87,
+  "id": "tinted_glass",
+  "name": "Tinted Glass",
+  "rarity": "secret",
+  "block": "minecraft:tinted_glass",
+  "product": "minecraft:tinted_glass",
+  "productAmount": 1,
+  "hardness": 0.3,
+  "price": 0,
+  "ladderPrice": 2340000,
+  "valuePerBreak": 2140,
+  "legacy": true,
+  "next": "diamond_dropper",
+  "upgradeCost": 603000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:tinted_glass",
+   "item": "minecraft:tinted_glass",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 2140,
+  "block_json": {
+   "secs": 0.3,
+   "light": 0,
+   "tags": [],
+   "map_color": "#2f2234"
+  },
+  "lang": "Tinted Glass Generator",
+  "art": {
+   "block": "minecraft:tinted_glass",
+   "product": "minecraft:tinted_glass",
+   "kind": "glass",
+   "source": "block:tinted_glass:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 16,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "diamond_dropper",
+   "legacy": false,
+   "price": 2410000,
+   "vpb": 2160,
+   "ratio": 1.009,
+   "priceRatio": 0.971,
+   "rarity": "secret"
+  },
+  "auto": []
+ },
+ {
+  "i": 88,
+  "id": "resin",
+  "name": "Resin",
+  "rarity": "secret",
+  "block": "minecraft:resin_block",
+  "product": "minecraft:resin_block",
+  "productAmount": 1,
+  "hardness": 0,
+  "price": 0,
+  "ladderPrice": 2540000,
+  "valuePerBreak": 2310,
+  "legacy": true,
+  "next": "wall_banner",
+  "upgradeCost": 655000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:resin_block",
+   "item": "minecraft:resin_block",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 2310,
+  "block_json": {
+   "secs": 0,
+   "light": 0,
+   "tags": [],
+   "map_color": "#d96319"
+  },
+  "lang": "Resin Generator",
+  "art": {
+   "block": "minecraft:resin_block",
+   "product": "minecraft:resin_block",
+   "kind": "block",
+   "source": "block:resin_block:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 30,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "wall_banner",
+   "legacy": false,
+   "price": 2620000,
+   "vpb": 2320,
+   "ratio": 1.004,
+   "priceRatio": 0.969,
+   "rarity": "secret"
+  },
+  "auto": []
+ },
+ {
+  "i": 89,
+  "id": "resin_bricks",
+  "name": "Chiseled Resin",
+  "rarity": "secret",
+  "block": "minecraft:chiseled_resin_bricks",
+  "product": "minecraft:chiseled_resin_bricks",
+  "productAmount": 1,
+  "hardness": 1.5,
+  "price": 0,
+  "ladderPrice": 2820000,
+  "valuePerBreak": 2550,
+  "legacy": true,
+  "next": "beacon",
+  "upgradeCost": 728000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:chiseled_resin_bricks",
+   "item": "minecraft:chiseled_resin_bricks",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 2550,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 1.5,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#c95419"
+  },
+  "lang": "Chiseled Resin Generator",
+  "art": {
+   "block": "minecraft:chiseled_resin_bricks",
+   "product": "minecraft:chiseled_resin_bricks",
+   "kind": "block",
+   "source": "block:chiseled_resin_bricks:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 31,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "beacon",
+   "legacy": false,
+   "price": 2910000,
+   "vpb": 2560,
+   "ratio": 1.004,
+   "priceRatio": 0.969,
+   "rarity": "secret"
+  },
+  "auto": []
+ },
+ {
+  "i": 90,
+  "id": "chiseled_copper",
+  "name": "Chiseled Copper",
+  "rarity": "secret",
+  "block": "minecraft:waxed_oxidized_chiseled_copper",
+  "product": "minecraft:waxed_oxidized_chiseled_copper",
+  "productAmount": 1,
+  "hardness": 3,
+  "price": 0,
+  "ladderPrice": 3140000,
+  "valuePerBreak": 2820,
+  "legacy": true,
+  "next": "obsidian",
+  "upgradeCost": 810000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:waxed_oxidized_chiseled_copper",
+   "item": "minecraft:waxed_oxidized_chiseled_copper",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 2820,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 2
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 2
+  },
+  "block_json": {
+   "secs": 3,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:stone_tier_destructible"
+   ],
+   "map_color": "#60b896"
+  },
+  "lang": "Chiseled Copper Generator",
+  "art": {
+   "block": "minecraft:waxed_oxidized_chiseled_copper",
+   "product": "minecraft:waxed_oxidized_chiseled_copper",
+   "kind": "block",
+   "source": "block:waxed_oxidized_chiseled_copper:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 23,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "obsidian",
+   "legacy": false,
+   "price": 3240000,
+   "vpb": 15600,
+   "ratio": 5.532,
+   "priceRatio": 0.969,
+   "rarity": "secret"
+  },
+  "auto": [
+   "next value ratio 5.532"
+  ]
+ },
+ {
+  "i": 91,
+  "id": "conduit",
+  "name": "Conduit",
+  "rarity": "secret",
+  "block": "minecraft:conduit",
+  "product": "minecraft:conduit",
+  "productAmount": 1,
+  "hardness": 3,
+  "price": 0,
+  "ladderPrice": 3400000,
+  "valuePerBreak": 3030,
+  "legacy": true,
+  "next": "end_portal_frame",
+  "upgradeCost": 878000,
+  "delay": 200,
+  "drop": {
+   "block": "minecraft:conduit",
+   "item": "minecraft:conduit",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 3030,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 3,
+   "light": 15,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#24647a"
+  },
+  "lang": "Conduit Generator",
+  "art": {
+   "block": "minecraft:conduit",
+   "product": "minecraft:conduit",
+   "kind": "sprite",
+   "source": "file:textures/blocks/conduit_open@0,0,8,8|kind:sprite"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 26,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "end_portal_frame",
+   "legacy": false,
+   "price": 3510000,
+   "vpb": 16800,
+   "ratio": 5.545,
+   "priceRatio": 0.969,
+   "rarity": "secret"
+  },
+  "auto": [
+   "next value ratio 5.545"
+  ]
+ },
+ {
+  "i": 92,
+  "id": "heavy_core",
+  "name": "Heavy Core",
+  "rarity": "secret",
+  "block": "minecraft:heavy_core",
+  "product": "minecraft:heavy_core",
+  "productAmount": 1,
+  "hardness": 10,
+  "price": 0,
+  "ladderPrice": 3780000,
+  "valuePerBreak": 3690,
+  "legacy": true,
+  "next": "structure_block",
+  "upgradeCost": 975000,
+  "delay": 220,
+  "drop": {
+   "block": "minecraft:heavy_core",
+   "item": "minecraft:heavy_core",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 3690,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "block_json": {
+   "secs": 10,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible"
+   ],
+   "map_color": "#5b6069"
+  },
+  "lang": "Heavy Core Generator",
+  "art": {
+   "block": "minecraft:heavy_core",
+   "product": "minecraft:heavy_core",
+   "kind": "block",
+   "source": "file:textures/blocks/heavy_core@0,8,8,8|kind:block"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 27,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "structure_block",
+   "legacy": false,
+   "price": 3900000,
+   "vpb": 18500,
+   "ratio": 5.014,
+   "priceRatio": 0.969,
+   "rarity": "secret"
+  },
+  "auto": [
+   "next value ratio 5.014"
+  ]
+ },
+ {
+  "i": 93,
+  "id": "netherite_block",
+  "name": "Netherite Block",
+  "rarity": "secret",
+  "block": "minecraft:netherite_block",
+  "product": "minecraft:netherite_block",
+  "productAmount": 1,
+  "hardness": 50,
+  "price": 0,
+  "ladderPrice": 4180000,
+  "valuePerBreak": 29500,
+  "legacy": true,
+  "next": "water",
+  "upgradeCost": 1080000,
+  "delay": 1100,
+  "drop": {
+   "block": "minecraft:netherite_block",
+   "item": "minecraft:netherite_block",
+   "min": 1,
+   "max": 1
+  },
+  "itemPrice": 29500,
+  "tool": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 4
+  },
+  "block_json": {
+   "secs": 50,
+   "light": 0,
+   "tags": [
+    "minecraft:is_pickaxe_item_destructible",
+    "minecraft:diamond_tier_destructible"
+   ],
+   "map_color": "#433d40"
+  },
+  "lang": "Netherite Block Generator",
+  "art": {
+   "block": "minecraft:netherite_block",
+   "product": "minecraft:netherite_block",
+   "kind": "block",
+   "source": "block:netherite_block:up"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "magenta": 0,
+   "transparent": 0,
+   "colours": 24,
+   "sameAs": []
+  },
+  "nextInfo": {
+   "id": "water",
+   "legacy": false,
+   "price": 4310000,
+   "vpb": 29600,
+   "ratio": 1.003,
+   "priceRatio": 0.97,
+   "rarity": "secret"
+  },
+  "auto": []
+ }
+]

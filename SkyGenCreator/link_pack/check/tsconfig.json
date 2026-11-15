@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "allowJs": true, "checkJs": true, "noEmit": true,
+    "target": "ES2022", "module": "ES2022", "moduleResolution": "bundler",
+    "strict": false, "skipLibCheck": true, "types": [], "lib": ["ES2022"],
+    "paths": {
+      "@minecraft/server": ["./node_modules/@minecraft/server"],
+      "@minecraft/server-net": ["./node_modules/@minecraft/server-net"],
+      "@minecraft/server-admin": ["./node_modules/@minecraft/server-admin"],
+      "@minecraft/common": ["./node_modules/@minecraft/common"],
+      "@minecraft/vanilla-data": ["./node_modules/@minecraft/vanilla-data"]
+    }
+  },
+  "include": ["../scripts/**/*.js", "./bedrock-globals.d.ts"]
+}

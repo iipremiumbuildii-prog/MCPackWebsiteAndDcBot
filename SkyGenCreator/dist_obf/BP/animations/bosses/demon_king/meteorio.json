@@ -1,0 +1,1 @@
+{"format_version":"1.10.0","animations":{"animation.meteorio":{"loop":false,"animation_length":1.5,"timeline":{"1":["/particle tnt:fumaca_4","/particle tnt:fumaca_5","/playsound random.explode @a[x=~,y=~,z=~,r=15]","/damage @a[r=2] 20"]}}}}

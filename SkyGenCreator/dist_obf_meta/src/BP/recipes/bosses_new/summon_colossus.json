@@ -1,0 +1,40 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "sg:summon_colossus"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "EDE",
+      "OMO",
+      "OIO"
+    ],
+    "key": {
+      "E": {
+        "item": "minecraft:emerald"
+      },
+      "D": {
+        "item": "minecraft:diamond"
+      },
+      "O": {
+        "item": "minecraft:crying_obsidian"
+      },
+      "M": {
+        "item": "minecraft:magma"
+      },
+      "I": {
+        "item": "minecraft:iron_block"
+      }
+    },
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "result": {
+      "item": "sg:summon_colossus",
+      "count": 1
+    }
+  }
+}

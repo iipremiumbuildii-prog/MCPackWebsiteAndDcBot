@@ -1,0 +1,2362 @@
+[
+ {
+  "fn": "AcaciaDoorBlock",
+  "usg": "skygenhub:generator_acaciadoorblockv4",
+  "allIds": [
+   "skygenhub:generator_acaciadoorblockv4"
+  ],
+  "command": "setblock ~~1~ acacia_door",
+  "lang": "Generator AcaciaDoorBlock",
+  "inGive": true
+ },
+ {
+  "fn": "AcaciaFence",
+  "usg": "skygenhub:generator_acaciafencev4",
+  "allIds": [
+   "skygenhub:generator_acaciafencev4"
+  ],
+  "command": "setblock ~~1~ acacia_fence",
+  "lang": "Generator AcaciaFence",
+  "inGive": true
+ },
+ {
+  "fn": "AcaciaFenceGate",
+  "usg": "skygenhub:generator_acaciafencegatev4",
+  "allIds": [
+   "skygenhub:generator_acaciafencegatev4"
+  ],
+  "command": "setblock ~~1~ acacia_fence_gate",
+  "lang": "Generator AcaciaFenceGate",
+  "inGive": true
+ },
+ {
+  "fn": "AcaciaLeaves",
+  "usg": "skygenhub:generator_acacialeavesv4",
+  "allIds": [
+   "skygenhub:generator_acacialeavesv4"
+  ],
+  "command": "setblock ~~1~ leaves2",
+  "lang": "Generator AcaciaLeaves",
+  "inGive": true
+ },
+ {
+  "fn": "AcaciaSapling",
+  "usg": "skygenhub:generator_acaciasaplingv4",
+  "allIds": [
+   "skygenhub:generator_acaciasaplingv4"
+  ],
+  "command": "setblock ~~1~ sapling 4",
+  "lang": "Generator AcaciaSapling",
+  "inGive": true
+ },
+ {
+  "fn": "AcaciaWood",
+  "usg": "skygenhub:generator_acaciawoodv4",
+  "allIds": [
+   "skygenhub:generator_acaciawoodv4"
+  ],
+  "command": "setblock ~~1~ wood 4",
+  "lang": "Generator AcaciaWood",
+  "inGive": true
+ },
+ {
+  "fn": "AcaciaWoodPlank",
+  "usg": "skygenhub:generator_acaciawoodplankv4",
+  "allIds": [
+   "skygenhub:generator_acaciawoodplankv4"
+  ],
+  "command": "setblock ~~1~ planks 4",
+  "lang": "Generator AcaciaWoodPlank",
+  "inGive": true
+ },
+ {
+  "fn": "AcaciaWoodSlab",
+  "usg": "skygenhub:generator_acaciawoodslabv4",
+  "allIds": [
+   "skygenhub:generator_acaciawoodslabv4"
+  ],
+  "command": "setblock ~~1~ wooden_slab 4",
+  "lang": "Generator AcaciaWoodSlab",
+  "inGive": true
+ },
+ {
+  "fn": "AcaciaWoodStairs",
+  "usg": "skygenhub:generator_acaciawoodstairsv4",
+  "allIds": [
+   "skygenhub:generator_acaciawoodstairsv4"
+  ],
+  "command": "setblock ~~1~ acacia_stairs",
+  "lang": "Generator AcaciaWoodStairs",
+  "inGive": true
+ },
+ {
+  "fn": "ActivatorRail",
+  "usg": "skygenhub:generator_activatorrailv4",
+  "allIds": [
+   "skygenhub:generator_activatorrailv4"
+  ],
+  "command": "setblock ~~1~ activator_rail",
+  "lang": "Generator ActivatorRail",
+  "inGive": true
+ },
+ {
+  "fn": "Air",
+  "usg": "skygenhub:generator_airv4",
+  "allIds": [
+   "skygenhub:generator_airv4"
+  ],
+  "command": "setblock ~~1~ air",
+  "lang": "Generator Air",
+  "inGive": true
+ },
+ {
+  "fn": "Allium",
+  "usg": "skygenhub:generator_alliumv4",
+  "allIds": [
+   "skygenhub:generator_alliumv4"
+  ],
+  "command": "setblock ~~1~ red_flower 2",
+  "lang": "Generator Allium",
+  "inGive": true
+ },
+ {
+  "fn": "Andesite",
+  "usg": "skygenhub:generator_andesitev4",
+  "allIds": [
+   "skygenhub:generator_andesitev4"
+  ],
+  "command": "setblock ~~1~ stone 5",
+  "lang": "Generator Andesite",
+  "inGive": true
+ },
+ {
+  "fn": "Anvil",
+  "usg": "skygenhub:generator_anvilv4",
+  "allIds": [
+   "skygenhub:generator_anvilv4"
+  ],
+  "command": "setblock ~~1~ anvil",
+  "lang": "Generator Anvil",
+  "inGive": true
+ },
+ {
+  "fn": "AzureBluet",
+  "usg": "skygenhub:generator_azurebluetv4",
+  "allIds": [
+   "skygenhub:generator_azurebluetv4"
+  ],
+  "command": "setblock ~~1~ red_flower 3",
+  "lang": "Generator AzureBluet",
+  "inGive": true
+ },
+ {
+  "fn": "Barrier",
+  "usg": "skygenhub:generator_barrierv4",
+  "allIds": [
+   "skygenhub:generator_barrierv4"
+  ],
+  "command": "setblock ~~1~ barrier",
+  "lang": "Generator Barrier",
+  "inGive": true
+ },
+ {
+  "fn": "Beacon",
+  "usg": "skygenhub:generator_beaconv4",
+  "allIds": [
+   "skygenhub:generator_beaconv4"
+  ],
+  "command": "setblock ~~1~ beacon",
+  "lang": "Generator Beacon",
+  "inGive": true
+ },
+ {
+  "fn": "Bed",
+  "usg": "skygenhub:generator_bedv4",
+  "allIds": [
+   "skygenhub:generator_bedv4"
+  ],
+  "command": "setblock ~~1~ bed",
+  "lang": "Generator Bed",
+  "inGive": true
+ },
+ {
+  "fn": "Bedrock",
+  "usg": "skygenhub:generator_bedrockv4",
+  "allIds": [
+   "skygenhub:generator_bedrockv4"
+  ],
+  "command": "setblock ~~1~ bedrock",
+  "lang": "Generator Bedrock",
+  "inGive": true
+ },
+ {
+  "fn": "BeetrootBlock",
+  "usg": "skygenhub:generator_beetrootblockv4",
+  "allIds": [
+   "skygenhub:generator_beetrootblockv4"
+  ],
+  "command": "setblock ~~1~ beetroot",
+  "lang": "Generator BeetrootBlock",
+  "inGive": true
+ },
+ {
+  "fn": "BirchDoorBlock",
+  "usg": "skygenhub:generator_birchdoorblockv4",
+  "allIds": [
+   "skygenhub:generator_birchdoorblockv4"
+  ],
+  "command": "setblock ~~1~ birch_door",
+  "lang": "Generator BirchDoorBlock",
+  "inGive": true
+ },
+ {
+  "fn": "BirchFence",
+  "usg": "skygenhub:generator_birchfencev4",
+  "allIds": [
+   "skygenhub:generator_birchfencev4"
+  ],
+  "command": "setblock ~~1~ birch_fence",
+  "lang": "Generator BirchFence",
+  "inGive": true
+ },
+ {
+  "fn": "BirchFenceGate",
+  "usg": "skygenhub:generator_birchfencegatev4",
+  "allIds": [
+   "skygenhub:generator_birchfencegatev4"
+  ],
+  "command": "setblock ~~1~ birch_fence_gate",
+  "lang": "Generator BirchFenceGate",
+  "inGive": true
+ },
+ {
+  "fn": "BirchLeaves",
+  "usg": "skygenhub:generator_birchleavesv4",
+  "allIds": [
+   "skygenhub:generator_birchleavesv4"
+  ],
+  "command": "setblock ~~1~ leaves 2",
+  "lang": "Generator BirchLeaves",
+  "inGive": true
+ },
+ {
+  "fn": "BirchSapling",
+  "usg": "skygenhub:generator_birchsaplingv4",
+  "allIds": [
+   "skygenhub:generator_birchsaplingv4"
+  ],
+  "command": "setblock ~~1~ sapling 2",
+  "lang": "Generator BirchSapling",
+  "inGive": true
+ },
+ {
+  "fn": "BirchWood",
+  "usg": "skygenhub:generator_birchwoodv4",
+  "allIds": [
+   "skygenhub:generator_birchwoodv4"
+  ],
+  "command": "setblock ~~1~ wood 2",
+  "lang": "Generator BirchWood",
+  "inGive": true
+ },
+ {
+  "fn": "BirchWoodPlank",
+  "usg": "skygenhub:generator_birchwoodplankv4",
+  "allIds": [
+   "skygenhub:generator_birchwoodplankv4"
+  ],
+  "command": "setblock ~~1~ planks 2",
+  "lang": "Generator BirchWoodPlank",
+  "inGive": true
+ },
+ {
+  "fn": "BirchWoodSlab",
+  "usg": "skygenhub:generator_birchwoodslabv4",
+  "allIds": [
+   "skygenhub:generator_birchwoodslabv4"
+  ],
+  "command": "setblock ~~1~ wooden_slab 2",
+  "lang": "Generator BirchWoodSlab",
+  "inGive": true
+ },
+ {
+  "fn": "BirchWoodStairs",
+  "usg": "skygenhub:generator_birchwoodstairsv4",
+  "allIds": [
+   "skygenhub:generator_birchwoodstairsv4"
+  ],
+  "command": "setblock ~~1~ birch_stairs",
+  "lang": "Generator BirchWoodStairs",
+  "inGive": true
+ },
+ {
+  "fn": "BlackCarpet",
+  "usg": "skygenhub:generator_blackcarpetv4",
+  "allIds": [
+   "skygenhub:generator_blackcarpetv4"
+  ],
+  "command": "setblock ~~1~ black_carpet",
+  "lang": "Generator BlackCarpet",
+  "inGive": true
+ },
+ {
+  "fn": "BlackConcrete",
+  "usg": "skygenhub:generator_blackconcretev4",
+  "allIds": [
+   "skygenhub:generator_blackconcretev4"
+  ],
+  "command": "setblock ~~1~ black_concrete",
+  "lang": "Generator BlackConcrete",
+  "inGive": true
+ },
+ {
+  "fn": "BlackConcretepowder",
+  "usg": "skygenhub:generator_blackconcretepowderv4",
+  "allIds": [
+   "skygenhub:generator_blackconcretepowderv4"
+  ],
+  "command": "setblock ~~1~ concrete_powder 15",
+  "lang": "Generator BlackConcretePowder",
+  "inGive": true
+ },
+ {
+  "fn": "BlackGlazedTerracotta",
+  "usg": "skygenhub:generator_blackglazedterracottav4",
+  "allIds": [
+   "skygenhub:generator_blackglazedterracottav4"
+  ],
+  "command": "setblock ~~1~ black_glazed_terracotta",
+  "lang": "Generator BlackGlazedTerracotta",
+  "inGive": true
+ },
+ {
+  "fn": "BlackHardenedClay",
+  "usg": "skygenhub:generator_blackhardenedclayv4",
+  "allIds": [
+   "skygenhub:generator_blackhardenedclayv4"
+  ],
+  "command": "setblock ~~1~ stained_hardened_clay 15",
+  "lang": "Generator BlackHardenedClay",
+  "inGive": true
+ },
+ {
+  "fn": "BlackShulkerBlock",
+  "usg": "skygenhub:generator_blackshulkerblockv4",
+  "allIds": [
+   "skygenhub:generator_blackshulkerblockv4"
+  ],
+  "command": "setblock ~~1~ black_shulker_box",
+  "lang": "Generator BlackShulkerBlock",
+  "inGive": true
+ },
+ {
+  "fn": "BlackStainedGlass",
+  "usg": "skygenhub:generator_blackstainedglassv4",
+  "allIds": [
+   "skygenhub:generator_blackstainedglassv4"
+  ],
+  "command": "setblock ~~1~ stained_glass 15",
+  "lang": "Generator BlackStainedGlass",
+  "inGive": true
+ },
+ {
+  "fn": "BlackStainedGlassPane",
+  "usg": "skygenhub:generator_blackstainedglasspanev4",
+  "allIds": [
+   "skygenhub:generator_blackstainedglasspanev4"
+  ],
+  "command": "setblock ~~1~ stained_glass_pane 15",
+  "lang": "Generator BlackStainedGlassPane",
+  "inGive": true
+ },
+ {
+  "fn": "BlackWool",
+  "usg": "skygenhub:generator_blackwoolv4",
+  "allIds": [
+   "skygenhub:generator_blackwoolv4"
+  ],
+  "command": "setblock ~~1~ black_wool",
+  "lang": "Generator BlackWool",
+  "inGive": true
+ },
+ {
+  "fn": "BlockofCoal",
+  "usg": "skygenhub:generator_blockofcoalv4",
+  "allIds": [
+   "skygenhub:generator_blockofcoalv4"
+  ],
+  "command": "setblock ~~1~ coal_block",
+  "lang": "Generator BlockofCoal",
+  "inGive": true
+ },
+ {
+  "fn": "BlueCarpet",
+  "usg": "skygenhub:generator_bluecarpetv4",
+  "allIds": [
+   "skygenhub:generator_bluecarpetv4"
+  ],
+  "command": "setblock ~~1~ blue_carpet",
+  "lang": "Generator BlueCarpet",
+  "inGive": true
+ },
+ {
+  "fn": "BlueConcrete",
+  "usg": "skygenhub:generator_blueconcretev4",
+  "allIds": [
+   "skygenhub:generator_blueconcretev4"
+  ],
+  "command": "setblock ~~1~ blue_concrete",
+  "lang": "Generator BlueConcrete",
+  "inGive": true
+ },
+ {
+  "fn": "BlueConcretepowder",
+  "usg": "skygenhub:generator_blueconcretepowderv4",
+  "allIds": [
+   "skygenhub:generator_blueconcretepowderv4"
+  ],
+  "command": "setblock ~~1~ concrete_powder 11",
+  "lang": "Generator BlueConcretePowder",
+  "inGive": true
+ },
+ {
+  "fn": "BlueGlazedTerracotta",
+  "usg": "skygenhub:generator_blueglazedterracottav4",
+  "allIds": [
+   "skygenhub:generator_blueglazedterracottav4"
+  ],
+  "command": "setblock ~~1~ blue_glazed_terracotta",
+  "lang": "Generator BlueGlazedTerracotta",
+  "inGive": true
+ },
+ {
+  "fn": "BlueHardenedClay",
+  "usg": "skygenhub:generator_bluehardenedclayv4",
+  "allIds": [
+   "skygenhub:generator_bluehardenedclayv4"
+  ],
+  "command": "setblock ~~1~ stained_hardened_clay 11",
+  "lang": "Generator BlueHardenedClay",
+  "inGive": true
+ },
+ {
+  "fn": "BlueOrchid",
+  "usg": "skygenhub:generator_blueorchidv4",
+  "allIds": [
+   "skygenhub:generator_blueorchidv4"
+  ],
+  "command": "setblock ~~1~ red_flower 1",
+  "lang": "Generator BlueOrchid",
+  "inGive": true
+ },
+ {
+  "fn": "BlueShulkerBlock",
+  "usg": "skygenhub:generator_blueshulkerblockv4",
+  "allIds": [
+   "skygenhub:generator_blueshulkerblockv4"
+  ],
+  "command": "setblock ~~1~ blue_shulker_box",
+  "lang": "Generator BlueShulkerBlock",
+  "inGive": true
+ },
+ {
+  "fn": "BlueStainedGlass",
+  "usg": "skygenhub:generator_bluestainedglassv4",
+  "allIds": [
+   "skygenhub:generator_bluestainedglassv4"
+  ],
+  "command": "setblock ~~1~ stained_glass 11",
+  "lang": "Generator BlueStainedGlass",
+  "inGive": true
+ },
+ {
+  "fn": "BlueStainedGlassPane",
+  "usg": "skygenhub:generator_bluestainedglasspanev4",
+  "allIds": [
+   "skygenhub:generator_bluestainedglasspanev4"
+  ],
+  "command": "setblock ~~1~ stained_glass_pane 11",
+  "lang": "Generator BlueStainedGlassPane",
+  "inGive": true
+ },
+ {
+  "fn": "BlueWool",
+  "usg": "skygenhub:generator_bluewoolv4",
+  "allIds": [
+   "skygenhub:generator_bluewoolv4"
+  ],
+  "command": "setblock ~~1~ blue_wool",
+  "lang": "Generator BlueWool",
+  "inGive": true
+ },
+ {
+  "fn": "BoneBlock",
+  "usg": "skygenhub:generator_boneblockv4",
+  "allIds": [
+   "skygenhub:generator_boneblockv4"
+  ],
+  "command": "setblock ~~1~ bone_block",
+  "lang": "Generator BoneBlock",
+  "inGive": true
+ },
+ {
+  "fn": "Bookshelff",
+  "usg": "skygenhub:generator_bookshelffv4",
+  "allIds": [
+   "skygenhub:generator_bookshelffv4"
+  ],
+  "command": "setblock ~~1~ bookshelf",
+  "lang": "Generator Bookshelff",
+  "inGive": true
+ },
+ {
+  "fn": "BrewingStand",
+  "usg": "skygenhub:generator_brewingstandv4",
+  "allIds": [
+   "skygenhub:generator_brewingstandv4"
+  ],
+  "command": "setblock ~~1~ brewing_stand",
+  "lang": "Generator BrewingStand",
+  "inGive": true
+ },
+ {
+  "fn": "BrickSlab",
+  "usg": "skygenhub:generator_brickslabv4",
+  "allIds": [
+   "skygenhub:generator_brickslabv4"
+  ],
+  "command": "setblock ~~1~ stone_block_slab 4",
+  "lang": "Generator BrickSlab",
+  "inGive": true
+ },
+ {
+  "fn": "BrickStairs",
+  "usg": "skygenhub:generator_brickstairsv4",
+  "allIds": [
+   "skygenhub:generator_brickstairsv4"
+  ],
+  "command": "setblock ~~1~ brick_stairs",
+  "lang": "Generator BrickStairs",
+  "inGive": true
+ },
+ {
+  "fn": "Bricks",
+  "usg": "skygenhub:generator_bricksv4",
+  "allIds": [
+   "skygenhub:generator_bricksv4"
+  ],
+  "command": "setblock ~~1~ brick_block",
+  "lang": "Generator Bricks",
+  "inGive": true
+ },
+ {
+  "fn": "BrownCarpet",
+  "usg": "skygenhub:generator_browncarpetv4",
+  "allIds": [
+   "skygenhub:generator_browncarpetv4"
+  ],
+  "command": "setblock ~~1~ brown_carpet",
+  "lang": "Generator BrownCarpet",
+  "inGive": true
+ },
+ {
+  "fn": "BrownConcrete",
+  "usg": "skygenhub:generator_brownconcretev4",
+  "allIds": [
+   "skygenhub:generator_brownconcretev4"
+  ],
+  "command": "setblock ~~1~ brown_concrete",
+  "lang": "Generator BrownConcrete",
+  "inGive": true
+ },
+ {
+  "fn": "BrownConcretepowder",
+  "usg": "skygenhub:generator_brownconcretepowderv4",
+  "allIds": [
+   "skygenhub:generator_brownconcretepowderv4"
+  ],
+  "command": "setblock ~~1~ concrete_powder 12",
+  "lang": "Generator BrownConcretePowder",
+  "inGive": true
+ },
+ {
+  "fn": "BrownGlazedTerracotta",
+  "usg": "skygenhub:generator_brownglazedterracottav4",
+  "allIds": [
+   "skygenhub:generator_brownglazedterracottav4"
+  ],
+  "command": "setblock ~~1~ brown_glazed_terracotta",
+  "lang": "Generator BrownGlazedTerracotta",
+  "inGive": true
+ },
+ {
+  "fn": "BrownHardenedClay",
+  "usg": "skygenhub:generator_brownhardenedclayv4",
+  "allIds": [
+   "skygenhub:generator_brownhardenedclayv4"
+  ],
+  "command": "setblock ~~1~ stained_hardened_clay 12",
+  "lang": "Generator BrownHardenedClay",
+  "inGive": true
+ },
+ {
+  "fn": "BrownMushroom",
+  "usg": "skygenhub:generator_brownmushroomv4",
+  "allIds": [
+   "skygenhub:generator_brownmushroomv4"
+  ],
+  "command": "setblock ~~1~ brown_mushroom",
+  "lang": "Generator BrownMushroom",
+  "inGive": true
+ },
+ {
+  "fn": "BrownMushroomBlock",
+  "usg": "skygenhub:generator_brownmushroomblockv4",
+  "allIds": [
+   "skygenhub:generator_brownmushroomblockv4"
+  ],
+  "command": "setblock ~~1~ brown_mushroom_block",
+  "lang": "Generator BrownMushroomBlock",
+  "inGive": true
+ },
+ {
+  "fn": "BrownShulkerBlock",
+  "usg": "skygenhub:generator_brownshulkerblockv4",
+  "allIds": [
+   "skygenhub:generator_brownshulkerblockv4"
+  ],
+  "command": "setblock ~~1~ brown_shulker_box",
+  "lang": "Generator BrownShulkerBlock",
+  "inGive": true
+ },
+ {
+  "fn": "BrownStainedGlass",
+  "usg": "skygenhub:generator_brownstainedglassv4",
+  "allIds": [
+   "skygenhub:generator_brownstainedglassv4"
+  ],
+  "command": "setblock ~~1~ stained_glass 12",
+  "lang": "Generator BrownStainedGlass",
+  "inGive": true
+ },
+ {
+  "fn": "BrownStainedGlassPane",
+  "usg": "skygenhub:generator_brownstainedglasspanev4",
+  "allIds": [
+   "skygenhub:generator_brownstainedglasspanev4"
+  ],
+  "command": "setblock ~~1~ stained_glass_pane 12",
+  "lang": "Generator BrownStainedGlassPane",
+  "inGive": true
+ },
+ {
+  "fn": "BrownWool",
+  "usg": "skygenhub:generator_brownwoolv4",
+  "allIds": [
+   "skygenhub:generator_brownwoolv4"
+  ],
+  "command": "setblock ~~1~ brown_wool",
+  "lang": "Generator BrownWool",
+  "inGive": true
+ },
+ {
+  "fn": "Cactus",
+  "usg": "skygenhub:generator_cactusv4",
+  "allIds": [
+   "skygenhub:generator_cactusv4"
+  ],
+  "command": "setblock ~~1~ cactus",
+  "lang": "Generator Cactus",
+  "inGive": true
+ },
+ {
+  "fn": "CakeBlock",
+  "usg": "skygenhub:generator_cakeblockv4",
+  "allIds": [
+   "skygenhub:generator_cakeblockv4"
+  ],
+  "command": "setblock ~~1~ cake",
+  "lang": "Generator CakeBlock",
+  "inGive": true
+ },
+ {
+  "fn": "Carrots",
+  "usg": "skygenhub:generator_carrotsv4",
+  "allIds": [
+   "skygenhub:generator_carrotsv4"
+  ],
+  "command": "setblock ~~1~ carrots",
+  "lang": "Generator Carrots",
+  "inGive": true
+ },
+ {
+  "fn": "Cauldron",
+  "usg": "skygenhub:generator_cauldronv4",
+  "allIds": [
+   "skygenhub:generator_cauldronv4"
+  ],
+  "command": "setblock ~~1~ cauldron",
+  "lang": "Generator Cauldron",
+  "inGive": true
+ },
+ {
+  "fn": "ChainCommandBlock",
+  "usg": "skygenhub:generator_chaincommandblockv4",
+  "allIds": [
+   "skygenhub:generator_chaincommandblockv4"
+  ],
+  "command": "setblock ~~1~ chain_command_block",
+  "lang": "Generator ChainCommandBlock",
+  "inGive": true
+ },
+ {
+  "fn": "Chest",
+  "usg": "skygenhub:generator_chestv4",
+  "allIds": [
+   "skygenhub:generator_chestv4"
+  ],
+  "command": "setblock ~~1~ chest",
+  "lang": "Generator Chest",
+  "inGive": true
+ },
+ {
+  "fn": "ChiseledQuartzBlock",
+  "usg": "skygenhub:generator_chiseledquartzblockv4",
+  "allIds": [
+   "skygenhub:generator_chiseledquartzblockv4"
+  ],
+  "command": "setblock ~~1~ quartz_block 1",
+  "lang": "Generator ChiseledQuartzBlock",
+  "inGive": true
+ },
+ {
+  "fn": "ChiseledRedSandstone",
+  "usg": "skygenhub:generator_chiseledredsandstonev4",
+  "allIds": [
+   "skygenhub:generator_chiseledredsandstonev4"
+  ],
+  "command": "setblock ~~1~ red_sandstone 1",
+  "lang": "Generator ChiseledRedSandstone",
+  "inGive": true
+ },
+ {
+  "fn": "ChiseledSandstone",
+  "usg": "skygenhub:generator_chiseledsandstonev4",
+  "allIds": [
+   "skygenhub:generator_chiseledsandstonev4"
+  ],
+  "command": "setblock ~~1~ sandstone 1",
+  "lang": "Generator ChiseledSandstone",
+  "inGive": true
+ },
+ {
+  "fn": "ChiseledStoneBrickMonsterEgg",
+  "usg": "skygenhub:generator_chiseledstonebrickmonstereggv4",
+  "allIds": [
+   "skygenhub:generator_chiseledstonebrickmonstereggv4"
+  ],
+  "command": "setblock ~~1~ monster_egg 5",
+  "lang": "Generator ChiseledStoneBrickMonsterEgg",
+  "inGive": true
+ },
+ {
+  "fn": "ChiseledStoneBricks",
+  "usg": "skygenhub:generator_chiseledstonebricksv4",
+  "allIds": [
+   "skygenhub:generator_chiseledstonebricksv4"
+  ],
+  "command": "setblock ~~1~ stonebrick 3",
+  "lang": "Generator ChiseledStoneBricks",
+  "inGive": true
+ },
+ {
+  "fn": "ChorusFlower",
+  "usg": "skygenhub:generator_chorusflowerv4",
+  "allIds": [
+   "skygenhub:generator_chorusflowerv4"
+  ],
+  "command": "setblock ~~1~ chorus_flower",
+  "lang": "Generator ChorusFlower",
+  "inGive": true
+ },
+ {
+  "fn": "Clay",
+  "usg": "skygenhub:generator_clayv4",
+  "allIds": [
+   "skygenhub:generator_clayv4"
+  ],
+  "command": "setblock ~~1~ clay",
+  "lang": "Generator Clay",
+  "inGive": true
+ },
+ {
+  "fn": "CoalOre",
+  "usg": "skygenhub:generator_coalorev4",
+  "allIds": [
+   "skygenhub:generator_coalorev4"
+  ],
+  "command": "setblock ~~1~ coal_ore",
+  "lang": "Generator CoalOre",
+  "inGive": true
+ },
+ {
+  "fn": "CoarseDirt",
+  "usg": "skygenhub:generator_coarsedirtv4",
+  "allIds": [
+   "skygenhub:generator_coarsedirtv4"
+  ],
+  "command": "setblock ~~1~ dirt 1",
+  "lang": "Generator CoarseDirt",
+  "inGive": true
+ },
+ {
+  "fn": "CobbblestoneSlab",
+  "usg": "skygenhub:generator_cobbblestoneslabv4",
+  "allIds": [
+   "skygenhub:generator_cobbblestoneslabv4"
+  ],
+  "command": "setblock ~~1~ stone_block_slab 3",
+  "lang": "Generator CobbblestoneSlab",
+  "inGive": true
+ },
+ {
+  "fn": "Cobblestone",
+  "usg": "skygenhub:generator_cobblestonev4",
+  "allIds": [
+   "skygenhub:generator_cobblestonev4"
+  ],
+  "command": "setblock ~~1~ cobblestone",
+  "lang": "Generator Cobblestone",
+  "inGive": true
+ },
+ {
+  "fn": "CobblestoneMonsterEgg",
+  "usg": "skygenhub:generator_cobblestonemonstereggv4",
+  "allIds": [
+   "skygenhub:generator_cobblestonemonstereggv4"
+  ],
+  "command": "setblock ~~1~ monster_egg 1",
+  "lang": "Generator CobblestoneMonsterEgg",
+  "inGive": true
+ },
+ {
+  "fn": "CobblestoneWall",
+  "usg": "skygenhub:generator_cobblestonewallv4",
+  "allIds": [
+   "skygenhub:generator_cobblestonewallv4"
+  ],
+  "command": "setblock ~~1~ cobblestone_wall",
+  "lang": "Generator CobblestoneWall",
+  "inGive": true
+ },
+ {
+  "fn": "Cobweb",
+  "usg": "skygenhub:generator_cobwebv4",
+  "allIds": [
+   "skygenhub:generator_cobwebv4"
+  ],
+  "command": "setblock ~~1~ web",
+  "lang": "Generator Cobweb",
+  "inGive": true
+ },
+ {
+  "fn": "Cocoa",
+  "usg": "skygenhub:generator_cocoav4",
+  "allIds": [
+   "skygenhub:generator_cocoav4"
+  ],
+  "command": "setblock ~~1~ cocoa",
+  "lang": "Generator Cocoa",
+  "inGive": true
+ },
+ {
+  "fn": "CommandBlock",
+  "usg": "skygenhub:generator_commandblockv4",
+  "allIds": [
+   "skygenhub:generator_commandblockv4"
+  ],
+  "command": "setblock ~~1~ command_block",
+  "lang": "Generator CommandBlock",
+  "inGive": true
+ },
+ {
+  "fn": "CrackedStoneBrickMonsterEgg",
+  "usg": "skygenhub:generator_crackedstonebrickmonstereggv4",
+  "allIds": [
+   "skygenhub:generator_crackedstonebrickmonstereggv4"
+  ],
+  "command": "setblock ~~1~ monster_egg 4",
+  "lang": "Generator CrackedStoneBrickMonsterEgg",
+  "inGive": true
+ },
+ {
+  "fn": "CrackedStoneBricks",
+  "usg": "skygenhub:generator_crackedstonebricksv4",
+  "allIds": [
+   "skygenhub:generator_crackedstonebricksv4"
+  ],
+  "command": "setblock ~~1~ stonebrick 2",
+  "lang": "Generator CrackedStoneBricks",
+  "inGive": true
+ },
+ {
+  "fn": "CraftingTable",
+  "usg": "skygenhub:generator_craftingtablev4",
+  "allIds": [
+   "skygenhub:generator_craftingtablev4"
+  ],
+  "command": "setblock ~~1~ crafting_table",
+  "lang": "Generator CraftingTable",
+  "inGive": true
+ },
+ {
+  "fn": "CyanCarpet",
+  "usg": "skygenhub:generator_cyancarpetv4",
+  "allIds": [
+   "skygenhub:generator_cyancarpetv4"
+  ],
+  "command": "setblock ~~1~ cyan_carpet",
+  "lang": "Generator CyanCarpet",
+  "inGive": true
+ },
+ {
+  "fn": "CyanConcrete",
+  "usg": "skygenhub:generator_cyanconcretev4",
+  "allIds": [
+   "skygenhub:generator_cyanconcretev4"
+  ],
+  "command": "setblock ~~1~ cyan_concrete",
+  "lang": "Generator CyanConcrete",
+  "inGive": true
+ },
+ {
+  "fn": "CyanConcretepowder",
+  "usg": "skygenhub:generator_cyanconcretepowderv4",
+  "allIds": [
+   "skygenhub:generator_cyanconcretepowderv4"
+  ],
+  "command": "setblock ~~1~ concrete_powder 8",
+  "lang": "Generator CyanConcretePowder",
+  "inGive": true
+ },
+ {
+  "fn": "CyanGlazedTerracotta",
+  "usg": "skygenhub:generator_cyanglazedterracottav4",
+  "allIds": [
+   "skygenhub:generator_cyanglazedterracottav4"
+  ],
+  "command": "setblock ~~1~ cyan_glazed_terracotta",
+  "lang": "Generator CyanGlazedTerracotta",
+  "inGive": true
+ },
+ {
+  "fn": "CyanHardenedClay",
+  "usg": "skygenhub:generator_cyanhardenedclayv4",
+  "allIds": [
+   "skygenhub:generator_cyanhardenedclayv4"
+  ],
+  "command": "setblock ~~1~ stained_hardened_clay 9",
+  "lang": "Generator CyanHardenedClay",
+  "inGive": true
+ },
+ {
+  "fn": "CyanShulkerBlock",
+  "usg": "skygenhub:generator_cyanshulkerblockv4",
+  "allIds": [
+   "skygenhub:generator_cyanshulkerblockv4"
+  ],
+  "command": "setblock ~~1~ cyan_shulker_box",
+  "lang": "Generator CyanShulkerBlock",
+  "inGive": true
+ },
+ {
+  "fn": "CyanStainedGlass",
+  "usg": "skygenhub:generator_cyanstainedglassv4",
+  "allIds": [
+   "skygenhub:generator_cyanstainedglassv4"
+  ],
+  "command": "setblock ~~1~ stained_glass 9",
+  "lang": "Generator CyanStainedGlass",
+  "inGive": true
+ },
+ {
+  "fn": "CyanStainedGlassPane",
+  "usg": "skygenhub:generator_cyanstainedglasspanev4",
+  "allIds": [
+   "skygenhub:generator_cyanstainedglasspanev4"
+  ],
+  "command": "setblock ~~1~ stained_glass_pane 9",
+  "lang": "Generator CyanStainedGlassPane",
+  "inGive": true
+ },
+ {
+  "fn": "CyanWool",
+  "usg": "skygenhub:generator_cyanwoolv4",
+  "allIds": [
+   "skygenhub:generator_cyanwoolv4"
+  ],
+  "command": "setblock ~~1~ cyan_wool",
+  "lang": "Generator CyanWool",
+  "inGive": true
+ },
+ {
+  "fn": "Dandelion",
+  "usg": "skygenhub:generator_dandelionv4",
+  "allIds": [
+   "skygenhub:generator_dandelionv4"
+  ],
+  "command": "setblock ~~1~ yellow_flower",
+  "lang": "Generator Dandelion",
+  "inGive": true
+ },
+ {
+  "fn": "DarkOakDoorBlock",
+  "usg": "skygenhub:generator_darkoakdoorblockv4",
+  "allIds": [
+   "skygenhub:generator_darkoakdoorblockv4"
+  ],
+  "command": "setblock ~~1~ dark_oak_door",
+  "lang": "Generator DarkOakDoorBlock",
+  "inGive": true
+ },
+ {
+  "fn": "DarkOakFence",
+  "usg": "skygenhub:generator_darkoakfencev4",
+  "allIds": [
+   "skygenhub:generator_darkoakfencev4"
+  ],
+  "command": "setblock ~~1~ dark_oak_fence",
+  "lang": "Generator DarkOakFence",
+  "inGive": true
+ },
+ {
+  "fn": "DarkOakFenceGate",
+  "usg": "skygenhub:generator_darkoakfencegatev4",
+  "allIds": [
+   "skygenhub:generator_darkoakfencegatev4"
+  ],
+  "command": "setblock ~~1~ dark_oak_fence_gate",
+  "lang": "Generator DarkOakFenceGate",
+  "inGive": true
+ },
+ {
+  "fn": "DarkOakLeaves",
+  "usg": "skygenhub:generator_darkoakleavesv4",
+  "allIds": [
+   "skygenhub:generator_darkoakleavesv4"
+  ],
+  "command": "setblock ~~1~ leaves2 1",
+  "lang": "Generator DarkOakLeaves",
+  "inGive": true
+ },
+ {
+  "fn": "DarkOakSapling",
+  "usg": "skygenhub:generator_darkoaksaplingv4",
+  "allIds": [
+   "skygenhub:generator_darkoaksaplingv4"
+  ],
+  "command": "setblock ~~1~ sapling 5",
+  "lang": "Generator DarkOakSapling",
+  "inGive": true
+ },
+ {
+  "fn": "DarkOakStairs",
+  "usg": "skygenhub:generator_darkoakstairsv4",
+  "allIds": [
+   "skygenhub:generator_darkoakstairsv4"
+  ],
+  "command": "setblock ~~1~ dark_oak_stairs",
+  "lang": "Generator DarkOakStairs",
+  "inGive": true
+ },
+ {
+  "fn": "DarkOakWood",
+  "usg": "skygenhub:generator_darkoakwoodv4",
+  "allIds": [
+   "skygenhub:generator_darkoakwoodv4"
+  ],
+  "command": "setblock ~~1~ wood 5",
+  "lang": "Generator DarkOakWood",
+  "inGive": true
+ },
+ {
+  "fn": "DarkOakWoodPlank",
+  "usg": "skygenhub:generator_darkoakwoodplankv4",
+  "allIds": [
+   "skygenhub:generator_darkoakwoodplankv4"
+  ],
+  "command": "setblock ~~1~ planks 5",
+  "lang": "Generator DarkOakWoodPlank",
+  "inGive": true
+ },
+ {
+  "fn": "DarkOakWoodSlab",
+  "usg": "skygenhub:generator_darkoakwoodslabv4",
+  "allIds": [
+   "skygenhub:generator_darkoakwoodslabv4"
+  ],
+  "command": "setblock ~~1~ wooden_slab 5",
+  "lang": "Generator DarkOakWoodSlab",
+  "inGive": true
+ },
+ {
+  "fn": "DarkPrismarine",
+  "usg": "skygenhub:generator_darkprismarinev4",
+  "allIds": [
+   "skygenhub:generator_darkprismarinev4"
+  ],
+  "command": "setblock ~~1~ prismarine 2",
+  "lang": "Generator DarkPrismarine",
+  "inGive": true
+ },
+ {
+  "fn": "DaylightSensor",
+  "usg": "skygenhub:generator_daylightsensorv4",
+  "allIds": [
+   "skygenhub:generator_daylightsensorv4"
+  ],
+  "command": "setblock ~~1~ daylight_detector",
+  "lang": "Generator DaylightSensor",
+  "inGive": true
+ },
+ {
+  "fn": "DeadBush",
+  "usg": "skygenhub:generator_deadbushv4",
+  "allIds": [
+   "skygenhub:generator_deadbushv4"
+  ],
+  "command": "setblock ~~1~ deadbush",
+  "lang": "Generator DeadBush",
+  "inGive": true
+ },
+ {
+  "fn": "DeadShrub",
+  "usg": "skygenhub:generator_deadshrubv4",
+  "allIds": [
+   "skygenhub:generator_deadshrubv4"
+  ],
+  "command": "setblock ~~1~ deadbush",
+  "lang": "Generator DeadShrub",
+  "inGive": true
+ },
+ {
+  "fn": "DetectorRail",
+  "usg": "skygenhub:generator_detectorrailv4",
+  "allIds": [
+   "skygenhub:generator_detectorrailv4"
+  ],
+  "command": "setblock ~~1~ detector_rail",
+  "lang": "Generator DetectorRail",
+  "inGive": true
+ },
+ {
+  "fn": "DiamondBlock",
+  "usg": "skygenhub:generator_diamondblockv4",
+  "allIds": [
+   "skygenhub:generator_diamondblockv4"
+  ],
+  "command": "setblock ~~1~ diamond_block",
+  "lang": "Generator DiamondBlock",
+  "inGive": true
+ },
+ {
+  "fn": "DiamondOre",
+  "usg": "skygenhub:generator_diamondorev4",
+  "allIds": [
+   "skygenhub:generator_diamondorev4"
+  ],
+  "command": "setblock ~~1~ diamond_ore",
+  "lang": "Generator DiamondOre",
+  "inGive": true
+ },
+ {
+  "fn": "Diorite",
+  "usg": "skygenhub:generator_dioritev4",
+  "allIds": [
+   "skygenhub:generator_dioritev4"
+  ],
+  "command": "setblock ~~1~ stone 3",
+  "lang": "Generator Diorite",
+  "inGive": true
+ },
+ {
+  "fn": "Dirt",
+  "usg": "skygenhub:generator_dirtv4",
+  "allIds": [
+   "skygenhub:generator_dirtv4"
+  ],
+  "command": "setblock ~~1~ dirt",
+  "lang": "Generator Dirt",
+  "inGive": true
+ },
+ {
+  "fn": "Dispenser",
+  "usg": "skygenhub:generator_dispenserv4",
+  "allIds": [
+   "skygenhub:generator_dispenserv4"
+  ],
+  "command": "setblock ~~1~ dispenser",
+  "lang": "Generator Dispenser",
+  "inGive": true
+ },
+ {
+  "fn": "DoubleAcaciaWoodSlab",
+  "usg": "skygenhub:generator_doubleacaciawoodslabv4",
+  "allIds": [
+   "skygenhub:generator_doubleacaciawoodslabv4"
+  ],
+  "command": "setblock ~~1~ double_wooden_slab 4",
+  "lang": "Generator DoubleAcaciaWoodSlab",
+  "inGive": true
+ },
+ {
+  "fn": "DoubleBirchWoodSlab",
+  "usg": "skygenhub:generator_doublebirchwoodslabv4",
+  "allIds": [
+   "skygenhub:generator_doublebirchwoodslabv4"
+  ],
+  "command": "setblock ~~1~ double_wooden_slab 2",
+  "lang": "Generator DoubleBirchWoodSlab",
+  "inGive": true
+ },
+ {
+  "fn": "DoubleBrickSlab",
+  "usg": "skygenhub:generator_doublebrickslabv4",
+  "allIds": [
+   "skygenhub:generator_doublebrickslabv4"
+  ],
+  "command": "setblock ~~1~ double_stone_block_slab 4",
+  "lang": "Generator DoubleBrickSlab",
+  "inGive": true
+ },
+ {
+  "fn": "DoubleCobblestoneSlab",
+  "usg": "skygenhub:generator_doublecobblestoneslabv4",
+  "allIds": [
+   "skygenhub:generator_doublecobblestoneslabv4"
+  ],
+  "command": "setblock ~~1~ double_stone_block_slab 3",
+  "lang": "Generator DoubleCobblestoneSlab",
+  "inGive": true
+ },
+ {
+  "fn": "DoubleDarkOakWoodSlab",
+  "usg": "skygenhub:generator_doubledarkoakwoodslabv4",
+  "allIds": [
+   "skygenhub:generator_doubledarkoakwoodslabv4"
+  ],
+  "command": "setblock ~~1~ double_wooden_slab 5",
+  "lang": "Generator DoubleDarkOakWoodSlab",
+  "inGive": true
+ },
+ {
+  "fn": "DoubleJungleWoodSlab",
+  "usg": "skygenhub:generator_doublejunglewoodslabv4",
+  "allIds": [
+   "skygenhub:generator_doublejunglewoodslabv4"
+  ],
+  "command": "setblock ~~1~ double_wooden_slab 3",
+  "lang": "Generator DoubleJungleWoodSlab",
+  "inGive": true
+ },
+ {
+  "fn": "DoubleNetherBrickSlab",
+  "usg": "skygenhub:generator_doublenetherbrickslabv4",
+  "allIds": [
+   "skygenhub:generator_doublenetherbrickslabv4"
+  ],
+  "command": "setblock ~~1~ double_stone_block_slab 6",
+  "lang": "Generator DoubleNetherBrickSlab",
+  "inGive": true
+ },
+ {
+  "fn": "DoubleOakWoodSlab",
+  "usg": "skygenhub:generator_doubleoakwoodslabv4",
+  "allIds": [
+   "skygenhub:generator_doubleoakwoodslabv4"
+  ],
+  "command": "setblock ~~1~ double_wooden_slab",
+  "lang": "Generator DoubleOakWoodSlab",
+  "inGive": true
+ },
+ {
+  "fn": "DoubleQuartzSlab",
+  "usg": "skygenhub:generator_doublequartzslabv4",
+  "allIds": [
+   "skygenhub:generator_doublequartzslabv4"
+  ],
+  "command": "setblock ~~1~ double_stone_block_slab 7",
+  "lang": "Generator DoubleQuartzSlab",
+  "inGive": true
+ },
+ {
+  "fn": "DoubleRedSandstoneSlab",
+  "usg": "skygenhub:generator_doubleredsandstoneslabv4",
+  "allIds": [
+   "skygenhub:generator_doubleredsandstoneslabv4"
+  ],
+  "command": "setblock ~~1~ double_stone_block_slab2",
+  "lang": "Generator DoubleRedSandstoneSlab",
+  "inGive": true
+ },
+ {
+  "fn": "DoubleSandstoneSlab",
+  "usg": "skygenhub:generator_doublesandstoneslabv4",
+  "allIds": [
+   "skygenhub:generator_doublesandstoneslabv4"
+  ],
+  "command": "setblock ~~1~ double_stone_block_slab 1",
+  "lang": "Generator DoubleSandstoneSlab",
+  "inGive": true
+ },
+ {
+  "fn": "DoubleSpruceWoodSlab",
+  "usg": "skygenhub:generator_doublesprucewoodslabv4",
+  "allIds": [
+   "skygenhub:generator_doublesprucewoodslabv4"
+  ],
+  "command": "setblock ~~1~ double_wooden_slab 1",
+  "lang": "Generator DoubleSpruceWoodSlab",
+  "inGive": true
+ },
+ {
+  "fn": "DoubleStoneBrickSlab",
+  "usg": "skygenhub:generator_doublestonebrickslabv4",
+  "allIds": [
+   "skygenhub:generator_doublestonebrickslabv4"
+  ],
+  "command": "setblock ~~1~ double_stone_block_slab 5",
+  "lang": "Generator DoubleStoneBrickSlab",
+  "inGive": true
+ },
+ {
+  "fn": "DoubleStoneSlab",
+  "usg": "skygenhub:generator_doublestoneslabv4",
+  "allIds": [
+   "skygenhub:generator_doublestoneslabv4"
+  ],
+  "command": "setblock ~~1~ double_stone_block_slab",
+  "lang": "Generator DoubleStoneSlab",
+  "inGive": true
+ },
+ {
+  "fn": "DoubleTallgrass",
+  "usg": "skygenhub:generator_doubletallgrassv4",
+  "allIds": [
+   "skygenhub:generator_doubletallgrassv4"
+  ],
+  "command": "setblock ~~1~ double_plant 2",
+  "lang": "Generator DoubleTallgrass",
+  "inGive": true
+ },
+ {
+  "fn": "DoubleWoodenSlab",
+  "usg": "skygenhub:generator_doublewoodenslabv4",
+  "allIds": [
+   "skygenhub:generator_doublewoodenslabv4"
+  ],
+  "command": "setblock ~~1~ double_stone_block_slab 2",
+  "lang": "Generator DoubleWoodenSlab",
+  "inGive": true
+ },
+ {
+  "fn": "DragonEgg",
+  "usg": "skygenhub:generator_dragoneggv4",
+  "allIds": [
+   "skygenhub:generator_dragoneggv4"
+  ],
+  "command": "setblock ~~1~ dragon_egg",
+  "lang": "Generator DragonEgg",
+  "inGive": true
+ },
+ {
+  "fn": "Dropper",
+  "usg": "skygenhub:generator_dropperv4",
+  "allIds": [
+   "skygenhub:generator_dropperv4"
+  ],
+  "command": "setblock ~~1~ dropper",
+  "lang": "Generator Dropper",
+  "inGive": true
+ },
+ {
+  "fn": "EmeraldBlock",
+  "usg": "skygenhub:generator_emeraldblockv4",
+  "allIds": [
+   "skygenhub:generator_emeraldblockv4"
+  ],
+  "command": "setblock ~~1~ emerald_block",
+  "lang": "Generator EmeraldBlock",
+  "inGive": true
+ },
+ {
+  "fn": "EmeraldOre",
+  "usg": "skygenhub:generator_emeraldorev4",
+  "allIds": [
+   "skygenhub:generator_emeraldorev4"
+  ],
+  "command": "setblock ~~1~ emerald_ore",
+  "lang": "Generator EmeraldOre",
+  "inGive": true
+ },
+ {
+  "fn": "EnchantmentTable",
+  "usg": "skygenhub:generator_enchantmenttablev4",
+  "allIds": [
+   "skygenhub:generator_enchantmenttablev4"
+  ],
+  "command": "setblock ~~1~ enchanting_table",
+  "lang": "Generator EnchantmentTable",
+  "inGive": true
+ },
+ {
+  "fn": "EndGateway",
+  "usg": "skygenhub:generator_endgatewayv4",
+  "allIds": [
+   "skygenhub:generator_endgatewayv4"
+  ],
+  "command": "say endgateway generator doesnt work",
+  "lang": "Generator EndGateway",
+  "inGive": true
+ },
+ {
+  "fn": "EndPortal",
+  "usg": "skygenhub:generator_endportalv4",
+  "allIds": [
+   "skygenhub:generator_endportalv4"
+  ],
+  "command": "setblock ~~1~ end_portal",
+  "lang": "Generator EndPortal",
+  "inGive": true
+ },
+ {
+  "fn": "EndPortalFrame",
+  "usg": "skygenhub:generator_endportalframev4",
+  "allIds": [
+   "skygenhub:generator_endportalframev4"
+  ],
+  "command": "setblock ~~1~ end_portal_frame",
+  "lang": "Generator EndPortalFrame",
+  "inGive": true
+ },
+ {
+  "fn": "EndRod",
+  "usg": "skygenhub:generator_endrodv4",
+  "allIds": [
+   "skygenhub:generator_endrodv4"
+  ],
+  "command": "setblock ~~1~ end_rod",
+  "lang": "Generator EndRod",
+  "inGive": true
+ },
+ {
+  "fn": "EndStone",
+  "usg": "skygenhub:generator_endstonev4",
+  "allIds": [
+   "skygenhub:generator_endstonev4"
+  ],
+  "command": "setblock ~~1~ end_stone",
+  "lang": "Generator EndStone",
+  "inGive": true
+ },
+ {
+  "fn": "EndStoneBricks",
+  "usg": "skygenhub:generator_endstonebricksv4",
+  "allIds": [
+   "skygenhub:generator_endstonebricksv4"
+  ],
+  "command": "setblock ~~1~ end_bricks",
+  "lang": "Generator EndStoneBricks",
+  "inGive": true
+ },
+ {
+  "fn": "EnderChest",
+  "usg": "skygenhub:generator_enderchestv4",
+  "allIds": [
+   "skygenhub:generator_enderchestv4"
+  ],
+  "command": "setblock ~~1~ ender_chest",
+  "lang": "Generator EnderChest",
+  "inGive": true
+ },
+ {
+  "fn": "Farmland",
+  "usg": "skygenhub:generator_farmlandv4",
+  "allIds": [
+   "skygenhub:generator_farmlandv4"
+  ],
+  "command": "setblock ~~1~ farmland",
+  "lang": "Generator Farmland",
+  "inGive": true
+ },
+ {
+  "fn": "Fern",
+  "usg": "skygenhub:generator_fernv4",
+  "allIds": [
+   "skygenhub:generator_fernv4"
+  ],
+  "command": "setblock ~~1~ tallgrass 2",
+  "lang": "Generator Fern",
+  "inGive": true
+ },
+ {
+  "fn": "Fire",
+  "usg": "skygenhub:generator_firev4",
+  "allIds": [
+   "skygenhub:generator_firev4"
+  ],
+  "command": "setblock ~~1~ fire",
+  "lang": "Generator Fire",
+  "inGive": true
+ },
+ {
+  "fn": "FlowingLava",
+  "usg": "skygenhub:generator_flowinglavav4",
+  "allIds": [
+   "skygenhub:generator_flowinglavav4"
+  ],
+  "command": "setblock ~~1~ flowing_lava",
+  "lang": "Generator FlowingLava",
+  "inGive": true
+ },
+ {
+  "fn": "FlowingWater",
+  "usg": "skygenhub:generator_flowingwaterv4",
+  "allIds": [
+   "skygenhub:generator_flowingwaterv4"
+  ],
+  "command": "setblock ~~1~ flowing_water",
+  "lang": "Generator FlowingWater",
+  "inGive": true
+ },
+ {
+  "fn": "FreestandingBanner",
+  "usg": "skygenhub:generator_freestandingbannerv4",
+  "allIds": [
+   "skygenhub:generator_freestandingbannerv4"
+  ],
+  "command": "setblock ~~1~ standing_banner",
+  "lang": "Generator FreestandingBanner",
+  "inGive": true
+ },
+ {
+  "fn": "FrostedIce",
+  "usg": "skygenhub:generator_frostedicev4",
+  "allIds": [
+   "skygenhub:generator_frostedicev4"
+  ],
+  "command": "setblock ~~1~ frosted_ice",
+  "lang": "Generator FrostedIce",
+  "inGive": true
+ },
+ {
+  "fn": "Furnace",
+  "usg": "skygenhub:generator_furnacev4",
+  "allIds": [
+   "skygenhub:generator_furnacev4"
+  ],
+  "command": "setblock ~~1~ furnace",
+  "lang": "Generator Furnace",
+  "inGive": true
+ },
+ {
+  "fn": "Glass",
+  "usg": "skygenhub:generator_glassv4",
+  "allIds": [
+   "skygenhub:generator_glassv4"
+  ],
+  "command": "setblock ~~1~ glass",
+  "lang": "Generator Glass",
+  "inGive": true
+ },
+ {
+  "fn": "GlassPane",
+  "usg": "skygenhub:generator_glasspanev4",
+  "allIds": [
+   "skygenhub:generator_glasspanev4"
+  ],
+  "command": "setblock ~~1~ glass_pane",
+  "lang": "Generator GlassPane",
+  "inGive": true
+ },
+ {
+  "fn": "Glowstone",
+  "usg": "skygenhub:generator_glowstonev4",
+  "allIds": [
+   "skygenhub:generator_glowstonev4"
+  ],
+  "command": "setblock ~~1~ glowstone",
+  "lang": "Generator Glowstone",
+  "inGive": true
+ },
+ {
+  "fn": "GoldBlock",
+  "usg": "skygenhub:generator_goldblockv4",
+  "allIds": [
+   "skygenhub:generator_goldblockv4"
+  ],
+  "command": "setblock ~~1~ gold_block",
+  "lang": "Generator GoldBlock",
+  "inGive": true
+ },
+ {
+  "fn": "GoldOre",
+  "usg": "skygenhub:generator_goldorev4",
+  "allIds": [
+   "skygenhub:generator_goldorev4"
+  ],
+  "command": "setblock ~~1~ gold_ore",
+  "lang": "Generator GoldOre",
+  "inGive": true
+ },
+ {
+  "fn": "Granite",
+  "usg": "skygenhub:generator_granitev4",
+  "allIds": [
+   "skygenhub:generator_granitev4"
+  ],
+  "command": "setblock ~~1~ stone 1",
+  "lang": "Generator Granite",
+  "inGive": true
+ },
+ {
+  "fn": "Grass",
+  "usg": "skygenhub:generator_grassv4",
+  "allIds": [
+   "skygenhub:generator_grassv4"
+  ],
+  "command": "setblock ~~1~ grass",
+  "lang": "Generator Grass",
+  "inGive": true
+ },
+ {
+  "fn": "GrassPath",
+  "usg": "skygenhub:generator_grasspathv4",
+  "allIds": [
+   "skygenhub:generator_grasspathv4"
+  ],
+  "command": "setblock ~~1~ grass_path",
+  "lang": "Generator GrassPath",
+  "inGive": true
+ },
+ {
+  "fn": "Gravel",
+  "usg": "skygenhub:generator_gravelv4",
+  "allIds": [
+   "skygenhub:generator_gravelv4"
+  ],
+  "command": "setblock ~~1~ gravel",
+  "lang": "Generator Gravel",
+  "inGive": true
+ },
+ {
+  "fn": "GrayCarpet",
+  "usg": "skygenhub:generator_graycarpetv4",
+  "allIds": [
+   "skygenhub:generator_graycarpetv4"
+  ],
+  "command": "setblock ~~1~ gray_carpet",
+  "lang": "Generator GrayCarpet",
+  "inGive": true
+ },
+ {
+  "fn": "GrayConcrete",
+  "usg": "skygenhub:generator_grayconcretev4",
+  "allIds": [
+   "skygenhub:generator_grayconcretev4"
+  ],
+  "command": "setblock ~~1~ gray_concrete",
+  "lang": "Generator GrayConcrete",
+  "inGive": true
+ },
+ {
+  "fn": "GrayConcretepowder",
+  "usg": "skygenhub:generator_grayconcretepowderv4",
+  "allIds": [
+   "skygenhub:generator_grayconcretepowderv4"
+  ],
+  "command": "setblock ~~1~ concrete_powder 7",
+  "lang": "Generator GrayConcretePowder",
+  "inGive": true
+ },
+ {
+  "fn": "GrayGlazedTerracotta",
+  "usg": "skygenhub:generator_grayglazedterracottav4",
+  "allIds": [
+   "skygenhub:generator_grayglazedterracottav4"
+  ],
+  "command": "setblock ~~1~ gray_glazed_terracotta",
+  "lang": "Generator GrayGlazedTerracotta",
+  "inGive": true
+ },
+ {
+  "fn": "GrayHardenedClay",
+  "usg": "skygenhub:generator_grayhardenedclayv4",
+  "allIds": [
+   "skygenhub:generator_grayhardenedclayv4"
+  ],
+  "command": "setblock ~~1~ stained_hardened_clay 7",
+  "lang": "Generator GrayHardenedClay",
+  "inGive": true
+ },
+ {
+  "fn": "GrayShulkerBlock",
+  "usg": "skygenhub:generator_grayshulkerblockv4",
+  "allIds": [
+   "skygenhub:generator_grayshulkerblockv4"
+  ],
+  "command": "setblock ~~1~ gray_shulker_box",
+  "lang": "Generator GrayShulkerBlock",
+  "inGive": true
+ },
+ {
+  "fn": "GrayStainedGlass",
+  "usg": "skygenhub:generator_graystainedglassv4",
+  "allIds": [
+   "skygenhub:generator_graystainedglassv4"
+  ],
+  "command": "setblock ~~1~ stained_glass 7",
+  "lang": "Generator GrayStainedGlass",
+  "inGive": true
+ },
+ {
+  "fn": "GrayStainedGlassPane",
+  "usg": "skygenhub:generator_graystainedglasspanev4",
+  "allIds": [
+   "skygenhub:generator_graystainedglasspanev4"
+  ],
+  "command": "setblock ~~1~ stained_glass_pane 7",
+  "lang": "Generator GrayStainedGlassPane",
+  "inGive": true
+ },
+ {
+  "fn": "GrayWool",
+  "usg": "skygenhub:generator_graywoolv4",
+  "allIds": [
+   "skygenhub:generator_graywoolv4"
+  ],
+  "command": "setblock ~~1~ gray_wool",
+  "lang": "Generator GrayWool",
+  "inGive": true
+ },
+ {
+  "fn": "GreenCarpet",
+  "usg": "skygenhub:generator_greencarpetv4",
+  "allIds": [
+   "skygenhub:generator_greencarpetv4"
+  ],
+  "command": "setblock ~~1~ green_carpet",
+  "lang": "Generator GreenCarpet",
+  "inGive": true
+ },
+ {
+  "fn": "GreenConcrete",
+  "usg": "skygenhub:generator_greenconcretev4",
+  "allIds": [
+   "skygenhub:generator_greenconcretev4"
+  ],
+  "command": "setblock ~~1~ green_concrete",
+  "lang": "Generator GreenConcrete",
+  "inGive": true
+ },
+ {
+  "fn": "GreenConcretepowder",
+  "usg": "skygenhub:generator_greenconcretepowderv4",
+  "allIds": [
+   "skygenhub:generator_greenconcretepowderv4"
+  ],
+  "command": "setblock ~~1~ concrete_powder 13",
+  "lang": "Generator GreenConcretePowder",
+  "inGive": true
+ },
+ {
+  "fn": "GreenGlazedTerracotta",
+  "usg": "skygenhub:generator_greenglazedterracottav4",
+  "allIds": [
+   "skygenhub:generator_greenglazedterracottav4"
+  ],
+  "command": "setblock ~~1~ green_glazed_terracotta",
+  "lang": "Generator GreenGlazedTerracotta",
+  "inGive": true
+ },
+ {
+  "fn": "GreenHardenedClay",
+  "usg": "skygenhub:generator_greenhardenedclayv4",
+  "allIds": [
+   "skygenhub:generator_greenhardenedclayv4"
+  ],
+  "command": "setblock ~~1~ stained_hardened_clay 13",
+  "lang": "Generator GreenHardenedClay",
+  "inGive": true
+ },
+ {
+  "fn": "GreenShulkerBlock",
+  "usg": "skygenhub:generator_greenshulkerblockv4",
+  "allIds": [
+   "skygenhub:generator_greenshulkerblockv4"
+  ],
+  "command": "setblock ~~1~ green_shulker_box",
+  "lang": "Generator GreenShulkerBlock",
+  "inGive": true
+ },
+ {
+  "fn": "GreenStainedGlass",
+  "usg": "skygenhub:generator_greenstainedglassv4",
+  "allIds": [
+   "skygenhub:generator_greenstainedglassv4"
+  ],
+  "command": "setblock ~~1~ stained_glass 13",
+  "lang": "Generator GreenStainedGlass",
+  "inGive": true
+ },
+ {
+  "fn": "GreenStainedGlassPane",
+  "usg": "skygenhub:generator_greenstainedglasspanev4",
+  "allIds": [
+   "skygenhub:generator_greenstainedglasspanev4"
+  ],
+  "command": "setblock ~~1~ stained_glass_pane 13",
+  "lang": "Generator GreenStainedGlassPane",
+  "inGive": true
+ },
+ {
+  "fn": "GreenWool",
+  "usg": "skygenhub:generator_greenwoolv4",
+  "allIds": [
+   "skygenhub:generator_greenwoolv4"
+  ],
+  "command": "setblock ~~1~ green_wool",
+  "lang": "Generator GreenWool",
+  "inGive": true
+ },
+ {
+  "fn": "HardenedClay",
+  "usg": "skygenhub:generator_hardenedclayv4",
+  "allIds": [
+   "skygenhub:generator_hardenedclayv4"
+  ],
+  "command": "setblock ~~1~ hardened_clay",
+  "lang": "Generator HardenedClay",
+  "inGive": true
+ },
+ {
+  "fn": "HayBale",
+  "usg": "skygenhub:generator_haybalev4",
+  "allIds": [
+   "skygenhub:generator_haybalev4"
+  ],
+  "command": "setblock ~~1~ hay_block",
+  "lang": "Generator HayBale",
+  "inGive": true
+ },
+ {
+  "fn": "HopperQuartzBlock",
+  "usg": "skygenhub:generator_hopperquartzblockv4",
+  "allIds": [
+   "skygenhub:generator_hopperquartzblockv4"
+  ],
+  "command": "setblock ~~1~ quartz_block",
+  "lang": "Generator HopperQuartzBlock",
+  "inGive": true
+ },
+ {
+  "fn": "Ice",
+  "usg": "skygenhub:generator_icev4",
+  "allIds": [
+   "skygenhub:generator_icev4"
+  ],
+  "command": "setblock ~~1~ ice",
+  "lang": "Generator Ice",
+  "inGive": true
+ },
+ {
+  "fn": "InvertedDaylightSensor",
+  "usg": "skygenhub:generator_inverteddaylightsensorv4",
+  "allIds": [
+   "skygenhub:generator_inverteddaylightsensorv4"
+  ],
+  "command": "setblock ~~1~ daylight_detector_inverted",
+  "lang": "Generator InvertedDaylightSensor",
+  "inGive": true
+ },
+ {
+  "fn": "IronBars",
+  "usg": "skygenhub:generator_ironbarsv4",
+  "allIds": [
+   "skygenhub:generator_ironbarsv4"
+  ],
+  "command": "setblock ~~1~ iron_bars",
+  "lang": "Generator IronBars",
+  "inGive": true
+ },
+ {
+  "fn": "IronBlock",
+  "usg": "skygenhub:generator_ironblockv4",
+  "allIds": [
+   "skygenhub:generator_ironblockv4"
+  ],
+  "command": "setblock ~~1~ iron_block",
+  "lang": "Generator IronBlock",
+  "inGive": true
+ },
+ {
+  "fn": "IronDoorBlock",
+  "usg": "skygenhub:generator_irondoorblockv4",
+  "allIds": [
+   "skygenhub:generator_irondoorblockv4"
+  ],
+  "command": "setblock ~~1~ iron_door",
+  "lang": "Generator IronDoorBlock",
+  "inGive": true
+ },
+ {
+  "fn": "IronOre",
+  "usg": "skygenhub:generator_ironorev4",
+  "allIds": [
+   "skygenhub:generator_ironorev4"
+  ],
+  "command": "setblock ~~1~ iron_ore",
+  "lang": "Generator IronOre",
+  "inGive": true
+ },
+ {
+  "fn": "IronTrapdoor",
+  "usg": "skygenhub:generator_irontrapdoorv4",
+  "allIds": [
+   "skygenhub:generator_irontrapdoorv4"
+  ],
+  "command": "setblock ~~1~ iron_trapdoor",
+  "lang": "Generator IronTrapdoor",
+  "inGive": true
+ },
+ {
+  "fn": "Jukebox",
+  "usg": "skygenhub:generator_jukeboxv4",
+  "allIds": [
+   "skygenhub:generator_jukeboxv4"
+  ],
+  "command": "setblock ~~1~ jukebox",
+  "lang": "Generator Jukebox",
+  "inGive": true
+ },
+ {
+  "fn": "JungleDoorBlock",
+  "usg": "skygenhub:generator_jungledoorblockv4",
+  "allIds": [
+   "skygenhub:generator_jungledoorblockv4"
+  ],
+  "command": "setblock ~~1~ jungle_door",
+  "lang": "Generator JungleDoorBlock",
+  "inGive": true
+ },
+ {
+  "fn": "JungleFence",
+  "usg": "skygenhub:generator_junglefencev4",
+  "allIds": [
+   "skygenhub:generator_junglefencev4"
+  ],
+  "command": "setblock ~~1~ jungle_fence",
+  "lang": "Generator JungleFence",
+  "inGive": true
+ },
+ {
+  "fn": "JungleFenceGate",
+  "usg": "skygenhub:generator_junglefencegatev4",
+  "allIds": [
+   "skygenhub:generator_junglefencegatev4"
+  ],
+  "command": "setblock ~~1~ jungle_fence_gate",
+  "lang": "Generator JungleFenceGate",
+  "inGive": true
+ },
+ {
+  "fn": "JungleLeaves",
+  "usg": "skygenhub:generator_jungleleavesv4",
+  "allIds": [
+   "skygenhub:generator_jungleleavesv4"
+  ],
+  "command": "setblock ~~1~ leaves 3",
+  "lang": "Generator JungleLeaves",
+  "inGive": true
+ },
+ {
+  "fn": "JungleSapling",
+  "usg": "skygenhub:generator_junglesaplingv4",
+  "allIds": [
+   "skygenhub:generator_junglesaplingv4"
+  ],
+  "command": "setblock ~~1~ sapling 3",
+  "lang": "Generator JungleSapling",
+  "inGive": true
+ },
+ {
+  "fn": "JungleWood",
+  "usg": "skygenhub:generator_junglewoodv4",
+  "allIds": [
+   "skygenhub:generator_junglewoodv4"
+  ],
+  "command": "setblock ~~1~ wood 3",
+  "lang": "Generator JungleWood",
+  "inGive": true
+ },
+ {
+  "fn": "JungleWoodSlab",
+  "usg": "skygenhub:generator_junglewoodslabv4",
+  "allIds": [
+   "skygenhub:generator_junglewoodslabv4"
+  ],
+  "command": "setblock ~~1~ wooden_slab 3",
+  "lang": "Generator JungleWoodSlab",
+  "inGive": true
+ },
+ {
+  "fn": "JungleWoodStairs",
+  "usg": "skygenhub:generator_junglewoodstairsv4",
+  "allIds": [
+   "skygenhub:generator_junglewoodstairsv4"
+  ],
+  "command": "setblock ~~1~ jungle_stairs",
+  "lang": "Generator JungleWoodStairs",
+  "inGive": true
+ },
+ {
+  "fn": "LapisLazuliOre",
+  "usg": "skygenhub:generator_lapislazuliorev4",
+  "allIds": [
+   "skygenhub:generator_lapislazuliorev4"
+  ],
+  "command": "setblock ~~1~ lapis_ore",
+  "lang": "Generator LapisLazuliOre",
+  "inGive": true
+ },
+ {
+  "fn": "LapizLazuliBlock",
+  "usg": "skygenhub:generator_lapizlazuliblockv4",
+  "allIds": [
+   "skygenhub:generator_lapizlazuliblockv4"
+  ],
+  "command": "setblock ~~1~ lapis_block",
+  "lang": "Generator LapizLazuliBlock",
+  "inGive": true
+ },
+ {
+  "fn": "LargeFern",
+  "usg": "skygenhub:generator_largefernv4",
+  "allIds": [
+   "skygenhub:generator_largefernv4"
+  ],
+  "command": "setblock ~~1~ double_plant 3",
+  "lang": "Generator LargeFern",
+  "inGive": true
+ },
+ {
+  "fn": "Lever",
+  "usg": "skygenhub:generator_leverv4",
+  "allIds": [
+   "skygenhub:generator_leverv4"
+  ],
+  "command": "setblock ~~1~ lever",
+  "lang": "Generator Lever",
+  "inGive": true
+ },
+ {
+  "fn": "LightBlueCarpet",
+  "usg": "skygenhub:generator_lightbluecarpetv4",
+  "allIds": [
+   "skygenhub:generator_lightbluecarpetv4"
+  ],
+  "command": "setblock ~~1~ light_blue_carpet",
+  "lang": "Generator LightBlueCarpet",
+  "inGive": true
+ },
+ {
+  "fn": "LightBlueConcrete",
+  "usg": "skygenhub:generator_lightblueconcretev4",
+  "allIds": [
+   "skygenhub:generator_lightblueconcretev4"
+  ],
+  "command": "setblock ~~1~ light_blue_concrete",
+  "lang": "Generator LightBlueConcrete",
+  "inGive": true
+ },
+ {
+  "fn": "LightBlueConcretepowder",
+  "usg": "skygenhub:generator_lightblueconcretepowderv4",
+  "allIds": [
+   "skygenhub:generator_lightblueconcretepowderv4"
+  ],
+  "command": "setblock ~~1~ concrete_powder 3",
+  "lang": "Generator LightBlueConcretePowder",
+  "inGive": true
+ },
+ {
+  "fn": "LightBlueGlazedTerracotta",
+  "usg": "skygenhub:generator_lightblueglazedterracottav4",
+  "allIds": [
+   "skygenhub:generator_lightblueglazedterracottav4"
+  ],
+  "command": "setblock ~~1~ light_blue_glazed_terracotta",
+  "lang": "Generator LightBlueGlazedTerracotta",
+  "inGive": true
+ },
+ {
+  "fn": "LightBlueHardenedClay",
+  "usg": "skygenhub:generator_lightbluehardenedclayv4",
+  "allIds": [
+   "skygenhub:generator_lightbluehardenedclayv4"
+  ],
+  "command": "setblock ~~1~ stained_hardened_clay 3",
+  "lang": "Generator LightBlueHardenedClay",
+  "inGive": true
+ },
+ {
+  "fn": "LightBlueShulkerBlock",
+  "usg": "skygenhub:generator_lightblueshulkerblockv4",
+  "allIds": [
+   "skygenhub:generator_lightblueshulkerblockv4"
+  ],
+  "command": "setblock ~~1~ light_blue_shulker_box",
+  "lang": "Generator LightBlueShulkerBlock",
+  "inGive": true
+ },
+ {
+  "fn": "LightBlueStainedGlass",
+  "usg": "skygenhub:generator_lightbluestainedglassv4",
+  "allIds": [
+   "skygenhub:generator_lightbluestainedglassv4"
+  ],
+  "command": "setblock ~~1~ stained_glass 3",
+  "lang": "Generator LightBlueStainedGlass",
+  "inGive": true
+ },
+ {
+  "fn": "LightBlueStainedGlassPane",
+  "usg": "skygenhub:generator_lightbluestainedglasspanev4",
+  "allIds": [
+   "skygenhub:generator_lightbluestainedglasspanev4"
+  ],
+  "command": "setblock ~~1~ stained_glass_pane 3",
+  "lang": "Generator LightBlueStainedGlassPane",
+  "inGive": true
+ },
+ {
+  "fn": "LightBlueWool",
+  "usg": "skygenhub:generator_lightbluewoolv4",
+  "allIds": [
+   "skygenhub:generator_lightbluewoolv4"
+  ],
+  "command": "setblock ~~1~ light_blue_wool",
+  "lang": "Generator LightBlueWool",
+  "inGive": true
+ },
+ {
+  "fn": "LightGrayCarpet",
+  "usg": "skygenhub:generator_lightgraycarpetv4",
+  "allIds": [
+   "skygenhub:generator_lightgraycarpetv4"
+  ],
+  "command": "setblock ~~1~ light_gray_carpet",
+  "lang": "Generator LightGrayCarpet",
+  "inGive": true
+ },
+ {
+  "fn": "LightGrayConcrete",
+  "usg": "skygenhub:generator_lightgrayconcretev4",
+  "allIds": [
+   "skygenhub:generator_lightgrayconcretev4"
+  ],
+  "command": "setblock ~~1~ light_gray_concrete",
+  "lang": "Generator LightGrayConcrete",
+  "inGive": true
+ },
+ {
+  "fn": "LightGrayConcretepowder",
+  "usg": "skygenhub:generator_lightgrayconcretepowderv4",
+  "allIds": [
+   "skygenhub:generator_lightgrayconcretepowderv4"
+  ],
+  "command": "setblock ~~1~ concrete_powder 8",
+  "lang": "Generator LightGrayConcretePowder",
+  "inGive": true
+ },
+ {
+  "fn": "LightGrayGlazedTerracotta",
+  "usg": "skygenhub:generator_lightgrayglazedterracottav4",
+  "allIds": [
+   "skygenhub:generator_lightgrayglazedterracottav4"
+  ],
+  "command": "setblock ~~1~ silver_glazed_terracotta",
+  "lang": "Generator LightGrayGlazedTerracotta",
+  "inGive": true
+ },
+ {
+  "fn": "LightGrayHardenedClay",
+  "usg": "skygenhub:generator_lightgrayhardenedclayv4",
+  "allIds": [
+   "skygenhub:generator_lightgrayhardenedclayv4"
+  ],
+  "command": "setblock ~~1~ stained_hardened_clay 8",
+  "lang": "Generator LightGrayHardenedClay",
+  "inGive": true
+ },
+ {
+  "fn": "LightGrayShulkerBlock",
+  "usg": "skygenhub:generator_lightgrayshulkerblockv4",
+  "allIds": [
+   "skygenhub:generator_lightgrayshulkerblockv4"
+  ],
+  "command": "setblock ~~1~ light_gray_shulker_box",
+  "lang": "Generator LightGrayShulkerBlock",
+  "inGive": true
+ },
+ {
+  "fn": "LightGrayStainedGlass",
+  "usg": "skygenhub:generator_lightgraystainedglassv4",
+  "allIds": [
+   "skygenhub:generator_lightgraystainedglassv4"
+  ],
+  "command": "setblock ~~1~ stained_glass 8",
+  "lang": "Generator LightGrayStainedGlass",
+  "inGive": true
+ },
+ {
+  "fn": "LightGrayStainedGlassPane",
+  "usg": "skygenhub:generator_lightgraystainedglasspanev4",
+  "allIds": [
+   "skygenhub:generator_lightgraystainedglasspanev4"
+  ],
+  "command": "setblock ~~1~ stained_glass_pane 8",
+  "lang": "Generator LightGrayStainedGlassPane",
+  "inGive": true
+ },
+ {
+  "fn": "LightGrayWool",
+  "usg": "skygenhub:generator_lightgraywoolv4",
+  "allIds": [
+   "skygenhub:generator_lightgraywoolv4"
+  ],
+  "command": "setblock ~~1~ light_gray_wool",
+  "lang": "Generator LightGrayWool",
+  "inGive": true
+ },
+ {
+  "fn": "Lilac",
+  "usg": "skygenhub:generator_lilacv4",
+  "allIds": [
+   "skygenhub:generator_lilacv4"
+  ],
+  "command": "setblock ~~1~ double_plant 1",
+  "lang": "Generator Lilac",
+  "inGive": true
+ },
+ {
+  "fn": "LilyPad",
+  "usg": "skygenhub:generator_lilypadv4",
+  "allIds": [
+   "skygenhub:generator_lilypadv4"
+  ],
+  "command": "setblock ~~1~ waterlily",
+  "lang": "Generator LilyPad",
+  "inGive": true
+ },
+ {
+  "fn": "LimeCarpet",
+  "usg": "skygenhub:generator_limecarpetv4",
+  "allIds": [
+   "skygenhub:generator_limecarpetv4"
+  ],
+  "command": "setblock ~~1~ lime_carpet",
+  "lang": "Generator LimeCarpet",
+  "inGive": true
+ },
+ {
+  "fn": "LimeConcrete",
+  "usg": "skygenhub:generator_limeconcretev4",
+  "allIds": [
+   "skygenhub:generator_limeconcretev4"
+  ],
+  "command": "setblock ~~1~ lime_concrete",
+  "lang": "Generator LimeConcrete",
+  "inGive": true
+ },
+ {
+  "fn": "LimeConcretepowder",
+  "usg": "skygenhub:generator_limeconcretepowderv4",
+  "allIds": [
+   "skygenhub:generator_limeconcretepowderv4"
+  ],
+  "command": "setblock ~~1~ concrete_powder 5",
+  "lang": "Generator LimeConcretePowder",
+  "inGive": true
+ },
+ {
+  "fn": "LimeGlazedTerracotta",
+  "usg": "skygenhub:generator_limeglazedterracottav4",
+  "allIds": [
+   "skygenhub:generator_limeglazedterracottav4"
+  ],
+  "command": "setblock ~~1~ lime_glazed_terracotta",
+  "lang": "Generator LimeGlazedTerracotta",
+  "inGive": true
+ },
+ {
+  "fn": "LimeHardenedClay",
+  "usg": "skygenhub:generator_limehardenedclayv4",
+  "allIds": [
+   "skygenhub:generator_limehardenedclayv4"
+  ],
+  "command": "setblock ~~1~ stained_hardened_clay 5",
+  "lang": "Generator LimeHardenedClay",
+  "inGive": true
+ },
+ {
+  "fn": "LimeShulkerBlock",
+  "usg": "skygenhub:generator_limeshulkerblockv4",
+  "allIds": [
+   "skygenhub:generator_limeshulkerblockv4"
+  ],
+  "command": "setblock ~~1~ lime_shulker_box",
+  "lang": "Generator LimeShulkerBlock",
+  "inGive": true
+ },
+ {
+  "fn": "LimeStainedGlass",
+  "usg": "skygenhub:generator_limestainedglassv4",
+  "allIds": [
+   "skygenhub:generator_limestainedglassv4"
+  ],
+  "command": "setblock ~~1~ stained_glass 5",
+  "lang": "Generator LimeStainedGlass",
+  "inGive": true
+ },
+ {
+  "fn": "LimeStainedGlassPane",
+  "usg": "skygenhub:generator_limestainedglasspanev4",
+  "allIds": [
+   "skygenhub:generator_limestainedglasspanev4"
+  ],
+  "command": "setblock ~~1~ stained_glass_pane 5",
+  "lang": "Generator LimeStainedGlassPane",
+  "inGive": true
+ },
+ {
+  "fn": "LimeWool",
+  "usg": "skygenhub:generator_limewoolv4",
+  "allIds": [
+   "skygenhub:generator_limewoolv4"
+  ],
+  "command": "setblock ~~1~ lime_wool",
+  "lang": "Generator LimeWool",
+  "inGive": true
+ },
+ {
+  "fn": "flowerpot",
+  "usg": "skygenhub:generator_flowerpotv4",
+  "allIds": [
+   "skygenhub:generator_flowerpotv4"
+  ],
+  "command": "setblock ~~1~ flower_pot",
+  "lang": "Generator FlowerPot",
+  "inGive": true
+ }
+]

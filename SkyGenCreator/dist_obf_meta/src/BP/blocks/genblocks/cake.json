@@ -1,0 +1,51 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "sg:genblock_cake",
+      "menu_category": {
+        "category": "items",
+        "group": "sg:itemGroup.name.generators"
+      }
+    },
+    "components": {
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.5
+      },
+      "minecraft:destructible_by_explosion": false,
+      "minecraft:loot": "loot_tables/empty.json",
+      "minecraft:map_color": "#944123",
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "sg_gen_cake_side",
+          "render_method": "alpha_test"
+        },
+        "up": {
+          "texture": "sg_gen_cake_top",
+          "render_method": "alpha_test"
+        },
+        "down": {
+          "texture": "sg_gen_cake_bottom",
+          "render_method": "alpha_test"
+        },
+        "north": {
+          "texture": "sg_gen_cake_side",
+          "render_method": "alpha_test"
+        },
+        "south": {
+          "texture": "sg_gen_cake_side",
+          "render_method": "alpha_test"
+        },
+        "east": {
+          "texture": "sg_gen_cake_side",
+          "render_method": "alpha_test"
+        },
+        "west": {
+          "texture": "sg_gen_cake_side",
+          "render_method": "alpha_test"
+        }
+      }
+    }
+  }
+}

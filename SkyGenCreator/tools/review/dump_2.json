@@ -1,0 +1,5793 @@
+[
+ {
+  "id": "fence_gate",
+  "name": "Oak Fence Gate",
+  "lang": "Oak Fence Gate Generator",
+  "rarity": "uncommon",
+  "rung": 98,
+  "legacy": false,
+  "price": 1300,
+  "block": "minecraft:fence_gate",
+  "product": "minecraft:fence_gate",
+  "hardness": 2,
+  "vpb": 1.9,
+  "sell": 1.9,
+  "usg": "skygenhub:generator_oakfencegatev4",
+  "drop": {
+   "block": "minecraft:fence_gate",
+   "item": "minecraft:fence_gate",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_axe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_fence_gate_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_fence_gate",
+  "top": true,
+  "cat": {
+   "fn": "OakFenceGate",
+   "command": "setblock ~~1~ fence_gate",
+   "name": "Oak Fence Gate",
+   "block": "minecraft:fence_gate",
+   "item": "minecraft:fence_gate",
+   "kind": "shape",
+   "notes": "the oak fence gate id is still minecraft:fence_gate.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:fence_gate",
+   "product": "minecraft:fence_gate",
+   "kind": "shape",
+   "shape": "gate",
+   "source": "shape:gate:oak_planks"
+  }
+ },
+ {
+  "id": "spruce_fence_gate",
+  "name": "Spruce Fence Gate",
+  "lang": "Spruce Fence Gate Generator",
+  "rarity": "uncommon",
+  "rung": 99,
+  "legacy": false,
+  "price": 1340,
+  "block": "minecraft:spruce_fence_gate",
+  "product": "minecraft:spruce_fence_gate",
+  "hardness": 2,
+  "vpb": 1.94,
+  "sell": 1.94,
+  "usg": "skygenhub:generator_sprucefencegatev4",
+  "drop": {
+   "block": "minecraft:spruce_fence_gate",
+   "item": "minecraft:spruce_fence_gate",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_axe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_spruce_fence_gate_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_spruce_fence_gate",
+  "top": true,
+  "cat": {
+   "fn": "SpruceFenceGate",
+   "command": "setblock ~~1~ spruce_fence_gate",
+   "name": "Spruce Fence Gate",
+   "block": "minecraft:spruce_fence_gate",
+   "item": "minecraft:spruce_fence_gate",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:spruce_fence_gate",
+   "product": "minecraft:spruce_fence_gate",
+   "kind": "shape",
+   "shape": "gate",
+   "source": "shape:gate:spruce_planks"
+  }
+ },
+ {
+  "id": "birch_fence_gate",
+  "name": "Birch Fence Gate",
+  "lang": "Birch Fence Gate Generator",
+  "rarity": "uncommon",
+  "rung": 100,
+  "legacy": false,
+  "price": 1370,
+  "block": "minecraft:birch_fence_gate",
+  "product": "minecraft:birch_fence_gate",
+  "hardness": 2,
+  "vpb": 1.99,
+  "sell": 1.99,
+  "usg": "skygenhub:generator_birchfencegatev4",
+  "drop": {
+   "block": "minecraft:birch_fence_gate",
+   "item": "minecraft:birch_fence_gate",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_axe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_birch_fence_gate_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_birch_fence_gate",
+  "top": true,
+  "cat": {
+   "fn": "BirchFenceGate",
+   "command": "setblock ~~1~ birch_fence_gate",
+   "name": "Birch Fence Gate",
+   "block": "minecraft:birch_fence_gate",
+   "item": "minecraft:birch_fence_gate",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:birch_fence_gate",
+   "product": "minecraft:birch_fence_gate",
+   "kind": "shape",
+   "shape": "gate",
+   "source": "shape:gate:birch_planks"
+  }
+ },
+ {
+  "id": "jungle_fence_gate",
+  "name": "Jungle Fence Gate",
+  "lang": "Jungle Fence Gate Generator",
+  "rarity": "uncommon",
+  "rung": 101,
+  "legacy": false,
+  "price": 1410,
+  "block": "minecraft:jungle_fence_gate",
+  "product": "minecraft:jungle_fence_gate",
+  "hardness": 2,
+  "vpb": 2.04,
+  "sell": 2.04,
+  "usg": "skygenhub:generator_junglefencegatev4",
+  "drop": {
+   "block": "minecraft:jungle_fence_gate",
+   "item": "minecraft:jungle_fence_gate",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_axe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_jungle_fence_gate_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_jungle_fence_gate",
+  "top": true,
+  "cat": {
+   "fn": "JungleFenceGate",
+   "command": "setblock ~~1~ jungle_fence_gate",
+   "name": "Jungle Fence Gate",
+   "block": "minecraft:jungle_fence_gate",
+   "item": "minecraft:jungle_fence_gate",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:jungle_fence_gate",
+   "product": "minecraft:jungle_fence_gate",
+   "kind": "shape",
+   "shape": "gate",
+   "source": "shape:gate:jungle_planks"
+  }
+ },
+ {
+  "id": "acacia_fence_gate",
+  "name": "Acacia Fence Gate",
+  "lang": "Acacia Fence Gate Generator",
+  "rarity": "uncommon",
+  "rung": 102,
+  "legacy": false,
+  "price": 1450,
+  "block": "minecraft:acacia_fence_gate",
+  "product": "minecraft:acacia_fence_gate",
+  "hardness": 2,
+  "vpb": 2.09,
+  "sell": 2.09,
+  "usg": "skygenhub:generator_acaciafencegatev4",
+  "drop": {
+   "block": "minecraft:acacia_fence_gate",
+   "item": "minecraft:acacia_fence_gate",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_axe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_acacia_fence_gate_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_acacia_fence_gate",
+  "top": true,
+  "cat": {
+   "fn": "AcaciaFenceGate",
+   "command": "setblock ~~1~ acacia_fence_gate",
+   "name": "Acacia Fence Gate",
+   "block": "minecraft:acacia_fence_gate",
+   "item": "minecraft:acacia_fence_gate",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:acacia_fence_gate",
+   "product": "minecraft:acacia_fence_gate",
+   "kind": "shape",
+   "shape": "gate",
+   "source": "shape:gate:acacia_planks"
+  }
+ },
+ {
+  "id": "dark_oak_fence_gate",
+  "name": "Dark Oak Fence Gate",
+  "lang": "Dark Oak Fence Gate Generator",
+  "rarity": "uncommon",
+  "rung": 103,
+  "legacy": false,
+  "price": 1490,
+  "block": "minecraft:dark_oak_fence_gate",
+  "product": "minecraft:dark_oak_fence_gate",
+  "hardness": 2,
+  "vpb": 2.14,
+  "sell": 2.14,
+  "usg": "skygenhub:generator_darkoakfencegatev4",
+  "drop": {
+   "block": "minecraft:dark_oak_fence_gate",
+   "item": "minecraft:dark_oak_fence_gate",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_axe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_dark_oak_fence_gate_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_dark_oak_fence_gate",
+  "top": true,
+  "cat": {
+   "fn": "DarkOakFenceGate",
+   "command": "setblock ~~1~ dark_oak_fence_gate",
+   "name": "Dark Oak Fence Gate",
+   "block": "minecraft:dark_oak_fence_gate",
+   "item": "minecraft:dark_oak_fence_gate",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:dark_oak_fence_gate",
+   "product": "minecraft:dark_oak_fence_gate",
+   "kind": "shape",
+   "shape": "gate",
+   "source": "shape:gate:dark_oak_planks"
+  }
+ },
+ {
+  "id": "trapdoor",
+  "name": "Oak Trapdoor",
+  "lang": "Oak Trapdoor Generator",
+  "rarity": "uncommon",
+  "rung": 104,
+  "legacy": false,
+  "price": 1520,
+  "block": "minecraft:trapdoor",
+  "product": "minecraft:trapdoor",
+  "hardness": 3,
+  "vpb": 2.2,
+  "sell": 2.2,
+  "usg": "skygenhub:generator_woodentrapdoorv4",
+  "drop": {
+   "block": "minecraft:trapdoor",
+   "item": "minecraft:trapdoor",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "bj_secs": 3,
+  "bj_tags": [
+   "minecraft:is_axe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_trapdoor_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_trapdoor",
+  "top": true,
+  "cat": {
+   "fn": "WoodenTrapdoor",
+   "command": "setblock ~~1~ trapdoor",
+   "name": "Oak Trapdoor",
+   "block": "minecraft:trapdoor",
+   "item": "minecraft:trapdoor",
+   "kind": "shape",
+   "notes": "minecraft:trapdoor is the oak trapdoor.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:trapdoor",
+   "product": "minecraft:trapdoor",
+   "kind": "block",
+   "source": "block:trapdoor:up"
+  }
+ },
+ {
+  "id": "spruce_door",
+  "name": "Spruce Door",
+  "lang": "Spruce Door Generator",
+  "rarity": "uncommon",
+  "rung": 105,
+  "legacy": false,
+  "price": 1570,
+  "block": "minecraft:spruce_door",
+  "product": "minecraft:spruce_door",
+  "hardness": 3,
+  "vpb": 2.25,
+  "sell": 2.25,
+  "usg": "skygenhub:generator_sprucedoorblockv4",
+  "drop": {
+   "block": "minecraft:spruce_door",
+   "item": "minecraft:spruce_door",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "bj_secs": 3,
+  "bj_tags": [
+   "minecraft:is_axe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_spruce_door_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_spruce_door",
+  "top": true,
+  "cat": {
+   "fn": "SpruceDoorBlock",
+   "command": "setblock ~~1~ spruce_door",
+   "name": "Spruce Door",
+   "block": "minecraft:spruce_door",
+   "item": "minecraft:spruce_door",
+   "kind": "shape",
+   "notes": "door block; the spruce_door item places it.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:spruce_door",
+   "product": "minecraft:spruce_door",
+   "kind": "sprite",
+   "source": "item:spruce_door"
+  }
+ },
+ {
+  "id": "birch_door",
+  "name": "Birch Door",
+  "lang": "Birch Door Generator",
+  "rarity": "uncommon",
+  "rung": 106,
+  "legacy": false,
+  "price": 1610,
+  "block": "minecraft:birch_door",
+  "product": "minecraft:birch_door",
+  "hardness": 3,
+  "vpb": 2.31,
+  "sell": 2.31,
+  "usg": "skygenhub:generator_birchdoorblockv4",
+  "drop": {
+   "block": "minecraft:birch_door",
+   "item": "minecraft:birch_door",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "bj_secs": 3,
+  "bj_tags": [
+   "minecraft:is_axe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_birch_door_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_birch_door",
+  "top": true,
+  "cat": {
+   "fn": "BirchDoorBlock",
+   "command": "setblock ~~1~ birch_door",
+   "name": "Birch Door",
+   "block": "minecraft:birch_door",
+   "item": "minecraft:birch_door",
+   "kind": "shape",
+   "notes": "Door BLOCK; the door item has the same id.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:birch_door",
+   "product": "minecraft:birch_door",
+   "kind": "sprite",
+   "source": "item:birch_door"
+  }
+ },
+ {
+  "id": "jungle_door",
+  "name": "Jungle Door",
+  "lang": "Jungle Door Generator",
+  "rarity": "uncommon",
+  "rung": 107,
+  "legacy": false,
+  "price": 1650,
+  "block": "minecraft:jungle_door",
+  "product": "minecraft:jungle_door",
+  "hardness": 3,
+  "vpb": 2.37,
+  "sell": 2.37,
+  "usg": "skygenhub:generator_jungledoorblockv4",
+  "drop": {
+   "block": "minecraft:jungle_door",
+   "item": "minecraft:jungle_door",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "bj_secs": 3,
+  "bj_tags": [
+   "minecraft:is_axe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_jungle_door_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_jungle_door",
+  "top": true,
+  "cat": {
+   "fn": "JungleDoorBlock",
+   "command": "setblock ~~1~ jungle_door",
+   "name": "Jungle Door",
+   "block": "minecraft:jungle_door",
+   "item": "minecraft:jungle_door",
+   "kind": "shape",
+   "notes": "Door BLOCK; the door item has the same id.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:jungle_door",
+   "product": "minecraft:jungle_door",
+   "kind": "sprite",
+   "source": "item:jungle_door"
+  }
+ },
+ {
+  "id": "acacia_door",
+  "name": "Acacia Door",
+  "lang": "Acacia Door Generator",
+  "rarity": "uncommon",
+  "rung": 108,
+  "legacy": false,
+  "price": 1700,
+  "block": "minecraft:acacia_door",
+  "product": "minecraft:acacia_door",
+  "hardness": 3,
+  "vpb": 2.43,
+  "sell": 2.43,
+  "usg": "skygenhub:generator_acaciadoorblockv4",
+  "drop": {
+   "block": "minecraft:acacia_door",
+   "item": "minecraft:acacia_door",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "bj_secs": 3,
+  "bj_tags": [
+   "minecraft:is_axe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_acacia_door_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_acacia_door",
+  "top": true,
+  "cat": {
+   "fn": "AcaciaDoorBlock",
+   "command": "setblock ~~1~ acacia_door",
+   "name": "Acacia Door",
+   "block": "minecraft:acacia_door",
+   "item": "minecraft:acacia_door",
+   "kind": "shape",
+   "notes": "Door BLOCK; the door item has the same id.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:acacia_door",
+   "product": "minecraft:acacia_door",
+   "kind": "sprite",
+   "source": "item:acacia_door"
+  }
+ },
+ {
+  "id": "dark_oak_door",
+  "name": "Dark Oak Door",
+  "lang": "Dark Oak Door Generator",
+  "rarity": "uncommon",
+  "rung": 109,
+  "legacy": false,
+  "price": 1740,
+  "block": "minecraft:dark_oak_door",
+  "product": "minecraft:dark_oak_door",
+  "hardness": 3,
+  "vpb": 2.49,
+  "sell": 2.49,
+  "usg": "skygenhub:generator_darkoakdoorblockv4",
+  "drop": {
+   "block": "minecraft:dark_oak_door",
+   "item": "minecraft:dark_oak_door",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "bj_secs": 3,
+  "bj_tags": [
+   "minecraft:is_axe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_dark_oak_door_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_dark_oak_door",
+  "top": true,
+  "cat": {
+   "fn": "DarkOakDoorBlock",
+   "command": "setblock ~~1~ dark_oak_door",
+   "name": "Dark Oak Door",
+   "block": "minecraft:dark_oak_door",
+   "item": "minecraft:dark_oak_door",
+   "kind": "shape",
+   "notes": "Door BLOCK; the door item has the same id.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:dark_oak_door",
+   "product": "minecraft:dark_oak_door",
+   "kind": "sprite",
+   "source": "item:dark_oak_door"
+  }
+ },
+ {
+  "id": "standing_sign",
+  "name": "Oak Sign",
+  "lang": "Oak Sign Generator",
+  "rarity": "uncommon",
+  "rung": 110,
+  "legacy": false,
+  "price": 1790,
+  "block": "minecraft:standing_sign",
+  "product": "minecraft:oak_sign",
+  "hardness": 1,
+  "vpb": 2.55,
+  "sell": 2.55,
+  "usg": "skygenhub:generator_standingsignv4",
+  "drop": {
+   "block": "minecraft:standing_sign",
+   "item": "minecraft:oak_sign",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "bj_secs": 1,
+  "bj_tags": [
+   "minecraft:is_axe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_standing_sign_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_standing_sign",
+  "top": true,
+  "cat": {
+   "fn": "StandingSign",
+   "command": "setblock ~~1~ standing_sign",
+   "name": "Oak Sign",
+   "block": "minecraft:standing_sign",
+   "item": "minecraft:oak_sign",
+   "kind": "shape",
+   "notes": "minecraft:standing_sign is the oak floor sign; the oak_sign item places it.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:standing_sign",
+   "product": "minecraft:oak_sign",
+   "kind": "sprite",
+   "source": "item:sign"
+  }
+ },
+ {
+  "id": "chest",
+  "name": "Chest",
+  "lang": "Chest Generator",
+  "rarity": "uncommon",
+  "rung": 111,
+  "legacy": false,
+  "price": 1840,
+  "block": "minecraft:chest",
+  "product": "minecraft:chest",
+  "hardness": 2.5,
+  "vpb": 2.61,
+  "sell": 2.61,
+  "usg": "skygenhub:generator_chestv4",
+  "drop": {
+   "block": "minecraft:chest",
+   "item": "minecraft:chest",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "bj_secs": 2.5,
+  "bj_tags": [
+   "minecraft:is_axe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_chest_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_chest",
+  "top": true,
+  "cat": {
+   "fn": "Chest",
+   "command": "setblock ~~1~ chest",
+   "name": "Chest",
+   "block": "minecraft:chest",
+   "item": "minecraft:chest",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:chest",
+   "product": "minecraft:chest",
+   "kind": "block",
+   "source": "terrain:chest_inventory_front|kind:block"
+  }
+ },
+ {
+  "id": "spruce_double_slab",
+  "name": "Spruce Double Slab",
+  "lang": "Spruce Double Slab Generator",
+  "rarity": "uncommon",
+  "rung": 112,
+  "legacy": false,
+  "price": 1880,
+  "block": "minecraft:spruce_double_slab",
+  "product": "minecraft:spruce_slab",
+  "productAmount": 2,
+  "hardness": 2,
+  "vpb": 2.62,
+  "sell": 1.31,
+  "usg": "skygenhub:generator_doublesprucewoodslabv4",
+  "drop": {
+   "block": "minecraft:spruce_double_slab",
+   "item": "minecraft:spruce_slab",
+   "min": 2,
+   "max": 2
+  },
+  "dropShared": 2,
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_axe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_spruce_double_slab_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_spruce_double_slab",
+  "top": true,
+  "cat": {
+   "fn": "DoubleSpruceWoodSlab",
+   "command": "setblock ~~1~ double_wooden_slab 1",
+   "name": "Spruce Double Slab",
+   "block": "minecraft:spruce_double_slab",
+   "item": "minecraft:spruce_slab",
+   "kind": "full",
+   "notes": "No double-slab item exists; item = the single Spruce Slab (breaking a double slab drops 2 slabs, so consider giving 2).",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:spruce_double_slab",
+   "product": "minecraft:spruce_slab",
+   "kind": "shape",
+   "shape": "double_slab",
+   "source": "shape:double_slab:spruce_double_slab"
+  }
+ },
+ {
+  "id": "birch_double_slab",
+  "name": "Birch Double Slab",
+  "lang": "Birch Double Slab Generator",
+  "rarity": "uncommon",
+  "rung": 113,
+  "legacy": false,
+  "price": 1890,
+  "block": "minecraft:birch_double_slab",
+  "product": "minecraft:birch_slab",
+  "productAmount": 2,
+  "hardness": 2,
+  "vpb": 2.68,
+  "sell": 1.34,
+  "usg": "skygenhub:generator_doublebirchwoodslabv4",
+  "drop": {
+   "block": "minecraft:birch_double_slab",
+   "item": "minecraft:birch_slab",
+   "min": 2,
+   "max": 2
+  },
+  "dropShared": 2,
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_axe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_birch_double_slab_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_birch_double_slab",
+  "top": true,
+  "cat": {
+   "fn": "DoubleBirchWoodSlab",
+   "command": "setblock ~~1~ double_wooden_slab 2",
+   "name": "Birch Double Slab",
+   "block": "minecraft:birch_double_slab",
+   "item": "minecraft:birch_slab",
+   "kind": "full",
+   "notes": "No double-slab item exists; item = the single Birch Slab (breaking a double slab drops 2 slabs, so consider giving 2).",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:birch_double_slab",
+   "product": "minecraft:birch_slab",
+   "kind": "shape",
+   "shape": "double_slab",
+   "source": "shape:double_slab:birch_double_slab"
+  }
+ },
+ {
+  "id": "bed",
+  "name": "Bed",
+  "lang": "Bed Generator",
+  "rarity": "uncommon",
+  "rung": 114,
+  "legacy": false,
+  "price": 1940,
+  "block": "minecraft:bed",
+  "product": "minecraft:bed",
+  "hardness": 0.2,
+  "vpb": 2.69,
+  "sell": 2.69,
+  "usg": "skygenhub:generator_bedv4",
+  "drop": {
+   "block": "minecraft:bed",
+   "item": "minecraft:bed",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "bj_secs": 0.2,
+  "bj_tags": [],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_bed_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_bed",
+  "top": true,
+  "cat": {
+   "fn": "Bed",
+   "command": "setblock ~~1~ bed",
+   "name": "Bed",
+   "block": "minecraft:bed",
+   "item": "minecraft:bed",
+   "kind": "shape",
+   "notes": "Item minecraft:bed with data 0 is the White Bed (colour is item data / block entity). Two blocks long.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:bed",
+   "product": "minecraft:bed",
+   "kind": "sprite",
+   "source": "item:bed#14"
+  }
+ },
+ {
+  "id": "jungle_double_slab",
+  "name": "Jungle Double Slab",
+  "lang": "Jungle Double Slab Generator",
+  "rarity": "uncommon",
+  "rung": 115,
+  "legacy": false,
+  "price": 1950,
+  "block": "minecraft:jungle_double_slab",
+  "product": "minecraft:jungle_slab",
+  "productAmount": 2,
+  "hardness": 2,
+  "vpb": 2.74,
+  "sell": 1.37,
+  "usg": "skygenhub:generator_doublejunglewoodslabv4",
+  "drop": {
+   "block": "minecraft:jungle_double_slab",
+   "item": "minecraft:jungle_slab",
+   "min": 2,
+   "max": 2
+  },
+  "dropShared": 2,
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_axe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_jungle_double_slab_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_jungle_double_slab",
+  "top": true,
+  "cat": {
+   "fn": "DoubleJungleWoodSlab",
+   "command": "setblock ~~1~ double_wooden_slab 3",
+   "name": "Jungle Double Slab",
+   "block": "minecraft:jungle_double_slab",
+   "item": "minecraft:jungle_slab",
+   "kind": "full",
+   "notes": "No double-slab item exists; item = the single Jungle Slab (breaking a double slab drops 2 slabs, so consider giving 2).",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:jungle_double_slab",
+   "product": "minecraft:jungle_slab",
+   "kind": "shape",
+   "shape": "double_slab",
+   "source": "shape:double_slab:jungle_double_slab"
+  }
+ },
+ {
+  "id": "hay_block",
+  "name": "Hay Bale",
+  "lang": "Hay Bale Generator",
+  "rarity": "uncommon",
+  "rung": 116,
+  "legacy": false,
+  "price": 1990,
+  "block": "minecraft:hay_block",
+  "product": "minecraft:hay_block",
+  "hardness": 0.5,
+  "vpb": 2.75,
+  "sell": 2.75,
+  "usg": "skygenhub:generator_haybalev4",
+  "drop": {
+   "block": "minecraft:hay_block",
+   "item": "minecraft:hay_block",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "hoe",
+   "tier": 1
+  },
+  "bj_secs": 0.5,
+  "bj_tags": [
+   "minecraft:is_hoe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_hay_block_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_hay_block",
+  "top": true,
+  "cat": {
+   "fn": "HayBale",
+   "command": "setblock ~~1~ hay_block",
+   "name": "Hay Bale",
+   "block": "minecraft:hay_block",
+   "item": "minecraft:hay_block",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:hay_block",
+   "product": "minecraft:hay_block",
+   "kind": "block",
+   "source": "block:hay_block:north"
+  }
+ },
+ {
+  "id": "farmland",
+  "name": "Farmland",
+  "lang": "Farmland Generator",
+  "rarity": "uncommon",
+  "rung": 117,
+  "legacy": false,
+  "price": 2000,
+  "block": "minecraft:farmland",
+  "product": "minecraft:farmland",
+  "hardness": 0.6,
+  "vpb": 2.81,
+  "sell": 2.81,
+  "usg": "skygenhub:generator_farmlandv4",
+  "drop": {
+   "block": "minecraft:farmland",
+   "item": "minecraft:farmland",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "shovel",
+   "tier": 1
+  },
+  "bj_secs": 0.6,
+  "bj_tags": [
+   "minecraft:is_shovel_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_farmland_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_farmland",
+  "top": true,
+  "cat": {
+   "fn": "Farmland",
+   "command": "setblock ~~1~ farmland",
+   "name": "Farmland",
+   "block": "minecraft:farmland",
+   "item": "minecraft:farmland",
+   "kind": "shape",
+   "notes": "Item exists but is not in the creative menu; placed farmland dries back to dirt without water/crops and turns to dirt when jumped on. Alt item minecraft:dirt.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:farmland",
+   "product": "minecraft:farmland",
+   "kind": "block",
+   "source": "block:farmland:up"
+  }
+ },
+ {
+  "id": "acacia_double_slab",
+  "name": "Acacia Double Slab",
+  "lang": "Acacia Double Slab Generator",
+  "rarity": "uncommon",
+  "rung": 118,
+  "legacy": false,
+  "price": 2050,
+  "block": "minecraft:acacia_double_slab",
+  "product": "minecraft:acacia_slab",
+  "productAmount": 2,
+  "hardness": 2,
+  "vpb": 2.82,
+  "sell": 1.41,
+  "usg": "skygenhub:generator_doubleacaciawoodslabv4",
+  "drop": {
+   "block": "minecraft:acacia_double_slab",
+   "item": "minecraft:acacia_slab",
+   "min": 2,
+   "max": 2
+  },
+  "dropShared": 2,
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_axe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_acacia_double_slab_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_acacia_double_slab",
+  "top": true,
+  "cat": {
+   "fn": "DoubleAcaciaWoodSlab",
+   "command": "setblock ~~1~ double_wooden_slab 4",
+   "name": "Acacia Double Slab",
+   "block": "minecraft:acacia_double_slab",
+   "item": "minecraft:acacia_slab",
+   "kind": "full",
+   "notes": "No double-slab item exists; item = the single Acacia Slab (breaking a double slab drops 2 slabs, so consider giving 2).",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:acacia_double_slab",
+   "product": "minecraft:acacia_slab",
+   "kind": "shape",
+   "shape": "double_slab",
+   "source": "shape:double_slab:acacia_double_slab"
+  }
+ },
+ {
+  "id": "dark_oak_double_slab",
+  "name": "Dark Oak Double Slab",
+  "lang": "Dark Oak Double Slab Generator",
+  "rarity": "uncommon",
+  "rung": 119,
+  "legacy": false,
+  "price": 2060,
+  "block": "minecraft:dark_oak_double_slab",
+  "product": "minecraft:dark_oak_slab",
+  "productAmount": 2,
+  "hardness": 2,
+  "vpb": 2.88,
+  "sell": 1.44,
+  "usg": "skygenhub:generator_doubledarkoakwoodslabv4",
+  "drop": {
+   "block": "minecraft:dark_oak_double_slab",
+   "item": "minecraft:dark_oak_slab",
+   "min": 2,
+   "max": 2
+  },
+  "dropShared": 2,
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_axe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_dark_oak_double_slab_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_dark_oak_double_slab",
+  "top": true,
+  "cat": {
+   "fn": "DoubleDarkOakWoodSlab",
+   "command": "setblock ~~1~ double_wooden_slab 5",
+   "name": "Dark Oak Double Slab",
+   "block": "minecraft:dark_oak_double_slab",
+   "item": "minecraft:dark_oak_slab",
+   "kind": "full",
+   "notes": "No double-slab item exists; item = the single Dark Oak Slab (breaking a double slab drops 2 slabs, so consider giving 2).",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:dark_oak_double_slab",
+   "product": "minecraft:dark_oak_slab",
+   "kind": "shape",
+   "shape": "double_slab",
+   "source": "shape:double_slab:dark_oak_double_slab"
+  }
+ },
+ {
+  "id": "grass_path",
+  "name": "Dirt Path",
+  "lang": "Dirt Path Generator",
+  "rarity": "uncommon",
+  "rung": 120,
+  "legacy": false,
+  "price": 2100,
+  "block": "minecraft:grass_path",
+  "product": "minecraft:grass_path",
+  "hardness": 0.65,
+  "vpb": 2.89,
+  "sell": 2.89,
+  "usg": "skygenhub:generator_grasspathv4",
+  "drop": {
+   "block": "minecraft:grass_path",
+   "item": "minecraft:grass_path",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "shovel",
+   "tier": 1
+  },
+  "bj_secs": 0.65,
+  "bj_tags": [
+   "minecraft:is_shovel_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_grass_path_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_grass_path",
+  "top": true,
+  "cat": {
+   "fn": "GrassPath",
+   "command": "setblock ~~1~ grass_path",
+   "name": "Dirt Path",
+   "block": "minecraft:grass_path",
+   "item": "minecraft:grass_path",
+   "kind": "shape",
+   "notes": "Modern id is still minecraft:grass_path (display name \"Dirt Path\"). Item exists but is not in the creative menu; placed paths revert to dirt when a solid block is on top. Alt item minecraft:dirt.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:grass_path",
+   "product": "minecraft:grass_path",
+   "kind": "block",
+   "source": "block:grass_path:up"
+  }
+ },
+ {
+  "id": "mossy_cobblestone",
+  "name": "Mossy Cobblestone",
+  "lang": "Mossy Cobblestone Generator",
+  "rarity": "uncommon",
+  "rung": 121,
+  "legacy": false,
+  "price": 2120,
+  "block": "minecraft:mossy_cobblestone",
+  "product": "minecraft:mossy_cobblestone",
+  "hardness": 2,
+  "vpb": 2.96,
+  "sell": 2.96,
+  "usg": "skygenhub:generator_mossstonev4",
+  "drop": {
+   "block": "minecraft:mossy_cobblestone",
+   "item": "minecraft:mossy_cobblestone",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_mossy_cobblestone_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_mossy_cobblestone",
+  "top": true,
+  "cat": {
+   "fn": "MossStone",
+   "command": "setblock ~~1~ mossy_cobblestone",
+   "name": "Mossy Cobblestone",
+   "block": "minecraft:mossy_cobblestone",
+   "item": "minecraft:mossy_cobblestone",
+   "kind": "full",
+   "notes": "\"Moss Stone\" is the old name of Mossy Cobblestone.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:mossy_cobblestone",
+   "product": "minecraft:mossy_cobblestone",
+   "kind": "block",
+   "source": "block:mossy_cobblestone:up"
+  }
+ },
+ {
+  "id": "cobblestone_wall",
+  "name": "Cobblestone Wall",
+  "lang": "Cobblestone Wall Generator",
+  "rarity": "rare",
+  "rung": 122,
+  "legacy": false,
+  "price": 2170,
+  "block": "minecraft:cobblestone_wall",
+  "product": "minecraft:cobblestone_wall",
+  "hardness": 2,
+  "vpb": 3.03,
+  "sell": 3.03,
+  "usg": "skygenhub:generator_cobblestonewallv4",
+  "drop": {
+   "block": "minecraft:cobblestone_wall",
+   "item": "minecraft:cobblestone_wall",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_cobblestone_wall_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_cobblestone_wall",
+  "top": true,
+  "cat": {
+   "fn": "CobblestoneWall",
+   "command": "setblock ~~1~ cobblestone_wall",
+   "name": "Cobblestone Wall",
+   "block": "minecraft:cobblestone_wall",
+   "item": "minecraft:cobblestone_wall",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:cobblestone_wall",
+   "product": "minecraft:cobblestone_wall",
+   "kind": "shape",
+   "shape": "wall",
+   "source": "shape:wall:cobblestone"
+  }
+ },
+ {
+  "id": "mossy_cobblestone_wall",
+  "name": "Mossy Cobblestone Wall",
+  "lang": "Mossy Cobblestone Wall Generator",
+  "rarity": "rare",
+  "rung": 123,
+  "legacy": false,
+  "price": 2220,
+  "block": "minecraft:mossy_cobblestone_wall",
+  "product": "minecraft:mossy_cobblestone_wall",
+  "hardness": 2,
+  "vpb": 3.11,
+  "sell": 3.11,
+  "usg": "skygenhub:generator_mossycobblestonewallv4",
+  "drop": {
+   "block": "minecraft:mossy_cobblestone_wall",
+   "item": "minecraft:mossy_cobblestone_wall",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_mossy_cobblestone_wall_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_mossy_cobblestone_wall",
+  "top": true,
+  "cat": {
+   "fn": "MossyCobblestoneWall",
+   "command": "setblock ~~1~ cobblestone_wall 1",
+   "name": "Mossy Cobblestone Wall",
+   "block": "minecraft:mossy_cobblestone_wall",
+   "item": "minecraft:mossy_cobblestone_wall",
+   "kind": "shape",
+   "notes": "legacy cobblestone_wall 1 = mossy.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:mossy_cobblestone_wall",
+   "product": "minecraft:mossy_cobblestone_wall",
+   "kind": "shape",
+   "shape": "wall",
+   "source": "shape:wall:mossy_cobblestone"
+  }
+ },
+ {
+  "id": "cobblestone_slab",
+  "name": "Cobblestone Slab",
+  "lang": "Cobblestone Slab Generator",
+  "rarity": "rare",
+  "rung": 124,
+  "legacy": false,
+  "price": 2290,
+  "block": "minecraft:cobblestone_slab",
+  "product": "minecraft:cobblestone_slab",
+  "hardness": 2,
+  "vpb": 3.18,
+  "sell": 3.18,
+  "usg": "skygenhub:generator_cobbblestoneslabv4",
+  "drop": {
+   "block": "minecraft:cobblestone_slab",
+   "item": "minecraft:cobblestone_slab",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 2,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_cobblestone_slab_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_cobblestone_slab",
+  "top": true,
+  "cat": {
+   "fn": "CobbblestoneSlab",
+   "command": "setblock ~~1~ stone_block_slab 3",
+   "name": "Cobblestone Slab",
+   "block": "minecraft:cobblestone_slab",
+   "item": "minecraft:cobblestone_slab",
+   "kind": "shape",
+   "notes": "Function name typo \"Cobbblestone\" in the source pack.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:cobblestone_slab",
+   "product": "minecraft:cobblestone_slab",
+   "kind": "shape",
+   "shape": "slab",
+   "source": "shape:slab:cobblestone_slab"
+  }
+ },
+ {
+  "id": "stone_bricks",
+  "name": "Stone Bricks",
+  "lang": "Stone Bricks Generator",
+  "rarity": "rare",
+  "rung": 125,
+  "legacy": false,
+  "price": 2340,
+  "block": "minecraft:stone_bricks",
+  "product": "minecraft:stone_bricks",
+  "hardness": 1.5,
+  "vpb": 3.26,
+  "sell": 3.26,
+  "usg": "skygenhub:generator_stonebricksv4",
+  "drop": {
+   "block": "minecraft:stone_bricks",
+   "item": "minecraft:stone_bricks",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 1.5,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_stone_bricks_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_stone_bricks",
+  "top": true,
+  "cat": {
+   "fn": "StoneBricks",
+   "command": "setblock ~~1~ stonebrick",
+   "name": "Stone Bricks",
+   "block": "minecraft:stone_bricks",
+   "item": "minecraft:stone_bricks",
+   "kind": "full",
+   "notes": "legacy stonebrick 0.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:stone_bricks",
+   "product": "minecraft:stone_bricks",
+   "kind": "block",
+   "source": "block:stone_bricks:up"
+  }
+ },
+ {
+  "id": "stone_button",
+  "name": "Stone Button",
+  "lang": "Stone Button Generator",
+  "rarity": "rare",
+  "rung": 126,
+  "legacy": false,
+  "price": 2410,
+  "block": "minecraft:stone_button",
+  "product": "minecraft:stone_button",
+  "hardness": 0.5,
+  "vpb": 3.34,
+  "sell": 3.34,
+  "usg": "skygenhub:generator_stonebuttonv4",
+  "drop": {
+   "block": "minecraft:stone_button",
+   "item": "minecraft:stone_button",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 0.5,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_stone_button_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_stone_button",
+  "top": true,
+  "cat": {
+   "fn": "StoneButton",
+   "command": "setblock ~~1~ stone_button",
+   "name": "Stone Button",
+   "block": "minecraft:stone_button",
+   "item": "minecraft:stone_button",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:stone_button",
+   "product": "minecraft:stone_button",
+   "kind": "shape",
+   "shape": "button",
+   "source": "shape:button:stone_button"
+  }
+ },
+ {
+  "id": "stone_pressure_plate",
+  "name": "Stone Pressure Plate",
+  "lang": "Stone Pressure Plate Generator",
+  "rarity": "rare",
+  "rung": 127,
+  "legacy": false,
+  "price": 2470,
+  "block": "minecraft:stone_pressure_plate",
+  "product": "minecraft:stone_pressure_plate",
+  "hardness": 0.5,
+  "vpb": 3.43,
+  "sell": 3.43,
+  "usg": "skygenhub:generator_stonepressureplatev4",
+  "drop": {
+   "block": "minecraft:stone_pressure_plate",
+   "item": "minecraft:stone_pressure_plate",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 0.5,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_stone_pressure_plate_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_stone_pressure_plate",
+  "top": true,
+  "cat": {
+   "fn": "StonePressurePlate",
+   "command": "setblock ~~1~ stone_pressure_plate",
+   "name": "Stone Pressure Plate",
+   "block": "minecraft:stone_pressure_plate",
+   "item": "minecraft:stone_pressure_plate",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:stone_pressure_plate",
+   "product": "minecraft:stone_pressure_plate",
+   "kind": "shape",
+   "shape": "plate",
+   "source": "shape:plate:stone_pressure_plate"
+  }
+ },
+ {
+  "id": "furnace",
+  "name": "Furnace",
+  "lang": "Furnace Generator",
+  "rarity": "rare",
+  "rung": 128,
+  "legacy": false,
+  "price": 2540,
+  "block": "minecraft:furnace",
+  "product": "minecraft:furnace",
+  "hardness": 3.5,
+  "vpb": 3.51,
+  "sell": 3.51,
+  "usg": "skygenhub:generator_furnacev4",
+  "drop": {
+   "block": "minecraft:furnace",
+   "item": "minecraft:furnace",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 3.5,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_furnace_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_furnace",
+  "top": true,
+  "cat": {
+   "fn": "Furnace",
+   "command": "setblock ~~1~ furnace",
+   "name": "Furnace",
+   "block": "minecraft:furnace",
+   "item": "minecraft:furnace",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:furnace",
+   "product": "minecraft:furnace",
+   "kind": "block",
+   "source": "face:south"
+  }
+ },
+ {
+  "id": "polished_granite",
+  "name": "Polished Granite",
+  "lang": "Polished Granite Generator",
+  "rarity": "rare",
+  "rung": 129,
+  "legacy": false,
+  "price": 2600,
+  "block": "minecraft:polished_granite",
+  "product": "minecraft:polished_granite",
+  "hardness": 1.5,
+  "vpb": 3.6,
+  "sell": 3.6,
+  "usg": "skygenhub:generator_polishedgranitev4",
+  "drop": {
+   "block": "minecraft:polished_granite",
+   "item": "minecraft:polished_granite",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 1.5,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_polished_granite_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_polished_granite",
+  "top": true,
+  "cat": {
+   "fn": "PolishedGranite",
+   "command": "setblock ~~1~ stone 2",
+   "name": "Polished Granite",
+   "block": "minecraft:polished_granite",
+   "item": "minecraft:polished_granite",
+   "kind": "full",
+   "notes": "legacy stone 2.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:polished_granite",
+   "product": "minecraft:polished_granite",
+   "kind": "block",
+   "source": "block:polished_granite:up"
+  }
+ },
+ {
+  "id": "polished_diorite",
+  "name": "Polished Diorite",
+  "lang": "Polished Diorite Generator",
+  "rarity": "rare",
+  "rung": 130,
+  "legacy": false,
+  "price": 2670,
+  "block": "minecraft:polished_diorite",
+  "product": "minecraft:polished_diorite",
+  "hardness": 1.5,
+  "vpb": 3.69,
+  "sell": 3.69,
+  "usg": "skygenhub:generator_polisheddioritev4",
+  "drop": {
+   "block": "minecraft:polished_diorite",
+   "item": "minecraft:polished_diorite",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 1.5,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_polished_diorite_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_polished_diorite",
+  "top": true,
+  "cat": {
+   "fn": "polishedDiorite",
+   "command": "setblock ~~1~ stone 4",
+   "name": "Polished Diorite",
+   "block": "minecraft:polished_diorite",
+   "item": "minecraft:polished_diorite",
+   "kind": "full",
+   "notes": "legacy stone 4. Function name starts lower-case.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:polished_diorite",
+   "product": "minecraft:polished_diorite",
+   "kind": "block",
+   "source": "block:polished_diorite:up"
+  }
+ },
+ {
+  "id": "polished_andesite",
+  "name": "Polished Andesite",
+  "lang": "Polished Andesite Generator",
+  "rarity": "rare",
+  "rung": 131,
+  "legacy": false,
+  "price": 2740,
+  "block": "minecraft:polished_andesite",
+  "product": "minecraft:polished_andesite",
+  "hardness": 1.5,
+  "vpb": 3.78,
+  "sell": 3.78,
+  "usg": "skygenhub:generator_polishedandesitev4",
+  "drop": {
+   "block": "minecraft:polished_andesite",
+   "item": "minecraft:polished_andesite",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 1.5,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_polished_andesite_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_polished_andesite",
+  "top": true,
+  "cat": {
+   "fn": "PolishedAndesite",
+   "command": "setblock ~~1~ stone 6",
+   "name": "Polished Andesite",
+   "block": "minecraft:polished_andesite",
+   "item": "minecraft:polished_andesite",
+   "kind": "full",
+   "notes": "legacy stone 6.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:polished_andesite",
+   "product": "minecraft:polished_andesite",
+   "kind": "block",
+   "source": "block:polished_andesite:up"
+  }
+ },
+ {
+  "id": "coal",
+  "name": "Coal",
+  "lang": "Coal Generator",
+  "rarity": "rare",
+  "rung": 132,
+  "legacy": false,
+  "price": 2820,
+  "block": "minecraft:coal_ore",
+  "product": "minecraft:coal",
+  "hardness": 3,
+  "vpb": 3.88,
+  "sell": 3.88,
+  "usg": "skygenhub:generator_coalorev4",
+  "drop": {
+   "block": "minecraft:coal_ore",
+   "item": "minecraft:coal",
+   "min": 1,
+   "max": 1,
+   "fortune": "ore"
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 3,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_coal_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_coal",
+  "top": true,
+  "cat": {
+   "fn": "CoalOre",
+   "command": "setblock ~~1~ coal_ore",
+   "name": "Coal Ore",
+   "block": "minecraft:coal_ore",
+   "item": "minecraft:coal_ore",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:coal_ore",
+   "product": "minecraft:coal",
+   "kind": "block",
+   "source": "block:coal_ore:up"
+  }
+ },
+ {
+  "id": "iron",
+  "name": "Iron",
+  "lang": "Iron Generator",
+  "rarity": "rare",
+  "rung": 133,
+  "legacy": false,
+  "price": 2900,
+  "block": "minecraft:iron_ore",
+  "product": "minecraft:raw_iron",
+  "hardness": 3,
+  "vpb": 3.98,
+  "sell": 3.98,
+  "usg": "skygenhub:generator_ironorev4",
+  "drop": {
+   "block": "minecraft:iron_ore",
+   "item": "minecraft:raw_iron",
+   "min": 1,
+   "max": 1,
+   "fortune": "ore"
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 2
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 2
+  },
+  "bj_secs": 3,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible",
+   "minecraft:stone_tier_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_iron_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_iron",
+  "top": true,
+  "cat": {
+   "fn": "IronOre",
+   "command": "setblock ~~1~ iron_ore",
+   "name": "Iron Ore",
+   "block": "minecraft:iron_ore",
+   "item": "minecraft:iron_ore",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:iron_ore",
+   "product": "minecraft:raw_iron",
+   "kind": "block",
+   "source": "block:iron_ore:up"
+  }
+ },
+ {
+  "id": "sandstone",
+  "name": "Sandstone",
+  "lang": "Sandstone Generator",
+  "rarity": "rare",
+  "rung": 134,
+  "legacy": false,
+  "price": 2970,
+  "block": "minecraft:sandstone",
+  "product": "minecraft:sandstone",
+  "hardness": 0.8,
+  "vpb": 4.07,
+  "sell": 4.07,
+  "usg": "skygenhub:generator_sandstonev4",
+  "drop": {
+   "block": "minecraft:sandstone",
+   "item": "minecraft:sandstone",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 0.8,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_sandstone_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_sandstone",
+  "top": true,
+  "cat": {
+   "fn": "Sandstone",
+   "command": "setblock ~~1~ sandstone",
+   "name": "Sandstone",
+   "block": "minecraft:sandstone",
+   "item": "minecraft:sandstone",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:sandstone",
+   "product": "minecraft:sandstone",
+   "kind": "block",
+   "source": "block:sandstone:north"
+  }
+ },
+ {
+  "id": "chiseled_sandstone",
+  "name": "Chiseled Sandstone",
+  "lang": "Chiseled Sandstone Generator",
+  "rarity": "rare",
+  "rung": 135,
+  "legacy": false,
+  "price": 3050,
+  "block": "minecraft:chiseled_sandstone",
+  "product": "minecraft:chiseled_sandstone",
+  "hardness": 0.8,
+  "vpb": 4.18,
+  "sell": 4.18,
+  "usg": "skygenhub:generator_chiseledsandstonev4",
+  "drop": {
+   "block": "minecraft:chiseled_sandstone",
+   "item": "minecraft:chiseled_sandstone",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 0.8,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_chiseled_sandstone_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_chiseled_sandstone",
+  "top": true,
+  "cat": {
+   "fn": "ChiseledSandstone",
+   "command": "setblock ~~1~ sandstone 1",
+   "name": "Chiseled Sandstone",
+   "block": "minecraft:chiseled_sandstone",
+   "item": "minecraft:chiseled_sandstone",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:chiseled_sandstone",
+   "product": "minecraft:chiseled_sandstone",
+   "kind": "block",
+   "source": "block:chiseled_sandstone:north"
+  }
+ },
+ {
+  "id": "smooth_sandstone",
+  "name": "Smooth Sandstone",
+  "lang": "Smooth Sandstone Generator",
+  "rarity": "rare",
+  "rung": 136,
+  "legacy": false,
+  "price": 3130,
+  "block": "minecraft:smooth_sandstone",
+  "product": "minecraft:smooth_sandstone",
+  "hardness": 2,
+  "vpb": 4.28,
+  "sell": 4.28,
+  "usg": "skygenhub:generator_smoothsandstonev4",
+  "drop": {
+   "block": "minecraft:smooth_sandstone",
+   "item": "minecraft:smooth_sandstone",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_smooth_sandstone_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_smooth_sandstone",
+  "top": true,
+  "cat": {
+   "fn": "SmoothSandstone",
+   "command": "setblock ~~1~ sandstone 2",
+   "name": "Smooth Sandstone",
+   "block": "minecraft:smooth_sandstone",
+   "item": "minecraft:smooth_sandstone",
+   "kind": "full",
+   "notes": "ORIGINAL MISMATCH: legacy sandstone 2 is the old \"smooth\" texture that is today's CUT sandstone (true smooth = 3). Mapped by name; alt minecraft:cut_sandstone.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:smooth_sandstone",
+   "product": "minecraft:smooth_sandstone",
+   "kind": "block",
+   "source": "block:smooth_sandstone:up"
+  }
+ },
+ {
+  "id": "sandstone_slab",
+  "name": "Sandstone Slab",
+  "lang": "Sandstone Slab Generator",
+  "rarity": "rare",
+  "rung": 137,
+  "legacy": false,
+  "price": 3210,
+  "block": "minecraft:sandstone_slab",
+  "product": "minecraft:sandstone_slab",
+  "hardness": 2,
+  "vpb": 4.39,
+  "sell": 4.39,
+  "usg": "skygenhub:generator_sandstoneslabv4",
+  "drop": {
+   "block": "minecraft:sandstone_slab",
+   "item": "minecraft:sandstone_slab",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 2,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_sandstone_slab_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_sandstone_slab",
+  "top": true,
+  "cat": {
+   "fn": "SandstoneSlab",
+   "command": "setblock ~~1~ stone_block_slab 1",
+   "name": "Sandstone Slab",
+   "block": "minecraft:sandstone_slab",
+   "item": "minecraft:sandstone_slab",
+   "kind": "shape",
+   "notes": "legacy stone_block_slab 1.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:sandstone_slab",
+   "product": "minecraft:sandstone_slab",
+   "kind": "shape",
+   "shape": "slab",
+   "source": "shape:slab:sandstone_slab"
+  }
+ },
+ {
+  "id": "sandstone_stairs",
+  "name": "Sandstone Stairs",
+  "lang": "Sandstone Stairs Generator",
+  "rarity": "rare",
+  "rung": 138,
+  "legacy": false,
+  "price": 3300,
+  "block": "minecraft:sandstone_stairs",
+  "product": "minecraft:sandstone_stairs",
+  "hardness": 0.8,
+  "vpb": 4.5,
+  "sell": 4.5,
+  "usg": "skygenhub:generator_sandstonestairsv4",
+  "drop": {
+   "block": "minecraft:sandstone_stairs",
+   "item": "minecraft:sandstone_stairs",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 0.8,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_sandstone_stairs_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_sandstone_stairs",
+  "top": true,
+  "cat": {
+   "fn": "SandstoneStairs",
+   "command": "setblock ~~1~ sandstone_stairs",
+   "name": "Sandstone Stairs",
+   "block": "minecraft:sandstone_stairs",
+   "item": "minecraft:sandstone_stairs",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:sandstone_stairs",
+   "product": "minecraft:sandstone_stairs",
+   "kind": "shape",
+   "shape": "stairs",
+   "source": "shape:stairs:sandstone_stairs"
+  }
+ },
+ {
+  "id": "red_sandstone",
+  "name": "Red Sandstone",
+  "lang": "Red Sandstone Generator",
+  "rarity": "rare",
+  "rung": 139,
+  "legacy": false,
+  "price": 3390,
+  "block": "minecraft:red_sandstone",
+  "product": "minecraft:red_sandstone",
+  "hardness": 0.8,
+  "vpb": 4.61,
+  "sell": 4.61,
+  "usg": "skygenhub:generator_redsandstonev4",
+  "drop": {
+   "block": "minecraft:red_sandstone",
+   "item": "minecraft:red_sandstone",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 0.8,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_red_sandstone_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_red_sandstone",
+  "top": true,
+  "cat": {
+   "fn": "RedSandstone",
+   "command": "setblock ~~1~ red_sandstone",
+   "name": "Red Sandstone",
+   "block": "minecraft:red_sandstone",
+   "item": "minecraft:red_sandstone",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:red_sandstone",
+   "product": "minecraft:red_sandstone",
+   "kind": "block",
+   "source": "block:red_sandstone:north"
+  }
+ },
+ {
+  "id": "chiseled_red_sandstone",
+  "name": "Chiseled Red Sandstone",
+  "lang": "Chiseled Red Sandstone Generator",
+  "rarity": "rare",
+  "rung": 140,
+  "legacy": false,
+  "price": 3480,
+  "block": "minecraft:chiseled_red_sandstone",
+  "product": "minecraft:chiseled_red_sandstone",
+  "hardness": 0.8,
+  "vpb": 4.73,
+  "sell": 4.73,
+  "usg": "skygenhub:generator_chiseledredsandstonev4",
+  "drop": {
+   "block": "minecraft:chiseled_red_sandstone",
+   "item": "minecraft:chiseled_red_sandstone",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 0.8,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_chiseled_red_sandstone_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_chiseled_red_sandstone",
+  "top": true,
+  "cat": {
+   "fn": "ChiseledRedSandstone",
+   "command": "setblock ~~1~ red_sandstone 1",
+   "name": "Chiseled Red Sandstone",
+   "block": "minecraft:chiseled_red_sandstone",
+   "item": "minecraft:chiseled_red_sandstone",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:chiseled_red_sandstone",
+   "product": "minecraft:chiseled_red_sandstone",
+   "kind": "block",
+   "source": "block:chiseled_red_sandstone:north"
+  }
+ },
+ {
+  "id": "smooth_red_sandstone",
+  "name": "Smooth Red Sandstone",
+  "lang": "Smooth Red Sandstone Generator",
+  "rarity": "rare",
+  "rung": 141,
+  "legacy": false,
+  "price": 3580,
+  "block": "minecraft:smooth_red_sandstone",
+  "product": "minecraft:smooth_red_sandstone",
+  "hardness": 2,
+  "vpb": 4.84,
+  "sell": 4.84,
+  "usg": "skygenhub:generator_smoothredsandstonev4",
+  "drop": {
+   "block": "minecraft:smooth_red_sandstone",
+   "item": "minecraft:smooth_red_sandstone",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_smooth_red_sandstone_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_smooth_red_sandstone",
+  "top": true,
+  "cat": {
+   "fn": "SmoothRedSandstone",
+   "command": "setblock ~~1~ red_sandstone 2",
+   "name": "Smooth Red Sandstone",
+   "block": "minecraft:smooth_red_sandstone",
+   "item": "minecraft:smooth_red_sandstone",
+   "kind": "full",
+   "notes": "ORIGINAL MISMATCH: legacy red_sandstone 2 is the old \"smooth\" texture that is today's CUT red sandstone (true smooth = 3). Mapped by name; alt minecraft:cut_red_sandstone.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:smooth_red_sandstone",
+   "product": "minecraft:smooth_red_sandstone",
+   "kind": "block",
+   "source": "block:smooth_red_sandstone:up"
+  }
+ },
+ {
+  "id": "red_sandstone_slab",
+  "name": "Red Sandstone Slab",
+  "lang": "Red Sandstone Slab Generator",
+  "rarity": "rare",
+  "rung": 142,
+  "legacy": false,
+  "price": 3660,
+  "block": "minecraft:red_sandstone_slab",
+  "product": "minecraft:red_sandstone_slab",
+  "hardness": 2,
+  "vpb": 4.96,
+  "sell": 4.96,
+  "usg": "skygenhub:generator_redsandstoneslabv4",
+  "drop": {
+   "block": "minecraft:red_sandstone_slab",
+   "item": "minecraft:red_sandstone_slab",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 2,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_red_sandstone_slab_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_red_sandstone_slab",
+  "top": true,
+  "cat": {
+   "fn": "RedSandstoneSlab",
+   "command": "setblock ~~1~ stone_block_slab2",
+   "name": "Red Sandstone Slab",
+   "block": "minecraft:red_sandstone_slab",
+   "item": "minecraft:red_sandstone_slab",
+   "kind": "shape",
+   "notes": "legacy stone_block_slab2 0.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:red_sandstone_slab",
+   "product": "minecraft:red_sandstone_slab",
+   "kind": "shape",
+   "shape": "slab",
+   "source": "shape:slab:red_sandstone_slab"
+  }
+ },
+ {
+  "id": "red_sandstone_stairs",
+  "name": "Red Sandstone Stairs",
+  "lang": "Red Sandstone Stairs Generator",
+  "rarity": "rare",
+  "rung": 143,
+  "legacy": false,
+  "price": 3760,
+  "block": "minecraft:red_sandstone_stairs",
+  "product": "minecraft:red_sandstone_stairs",
+  "hardness": 0.8,
+  "vpb": 5.09,
+  "sell": 5.09,
+  "usg": "skygenhub:generator_redsandstonestairsv4",
+  "drop": {
+   "block": "minecraft:red_sandstone_stairs",
+   "item": "minecraft:red_sandstone_stairs",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 0.8,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_red_sandstone_stairs_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_red_sandstone_stairs",
+  "top": true,
+  "cat": {
+   "fn": "RedSandstoneStairs",
+   "command": "setblock ~~1~ red_sandstone_stairs",
+   "name": "Red Sandstone Stairs",
+   "block": "minecraft:red_sandstone_stairs",
+   "item": "minecraft:red_sandstone_stairs",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:red_sandstone_stairs",
+   "product": "minecraft:red_sandstone_stairs",
+   "kind": "shape",
+   "shape": "stairs",
+   "source": "shape:stairs:red_sandstone_stairs"
+  }
+ },
+ {
+  "id": "bricks",
+  "name": "Bricks",
+  "lang": "Bricks Generator",
+  "rarity": "rare",
+  "rung": 144,
+  "legacy": false,
+  "price": 3870,
+  "block": "minecraft:brick_block",
+  "product": "minecraft:brick_block",
+  "hardness": 2,
+  "vpb": 5.22,
+  "sell": 5.22,
+  "usg": "skygenhub:generator_bricksv4",
+  "drop": {
+   "block": "minecraft:brick_block",
+   "item": "minecraft:brick_block",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_bricks_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_bricks",
+  "top": true,
+  "cat": {
+   "fn": "Bricks",
+   "command": "setblock ~~1~ brick_block",
+   "name": "Bricks",
+   "block": "minecraft:brick_block",
+   "item": "minecraft:brick_block",
+   "kind": "full",
+   "notes": "Modern id is still minecraft:brick_block in 1.26.51.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:brick_block",
+   "product": "minecraft:brick_block",
+   "kind": "block",
+   "source": "block:brick_block:up"
+  }
+ },
+ {
+  "id": "brick_slab",
+  "name": "Brick Slab",
+  "lang": "Brick Slab Generator",
+  "rarity": "rare",
+  "rung": 145,
+  "legacy": false,
+  "price": 3970,
+  "block": "minecraft:brick_slab",
+  "product": "minecraft:brick_slab",
+  "hardness": 2,
+  "vpb": 5.35,
+  "sell": 5.35,
+  "usg": "skygenhub:generator_brickslabv4",
+  "drop": {
+   "block": "minecraft:brick_slab",
+   "item": "minecraft:brick_slab",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 2,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_brick_slab_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_brick_slab",
+  "top": true,
+  "cat": {
+   "fn": "BrickSlab",
+   "command": "setblock ~~1~ stone_block_slab 4",
+   "name": "Brick Slab",
+   "block": "minecraft:brick_slab",
+   "item": "minecraft:brick_slab",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:brick_slab",
+   "product": "minecraft:brick_slab",
+   "kind": "shape",
+   "shape": "slab",
+   "source": "shape:slab:brick_slab"
+  }
+ },
+ {
+  "id": "brick_stairs",
+  "name": "Brick Stairs",
+  "lang": "Brick Stairs Generator",
+  "rarity": "rare",
+  "rung": 146,
+  "legacy": false,
+  "price": 4080,
+  "block": "minecraft:brick_stairs",
+  "product": "minecraft:brick_stairs",
+  "hardness": 2,
+  "vpb": 5.48,
+  "sell": 5.48,
+  "usg": "skygenhub:generator_brickstairsv4",
+  "drop": {
+   "block": "minecraft:brick_stairs",
+   "item": "minecraft:brick_stairs",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_brick_stairs_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_brick_stairs",
+  "top": true,
+  "cat": {
+   "fn": "BrickStairs",
+   "command": "setblock ~~1~ brick_stairs",
+   "name": "Brick Stairs",
+   "block": "minecraft:brick_stairs",
+   "item": "minecraft:brick_stairs",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:brick_stairs",
+   "product": "minecraft:brick_stairs",
+   "kind": "shape",
+   "shape": "stairs",
+   "source": "shape:stairs:brick_stairs"
+  }
+ },
+ {
+  "id": "mossy_stone_bricks",
+  "name": "Mossy Stone Bricks",
+  "lang": "Mossy Stone Bricks Generator",
+  "rarity": "rare",
+  "rung": 147,
+  "legacy": false,
+  "price": 4180,
+  "block": "minecraft:mossy_stone_bricks",
+  "product": "minecraft:mossy_stone_bricks",
+  "hardness": 1.5,
+  "vpb": 5.62,
+  "sell": 5.62,
+  "usg": "skygenhub:generator_mossystonebricksv4",
+  "drop": {
+   "block": "minecraft:mossy_stone_bricks",
+   "item": "minecraft:mossy_stone_bricks",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 1.5,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_mossy_stone_bricks_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_mossy_stone_bricks",
+  "top": true,
+  "cat": {
+   "fn": "MossyStoneBricks",
+   "command": "setblock ~~1~ stonebrick 1",
+   "name": "Mossy Stone Bricks",
+   "block": "minecraft:mossy_stone_bricks",
+   "item": "minecraft:mossy_stone_bricks",
+   "kind": "full",
+   "notes": "legacy stonebrick 1.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:mossy_stone_bricks",
+   "product": "minecraft:mossy_stone_bricks",
+   "kind": "block",
+   "source": "block:mossy_stone_bricks:up"
+  }
+ },
+ {
+  "id": "cracked_stone_bricks",
+  "name": "Cracked Stone Bricks",
+  "lang": "Cracked Stone Bricks Generator",
+  "rarity": "rare",
+  "rung": 148,
+  "legacy": false,
+  "price": 4300,
+  "block": "minecraft:cracked_stone_bricks",
+  "product": "minecraft:cracked_stone_bricks",
+  "hardness": 1.5,
+  "vpb": 5.76,
+  "sell": 5.76,
+  "usg": "skygenhub:generator_crackedstonebricksv4",
+  "drop": {
+   "block": "minecraft:cracked_stone_bricks",
+   "item": "minecraft:cracked_stone_bricks",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 1.5,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_cracked_stone_bricks_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_cracked_stone_bricks",
+  "top": true,
+  "cat": {
+   "fn": "CrackedStoneBricks",
+   "command": "setblock ~~1~ stonebrick 2",
+   "name": "Cracked Stone Bricks",
+   "block": "minecraft:cracked_stone_bricks",
+   "item": "minecraft:cracked_stone_bricks",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:cracked_stone_bricks",
+   "product": "minecraft:cracked_stone_bricks",
+   "kind": "block",
+   "source": "block:cracked_stone_bricks:up"
+  }
+ },
+ {
+  "id": "chiseled_stone_bricks",
+  "name": "Chiseled Stone Bricks",
+  "lang": "Chiseled Stone Bricks Generator",
+  "rarity": "rare",
+  "rung": 149,
+  "legacy": false,
+  "price": 4410,
+  "block": "minecraft:chiseled_stone_bricks",
+  "product": "minecraft:chiseled_stone_bricks",
+  "hardness": 1.5,
+  "vpb": 5.9,
+  "sell": 5.9,
+  "usg": "skygenhub:generator_chiseledstonebricksv4",
+  "drop": {
+   "block": "minecraft:chiseled_stone_bricks",
+   "item": "minecraft:chiseled_stone_bricks",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 1.5,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_chiseled_stone_bricks_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_chiseled_stone_bricks",
+  "top": true,
+  "cat": {
+   "fn": "ChiseledStoneBricks",
+   "command": "setblock ~~1~ stonebrick 3",
+   "name": "Chiseled Stone Bricks",
+   "block": "minecraft:chiseled_stone_bricks",
+   "item": "minecraft:chiseled_stone_bricks",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:chiseled_stone_bricks",
+   "product": "minecraft:chiseled_stone_bricks",
+   "kind": "block",
+   "source": "block:chiseled_stone_bricks:up"
+  }
+ },
+ {
+  "id": "stone_brick_slab",
+  "name": "Stone Brick Slab",
+  "lang": "Stone Brick Slab Generator",
+  "rarity": "rare",
+  "rung": 150,
+  "legacy": false,
+  "price": 4530,
+  "block": "minecraft:stone_brick_slab",
+  "product": "minecraft:stone_brick_slab",
+  "hardness": 2,
+  "vpb": 6.05,
+  "sell": 6.05,
+  "usg": "skygenhub:generator_stonebrickslabv4",
+  "drop": {
+   "block": "minecraft:stone_brick_slab",
+   "item": "minecraft:stone_brick_slab",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 2,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_stone_brick_slab_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_stone_brick_slab",
+  "top": true,
+  "cat": {
+   "fn": "StoneBrickSlab",
+   "command": "setblock ~~1~ stone_block_slab 5",
+   "name": "Stone Brick Slab",
+   "block": "minecraft:stone_brick_slab",
+   "item": "minecraft:stone_brick_slab",
+   "kind": "shape",
+   "notes": "legacy stone_block_slab 5.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:stone_brick_slab",
+   "product": "minecraft:stone_brick_slab",
+   "kind": "shape",
+   "shape": "slab",
+   "source": "shape:slab:stone_brick_slab"
+  }
+ },
+ {
+  "id": "stone_brick_stairs",
+  "name": "Stone Brick Stairs",
+  "lang": "Stone Brick Stairs Generator",
+  "rarity": "rare",
+  "rung": 151,
+  "legacy": false,
+  "price": 4650,
+  "block": "minecraft:stone_brick_stairs",
+  "product": "minecraft:stone_brick_stairs",
+  "hardness": 1.5,
+  "vpb": 6.2,
+  "sell": 6.2,
+  "usg": "skygenhub:generator_stonebrickstairsv4",
+  "drop": {
+   "block": "minecraft:stone_brick_stairs",
+   "item": "minecraft:stone_brick_stairs",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 1.5,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_stone_brick_stairs_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_stone_brick_stairs",
+  "top": true,
+  "cat": {
+   "fn": "StoneBrickStairs",
+   "command": "setblock ~~1~ stone_brick_stairs",
+   "name": "Stone Brick Stairs",
+   "block": "minecraft:stone_brick_stairs",
+   "item": "minecraft:stone_brick_stairs",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:stone_brick_stairs",
+   "product": "minecraft:stone_brick_stairs",
+   "kind": "shape",
+   "shape": "stairs",
+   "source": "shape:stairs:stone_brick_stairs"
+  }
+ },
+ {
+  "id": "cobblestone_double_slab",
+  "name": "Cobblestone Double Slab",
+  "lang": "Cobblestone Double Slab Generator",
+  "rarity": "rare",
+  "rung": 152,
+  "legacy": false,
+  "price": 4770,
+  "block": "minecraft:cobblestone_double_slab",
+  "product": "minecraft:cobblestone_slab",
+  "productAmount": 2,
+  "hardness": 2,
+  "vpb": 6.36,
+  "sell": 3.18,
+  "usg": "skygenhub:generator_doublecobblestoneslabv4",
+  "drop": {
+   "block": "minecraft:cobblestone_double_slab",
+   "item": "minecraft:cobblestone_slab",
+   "min": 2,
+   "max": 2
+  },
+  "dropShared": 2,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_cobblestone_double_slab_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_cobblestone_double_slab",
+  "top": true,
+  "cat": {
+   "fn": "DoubleCobblestoneSlab",
+   "command": "setblock ~~1~ double_stone_block_slab 3",
+   "name": "Cobblestone Double Slab",
+   "block": "minecraft:cobblestone_double_slab",
+   "item": "minecraft:cobblestone_slab",
+   "kind": "full",
+   "notes": "No double-slab item exists; item = the single Cobblestone Slab (breaking a double slab drops 2 slabs, so consider giving 2).",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:cobblestone_double_slab",
+   "product": "minecraft:cobblestone_slab",
+   "kind": "shape",
+   "shape": "double_slab",
+   "source": "shape:double_slab:cobblestone_double_slab"
+  }
+ },
+ {
+  "id": "smooth_stone_slab",
+  "name": "Smooth Stone Slab",
+  "lang": "Smooth Stone Slab Generator",
+  "rarity": "rare",
+  "rung": 153,
+  "legacy": false,
+  "price": 4900,
+  "block": "minecraft:smooth_stone_slab",
+  "product": "minecraft:smooth_stone_slab",
+  "hardness": 2,
+  "vpb": 6.37,
+  "sell": 6.37,
+  "usg": "skygenhub:generator_stoneslabv4",
+  "drop": {
+   "block": "minecraft:smooth_stone_slab",
+   "item": "minecraft:smooth_stone_slab",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 2,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_smooth_stone_slab_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_smooth_stone_slab",
+  "top": true,
+  "cat": {
+   "fn": "StoneSlab",
+   "command": "setblock ~~1~ stone_block_slab",
+   "name": "Smooth Stone Slab",
+   "block": "minecraft:smooth_stone_slab",
+   "item": "minecraft:smooth_stone_slab",
+   "kind": "shape",
+   "notes": "legacy stone_block_slab 0 = smooth stone slab (old lang \"Stone Slab\"); minecraft:normal_stone_slab is the other, plain-stone \"Stone Slab\".",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:smooth_stone_slab",
+   "product": "minecraft:smooth_stone_slab",
+   "kind": "shape",
+   "shape": "slab",
+   "source": "shape:slab:smooth_stone_slab"
+  }
+ },
+ {
+  "id": "petrified_oak_slab",
+  "name": "Petrified Oak Slab",
+  "lang": "Petrified Oak Slab Generator",
+  "rarity": "rare",
+  "rung": 154,
+  "legacy": false,
+  "price": 4920,
+  "block": "minecraft:petrified_oak_slab",
+  "product": "minecraft:petrified_oak_slab",
+  "hardness": 2,
+  "vpb": 6.51,
+  "sell": 6.51,
+  "usg": "skygenhub:generator_woodenslabv4",
+  "drop": {
+   "block": "minecraft:petrified_oak_slab",
+   "item": "minecraft:petrified_oak_slab",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 2,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_petrified_oak_slab_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_petrified_oak_slab",
+  "top": true,
+  "cat": {
+   "fn": "WoodenSlab",
+   "command": "setblock ~~1~ stone_block_slab 2",
+   "name": "Petrified Oak Slab",
+   "block": "minecraft:petrified_oak_slab",
+   "item": "minecraft:petrified_oak_slab",
+   "kind": "shape",
+   "notes": "legacy stone_block_slab 2 = the stone-family \"wooden\" slab (looks like an oak slab, mined with a pickaxe); not the same as the OakWoodSlab gen (minecraft:oak_slab).",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:petrified_oak_slab",
+   "product": "minecraft:petrified_oak_slab",
+   "kind": "shape",
+   "shape": "slab",
+   "source": "shape:slab:petrified_oak_slab|stone"
+  }
+ },
+ {
+  "id": "glass_pane",
+  "name": "Glass Pane",
+  "lang": "Glass Pane Generator",
+  "rarity": "rare",
+  "rung": 155,
+  "legacy": false,
+  "price": 5030,
+  "block": "minecraft:glass_pane",
+  "product": "minecraft:glass_pane",
+  "hardness": 0.3,
+  "vpb": 6.68,
+  "sell": 6.68,
+  "usg": "skygenhub:generator_glasspanev4",
+  "drop": {
+   "block": "minecraft:glass_pane",
+   "item": "minecraft:glass_pane",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "bj_secs": 0.3,
+  "bj_tags": [],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_glass_pane_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_glass_pane",
+  "top": true,
+  "cat": {
+   "fn": "GlassPane",
+   "command": "setblock ~~1~ glass_pane",
+   "name": "Glass Pane",
+   "block": "minecraft:glass_pane",
+   "item": "minecraft:glass_pane",
+   "kind": "shape",
+   "notes": "Breaking without silk touch drops nothing.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:glass_pane",
+   "product": "minecraft:glass_pane",
+   "kind": "glass",
+   "badge": "cross",
+   "source": "block:glass|kind:glass|badge:cross"
+  }
+ },
+ {
+  "id": "white_wool",
+  "name": "White Wool",
+  "lang": "White Wool Generator",
+  "rarity": "rare",
+  "rung": 156,
+  "legacy": false,
+  "price": 5170,
+  "block": "minecraft:white_wool",
+  "product": "minecraft:white_wool",
+  "hardness": 0.8,
+  "vpb": 6.84,
+  "sell": 6.84,
+  "usg": "skygenhub:generator_whitewoolv4",
+  "drop": {
+   "block": "minecraft:white_wool",
+   "item": "minecraft:white_wool",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "bj_secs": 0.8,
+  "bj_tags": [
+   "minecraft:is_shears_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_white_wool_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_white_wool",
+  "top": true,
+  "cat": {
+   "fn": "WhiteWool",
+   "command": "setblock ~~1~ white_wool",
+   "name": "White Wool",
+   "block": "minecraft:white_wool",
+   "item": "minecraft:white_wool",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:white_wool",
+   "product": "minecraft:white_wool",
+   "kind": "block",
+   "source": "block:white_wool:up"
+  }
+ },
+ {
+  "id": "white_carpet",
+  "name": "White Carpet",
+  "lang": "White Carpet Generator",
+  "rarity": "rare",
+  "rung": 157,
+  "legacy": false,
+  "price": 5310,
+  "block": "minecraft:white_carpet",
+  "product": "minecraft:white_carpet",
+  "hardness": 0.1,
+  "vpb": 7.02,
+  "sell": 7.02,
+  "usg": "skygenhub:generator_whitecarpetv4",
+  "drop": {
+   "block": "minecraft:white_carpet",
+   "item": "minecraft:white_carpet",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "bj_secs": 0.1,
+  "bj_tags": [],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_white_carpet_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_white_carpet",
+  "top": true,
+  "cat": {
+   "fn": "WhiteCarpet",
+   "command": "setblock ~~1~ white_carpet",
+   "name": "White Carpet",
+   "block": "minecraft:white_carpet",
+   "item": "minecraft:white_carpet",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:white_carpet",
+   "product": "minecraft:white_carpet",
+   "kind": "shape",
+   "shape": "carpet",
+   "source": "shape:carpet:white_carpet"
+  }
+ },
+ {
+  "id": "orange_wool",
+  "name": "Orange Wool",
+  "lang": "Orange Wool Generator",
+  "rarity": "rare",
+  "rung": 158,
+  "legacy": false,
+  "price": 5450,
+  "block": "minecraft:orange_wool",
+  "product": "minecraft:orange_wool",
+  "hardness": 0.8,
+  "vpb": 7.19,
+  "sell": 7.19,
+  "usg": "skygenhub:generator_orangewoolv4",
+  "drop": {
+   "block": "minecraft:orange_wool",
+   "item": "minecraft:orange_wool",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "bj_secs": 0.8,
+  "bj_tags": [
+   "minecraft:is_shears_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_orange_wool_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_orange_wool",
+  "top": true,
+  "cat": {
+   "fn": "OrangeWool",
+   "command": "setblock ~~1~ orange_wool",
+   "name": "Orange Wool",
+   "block": "minecraft:orange_wool",
+   "item": "minecraft:orange_wool",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:orange_wool",
+   "product": "minecraft:orange_wool",
+   "kind": "block",
+   "source": "block:orange_wool:up"
+  }
+ },
+ {
+  "id": "orange_carpet",
+  "name": "Orange Carpet",
+  "lang": "Orange Carpet Generator",
+  "rarity": "rare",
+  "rung": 159,
+  "legacy": false,
+  "price": 5600,
+  "block": "minecraft:orange_carpet",
+  "product": "minecraft:orange_carpet",
+  "hardness": 0.1,
+  "vpb": 7.37,
+  "sell": 7.37,
+  "usg": "skygenhub:generator_orangecarpetv4",
+  "drop": {
+   "block": "minecraft:orange_carpet",
+   "item": "minecraft:orange_carpet",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "bj_secs": 0.1,
+  "bj_tags": [],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_orange_carpet_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_orange_carpet",
+  "top": true,
+  "cat": {
+   "fn": "OrangeCarpet",
+   "command": "setblock ~~1~ orange_carpet",
+   "name": "Orange Carpet",
+   "block": "minecraft:orange_carpet",
+   "item": "minecraft:orange_carpet",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:orange_carpet",
+   "product": "minecraft:orange_carpet",
+   "kind": "shape",
+   "shape": "carpet",
+   "source": "shape:carpet:orange_carpet"
+  }
+ },
+ {
+  "id": "magenta_wool",
+  "name": "Magenta Wool",
+  "lang": "Magenta Wool Generator",
+  "rarity": "rare",
+  "rung": 160,
+  "legacy": false,
+  "price": 5750,
+  "block": "minecraft:magenta_wool",
+  "product": "minecraft:magenta_wool",
+  "hardness": 0.8,
+  "vpb": 7.55,
+  "sell": 7.55,
+  "usg": "skygenhub:generator_magentawoolv4",
+  "drop": {
+   "block": "minecraft:magenta_wool",
+   "item": "minecraft:magenta_wool",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "bj_secs": 0.8,
+  "bj_tags": [
+   "minecraft:is_shears_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_magenta_wool_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_magenta_wool",
+  "top": true,
+  "cat": {
+   "fn": "MagentaWool",
+   "command": "setblock ~~1~ magenta_wool",
+   "name": "Magenta Wool",
+   "block": "minecraft:magenta_wool",
+   "item": "minecraft:magenta_wool",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:magenta_wool",
+   "product": "minecraft:magenta_wool",
+   "kind": "block",
+   "source": "block:magenta_wool:up"
+  }
+ },
+ {
+  "id": "magenta_carpet",
+  "name": "Magenta Carpet",
+  "lang": "Magenta Carpet Generator",
+  "rarity": "rare",
+  "rung": 161,
+  "legacy": false,
+  "price": 5900,
+  "block": "minecraft:magenta_carpet",
+  "product": "minecraft:magenta_carpet",
+  "hardness": 0.1,
+  "vpb": 7.74,
+  "sell": 7.74,
+  "usg": "skygenhub:generator_magentacarpetv4",
+  "drop": {
+   "block": "minecraft:magenta_carpet",
+   "item": "minecraft:magenta_carpet",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "bj_secs": 0.1,
+  "bj_tags": [],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_magenta_carpet_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_magenta_carpet",
+  "top": true,
+  "cat": {
+   "fn": "MagentaCarpet",
+   "command": "setblock ~~1~ magenta_carpet",
+   "name": "Magenta Carpet",
+   "block": "minecraft:magenta_carpet",
+   "item": "minecraft:magenta_carpet",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:magenta_carpet",
+   "product": "minecraft:magenta_carpet",
+   "kind": "shape",
+   "shape": "carpet",
+   "source": "shape:carpet:magenta_carpet"
+  }
+ },
+ {
+  "id": "light_blue_wool",
+  "name": "Light Blue Wool",
+  "lang": "Light Blue Wool Generator",
+  "rarity": "rare",
+  "rung": 162,
+  "legacy": false,
+  "price": 6050,
+  "block": "minecraft:light_blue_wool",
+  "product": "minecraft:light_blue_wool",
+  "hardness": 0.8,
+  "vpb": 7.94,
+  "sell": 7.94,
+  "usg": "skygenhub:generator_lightbluewoolv4",
+  "drop": {
+   "block": "minecraft:light_blue_wool",
+   "item": "minecraft:light_blue_wool",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "bj_secs": 0.8,
+  "bj_tags": [
+   "minecraft:is_shears_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_light_blue_wool_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_light_blue_wool",
+  "top": true,
+  "cat": {
+   "fn": "LightBlueWool",
+   "command": "setblock ~~1~ light_blue_wool",
+   "name": "Light Blue Wool",
+   "block": "minecraft:light_blue_wool",
+   "item": "minecraft:light_blue_wool",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:light_blue_wool",
+   "product": "minecraft:light_blue_wool",
+   "kind": "block",
+   "source": "block:light_blue_wool:up"
+  }
+ },
+ {
+  "id": "light_blue_carpet",
+  "name": "Light Blue Carpet",
+  "lang": "Light Blue Carpet Generator",
+  "rarity": "rare",
+  "rung": 163,
+  "legacy": false,
+  "price": 6220,
+  "block": "minecraft:light_blue_carpet",
+  "product": "minecraft:light_blue_carpet",
+  "hardness": 0.1,
+  "vpb": 8.14,
+  "sell": 8.14,
+  "usg": "skygenhub:generator_lightbluecarpetv4",
+  "drop": {
+   "block": "minecraft:light_blue_carpet",
+   "item": "minecraft:light_blue_carpet",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "bj_secs": 0.1,
+  "bj_tags": [],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_light_blue_carpet_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_light_blue_carpet",
+  "top": true,
+  "cat": {
+   "fn": "LightBlueCarpet",
+   "command": "setblock ~~1~ light_blue_carpet",
+   "name": "Light Blue Carpet",
+   "block": "minecraft:light_blue_carpet",
+   "item": "minecraft:light_blue_carpet",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:light_blue_carpet",
+   "product": "minecraft:light_blue_carpet",
+   "kind": "shape",
+   "shape": "carpet",
+   "source": "shape:carpet:light_blue_carpet"
+  }
+ },
+ {
+  "id": "yellow_wool",
+  "name": "Yellow Wool",
+  "lang": "Yellow Wool Generator",
+  "rarity": "rare",
+  "rung": 164,
+  "legacy": false,
+  "price": 6390,
+  "block": "minecraft:yellow_wool",
+  "product": "minecraft:yellow_wool",
+  "hardness": 0.8,
+  "vpb": 8.34,
+  "sell": 8.34,
+  "usg": "skygenhub:generator_yellowwoolv4",
+  "drop": {
+   "block": "minecraft:yellow_wool",
+   "item": "minecraft:yellow_wool",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "bj_secs": 0.8,
+  "bj_tags": [
+   "minecraft:is_shears_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_yellow_wool_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_yellow_wool",
+  "top": true,
+  "cat": {
+   "fn": "YellowWool",
+   "command": "setblock ~~1~ yellow_wool",
+   "name": "Yellow Wool",
+   "block": "minecraft:yellow_wool",
+   "item": "minecraft:yellow_wool",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:yellow_wool",
+   "product": "minecraft:yellow_wool",
+   "kind": "block",
+   "source": "block:yellow_wool:up"
+  }
+ },
+ {
+  "id": "yellow_carpet",
+  "name": "Yellow Carpet",
+  "lang": "Yellow Carpet Generator",
+  "rarity": "rare",
+  "rung": 165,
+  "legacy": false,
+  "price": 6550,
+  "block": "minecraft:yellow_carpet",
+  "product": "minecraft:yellow_carpet",
+  "hardness": 0.1,
+  "vpb": 8.55,
+  "sell": 8.55,
+  "usg": "skygenhub:generator_yellowcarpetv4",
+  "drop": {
+   "block": "minecraft:yellow_carpet",
+   "item": "minecraft:yellow_carpet",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "bj_secs": 0.1,
+  "bj_tags": [],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_yellow_carpet_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_yellow_carpet",
+  "top": true,
+  "cat": {
+   "fn": "YellowCarpet",
+   "command": "setblock ~~1~ yellow_carpet",
+   "name": "Yellow Carpet",
+   "block": "minecraft:yellow_carpet",
+   "item": "minecraft:yellow_carpet",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:yellow_carpet",
+   "product": "minecraft:yellow_carpet",
+   "kind": "shape",
+   "shape": "carpet",
+   "source": "shape:carpet:yellow_carpet"
+  }
+ },
+ {
+  "id": "lime_wool",
+  "name": "Lime Wool",
+  "lang": "Lime Wool Generator",
+  "rarity": "rare",
+  "rung": 166,
+  "legacy": false,
+  "price": 6730,
+  "block": "minecraft:lime_wool",
+  "product": "minecraft:lime_wool",
+  "hardness": 0.8,
+  "vpb": 8.76,
+  "sell": 8.76,
+  "usg": "skygenhub:generator_limewoolv4",
+  "drop": {
+   "block": "minecraft:lime_wool",
+   "item": "minecraft:lime_wool",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "bj_secs": 0.8,
+  "bj_tags": [
+   "minecraft:is_shears_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_lime_wool_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_lime_wool",
+  "top": true,
+  "cat": {
+   "fn": "LimeWool",
+   "command": "setblock ~~1~ lime_wool",
+   "name": "Lime Wool",
+   "block": "minecraft:lime_wool",
+   "item": "minecraft:lime_wool",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:lime_wool",
+   "product": "minecraft:lime_wool",
+   "kind": "block",
+   "source": "block:lime_wool:up"
+  }
+ },
+ {
+  "id": "sandstone_double_slab",
+  "name": "Sandstone Double Slab",
+  "lang": "Sandstone Double Slab Generator",
+  "rarity": "rare",
+  "rung": 167,
+  "legacy": false,
+  "price": 6910,
+  "block": "minecraft:sandstone_double_slab",
+  "product": "minecraft:sandstone_slab",
+  "productAmount": 2,
+  "hardness": 2,
+  "vpb": 8.78,
+  "sell": 4.39,
+  "usg": "skygenhub:generator_doublesandstoneslabv4",
+  "drop": {
+   "block": "minecraft:sandstone_double_slab",
+   "item": "minecraft:sandstone_slab",
+   "min": 2,
+   "max": 2
+  },
+  "dropShared": 2,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_sandstone_double_slab_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_sandstone_double_slab",
+  "top": true,
+  "cat": {
+   "fn": "DoubleSandstoneSlab",
+   "command": "setblock ~~1~ double_stone_block_slab 1",
+   "name": "Sandstone Double Slab",
+   "block": "minecraft:sandstone_double_slab",
+   "item": "minecraft:sandstone_slab",
+   "kind": "full",
+   "notes": "No double-slab item exists; item = the single Sandstone Slab (breaking a double slab drops 2 slabs, so consider giving 2).",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:sandstone_double_slab",
+   "product": "minecraft:sandstone_slab",
+   "kind": "shape",
+   "shape": "double_slab",
+   "source": "shape:double_slab:sandstone_double_slab"
+  }
+ },
+ {
+  "id": "lime_carpet",
+  "name": "Lime Carpet",
+  "lang": "Lime Carpet Generator",
+  "rarity": "rare",
+  "rung": 168,
+  "legacy": false,
+  "price": 6930,
+  "block": "minecraft:lime_carpet",
+  "product": "minecraft:lime_carpet",
+  "hardness": 0.1,
+  "vpb": 8.98,
+  "sell": 8.98,
+  "usg": "skygenhub:generator_limecarpetv4",
+  "drop": {
+   "block": "minecraft:lime_carpet",
+   "item": "minecraft:lime_carpet",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "bj_secs": 0.1,
+  "bj_tags": [],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_lime_carpet_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_lime_carpet",
+  "top": true,
+  "cat": {
+   "fn": "LimeCarpet",
+   "command": "setblock ~~1~ lime_carpet",
+   "name": "Lime Carpet",
+   "block": "minecraft:lime_carpet",
+   "item": "minecraft:lime_carpet",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:lime_carpet",
+   "product": "minecraft:lime_carpet",
+   "kind": "shape",
+   "shape": "carpet",
+   "source": "shape:carpet:lime_carpet"
+  }
+ },
+ {
+  "id": "pink_wool",
+  "name": "Pink Wool",
+  "lang": "Pink Wool Generator",
+  "rarity": "rare",
+  "rung": 169,
+  "legacy": false,
+  "price": 7100,
+  "block": "minecraft:pink_wool",
+  "product": "minecraft:pink_wool",
+  "hardness": 0.8,
+  "vpb": 9.2,
+  "sell": 9.2,
+  "usg": "skygenhub:generator_pinkwoolv4",
+  "drop": {
+   "block": "minecraft:pink_wool",
+   "item": "minecraft:pink_wool",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "bj_secs": 0.8,
+  "bj_tags": [
+   "minecraft:is_shears_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_pink_wool_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_pink_wool",
+  "top": true,
+  "cat": {
+   "fn": "PinkWool",
+   "command": "setblock ~~1~ pink_wool",
+   "name": "Pink Wool",
+   "block": "minecraft:pink_wool",
+   "item": "minecraft:pink_wool",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:pink_wool",
+   "product": "minecraft:pink_wool",
+   "kind": "block",
+   "source": "block:pink_wool:up"
+  }
+ },
+ {
+  "id": "pink_carpet",
+  "name": "Pink Carpet",
+  "lang": "Pink Carpet Generator",
+  "rarity": "rare",
+  "rung": 170,
+  "legacy": false,
+  "price": 7290,
+  "block": "minecraft:pink_carpet",
+  "product": "minecraft:pink_carpet",
+  "hardness": 0.1,
+  "vpb": 9.43,
+  "sell": 9.43,
+  "usg": "skygenhub:generator_pinkcarpetv4",
+  "drop": {
+   "block": "minecraft:pink_carpet",
+   "item": "minecraft:pink_carpet",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "bj_secs": 0.1,
+  "bj_tags": [],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_pink_carpet_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_pink_carpet",
+  "top": true,
+  "cat": {
+   "fn": "PinkCarpet",
+   "command": "setblock ~~1~ pink_carpet",
+   "name": "Pink Carpet",
+   "block": "minecraft:pink_carpet",
+   "item": "minecraft:pink_carpet",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:pink_carpet",
+   "product": "minecraft:pink_carpet",
+   "kind": "shape",
+   "shape": "carpet",
+   "source": "shape:carpet:pink_carpet"
+  }
+ },
+ {
+  "id": "gray_wool",
+  "name": "Gray Wool",
+  "lang": "Gray Wool Generator",
+  "rarity": "rare",
+  "rung": 171,
+  "legacy": false,
+  "price": 7480,
+  "block": "minecraft:gray_wool",
+  "product": "minecraft:gray_wool",
+  "hardness": 0.8,
+  "vpb": 9.67,
+  "sell": 9.67,
+  "usg": "skygenhub:generator_graywoolv4",
+  "drop": {
+   "block": "minecraft:gray_wool",
+   "item": "minecraft:gray_wool",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "bj_secs": 0.8,
+  "bj_tags": [
+   "minecraft:is_shears_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_gray_wool_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_gray_wool",
+  "top": true,
+  "cat": {
+   "fn": "GrayWool",
+   "command": "setblock ~~1~ gray_wool",
+   "name": "Gray Wool",
+   "block": "minecraft:gray_wool",
+   "item": "minecraft:gray_wool",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:gray_wool",
+   "product": "minecraft:gray_wool",
+   "kind": "block",
+   "source": "block:gray_wool:up"
+  }
+ },
+ {
+  "id": "gray_carpet",
+  "name": "Gray Carpet",
+  "lang": "Gray Carpet Generator",
+  "rarity": "rare",
+  "rung": 172,
+  "legacy": false,
+  "price": 7690,
+  "block": "minecraft:gray_carpet",
+  "product": "minecraft:gray_carpet",
+  "hardness": 0.1,
+  "vpb": 9.91,
+  "sell": 9.91,
+  "usg": "skygenhub:generator_graycarpetv4",
+  "drop": {
+   "block": "minecraft:gray_carpet",
+   "item": "minecraft:gray_carpet",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "bj_secs": 0.1,
+  "bj_tags": [],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_gray_carpet_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_gray_carpet",
+  "top": true,
+  "cat": {
+   "fn": "GrayCarpet",
+   "command": "setblock ~~1~ gray_carpet",
+   "name": "Gray Carpet",
+   "block": "minecraft:gray_carpet",
+   "item": "minecraft:gray_carpet",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:gray_carpet",
+   "product": "minecraft:gray_carpet",
+   "kind": "shape",
+   "shape": "carpet",
+   "source": "shape:carpet:gray_carpet"
+  }
+ },
+ {
+  "id": "red_sandstone_double_slab",
+  "name": "Red Sandstone Dbl Slab",
+  "lang": "Red Sandstone Dbl Slab Generator",
+  "rarity": "rare",
+  "rung": 173,
+  "legacy": false,
+  "price": 7890,
+  "block": "minecraft:red_sandstone_double_slab",
+  "product": "minecraft:red_sandstone_slab",
+  "productAmount": 2,
+  "hardness": 2,
+  "vpb": 9.92,
+  "sell": 4.96,
+  "usg": "skygenhub:generator_doubleredsandstoneslabv4",
+  "drop": {
+   "block": "minecraft:red_sandstone_double_slab",
+   "item": "minecraft:red_sandstone_slab",
+   "min": 2,
+   "max": 2
+  },
+  "dropShared": 2,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_red_sandstone_double_slab_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_red_sandstone_double_slab",
+  "top": true,
+  "cat": {
+   "fn": "DoubleRedSandstoneSlab",
+   "command": "setblock ~~1~ double_stone_block_slab2",
+   "name": "Red Sandstone Double Slab",
+   "block": "minecraft:red_sandstone_double_slab",
+   "item": "minecraft:red_sandstone_slab",
+   "kind": "full",
+   "notes": "No double-slab item exists; item = the single Red Sandstone Slab (breaking a double slab drops 2 slabs, so consider giving 2).",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:red_sandstone_double_slab",
+   "product": "minecraft:red_sandstone_slab",
+   "kind": "shape",
+   "shape": "double_slab",
+   "source": "shape:double_slab:red_sandstone_double_slab"
+  }
+ },
+ {
+  "id": "light_gray_wool",
+  "name": "Light Gray Wool",
+  "lang": "Light Gray Wool Generator",
+  "rarity": "rare",
+  "rung": 174,
+  "legacy": false,
+  "price": 7910,
+  "block": "minecraft:light_gray_wool",
+  "product": "minecraft:light_gray_wool",
+  "hardness": 0.8,
+  "vpb": 10.15,
+  "sell": 10.15,
+  "usg": "skygenhub:generator_lightgraywoolv4",
+  "drop": {
+   "block": "minecraft:light_gray_wool",
+   "item": "minecraft:light_gray_wool",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "bj_secs": 0.8,
+  "bj_tags": [
+   "minecraft:is_shears_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_light_gray_wool_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_light_gray_wool",
+  "top": true,
+  "cat": {
+   "fn": "LightGrayWool",
+   "command": "setblock ~~1~ light_gray_wool",
+   "name": "Light Gray Wool",
+   "block": "minecraft:light_gray_wool",
+   "item": "minecraft:light_gray_wool",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:light_gray_wool",
+   "product": "minecraft:light_gray_wool",
+   "kind": "block",
+   "source": "block:light_gray_wool:up"
+  }
+ },
+ {
+  "id": "light_gray_carpet",
+  "name": "Light Gray Carpet",
+  "lang": "Light Gray Carpet Generator",
+  "rarity": "rare",
+  "rung": 175,
+  "legacy": false,
+  "price": 8110,
+  "block": "minecraft:light_gray_carpet",
+  "product": "minecraft:light_gray_carpet",
+  "hardness": 0.1,
+  "vpb": 10.4,
+  "sell": 10.4,
+  "usg": "skygenhub:generator_lightgraycarpetv4",
+  "drop": {
+   "block": "minecraft:light_gray_carpet",
+   "item": "minecraft:light_gray_carpet",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "bj_secs": 0.1,
+  "bj_tags": [],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_light_gray_carpet_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_light_gray_carpet",
+  "top": true,
+  "cat": {
+   "fn": "LightGrayCarpet",
+   "command": "setblock ~~1~ light_gray_carpet",
+   "name": "Light Gray Carpet",
+   "block": "minecraft:light_gray_carpet",
+   "item": "minecraft:light_gray_carpet",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:light_gray_carpet",
+   "product": "minecraft:light_gray_carpet",
+   "kind": "shape",
+   "shape": "carpet",
+   "source": "shape:carpet:light_gray_carpet"
+  }
+ },
+ {
+  "id": "cyan_wool",
+  "name": "Cyan Wool",
+  "lang": "Cyan Wool Generator",
+  "rarity": "rare",
+  "rung": 176,
+  "legacy": false,
+  "price": 8320,
+  "block": "minecraft:cyan_wool",
+  "product": "minecraft:cyan_wool",
+  "hardness": 0.8,
+  "vpb": 10.65,
+  "sell": 10.65,
+  "usg": "skygenhub:generator_cyanwoolv4",
+  "drop": {
+   "block": "minecraft:cyan_wool",
+   "item": "minecraft:cyan_wool",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "bj_secs": 0.8,
+  "bj_tags": [
+   "minecraft:is_shears_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_cyan_wool_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_cyan_wool",
+  "top": true,
+  "cat": {
+   "fn": "CyanWool",
+   "command": "setblock ~~1~ cyan_wool",
+   "name": "Cyan Wool",
+   "block": "minecraft:cyan_wool",
+   "item": "minecraft:cyan_wool",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:cyan_wool",
+   "product": "minecraft:cyan_wool",
+   "kind": "block",
+   "source": "block:cyan_wool:up"
+  }
+ },
+ {
+  "id": "brick_double_slab",
+  "name": "Brick Double Slab",
+  "lang": "Brick Double Slab Generator",
+  "rarity": "rare",
+  "rung": 177,
+  "legacy": false,
+  "price": 8530,
+  "block": "minecraft:brick_double_slab",
+  "product": "minecraft:brick_slab",
+  "productAmount": 2,
+  "hardness": 2,
+  "vpb": 10.7,
+  "sell": 5.35,
+  "usg": "skygenhub:generator_doublebrickslabv4",
+  "drop": {
+   "block": "minecraft:brick_double_slab",
+   "item": "minecraft:brick_slab",
+   "min": 2,
+   "max": 2
+  },
+  "dropShared": 2,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_brick_double_slab_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_brick_double_slab",
+  "top": true,
+  "cat": {
+   "fn": "DoubleBrickSlab",
+   "command": "setblock ~~1~ double_stone_block_slab 4",
+   "name": "Brick Double Slab",
+   "block": "minecraft:brick_double_slab",
+   "item": "minecraft:brick_slab",
+   "kind": "full",
+   "notes": "No double-slab item exists; item = the single Brick Slab (breaking a double slab drops 2 slabs, so consider giving 2).",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:brick_double_slab",
+   "product": "minecraft:brick_slab",
+   "kind": "shape",
+   "shape": "double_slab",
+   "source": "shape:double_slab:brick_double_slab"
+  }
+ },
+ {
+  "id": "cyan_carpet",
+  "name": "Cyan Carpet",
+  "lang": "Cyan Carpet Generator",
+  "rarity": "rare",
+  "rung": 178,
+  "legacy": false,
+  "price": 8590,
+  "block": "minecraft:cyan_carpet",
+  "product": "minecraft:cyan_carpet",
+  "hardness": 0.1,
+  "vpb": 10.95,
+  "sell": 10.95,
+  "usg": "skygenhub:generator_cyancarpetv4",
+  "drop": {
+   "block": "minecraft:cyan_carpet",
+   "item": "minecraft:cyan_carpet",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "bj_secs": 0.1,
+  "bj_tags": [],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_cyan_carpet_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_cyan_carpet",
+  "top": true,
+  "cat": {
+   "fn": "CyanCarpet",
+   "command": "setblock ~~1~ cyan_carpet",
+   "name": "Cyan Carpet",
+   "block": "minecraft:cyan_carpet",
+   "item": "minecraft:cyan_carpet",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:cyan_carpet",
+   "product": "minecraft:cyan_carpet",
+   "kind": "shape",
+   "shape": "carpet",
+   "source": "shape:carpet:cyan_carpet"
+  }
+ },
+ {
+  "id": "purple_wool",
+  "name": "Purple Wool",
+  "lang": "Purple Wool Generator",
+  "rarity": "rare",
+  "rung": 179,
+  "legacy": false,
+  "price": 8800,
+  "block": "minecraft:purple_wool",
+  "product": "minecraft:purple_wool",
+  "hardness": 0.8,
+  "vpb": 11.2,
+  "sell": 11.2,
+  "usg": "skygenhub:generator_purplewoolv4",
+  "drop": {
+   "block": "minecraft:purple_wool",
+   "item": "minecraft:purple_wool",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "bj_secs": 0.8,
+  "bj_tags": [
+   "minecraft:is_shears_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_purple_wool_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_purple_wool",
+  "top": true,
+  "cat": {
+   "fn": "PurpleWool",
+   "command": "setblock ~~1~ purple_wool",
+   "name": "Purple Wool",
+   "block": "minecraft:purple_wool",
+   "item": "minecraft:purple_wool",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:purple_wool",
+   "product": "minecraft:purple_wool",
+   "kind": "block",
+   "source": "block:purple_wool:up"
+  }
+ },
+ {
+  "id": "purple_carpet",
+  "name": "Purple Carpet",
+  "lang": "Purple Carpet Generator",
+  "rarity": "rare",
+  "rung": 180,
+  "legacy": false,
+  "price": 9020,
+  "block": "minecraft:purple_carpet",
+  "product": "minecraft:purple_carpet",
+  "hardness": 0.1,
+  "vpb": 11.5,
+  "sell": 11.5,
+  "usg": "skygenhub:generator_purplecarpetv4",
+  "drop": {
+   "block": "minecraft:purple_carpet",
+   "item": "minecraft:purple_carpet",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "bj_secs": 0.1,
+  "bj_tags": [],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_purple_carpet_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_purple_carpet",
+  "top": true,
+  "cat": {
+   "fn": "PurpleCarpet",
+   "command": "setblock ~~1~ purple_carpet",
+   "name": "Purple Carpet",
+   "block": "minecraft:purple_carpet",
+   "item": "minecraft:purple_carpet",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:purple_carpet",
+   "product": "minecraft:purple_carpet",
+   "kind": "shape",
+   "shape": "carpet",
+   "source": "shape:carpet:purple_carpet"
+  }
+ },
+ {
+  "id": "blue_wool",
+  "name": "Blue Wool",
+  "lang": "Blue Wool Generator",
+  "rarity": "rare",
+  "rung": 181,
+  "legacy": false,
+  "price": 9270,
+  "block": "minecraft:blue_wool",
+  "product": "minecraft:blue_wool",
+  "hardness": 0.8,
+  "vpb": 11.8,
+  "sell": 11.8,
+  "usg": "skygenhub:generator_bluewoolv4",
+  "drop": {
+   "block": "minecraft:blue_wool",
+   "item": "minecraft:blue_wool",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "bj_secs": 0.8,
+  "bj_tags": [
+   "minecraft:is_shears_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_blue_wool_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_blue_wool",
+  "top": true,
+  "cat": {
+   "fn": "BlueWool",
+   "command": "setblock ~~1~ blue_wool",
+   "name": "Blue Wool",
+   "block": "minecraft:blue_wool",
+   "item": "minecraft:blue_wool",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:blue_wool",
+   "product": "minecraft:blue_wool",
+   "kind": "block",
+   "source": "block:blue_wool:up"
+  }
+ },
+ {
+  "id": "stone_brick_double_slab",
+  "name": "Stone Brick Double Slab",
+  "lang": "Stone Brick Double Slab Generator",
+  "rarity": "rare",
+  "rung": 182,
+  "legacy": false,
+  "price": 9530,
+  "block": "minecraft:stone_brick_double_slab",
+  "product": "minecraft:stone_brick_slab",
+  "productAmount": 2,
+  "hardness": 2,
+  "vpb": 12.1,
+  "sell": 6.05,
+  "usg": "skygenhub:generator_doublestonebrickslabv4",
+  "drop": {
+   "block": "minecraft:stone_brick_double_slab",
+   "item": "minecraft:stone_brick_slab",
+   "min": 2,
+   "max": 2
+  },
+  "dropShared": 2,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_stone_brick_double_slab_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_stone_brick_double_slab",
+  "top": true,
+  "cat": {
+   "fn": "DoubleStoneBrickSlab",
+   "command": "setblock ~~1~ double_stone_block_slab 5",
+   "name": "Stone Brick Double Slab",
+   "block": "minecraft:stone_brick_double_slab",
+   "item": "minecraft:stone_brick_slab",
+   "kind": "full",
+   "notes": "No double-slab item exists; item = the single Stone Brick Slab (breaking a double slab drops 2 slabs, so consider giving 2).",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:stone_brick_double_slab",
+   "product": "minecraft:stone_brick_slab",
+   "kind": "shape",
+   "shape": "double_slab",
+   "source": "shape:double_slab:stone_brick_double_slab"
+  }
+ },
+ {
+  "id": "blue_carpet",
+  "name": "Blue Carpet",
+  "lang": "Blue Carpet Generator",
+  "rarity": "rare",
+  "rung": 183,
+  "legacy": false,
+  "price": 9790,
+  "block": "minecraft:blue_carpet",
+  "product": "minecraft:blue_carpet",
+  "hardness": 0.1,
+  "vpb": 12.15,
+  "sell": 12.15,
+  "usg": "skygenhub:generator_bluecarpetv4",
+  "drop": {
+   "block": "minecraft:blue_carpet",
+   "item": "minecraft:blue_carpet",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "bj_secs": 0.1,
+  "bj_tags": [],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_blue_carpet_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_blue_carpet",
+  "top": true,
+  "cat": {
+   "fn": "BlueCarpet",
+   "command": "setblock ~~1~ blue_carpet",
+   "name": "Blue Carpet",
+   "block": "minecraft:blue_carpet",
+   "item": "minecraft:blue_carpet",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:blue_carpet",
+   "product": "minecraft:blue_carpet",
+   "kind": "shape",
+   "shape": "carpet",
+   "source": "shape:carpet:blue_carpet"
+  }
+ },
+ {
+  "id": "brown_wool",
+  "name": "Brown Wool",
+  "lang": "Brown Wool Generator",
+  "rarity": "rare",
+  "rung": 184,
+  "legacy": false,
+  "price": 9850,
+  "block": "minecraft:brown_wool",
+  "product": "minecraft:brown_wool",
+  "hardness": 0.8,
+  "vpb": 12.4,
+  "sell": 12.4,
+  "usg": "skygenhub:generator_brownwoolv4",
+  "drop": {
+   "block": "minecraft:brown_wool",
+   "item": "minecraft:brown_wool",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "bj_secs": 0.8,
+  "bj_tags": [
+   "minecraft:is_shears_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_brown_wool_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_brown_wool",
+  "top": true,
+  "cat": {
+   "fn": "BrownWool",
+   "command": "setblock ~~1~ brown_wool",
+   "name": "Brown Wool",
+   "block": "minecraft:brown_wool",
+   "item": "minecraft:brown_wool",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:brown_wool",
+   "product": "minecraft:brown_wool",
+   "kind": "block",
+   "source": "block:brown_wool:up"
+  }
+ },
+ {
+  "id": "brown_carpet",
+  "name": "Brown Carpet",
+  "lang": "Brown Carpet Generator",
+  "rarity": "rare",
+  "rung": 185,
+  "legacy": false,
+  "price": 10100,
+  "block": "minecraft:brown_carpet",
+  "product": "minecraft:brown_carpet",
+  "hardness": 0.1,
+  "vpb": 12.7,
+  "sell": 12.7,
+  "usg": "skygenhub:generator_browncarpetv4",
+  "drop": {
+   "block": "minecraft:brown_carpet",
+   "item": "minecraft:brown_carpet",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "bj_secs": 0.1,
+  "bj_tags": [],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_brown_carpet_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_brown_carpet",
+  "top": true,
+  "cat": {
+   "fn": "BrownCarpet",
+   "command": "setblock ~~1~ brown_carpet",
+   "name": "Brown Carpet",
+   "block": "minecraft:brown_carpet",
+   "item": "minecraft:brown_carpet",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:brown_carpet",
+   "product": "minecraft:brown_carpet",
+   "kind": "shape",
+   "shape": "carpet",
+   "source": "shape:carpet:brown_carpet"
+  }
+ },
+ {
+  "id": "smooth_stone_double_slab",
+  "name": "Smooth Stone Double Slab",
+  "lang": "Smooth Stone Double Slab Generator",
+  "rarity": "rare",
+  "rung": 186,
+  "legacy": false,
+  "price": 10300,
+  "block": "minecraft:smooth_stone_double_slab",
+  "product": "minecraft:smooth_stone_slab",
+  "productAmount": 2,
+  "hardness": 2,
+  "vpb": 12.74,
+  "sell": 6.37,
+  "usg": "skygenhub:generator_doublestoneslabv4",
+  "drop": {
+   "block": "minecraft:smooth_stone_double_slab",
+   "item": "minecraft:smooth_stone_slab",
+   "min": 2,
+   "max": 2
+  },
+  "dropShared": 2,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_smooth_stone_double_slab_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_smooth_stone_double_slab",
+  "top": true,
+  "cat": {
+   "fn": "DoubleStoneSlab",
+   "command": "setblock ~~1~ double_stone_block_slab",
+   "name": "Smooth Stone Double Slab",
+   "block": "minecraft:smooth_stone_double_slab",
+   "item": "minecraft:smooth_stone_slab",
+   "kind": "full",
+   "notes": "Legacy double_stone_block_slab data 0 = smooth stone (Bedrock lang \"Smooth Stone Slab\"); the plain-stone variant is minecraft:normal_stone_double_slab / normal_stone_slab if the owner means cobble-less \"Stone Slab\". No double-slab item exists; item = the single Smooth Stone Slab (breaking a double slab drops 2 slabs, so consider giving 2).",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:smooth_stone_double_slab",
+   "product": "minecraft:smooth_stone_slab",
+   "kind": "shape",
+   "shape": "double_slab",
+   "source": "shape:double_slab:smooth_stone_double_slab"
+  }
+ },
+ {
+  "id": "green_wool",
+  "name": "Green Wool",
+  "lang": "Green Wool Generator",
+  "rarity": "rare",
+  "rung": 187,
+  "legacy": false,
+  "price": 10400,
+  "block": "minecraft:green_wool",
+  "product": "minecraft:green_wool",
+  "hardness": 0.8,
+  "vpb": 13,
+  "sell": 13,
+  "usg": "skygenhub:generator_greenwoolv4",
+  "drop": {
+   "block": "minecraft:green_wool",
+   "item": "minecraft:green_wool",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "bj_secs": 0.8,
+  "bj_tags": [
+   "minecraft:is_shears_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_green_wool_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_green_wool",
+  "top": true,
+  "cat": {
+   "fn": "GreenWool",
+   "command": "setblock ~~1~ green_wool",
+   "name": "Green Wool",
+   "block": "minecraft:green_wool",
+   "item": "minecraft:green_wool",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:green_wool",
+   "product": "minecraft:green_wool",
+   "kind": "block",
+   "source": "block:green_wool:up"
+  }
+ },
+ {
+  "id": "petrified_oak_double_slab",
+  "name": "Petrified Double Slab",
+  "lang": "Petrified Double Slab Generator",
+  "rarity": "rare",
+  "rung": 188,
+  "legacy": false,
+  "price": 10600,
+  "block": "minecraft:petrified_oak_double_slab",
+  "product": "minecraft:petrified_oak_slab",
+  "productAmount": 2,
+  "hardness": 2,
+  "vpb": 13.02,
+  "sell": 6.51,
+  "usg": "skygenhub:generator_doublewoodenslabv4",
+  "drop": {
+   "block": "minecraft:petrified_oak_double_slab",
+   "item": "minecraft:petrified_oak_slab",
+   "min": 2,
+   "max": 2
+  },
+  "dropShared": 2,
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "required": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "bj_secs": 2,
+  "bj_tags": [
+   "minecraft:is_pickaxe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_petrified_oak_double_slab_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_petrified_oak_double_slab",
+  "top": true,
+  "cat": {
+   "fn": "DoubleWoodenSlab",
+   "command": "setblock ~~1~ double_stone_block_slab 2",
+   "name": "Petrified Oak Double Slab",
+   "block": "minecraft:petrified_oak_double_slab",
+   "item": "minecraft:petrified_oak_slab",
+   "kind": "full",
+   "notes": "Legacy double_stone_block_slab data 2 = the \"wood\" STONE slab = petrified oak (looks like oak, mines like stone; Bedrock lang calls it \"Wooden Slab\"). Not a duplicate of DoubleOakWoodSlab (that is oak_double_slab). No double-slab item exists; item = the single Petrified Oak Slab (breaking a double slab drops 2 slabs, so consider giving 2).",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:petrified_oak_double_slab",
+   "product": "minecraft:petrified_oak_slab",
+   "kind": "shape",
+   "shape": "double_slab",
+   "source": "shape:double_slab:petrified_oak_double_slab|stone"
+  }
+ },
+ {
+  "id": "green_carpet",
+  "name": "Green Carpet",
+  "lang": "Green Carpet Generator",
+  "rarity": "rare",
+  "rung": 189,
+  "legacy": false,
+  "price": 10600,
+  "block": "minecraft:green_carpet",
+  "product": "minecraft:green_carpet",
+  "hardness": 0.1,
+  "vpb": 13.35,
+  "sell": 13.35,
+  "usg": "skygenhub:generator_greencarpetv4",
+  "drop": {
+   "block": "minecraft:green_carpet",
+   "item": "minecraft:green_carpet",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "bj_secs": 0.1,
+  "bj_tags": [],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_green_carpet_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_green_carpet",
+  "top": true,
+  "cat": {
+   "fn": "GreenCarpet",
+   "command": "setblock ~~1~ green_carpet",
+   "name": "Green Carpet",
+   "block": "minecraft:green_carpet",
+   "item": "minecraft:green_carpet",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:green_carpet",
+   "product": "minecraft:green_carpet",
+   "kind": "shape",
+   "shape": "carpet",
+   "source": "shape:carpet:green_carpet"
+  }
+ },
+ {
+  "id": "red_wool",
+  "name": "Red Wool",
+  "lang": "Red Wool Generator",
+  "rarity": "rare",
+  "rung": 190,
+  "legacy": false,
+  "price": 10900,
+  "block": "minecraft:red_wool",
+  "product": "minecraft:red_wool",
+  "hardness": 0.8,
+  "vpb": 13.65,
+  "sell": 13.65,
+  "usg": "skygenhub:generator_redwoolv4",
+  "drop": {
+   "block": "minecraft:red_wool",
+   "item": "minecraft:red_wool",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "bj_secs": 0.8,
+  "bj_tags": [
+   "minecraft:is_shears_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_red_wool_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_red_wool",
+  "top": true,
+  "cat": {
+   "fn": "RedWool",
+   "command": "setblock ~~1~ red_wool",
+   "name": "Red Wool",
+   "block": "minecraft:red_wool",
+   "item": "minecraft:red_wool",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:red_wool",
+   "product": "minecraft:red_wool",
+   "kind": "block",
+   "source": "block:red_wool:up"
+  }
+ },
+ {
+  "id": "red_carpet",
+  "name": "Red Carpet",
+  "lang": "Red Carpet Generator",
+  "rarity": "rare",
+  "rung": 191,
+  "legacy": false,
+  "price": 11200,
+  "block": "minecraft:red_carpet",
+  "product": "minecraft:red_carpet",
+  "hardness": 0.1,
+  "vpb": 14,
+  "sell": 14,
+  "usg": "skygenhub:generator_redcarpetv4",
+  "drop": {
+   "block": "minecraft:red_carpet",
+   "item": "minecraft:red_carpet",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "bj_secs": 0.1,
+  "bj_tags": [],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_red_carpet_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_red_carpet",
+  "top": true,
+  "cat": {
+   "fn": "RedCarpet",
+   "command": "setblock ~~1~ red_carpet",
+   "name": "Red Carpet",
+   "block": "minecraft:red_carpet",
+   "item": "minecraft:red_carpet",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:red_carpet",
+   "product": "minecraft:red_carpet",
+   "kind": "shape",
+   "shape": "carpet",
+   "source": "shape:carpet:red_carpet"
+  }
+ },
+ {
+  "id": "black_wool",
+  "name": "Black Wool",
+  "lang": "Black Wool Generator",
+  "rarity": "rare",
+  "rung": 192,
+  "legacy": false,
+  "price": 11500,
+  "block": "minecraft:black_wool",
+  "product": "minecraft:black_wool",
+  "hardness": 0.8,
+  "vpb": 14.35,
+  "sell": 14.35,
+  "usg": "skygenhub:generator_blackwoolv4",
+  "drop": {
+   "block": "minecraft:black_wool",
+   "item": "minecraft:black_wool",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "bj_secs": 0.8,
+  "bj_tags": [
+   "minecraft:is_shears_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_black_wool_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_black_wool",
+  "top": true,
+  "cat": {
+   "fn": "BlackWool",
+   "command": "setblock ~~1~ black_wool",
+   "name": "Black Wool",
+   "block": "minecraft:black_wool",
+   "item": "minecraft:black_wool",
+   "kind": "full",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:black_wool",
+   "product": "minecraft:black_wool",
+   "kind": "block",
+   "source": "block:black_wool:up"
+  }
+ },
+ {
+  "id": "black_carpet",
+  "name": "Black Carpet",
+  "lang": "Black Carpet Generator",
+  "rarity": "rare",
+  "rung": 193,
+  "legacy": false,
+  "price": 11800,
+  "block": "minecraft:black_carpet",
+  "product": "minecraft:black_carpet",
+  "hardness": 0.1,
+  "vpb": 14.7,
+  "sell": 14.7,
+  "usg": "skygenhub:generator_blackcarpetv4",
+  "drop": {
+   "block": "minecraft:black_carpet",
+   "item": "minecraft:black_carpet",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "bj_secs": 0.1,
+  "bj_tags": [],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_black_carpet_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_black_carpet",
+  "top": true,
+  "cat": {
+   "fn": "BlackCarpet",
+   "command": "setblock ~~1~ black_carpet",
+   "name": "Black Carpet",
+   "block": "minecraft:black_carpet",
+   "item": "minecraft:black_carpet",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:black_carpet",
+   "product": "minecraft:black_carpet",
+   "kind": "shape",
+   "shape": "carpet",
+   "source": "shape:carpet:black_carpet"
+  }
+ },
+ {
+  "id": "bookshelf",
+  "name": "Bookshelf",
+  "lang": "Bookshelf Generator",
+  "rarity": "rare",
+  "rung": 194,
+  "legacy": false,
+  "price": 12100,
+  "block": "minecraft:bookshelf",
+  "product": "minecraft:bookshelf",
+  "hardness": 1.5,
+  "vpb": 15.1,
+  "sell": 15.1,
+  "usg": "skygenhub:generator_bookshelffv4",
+  "drop": {
+   "block": "minecraft:bookshelf",
+   "item": "minecraft:bookshelf",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "bj_secs": 1.5,
+  "bj_tags": [
+   "minecraft:is_axe_item_destructible"
+  ],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_bookshelf_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_bookshelf",
+  "top": true,
+  "cat": {
+   "fn": "Bookshelff",
+   "command": "setblock ~~1~ bookshelf",
+   "name": "Bookshelf",
+   "block": "minecraft:bookshelf",
+   "item": "minecraft:bookshelf",
+   "kind": "full",
+   "notes": "Function name typo \"Bookshelff\" in the source pack. Breaking without silk touch drops 3 books.",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:bookshelf",
+   "product": "minecraft:bookshelf",
+   "kind": "block",
+   "source": "face:north"
+  }
+ },
+ {
+  "id": "lever",
+  "name": "Lever",
+  "lang": "Lever Generator",
+  "rarity": "rare",
+  "rung": 195,
+  "legacy": false,
+  "price": 12500,
+  "block": "minecraft:lever",
+  "product": "minecraft:lever",
+  "hardness": 0.5,
+  "vpb": 15.45,
+  "sell": 15.45,
+  "usg": "skygenhub:generator_leverv4",
+  "drop": {
+   "block": "minecraft:lever",
+   "item": "minecraft:lever",
+   "min": 1,
+   "max": 1
+  },
+  "dropShared": 1,
+  "bj_secs": 0.5,
+  "bj_tags": [],
+  "bj_mat": {
+   "*": {
+    "texture": "sg_gen_machine",
+    "render_method": "opaque"
+   },
+   "up": {
+    "texture": "sg_gen_lever_top",
+    "render_method": "opaque"
+   }
+  },
+  "bj_id": "sg:genblock_lever",
+  "top": true,
+  "cat": {
+   "fn": "Lever",
+   "command": "setblock ~~1~ lever",
+   "name": "Lever",
+   "block": "minecraft:lever",
+   "item": "minecraft:lever",
+   "kind": "shape",
+   "notes": "",
+   "proposal": null
+  },
+  "art": {
+   "block": "minecraft:lever",
+   "product": "minecraft:lever",
+   "kind": "sprite",
+   "source": "terrain:lever|kind:sprite"
+  }
+ }
+]

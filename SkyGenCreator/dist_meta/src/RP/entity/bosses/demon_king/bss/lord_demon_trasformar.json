@@ -1,0 +1,32 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "tnt:lord_demon_trasformar",
+			"materials": {
+				"default": "enderman",
+				"default2": "enderman"
+			},
+			"textures": {
+				"default": "textures/bosses/tudo/lord_demon",
+				"default2": "textures/bosses/tudo/katana"
+			},
+			"geometry": {
+				"default": "geometry.lord_demon",
+				"default2": "geometry.katana"
+			},
+			"render_controllers": [
+				"controller.render.true_zombie",
+				"controller.render.segundo"
+			],
+			"animations": {
+				"resp_lua_4": "animation.lord_demon_trasformacao"
+			},
+			"scripts": {
+				"animate": [
+					"resp_lua_4"
+				]
+			}
+		}
+	}
+}

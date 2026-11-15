@@ -1,0 +1,58 @@
+{
+  "about": [
+    "The bot's update log. On every start the bot posts each entry it hasn't posted yet (src/discord/updates.js), and edits its post of the newest entry when the text below changed (no new message, no new ping).",
+    "discord lines go to the Discord updates channel (#discord-updates), game lines to the game updates channel (#game-updates): ONE message per update for each.",
+    "Each of discord and game has \"main\" lines (for everyone, shown under MAIN UPDATES) and \"staff\" lines (staff / admin only, shown under STAFF UPDATES below a line of dashes). A plain list instead of { main, staff } counts as all main.",
+    "Change the channels or the ping with /setup updates-channel. /setup updates-post posts new entries now and refreshes the latest one.",
+    "To add an update: put a new entry at the TOP of entries with a HIGHER version, today's date (YYYY-MM-DD) and short player-friendly lines.",
+    "A line may start with its own emoji (else it gets a bullet). {#channel-name} becomes a clickable channel link. Leave a list empty when nothing changed there.",
+    "Then restart the bot. Run npm test after editing (it checks this file)."
+  ],
+  "entries": [
+    {
+      "version": "1.1.0",
+      "date": "2026-10-04",
+      "discord": {
+        "main": [
+          "🟢 A live online-player counter in the world player list section",
+          "💬 World chat shows names as DiscordName (MinecraftName)",
+          "🎫 Ticket panels in {#report} and {#tickets} - your ticket opens as a private thread",
+          "💲 Donation items in {#donation-items} - perks for each tier, plus the supporter classes",
+          "📍 More reaction-role panels in {#reaction-roles}: platform, region, playstyle, pings and name colours",
+          "📜 This update log - new updates are posted here automatically"
+        ],
+        "staff": [
+          "🎒 /invsee player:<name> shows a picture of a player's inventory (live or last seen)",
+          "⚙️ New /setup commands: updates-channel, tickets, reaction-roles, donations-channel and donations-refresh",
+          "🎫 Tickets have Claim and Close buttons, with a transcript when a ticket is closed"
+        ]
+      },
+      "game": {
+        "main": [
+          "🎁 7 balanced crates and a Key Shop - buy keys with in-game money",
+          "🧰 10 premade kits",
+          "💤 /afk - rewards grow with your rank and your gens",
+          "🎰 Every casino game has its own screen, quick bet chips and 1-tap Play Again",
+          "🔓 Buy more ender chest slots - click a locked slot",
+          "🎮 Device icons next to names in chat and under nametags",
+          "📋 The sidebar shows how to join and the Discord code",
+          "🏝️ Saving your plot from far away teleports you there first (not in combat)",
+          "⛏️ Touching someone else's gen tells you whose it is",
+          "🌟 Enchanted items glint",
+          "🏷️ Nicknames no longer show a ~",
+          "💰 Donator I, II and III ranks with perks, and the 3 supporter classes can be unlocked"
+        ],
+        "staff": [
+          "✨ /sgenchant - any enchant up to level 32767, and it really works (level 0 removes it)",
+          "🎒 /invsee shows a player's inventory as a chest grid - take, copy or clear",
+          "🔎 /nick list shows the real names behind nicknames",
+          "🧩 Admin > Crates \"Add Preset Crates\", Admin > Kits \"Add Preset Kits\" and donation presets",
+          "🔐 Ender chest slot settings - slot prices, set a player's slots",
+          "🍀 AFK lucky-roll settings",
+          "📱 Device icons on/off (Chat Ranks)",
+          "🔑 Boss keys now cost $250k, with a premium Boss Crate"
+        ]
+      }
+    }
+  ]
+}

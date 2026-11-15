@@ -1,0 +1,496 @@
+{
+  "version": 1,
+  "meta": {
+    "server": "PREMIUM SKYGEN",
+    "guildId": "1556001191844913292",
+    "footer": "💎 PREMIUM SKYGEN • Bedrock SkyGen",
+    "colors": {"brand":"#F5B301","accent":"#8B5CF6","success":"#22C55E","danger":"#EF4444","info":"#3B82F6","boost":"#F47FFF"},
+    "editMarker": "{edit me}",
+    "newChannels": ["📖・how-to-join","🔗・link-account","❓・faq","📣・announcements","🎲・qotd","🔢・counting","🏆・leaderboards"],
+    "notes": [
+      "Message = { content?, embeds: [embed] }. Embed = { title, description, color '#RRGGBB', fields?: [{ name, value, inline?, requires? }], footer?: text, thumbnail?: '{avatar}' }.",
+      "channel = exact channel name. Match ignoring case and U+FE0F (emoji variation selector).",
+      "{#channel-name} -> <#id> when that channel exists, else '#channel-name'.",
+      "{name} -> value from 'placeholders'. A field with requires: 'x' is dropped when placeholder x is empty.",
+      "auto: true = the setup script posts it once. auto: false = a template or a draft the owner posts.",
+      "Never post a message that still contains '{edit me}' or an empty {ip} / {port}: skip it and tell the owner what to fill in.",
+      "Only 'content' can ping (embeds never do): send it with allowedMentions limited to that one user.",
+      "After editing this file run: node content/build-md.js (refreshes server-content.md), then npm test."
+    ],
+    "placeholders": {
+      "user": {"about":"member mention <@id>","max":23}, "username": {"about":"member display name, plain text","max":32},
+      "avatar": {"about":"member avatar URL (thumbnail only, never in text)","max":0}, "memberCount": {"about":"member count, formatted like 1,234","max":13},
+      "ip": {"about":"Bedrock server address - the owner fills it","max":253},
+      "port": {"about":"Bedrock server port (BDS default 19132) - the owner fills it","max":5},
+      "gamertag": {"about":"Xbox account players add as a friend to join (optional)","max":16},
+      "boostCount": {"about":"current number of server boosts","max":6}, "role": {"about":"one role name","max":100},
+      "roles": {"about":"comma separated role names","max":1000}, "n": {"about":"question of the day number","max":6},
+      "question": {"about":"one entry from qotd.questions","max":200}, "count": {"about":"last correct number in counting","max":12},
+      "next": {"about":"the number that was expected","max":12}, "record": {"about":"best count ever","max":12},
+      "board": {"about":"leaderboard name, e.g. Richest Players","max":60}, "lines": {"about":"leaderboard lines joined with newlines (max 10)","max":1500},
+      "rank": {"about":"medal for places 1-3, then '4.' '5.' ...","max":4}, "name": {"about":"player or member name","max":40},
+      "value": {"about":"score text, e.g. $1.2M","max":40}
+    }
+  },
+  "channels": {
+    "verify": "✅・verify", "welcome": "👋・welcome", "boosts": "⚡・boosts", "rules": "📜・rules", "giveaways": "🎉・giveaways", "partnerships": "🤝・partnerships",
+    "realmUpdates": "🎮🆕・realm-updates", "discordUpdates": "🌐🆕・discord-updates", "donationItems": "💲・donation-items", "reactionRoles": "📍・reaction-roles",
+    "sneakPeeks": "👀・sneak-peaks", "tickets": "🎫・tickets", "general": "💬・general", "memes": "😂・memes", "lfgProofs": "📈・lfg-proofs", "report": "❗・report",
+    "suggestions": "💡・suggestions", "botCommands": "🤖・bot-commands", "realmChat": "🎮・realm-chat", "realmPlayerlist": "🎮・realm-playerlist",
+    "howToJoin": "📖・how-to-join", "linkAccount": "🔗・link-account", "faq": "❓・faq", "announcements": "📣・announcements", "qotd": "🎲・qotd",
+    "counting": "🔢・counting", "leaderboards": "🏆・leaderboards"
+  },
+  "welcome": {
+    "channel": "👋・welcome",
+    "auto": false,
+    "about": "Sent by the community module when a member joins. content pings the member; embeds never ping.",
+    "content": "👋 Welcome {user}!",
+    "embeds": [
+      {
+        "title": "💎 Welcome to PREMIUM SKYGEN!",
+        "description": "You're member **#{memberCount}** - glad you're here 🎉\n\n**🚀 Start here**\n✅ Verify ▸ {#✅・verify}\n📜 Read the rules ▸ {#📜・rules}\n📖 Join the server ▸ {#📖・how-to-join}\n🔗 Link your account ▸ {#🔗・link-account}\n📍 Pick your roles ▸ {#📍・reaction-roles}\n\nThen come say hi in {#💬・general} 👋",
+        "color": "#F5B301",
+        "thumbnail": "{avatar}",
+        "footer": "💎 PREMIUM SKYGEN • Bedrock SkyGen"
+      }
+    ]
+  },
+  "verify": {
+    "channel": "✅・verify",
+    "auto": true,
+    "about": "Verify panel with one button. @everyone sees only this channel, so it repeats the key rules.",
+    "embeds": [
+      {
+        "title": "✅ Verify to unlock PREMIUM SKYGEN",
+        "description": "Welcome! One tap and the whole server opens up 🔓\n\n**By verifying you agree to:**\n🤝 Be respectful - no hate or harassment\n🔞 Keep everything SFW\n🚫 No cheating, scams or advertising\n📜 Follow Discord's Terms and Community Guidelines\n\nThe full rules unlock as soon as you verify.\n\n👇 **Tap Verify below to get in**",
+        "color": "#22C55E",
+        "footer": "💎 PREMIUM SKYGEN • Bedrock SkyGen"
+      }
+    ],
+    "button": {"label":"Verify","emoji":"✅","style":"Success"},
+    "replies": {
+      "success": "🎉 **You're in - welcome to PREMIUM SKYGEN!**\n📖 Next: {#📖・how-to-join}\n📍 Then grab roles in {#📍・reaction-roles}",
+      "already": "✅ You're already verified - have fun!",
+      "failed": "⚠️ I couldn't give you access. Try again in a minute - if it keeps failing, DM a staff member."
+    }
+  },
+  "rules": {
+    "channel": "📜・rules",
+    "auto": true,
+    "about": "Two embeds in one message: the rules, then the punishment ladder.",
+    "embeds": [
+      {
+        "title": "📜 PREMIUM SKYGEN Rules",
+        "description": "**Keep it fun, fair and friendly.**\nChatting or playing here means you agree to these rules.\n\n**1. 🤝 Be respectful**\nNo hate speech, slurs, harassment, threats or drama.\n\n**2. 🔞 Keep it SFW**\nNo NSFW, gore or shock content - names and skins too.\n\n**3. 📢 No spam**\nNo flooding, caps spam, mass pings or ghost pings.\n\n**4. 📣 No advertising**\nNo server links or self-promo, in chat or in DMs.\nPartners go through {#🤝・partnerships}.\n\n**5. 🛡️ Play fair**\nNo hacked clients, x-ray, macros, dupes or exploits.\nFound a bug? Report it in {#❗・report} - don't abuse it.\n\n**6. 🔒 Stay safe**\nNo doxxing or sharing personal info - yours or anyone's.\nNever share your account or your link code.\n\n**7. 💸 No real-money trading**\nNo buying or selling accounts, items or in-game money\nfor real money. No scams of any kind.\n\n**8. 💬 Right channel, right topic**\nKeep chats on topic. Memes go in {#😂・memes}.\n\n**9. 👮 Respect staff**\nStaff have the final say. No impersonating staff.\nDisagree? Open a ticket in {#🎫・tickets}, not in chat.\n\n**10. 📜 Follow the big rules**\n[Discord Terms](https://discord.com/terms) • [Community Guidelines](https://discord.com/guidelines)\n[Minecraft EULA](https://www.minecraft.net/eula) • [Usage Guidelines](https://www.minecraft.net/usage-guidelines)\nYou must be 13+ (or your country's minimum age).",
+        "color": "#F5B301"
+      },
+      {
+        "title": "⚖️ Punishments",
+        "description": "Most rule breaks climb this ladder:\n\n1️⃣ Warning\n2️⃣ 1 hour mute\n3️⃣ 24 hour mute\n4️⃣ 7 day ban\n5️⃣ Permanent ban\n\n**⛔ Instant permanent ban**\nCheating, scams, doxxing, NSFW, threats, ban evasion.\n\nStaff may skip steps for serious cases.\nBans can apply to Discord **and** the Minecraft server.\n\n**🙋 Appeals**\nThink we got it wrong? Open a ticket in {#🎫・tickets}.\nBe honest - appeals are read by senior staff.",
+        "color": "#EF4444",
+        "footer": "💎 PREMIUM SKYGEN • Bedrock SkyGen"
+      }
+    ]
+  },
+  "howToJoin": {
+    "channel": "📖・how-to-join",
+    "auto": true,
+    "about": "Owner fills {ip} and {port}. Fields with requires: gamertag are left out when no gamertag is set.",
+    "embeds": [
+      {
+        "title": "📖 How to join PREMIUM SKYGEN",
+        "description": "PREMIUM SKYGEN is a **Bedrock Edition** server.\nJava Edition can't join.\n\n🌐 **Address:** `{ip}`\n🔌 **Port:** `{port}`",
+        "color": "#3B82F6",
+        "fields": [
+          {
+            "name": "📱 Mobile • 💻 Windows PC",
+            "value": "1. Open Minecraft ▸ **Play**\n2. Open the **Servers** tab\n3. Scroll down ▸ **Add Server**\n4. Name: `PREMIUM SKYGEN`\n5. Address: `{ip}` • Port: `{port}`\n6. **Save**, then tap the server to join 🎉"
+          },
+          {"name":"🎮 Xbox • PlayStation • Switch","value":"Consoles can only join featured servers,\nso use one of these free workarounds 👇"},
+          {
+            "name": "🤝 Friend join (easiest)",
+            "requires": "gamertag",
+            "value": "1. Minecraft ▸ **Play** ▸ **Friends** tab\n2. **Add Friend** ▸ search **{gamertag}**\n3. Wait for it to show as joinable (about a minute)\n4. Tap it under **Joinable Friends** to join 🎉"
+          },
+          {
+            "name": "📲 BedrockTogether app",
+            "value": "1. Install **BedrockTogether** on your phone\n2. Put the phone and console on the **same Wi-Fi**\n3. Enter `{ip}`, port `{port}` ▸ tap **Run**\n4. Console: **Play** ▸ **Friends** tab\n5. Join the game under **LAN Games** 🎉\nKeep the app open until you're in."
+          },
+          {"name":"🆘 Stuck?","value":"Open a ticket in {#🎫・tickets} - we'll get you in."}
+        ],
+        "footer": "💎 PREMIUM SKYGEN • Bedrock SkyGen"
+      }
+    ]
+  },
+  "linkAccount": {
+    "channel": "🔗・link-account",
+    "auto": true,
+    "about": "Matches the bot: /connect gives a 6-character code (10 min, one use); /link CODE in game.",
+    "embeds": [
+      {
+        "title": "🔗 Link your Minecraft account",
+        "description": "Connect Discord ↔ Minecraft in under a minute.\n\n**1.** In {#🤖・bot-commands} type **/connect**\n**2.** The bot sends you a private 6-character code\n**3.** Join the Minecraft server\n**4.** Type `/link CODE` in chat\n↳ *or* Menu ▸ **Link Discord** ▸ enter the code\n**5.** Done ✅ - the bot confirms on Discord\n\n⏱️ Codes work once and expire after 10 minutes.\n🔒 Never share your code - whoever types it is linked to **you**.",
+        "color": "#8B5CF6",
+        "fields": [
+          {"name":"🎁 What linking gives you","value":"▸ Store perks delivered straight to you in game\n▸ Offline? Deliveries wait for your next join\n▸ The **Linked** role on Discord\n▸ Faster help in tickets"},
+          {"name":"🧰 Useful commands","value":"`/connect` ▸ get a link code\n`/whois` ▸ see your linked account\n`/unlink` ▸ remove the link\n`/status` ▸ is the server online?\n`/online` ▸ who's playing right now"},
+          {"name":"❓ Code not working?","value":"▸ Codes never contain 0, O, 1, I or L\n▸ Expired? Run **/connect** again\n▸ Linking another account? **/unlink** first\n▸ Still stuck? {#🎫・tickets}"}
+        ],
+        "footer": "💎 PREMIUM SKYGEN • Bedrock SkyGen"
+      }
+    ]
+  },
+  "faq": {
+    "channel": "❓・faq",
+    "auto": true,
+    "embeds": [
+      {
+        "title": "❓ Frequently Asked Questions",
+        "description": "Quick answers to the big questions.\nStill stuck? Ask in {#💬・general} or open a ticket in {#🎫・tickets}.",
+        "color": "#3B82F6",
+        "fields": [
+          {"name":"🌴 What is PREMIUM SKYGEN?","value":"A Bedrock SkyGen server: start on a sky island, place gens,\nearn money and upgrade. Plus classes, bosses, quests and KOTH."},
+          {"name":"🎮 What can I play on?","value":"Bedrock Edition: phone, tablet, Windows, Xbox, PlayStation\nand Switch. Java Edition can't join."},
+          {"name":"🌐 What's the IP?","value":"Address `{ip}` • Port `{port}`\nSteps for every device: {#📖・how-to-join}"},
+          {"name":"💸 Is it free?","value":"Yes - 100% free to play. The store is optional and never\nsells power: everything that affects progress is earned in game."},
+          {"name":"🔗 How do I link my account?","value":"**/connect** in {#🤖・bot-commands}, then `/link CODE` in game.\nFull guide: {#🔗・link-account}"},
+          {"name":"🛒 I bought something - where is it?","value":"Link your account first. Perks arrive automatically the\nnext time you're online. Missing after 24 hours? Open a\nticket with your order ID."},
+          {"name":"🐛 Found a bug or a cheater?","value":"Report it in {#❗・report} with a screenshot or clip.\nPlease don't abuse bugs - report them."},
+          {"name":"📍 How do I get roles?","value":"Pick pings, platform and region in {#📍・reaction-roles}.\nTap again to remove a role."},
+          {"name":"🛡️ How do I become staff?","value":"Applications open in {#📣・announcements}.\nBe active, helpful and follow the rules - we notice."},
+          {"name":"🤝 Can we partner?","value":"Read the requirements in {#🤝・partnerships}."},
+          {"name":"🔴 Is the server down?","value":"Try **/status** in {#🤖・bot-commands} and check\n{#🎮🆕・realm-updates} for maintenance news."},
+          {"name":"💡 I have an idea!","value":"Post it in {#💡・suggestions} - we read every one."},
+          {"name":"🎉 How do I win giveaways?","value":"Watch {#🎉・giveaways} and grab the **Giveaway Ping**\nrole so you never miss one."}
+        ],
+        "footer": "💎 PREMIUM SKYGEN • Bedrock SkyGen"
+      }
+    ]
+  },
+  "donationItems": {
+    "channel": "💲・donation-items",
+    "auto": true,
+    "about": "Example ranks marked {edit me}. Minecraft Usage Guidelines: cosmetic/convenience only, no currency, no power, no random paid rewards.",
+    "embeds": [
+      {
+        "title": "💎 Support PREMIUM SKYGEN",
+        "description": "Every purchase keeps the server online and the updates coming.\nThank you! 💜\n\n**🛒 How to buy**\n1. Link your account ▸ {#🔗・link-account}\n2. Visit the store ▸ {edit me}\n3. Your perks arrive in game automatically\n4. Offline? They wait for your next join\n\n🔞 Under 18? Ask a parent or guardian first.",
+        "color": "#F5B301"
+      },
+      {
+        "title": "🏅 Ranks",
+        "description": "Example perks - {edit me} names, prices and perks before launch.",
+        "color": "#8B5CF6",
+        "fields": [
+          {"name":"🥉 VIP • {edit me}","value":"▸ **[VIP]** chat tag + coloured name\n▸ Priority join when the server is full\n▸ VIP role on Discord"},
+          {"name":"🥈 MVP • {edit me}","value":"▸ Everything in VIP\n▸ **[MVP]** tag + particle trail\n▸ Custom join message"},
+          {"name":"🥇 PREMIUM • {edit me}","value":"▸ Everything in MVP\n▸ Gold **[PREMIUM]** tag\n▸ Exclusive cosmetics every season"},
+          {"name":"🧙 Paid classes • {edit me}","value":"Same power as the free classes - never stronger.\nYou get the lore, look, particles and title."},
+          {"name":"🎨 Cosmetics • {edit me}","value":"Chat tags, name colours and particle trails."}
+        ]
+      },
+      {
+        "title": "📜 Store rules",
+        "description": "**✅ We sell:** cosmetics and small convenience perks.\n\n**❌ We never sell:**\n▸ In-game money\n▸ Gens, gear, upgrades or anything that adds power\n▸ Crate keys, loot boxes or any random reward\nEverything that affects progress is earned by playing. 💪\n\n**🧾 Refunds & help**\nProblem with an order? Open a ticket in {#🎫・tickets}\nwith your order ID and Minecraft name.\n\n*Not an official Minecraft product.*\n*Not approved by or associated with Mojang or Microsoft.*",
+        "color": "#EF4444",
+        "footer": "💎 PREMIUM SKYGEN • Bedrock SkyGen"
+      }
+    ]
+  },
+  "boosts": {
+    "channel": "⚡・boosts",
+    "auto": true,
+    "embeds": [
+      {
+        "title": "⚡ Boost PREMIUM SKYGEN",
+        "description": "Boosts unlock better audio, more emoji slots and a\ncustom invite - and they're the best way to say thanks 💜\n\n**🎁 Booster perks**\n▸ Pink **Server Booster** role and profile badge\n▸ **[Booster]** chat tag in game (link your account)\n▸ Your name on the booster wall in {#⚡・boosts}\n▸ Our eternal gratitude 🙏\n\n**🚀 How to boost**\nTap the server name ▸ **Server Boost**\nPerks last as long as your boost does.",
+        "color": "#F47FFF",
+        "footer": "💎 PREMIUM SKYGEN • Bedrock SkyGen"
+      }
+    ],
+    "thanks": {
+      "about": "Posted in the boosts channel when someone boosts.",
+      "content": "{user}",
+      "embeds": [{"title":"💜 Thank you for boosting!","description":"{user} just boosted **PREMIUM SKYGEN**!\nWe're now at **{boostCount}** boosts 🚀\n\nYour perks are live - enjoy! ✨","color":"#F47FFF"}]
+    }
+  },
+  "partnerships": {
+    "channel": "🤝・partnerships",
+    "auto": true,
+    "embeds": [
+      {
+        "title": "🤝 Partner with PREMIUM SKYGEN",
+        "description": "Let's grow together! 🌱\nPartners get their ad here and we post ours in their server.",
+        "color": "#8B5CF6",
+        "fields": [
+          {
+            "name": "📋 Requirements",
+            "value": "▸ 50+ real members (bots don't count)\n▸ SFW and follows Discord's Terms + Guidelines\n▸ Active chat and active staff\n▸ No scams, leaks, cheats or real-money trading\n▸ Minecraft or gaming communities preferred"
+          },
+          {"name":"📨 How to apply","value":"1. Open a ticket in {#🎫・tickets}\n2. Send a permanent invite link\n3. Send your ad (short and SFW)\n4. Post our ad in your partner channel"},
+          {"name":"📌 Good to know","value":"▸ No @everyone pings for partner ads\n▸ Partnerships end if requirements stop being met\n▸ Never DM our members to advertise"}
+        ],
+        "footer": "💎 PREMIUM SKYGEN • Bedrock SkyGen"
+      }
+    ]
+  },
+  "announcements": {
+    "launch": {
+      "channel": "📣・announcements",
+      "auto": false,
+      "about": "Draft for the owner to post (add the ping when posting). Fill the launch-week line first.",
+      "suggestedPing": "@everyone",
+      "embeds": [
+        {
+          "title": "🚀 PREMIUM SKYGEN IS LIVE!",
+          "description": "The wait is over - the islands are open! 🌴\n\n**✨ What's waiting for you**\n⚙️ Gens that pay while you grind\n🧙 Classes with their own skills and lore\n🐉 Boss fights where everyone who helps gets loot\n🏆 Quests, KOTH and live leaderboards\n🛒 A player market to trade and flex\n\n**🎮 Jump in now**\n📖 How to join ▸ {#📖・how-to-join}\n🔗 Link your account ▸ {#🔗・link-account}\n📍 Get event pings ▸ {#📍・reaction-roles}\n\n🎁 **Launch week:** {edit me}\n\nSee you in the sky! ☁️",
+          "color": "#F5B301",
+          "footer": "💎 PREMIUM SKYGEN • Bedrock SkyGen"
+        }
+      ]
+    }
+  },
+  "qotd": {
+    "channel": "🎲・qotd",
+    "auto": true,
+    "embeds": [
+      {
+        "title": "🎲 Question of the Day",
+        "description": "A new question drops here every day ☀️\nAnswer below - there are no wrong answers!\n\n🔔 Get pinged: grab **QOTD Ping** in {#📍・reaction-roles}\n💡 Got a question idea? Post it in {#💡・suggestions}",
+        "color": "#8B5CF6"
+      }
+    ],
+    "post": {
+      "about": "Template for each daily question. {n} counts up, {question} comes from the list.",
+      "embeds": [{"title":"🎲 QOTD #{n}","description":"**{question}**\n\nAnswer below 👇","color":"#8B5CF6","footer":"🔔 Daily pings: QOTD Ping role"}]
+    },
+    "questions": [
+      "What was the first thing you ever built in Minecraft?", "Which gen would you rush first - and why?",
+      "If you could add one block to Minecraft, what would it be?", "Which mob would you keep as a pet in real life?", "Night grinder or morning grinder? 🌙☀️",
+      "What does your dream island build look like?", "What's the most underrated Minecraft biome?", "Which class would you main forever?",
+      "What's the hardest boss you've ever beaten in any game?", "Diamonds or emeralds - which is cooler?",
+      "What's one feature you'd love to see on PREMIUM SKYGEN?", "What's your favourite Minecraft update of all time?",
+      "Pickaxe, sword or axe - you can only keep one. Which?", "What's the best song to grind to? 🎧", "Builder, fighter, trader or explorer - which are you?",
+      "If you could live in one Minecraft biome, which would it be?", "What's the funniest way you've ever died in Minecraft?",
+      "Creeper or Enderman - which is scarier?", "What's your go-to snack while gaming?", "Which device do you play on most - and why?",
+      "If PREMIUM SKYGEN had a mascot, what should it be?", "What would you do with your first big payout?", "Nether or End - where would you rather live?",
+      "What's your hottest Minecraft take? 🔥", "Who in this server would you team up with?", "Name a game you think everyone should try.",
+      "What would you name your SkyGen island?", "Redstone genius or redstone disaster? ⚡", "Which mob deserves a buff?", "What made you join PREMIUM SKYGEN?"
+    ]
+  },
+  "counting": {
+    "channel": "🔢・counting",
+    "auto": true,
+    "milestoneEvery": 100,
+    "embeds": [
+      {
+        "title": "🔢 Counting",
+        "description": "Count together - how high can we go? 🚀\n\n**📏 Rules**\n1. Start at **1** and go up by one\n2. One number per message - numbers only\n3. No counting twice in a row\n4. Wrong number? The count resets to **1** 💥\n5. Don't edit or delete your number\n\n✅ correct • ❌ chain broken\n🎉 Milestones get a shout-out every **100**",
+        "color": "#3B82F6",
+        "footer": "💎 PREMIUM SKYGEN • Bedrock SkyGen"
+      }
+    ],
+    "messages": {
+      "wrong": "💥 {user} broke the chain! The next number was **{next}**. We reached **{count}** - start again from **1**.",
+      "twice": "⏳ {user}, wait for someone else! We reached **{count}** - start again from **1**.",
+      "milestone": "🎉 **{count}!** Amazing teamwork - keep it going!", "record": "🏆 New server record: **{record}**!"
+    }
+  },
+  "leaderboards": {
+    "channel": "🏆・leaderboards",
+    "auto": true,
+    "embeds": [
+      {
+        "title": "🏆 Leaderboards",
+        "description": "Who's on top? The boards here update automatically ⏱️\n\n▸ Places change fast - check back often\n▸ Climb by playing, chatting and counting\n▸ Fair play only - cheaters are wiped from the boards\n\n🔗 Link your account to show your Minecraft name: {#🔗・link-account}",
+        "color": "#F5B301"
+      }
+    ],
+    "board": {
+      "about": "Template for one board (top 10). {lines} = one 'line' per place joined by newlines, or 'empty'. rank = medal for 1-3, then '4.' '5.' ...",
+      "embeds": [{"title":"🏆 {board}","description":"{lines}","color":"#F5B301","footer":"⏱️ Updates automatically"}],
+      "line": "{rank} **{name}** • {value}",
+      "medals": ["🥇","🥈","🥉"],
+      "empty": "Nobody here yet - be the first! 🚀"
+    }
+  },
+  "rolePanels": {
+    "channel": "📍・reaction-roles",
+    "auto": true,
+    "about": "Intro message, then one message per panel. Roles are created by name if missing. multi: false = pick one.",
+    "embeds": [
+      {
+        "title": "📍 Pick your roles",
+        "description": "Choose what you hear about and who you play with.\n\n▸ Tap to **add** a role, tap again to **remove** it\n▸ Change them any time",
+        "color": "#F5B301",
+        "footer": "💎 PREMIUM SKYGEN • Bedrock SkyGen"
+      }
+    ],
+    "panels": [
+      {
+        "id": "pings",
+        "multi": true,
+        "placeholder": "🔔 Choose your pings…",
+        "embeds": [
+          {
+            "title": "🔔 Pings",
+            "description": "Only get pinged for what you care about.\n\n📣 ▸ **Announcement Ping**\n🎉 ▸ **Giveaway Ping**\n📅 ▸ **Event Ping**\n🎮 ▸ **Update Ping**\n👀 ▸ **Sneak Peek Ping**\n🎲 ▸ **QOTD Ping**\n📊 ▸ **Poll Ping**\n💬 ▸ **Chat Revive Ping**",
+            "color": "#8B5CF6"
+          }
+        ],
+        "roles": [
+          {"emoji":"📣","role":"Announcement Ping","label":"Announcement Ping","description":"Big news and server launches"},
+          {"emoji":"🎉","role":"Giveaway Ping","label":"Giveaway Ping","description":"New giveaways - never miss one"},
+          {"emoji":"📅","role":"Event Ping","label":"Event Ping","description":"In-game events and tournaments"},
+          {"emoji":"🎮","role":"Update Ping","label":"Update Ping","description":"Server updates and patch notes"},
+          {"emoji":"👀","role":"Sneak Peek Ping","label":"Sneak Peek Ping","description":"First look at new features"},
+          {"emoji":"🎲","role":"QOTD Ping","label":"QOTD Ping","description":"The question of the day"},
+          {"emoji":"📊","role":"Poll Ping","label":"Poll Ping","description":"Vote on server decisions"},
+          {"emoji":"💬","role":"Chat Revive Ping","label":"Chat Revive Ping","description":"When chat needs some life"}
+        ]
+      },
+      {
+        "id": "platforms",
+        "multi": true,
+        "placeholder": "🎮 What do you play on?",
+        "embeds": [{"title":"🎮 Platforms","description":"What do you play on? Find people on your device.\n\n📱 ▸ **Mobile**\n💻 ▸ **PC**\n🟩 ▸ **Xbox**\n🟦 ▸ **PlayStation**\n🟥 ▸ **Nintendo Switch**","color":"#3B82F6"}],
+        "roles": [
+          {"emoji":"📱","role":"Mobile","label":"Mobile","description":"Phone or tablet"},
+          {"emoji":"💻","role":"PC","label":"PC","description":"Windows 10 / 11"},
+          {"emoji":"🟩","role":"Xbox","label":"Xbox","description":"Xbox One or Series X/S"},
+          {"emoji":"🟦","role":"PlayStation","label":"PlayStation","description":"PS4 or PS5"},
+          {"emoji":"🟥","role":"Nintendo Switch","label":"Nintendo Switch","description":"Switch, Lite or OLED"}
+        ]
+      },
+      {
+        "id": "regions",
+        "multi": false,
+        "placeholder": "🌍 Where are you from?",
+        "embeds": [
+          {
+            "title": "🌍 Regions",
+            "description": "Pick one - it helps us plan event times.\n\n🦅 ▸ **North America**\n🦜 ▸ **South America**\n🏰 ▸ **Europe**\n🦁 ▸ **Africa**\n🐪 ▸ **Middle East**\n🏯 ▸ **Asia**\n🦘 ▸ **Oceania**",
+            "color": "#22C55E"
+          }
+        ],
+        "roles": [
+          {"emoji":"🦅","role":"North America","label":"North America","description":"USA, Canada, Mexico"},
+          {"emoji":"🦜","role":"South America","label":"South America","description":"Brazil, Argentina and more"},
+          {"emoji":"🏰","role":"Europe","label":"Europe","description":"UK, EU and nearby"},
+          {"emoji":"🦁","role":"Africa","label":"Africa","description":"All of Africa"},
+          {"emoji":"🐪","role":"Middle East","label":"Middle East","description":"Gulf, Levant and nearby"},
+          {"emoji":"🏯","role":"Asia","label":"Asia","description":"East, South and Southeast Asia"},
+          {"emoji":"🦘","role":"Oceania","label":"Oceania","description":"Australia, NZ and the islands"}
+        ]
+      }
+    ],
+    "replies": {
+      "added": "✅ Added **{role}**", "removed": "➖ Removed **{role}**", "updated": "✅ Your roles are updated: {roles}",
+      "none": "👌 No roles selected - you can pick some any time.", "failed": "⚠️ I couldn't update your roles. Please tell a staff member."
+    }
+  },
+  "onboarding": {
+    "about": "Discord Onboarding (Server Settings > Onboarding). Needs the Community feature and at least 7 default channels @everyone can see (5 they can type in). The verify gate hides everything from @everyone, so either open those channels or use these questions after Verify instead.",
+    "prompts": [
+      {
+        "title": "What do you play on?",
+        "singleSelect": false,
+        "required": false,
+        "inOnboarding": true,
+        "options": [
+          {"emoji":"📱","title":"Mobile","description":"Phone or tablet","roles":["Mobile"],"channels":[]},
+          {"emoji":"💻","title":"PC","description":"Windows 10 / 11","roles":["PC"],"channels":[]},
+          {"emoji":"🟩","title":"Xbox","description":"Xbox One or Series X/S","roles":["Xbox"],"channels":[]},
+          {"emoji":"🟦","title":"PlayStation","description":"PS4 or PS5","roles":["PlayStation"],"channels":[]},
+          {"emoji":"🟥","title":"Nintendo Switch","description":"Switch, Lite or OLED","roles":["Nintendo Switch"],"channels":[]}
+        ]
+      },
+      {
+        "title": "Which pings do you want?",
+        "singleSelect": false,
+        "required": false,
+        "inOnboarding": true,
+        "options": [
+          {"emoji":"📣","title":"Announcement Ping","description":"Big news and server launches","roles":["Announcement Ping"],"channels":[]},
+          {"emoji":"🎉","title":"Giveaway Ping","description":"New giveaways - never miss one","roles":["Giveaway Ping"],"channels":[]},
+          {"emoji":"📅","title":"Event Ping","description":"In-game events and tournaments","roles":["Event Ping"],"channels":[]},
+          {"emoji":"🎮","title":"Update Ping","description":"Server updates and patch notes","roles":["Update Ping"],"channels":[]},
+          {"emoji":"👀","title":"Sneak Peek Ping","description":"First look at new features","roles":["Sneak Peek Ping"],"channels":[]},
+          {"emoji":"🎲","title":"QOTD Ping","description":"The question of the day","roles":["QOTD Ping"],"channels":[]},
+          {"emoji":"📊","title":"Poll Ping","description":"Vote on server decisions","roles":["Poll Ping"],"channels":[]},
+          {"emoji":"💬","title":"Chat Revive Ping","description":"When chat needs some life","roles":["Chat Revive Ping"],"channels":[]}
+        ]
+      },
+      {
+        "title": "Where are you from?",
+        "singleSelect": true,
+        "required": false,
+        "inOnboarding": true,
+        "options": [
+          {"emoji":"🦅","title":"North America","description":"USA, Canada, Mexico","roles":["North America"],"channels":[]},
+          {"emoji":"🦜","title":"South America","description":"Brazil, Argentina and more","roles":["South America"],"channels":[]},
+          {"emoji":"🏰","title":"Europe","description":"UK, EU and nearby","roles":["Europe"],"channels":[]},
+          {"emoji":"🦁","title":"Africa","description":"All of Africa","roles":["Africa"],"channels":[]},
+          {"emoji":"🐪","title":"Middle East","description":"Gulf, Levant and nearby","roles":["Middle East"],"channels":[]},
+          {"emoji":"🏯","title":"Asia","description":"East, South and Southeast Asia","roles":["Asia"],"channels":[]},
+          {"emoji":"🦘","title":"Oceania","description":"Australia, NZ and the islands","roles":["Oceania"],"channels":[]}
+        ]
+      },
+      {
+        "title": "What brings you here?",
+        "singleSelect": false,
+        "required": false,
+        "inOnboarding": true,
+        "options": [
+          {"emoji":"📖","title":"I'm new - how do I join?","description":"Server address and steps for every device","roles":[],"channels":["📖・how-to-join","🔗・link-account"]},
+          {"emoji":"💬","title":"Hanging out","description":"Chat, memes and good vibes","roles":[],"channels":["💬・general","😂・memes"]},
+          {"emoji":"🎉","title":"Giveaways and events","description":"Free stuff and server events","roles":["Giveaway Ping","Event Ping"],"channels":["🎉・giveaways"]},
+          {"emoji":"👀","title":"Updates and sneak peeks","description":"See what's coming next","roles":["Update Ping","Sneak Peek Ping"],"channels":["👀・sneak-peaks","🎮🆕・realm-updates"]},
+          {"emoji":"🤝","title":"Partnering","description":"Partner your server with us","roles":[],"channels":["🤝・partnerships"]}
+        ]
+      }
+    ]
+  },
+  "staffApplication": {
+    "channel": "📣・announcements",
+    "auto": false,
+    "about": "Panel with an Apply button. Each page is one modal (max 5 inputs, labels <= 45). After page 1 reply with 'next' + continueButton to open page 2.",
+    "embeds": [
+      {
+        "title": "🛡️ Staff applications are OPEN",
+        "description": "Want to help PREMIUM SKYGEN grow? Join the team! 💎\n\n**👀 We're looking for people who are**\n▸ Active most days\n▸ Friendly, patient and fair\n▸ Clean record - no recent punishments\n\n**📝 How it works**\n1. Tap **Apply** - 2 short pages\n2. Staff read every application\n3. Shortlisted? We'll open a ticket with you\n\n⚠️ Please don't ask staff about your application.",
+        "color": "#8B5CF6",
+        "footer": "💎 PREMIUM SKYGEN • Bedrock SkyGen"
+      }
+    ],
+    "button": {"label":"Apply","emoji":"📝","style":"Primary"},
+    "continueButton": {"label":"Continue","emoji":"➡️","style":"Primary"},
+    "pages": [
+      {
+        "title": "Staff application (1/2)",
+        "questions": [
+          {"id":"ign","label":"Minecraft gamertag","style":"short","placeholder":"Your exact in-game name","required":true,"minLength":3,"maxLength":32},
+          {"id":"age","label":"How old are you?","style":"short","placeholder":"e.g. 16","required":true,"minLength":1,"maxLength":3},
+          {"id":"timezone","label":"Timezone + hours per week","style":"short","placeholder":"e.g. GMT, 10 hours a week","required":true,"minLength":2,"maxLength":60},
+          {"id":"platform","label":"What do you play on?","style":"short","placeholder":"Mobile, PC, Xbox, PlayStation or Switch","required":true,"minLength":2,"maxLength":60},
+          {"id":"experience","label":"Past staff experience","style":"paragraph","placeholder":"Servers, roles and how long. None is fine!","required":true,"minLength":2,"maxLength":1000}
+        ]
+      },
+      {
+        "title": "Staff application (2/2)",
+        "questions": [
+          {"id":"why","label":"Why do you want to join the team?","style":"paragraph","placeholder":"Be honest - a few sentences is perfect","required":true,"minLength":50,"maxLength":1000},
+          {"id":"hacker","label":"A player reports a hacker. What do you do?","style":"paragraph","placeholder":"Walk us through your steps","required":true,"minLength":30,"maxLength":1000},
+          {"id":"argument","label":"Two members argue in chat. What do you do?","style":"paragraph","placeholder":"How would you calm it down?","required":true,"minLength":30,"maxLength":1000},
+          {"id":"friend","label":"Your friend breaks a rule. What do you do?","style":"paragraph","placeholder":"Same rules for everyone?","required":true,"minLength":30,"maxLength":1000},
+          {"id":"extra","label":"Anything else we should know?","style":"paragraph","placeholder":"Optional","required":false,"minLength":0,"maxLength":1000}
+        ]
+      }
+    ],
+    "replies": {
+      "next": "📝 **Page 1 done!** Tap **Continue** for the last page.", "submitted": "✅ **Application sent!** Staff will review it soon. Good luck! 🍀",
+      "closed": "🔒 Staff applications are closed right now. Watch {#📣・announcements} for the next round.",
+      "cooldown": "⏳ You applied recently. You can apply again later.", "expired": "⌛ That application timed out. Tap **Apply** to start again."
+    }
+  }
+}

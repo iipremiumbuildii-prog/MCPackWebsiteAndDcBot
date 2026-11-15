@@ -1,0 +1,1 @@
+{"format_version":"1.8.0","render_controllers":{"controller.render.sg_gate_demon_king":{"arrays":{"textures":{"Array.frames":["Texture.default","Texture.f1","Texture.f2","Texture.f3","Texture.f4","Texture.f5"]}},"geometry":"Geometry.default","materials":[{"*":"Material.default"}],"textures":["Array.frames[math.mod(math.floor(q.life_time * 6), 6)]"]}}}

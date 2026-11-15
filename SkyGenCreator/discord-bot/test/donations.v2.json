@@ -1,0 +1,196 @@
+{
+  "_help": [
+    "PREMIUM SKYGEN donation items: the bot posts one message per item in the donation items channel (/setup donations-channel).",
+    "Edit this file and save it. The bot picks the change up within a minute, or at once with /setup donations-refresh. It edits its own posts and never posts them twice.",
+    "PRICES ARE SUGGESTED PLACEHOLDERS - change them to your own. While pricesConfirmed is false every price shows '(not final)'. Set it to true when the prices are yours.",
+    "What can be sold: chat tags, Discord roles, the donator perks (perk passes, ender chest slots, weekly kits) and the paid classes. Never: crate keys, loot boxes or other random rewards, in-game money, staff titles (Owner, Admin, Mod, Staff...) or staff, ticket or moderator roles. The bot does not post an item that mentions those.",
+    "Item fields: id (a-z, 0-9 and -, buyers quote it in their ticket), name, emoji, price, color (#RRGGBB), about, perks (extra lines), discordRole (the role's exact name, or null), chatRank (the in-game chat tag: name, color 0-9 or a-f, bold, nick) or null, package or null, staffNote (only staff see it), enabled.",
+    "package: one of the pack's built-in packages donator_1, donator_2, donator_3, class_hollowborn, class_galeborn, class_starwright. Staff deliver it with /give package; it already holds the item's chat rank. Packages made in game can't be sold: they can hold money and crate keys the bot can't see.",
+    "An item with a chatRank but no package: make that chat rank once in game (Admin > Players & Staff > Chat Ranks > + New rank) with the same name, colour, bold and /nick setting; staff deliver it with /give rank.",
+    "defaultsVersion: the built-in list this file started from. /setup donations-refresh says when a newer one has new items, and add-defaults:True adds them at the end.",
+    "In the header text, {tickets} {report} and {bots} become links to those channels."
+  ],
+  "defaultsVersion": 2,
+  "pricesConfirmed": false,
+  "header": {
+    "title": "💎 Support PREMIUM SKYGEN",
+    "color": "#F5B301",
+    "intro": "Every purchase helps keep the server online and the updates coming. Thank you! 💜",
+    "steps": [
+      "Link your Minecraft account: **/connect** in {bots}, then `/link CODE` in game.",
+      "Open a ticket in {tickets} (or {report}) with the **💲 Purchase / Donation** button and write the item's name or **ref**, e.g. `donator-2`.",
+      "Staff tell you how to pay, then give your perks: the Discord role right away, everything in game the next time you're online."
+    ],
+    "notes": [
+      "⏳ Perk passes last the days shown. Buy again and the days are added on top (a pass holds up to 30 days). Ender chest slots are yours to keep (up to 27).",
+      "🎁 Supporter kits come with the donator rank: claim each one every 7 days for as long as you hold the rank. A higher tier claims the lower tiers' kits too.",
+      "🔞 Under 18? Ask a parent or guardian first."
+    ]
+  },
+  "items": [
+    {
+      "id": "donator-1",
+      "name": "Donator I",
+      "emoji": "💰",
+      "price": "$4.99",
+      "color": "#55FF55",
+      "about": "The first tier: a green tag, a week of faster mining and a free kit every week.",
+      "discordRole": "💰・1ST LEVEL DONATOR",
+      "chatRank": {
+        "name": "Donator I",
+        "color": "a",
+        "bold": false,
+        "nick": false
+      },
+      "package": "donator_1",
+      "perks": [
+        "**7-day passes:** **Auto-Sell** (gen blocks you mine by hand are sold straight away) and **Haste I**",
+        "**+2 ender chest slots** - yours to keep",
+        "The weekly **Supporter** kit: full iron armour, an Efficiency II iron pickaxe, an iron sword, golden apples, XP bottles and food",
+        "Our thanks - you help pay for the server and new updates 💜"
+      ],
+      "staffNote": "The package holds everything in game, the Donator I chat rank too.",
+      "enabled": true
+    },
+    {
+      "id": "donator-2",
+      "name": "Donator II",
+      "emoji": "💰",
+      "price": "$9.99",
+      "color": "#55FFFF",
+      "about": "Two weeks of stronger perks, your own nickname and two kits every week.",
+      "discordRole": "💰・2ND LEVEL DONATOR",
+      "chatRank": {
+        "name": "Donator II",
+        "color": "b",
+        "bold": false,
+        "nick": true
+      },
+      "package": "donator_2",
+      "perks": [
+        "**14-day passes:** **Auto-Sell**, **Haste II**, **Magnet I** (drops fly to you from 4 blocks) and **Sell Boost I** (+10% when you sell)",
+        "**+4 ender chest slots** - yours to keep",
+        "The weekly **Supporter II** kit: a diamond chestplate with iron armour, an Efficiency III diamond pickaxe, a diamond sword, golden apples, XP bottles and food",
+        "...plus the weekly **Supporter** kit"
+      ],
+      "staffNote": "The package holds everything in game, the Donator II chat rank too.",
+      "enabled": true
+    },
+    {
+      "id": "donator-3",
+      "name": "Donator III",
+      "emoji": "💰",
+      "price": "$19.99",
+      "color": "#FFAA00",
+      "about": "The top tier: a bold gold tag, a month of every perk pass and all three kits every week.",
+      "discordRole": "💰・3RD LEVEL DONATOR",
+      "chatRank": {
+        "name": "Donator III",
+        "color": "6",
+        "bold": true,
+        "nick": true
+      },
+      "package": "donator_3",
+      "perks": [
+        "**30-day passes:** **Auto-Sell**, **Haste III**, **Magnet II** (8 blocks), **Sell Boost II** (+25%), **Double Drops** (10% chance on gen blocks you mine) and **Keep Inventory**",
+        "**+6 ender chest slots** - yours to keep",
+        "The weekly **Supporter III** kit: a diamond chestplate with iron armour, an Efficiency V diamond pickaxe, a Sharpness V diamond sword, 16 golden apples and 64 XP bottles",
+        "...plus the weekly **Supporter II** and **Supporter** kits",
+        "Our biggest thanks - you keep PREMIUM SKYGEN going 💜"
+      ],
+      "staffNote": "The package holds everything in game, the Donator III chat rank too.",
+      "enabled": true
+    },
+    {
+      "id": "custom-tag",
+      "name": "Custom Chat Tag",
+      "emoji": "🏷️",
+      "price": "$7.99",
+      "color": "#FF55FF",
+      "about": "A chat tag made just for you.",
+      "discordRole": null,
+      "chatRank": null,
+      "perks": [
+        "Your own **[Tag]** in chat and above your head: up to 16 letters, numbers, spaces or _ + ! -",
+        "Any of the 16 Minecraft colours, bold or not",
+        "Staff check the text first: no staff titles, nothing rude",
+        "One tag shows at a time: this one wins over a donator tag"
+      ],
+      "staffNote": "Make a chat rank with their text and colour (Chat Ranks > + New rank, priority 45, /nick off), then /give rank with it (leave any ! out). Never a staff title: those unlock staff commands.",
+      "enabled": true
+    },
+    {
+      "id": "tag-change",
+      "name": "Custom Tag Change",
+      "emoji": "🎨",
+      "price": "$1.99",
+      "color": "#FFFF55",
+      "about": "Already have a custom chat tag? Give it new text or a new colour.",
+      "discordRole": null,
+      "chatRank": null,
+      "perks": [
+        "New text and/or colour for your custom chat tag",
+        "Same rules as a new tag"
+      ],
+      "staffNote": "Edit their custom chat rank in game (Chat Ranks > their rank > Edit): their tag keeps working.",
+      "enabled": true
+    },
+    {
+      "id": "class-hollowborn",
+      "name": "Hollowborn Class",
+      "emoji": "🌫️",
+      "price": "$4.99",
+      "color": "#FF55FF",
+      "about": "**Hollowborn, the Returned.** They fell - off a bridge, off a ledge, off the edge of the world on the Night of Sundering - and somewhere in the grey below, they stopped falling and started walking.\n*Step off the edge, Driftborn. It is not as far down as they told you.*",
+      "discordRole": null,
+      "chatRank": null,
+      "package": "class_hollowborn",
+      "perks": [
+        "**Controller:** Greystep (step 8 blocks through the grey and slow enemies), Undertow (drag enemies in and blind them) and no fall damage",
+        "**Free Will:** use any 2 actives and 1 passive from every class's pool",
+        "Its own story quests, a class weapon to earn and a particle trail - the same power budget as the free classes",
+        "**Unlock the class, then swear its oath at its shrine:** The Door With No House (or from My Class)"
+      ],
+      "staffNote": "The package only unlocks the class (tag classes:hollowborn).",
+      "enabled": true
+    },
+    {
+      "id": "class-galeborn",
+      "name": "Galeborn Class",
+      "emoji": "🌪️",
+      "price": "$4.99",
+      "color": "#55FFFF",
+      "about": "**Galeborn, the Stormrider.** For a century after the Sundering nobody dared to fly. Then a shepherd girl named Wynne Halloway lost her flock off a cliff in a gale, jumped after them, and did not fall.\n*Jump, Driftborn. The wind has been waiting for you.*",
+      "discordRole": null,
+      "chatRank": null,
+      "package": "class_galeborn",
+      "perks": [
+        "**Skirmisher:** Gust Lance (two spears of wind that fling what they hit), Thunderclap (ride an updraft and throw enemies back) and Speed II when you're hurt",
+        "**Free Will:** use any 2 actives and 1 passive from every class's pool",
+        "Its own story quests, a class weapon to earn and a particle trail - the same power budget as the free classes",
+        "**Unlock the class, then swear its oath at its shrine:** The Eye of the Gale (or from My Class)"
+      ],
+      "staffNote": "The package only unlocks the class (tag classes:galeborn).",
+      "enabled": true
+    },
+    {
+      "id": "class-starwright",
+      "name": "Starwright Class",
+      "emoji": "🌟",
+      "price": "$4.99",
+      "color": "#FFFF55",
+      "about": "**Starwright, the Last Lamp.** Mother Idrenne had lit the same four hundred street lamps in Vesper Hold every night for forty years, and saw no reason to stop just because the streets were gone.\n*Pick up the tinderbox, Driftborn. There are still a few dark patches up there.*",
+      "discordRole": null,
+      "chatRank": null,
+      "package": "class_starwright",
+      "perks": [
+        "**Support:** Lamplight (heal yourself and shield allies nearby), Falling Star (5 damage and a blinding glare) and invisibility while sneaking",
+        "**Free Will:** use any 2 actives and 1 passive from every class's pool",
+        "Its own story quests, a class weapon to earn and a particle trail - the same power budget as the free classes",
+        "**Unlock the class, then swear its oath at its shrine:** The Lamplighter's Rest (or from My Class)"
+      ],
+      "staffNote": "The package only unlocks the class (tag classes:starwright).",
+      "enabled": true
+    }
+  ]
+}

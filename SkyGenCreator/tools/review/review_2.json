@@ -1,0 +1,563 @@
+[
+ {
+  "id": "fence_gate",
+  "ok": true,
+  "problems": [],
+  "note": "minecraft:fence_gate is the oak fence gate - correct"
+ },
+ {
+  "id": "spruce_fence_gate",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "birch_fence_gate",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "jungle_fence_gate",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "acacia_fence_gate",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "dark_oak_fence_gate",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "trapdoor",
+  "ok": true,
+  "problems": [],
+  "note": "minecraft:trapdoor is the oak trapdoor - correct"
+ },
+ {
+  "id": "spruce_door",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "birch_door",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "jungle_door",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "acacia_door",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "dark_oak_door",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "standing_sign",
+  "ok": true,
+  "problems": [],
+  "note": "block standing_sign, gives minecraft:oak_sign (Oak Sign) - correct"
+ },
+ {
+  "id": "chest",
+  "ok": true,
+  "problems": [],
+  "note": "OK here; note the trapped_chest top (other slice) differs from this one only by a faint red latch outline (mean diff 1.39)"
+ },
+ {
+  "id": "spruce_double_slab",
+  "ok": true,
+  "problems": [],
+  "note": "gives 2 of its single slab (vanilla double-slab drop), valuePerBreak = 2 x slab price"
+ },
+ {
+  "id": "birch_double_slab",
+  "ok": true,
+  "problems": [],
+  "note": "gives 2 of its single slab (vanilla double-slab drop), valuePerBreak = 2 x slab price"
+ },
+ {
+  "id": "bed",
+  "ok": false,
+  "problems": [
+   "art: the top shows the RED bed icon (tools/genblock_rules.mjs ITEM_FIRST bed: \"bed#14\" = textures/items/bed_red) but the gen gives new ItemStack(\"minecraft:bed\") (gens/genloot.js:108) = aux 0 = the WHITE bed (vanilla lang item.bed.white.name=White Bed); the Script API cannot give a coloured bed, so the picture promises an item the player never gets",
+   "name (minor): \"Bed\" - the item that lands in the inventory is called \"White Bed\" in vanilla"
+  ],
+  "fix": {
+   "art": "tools/genblock_rules.mjs ITEM_FIRST.bed = \"bed#0\" (textures/items/bed_white), regenerate RP/textures/blocks/sg_gen/bed_top.png",
+   "name": "optional: \"White Bed\" (lang tile.sg:genblock_bed.name=White Bed Generator)"
+  }
+ },
+ {
+  "id": "jungle_double_slab",
+  "ok": true,
+  "problems": [],
+  "note": "gives 2 of its single slab (vanilla double-slab drop), valuePerBreak = 2 x slab price"
+ },
+ {
+  "id": "hay_block",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "farmland",
+  "ok": true,
+  "problems": [],
+  "note": "gives the farmland item (vanilla drops dirt) per the own-product rule; item exists in 1.26.51"
+ },
+ {
+  "id": "acacia_double_slab",
+  "ok": true,
+  "problems": [],
+  "note": "gives 2 of its single slab (vanilla double-slab drop), valuePerBreak = 2 x slab price"
+ },
+ {
+  "id": "dark_oak_double_slab",
+  "ok": false,
+  "problems": [
+   "art: the top is practically identical to the dark_oak_planks gen top (mean diff 1.27/255, only 23 of 256 px differ >30 - see tools/review/pairs_2.png row 5). The double_slab seam in genblock_lib.mjs shapeTop multiplies row 7 by 0.55 and row 8 by 1.2: row 7 is already a dark board line in every planks texture and x1.2 of near-black dark oak changes nothing, so the seam vanishes"
+  ],
+  "fix": {
+   "art": "tools/genblock_lib.mjs shapeTop('double_slab'): paint the seam with fixed colours instead of multiplying - row 7 (x 1..14) = OUTLINE #1c1919 and row 8 = the texel shaded x1.45 (or a fixed #ffffff40-style highlight) - then regenerate every *_double_slab top (the wooden ones all share the weak seam: spruce 2.49, acacia 3.27, birch 5.14 mean diff vs their planks)"
+  }
+ },
+ {
+  "id": "grass_path",
+  "ok": true,
+  "problems": [],
+  "note": "gives the grass_path item (display 'Dirt Path'; vanilla drops dirt) per the own-product rule"
+ },
+ {
+  "id": "mossy_cobblestone",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "cobblestone_wall",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "mossy_cobblestone_wall",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "cobblestone_slab",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "stone_bricks",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "stone_button",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "stone_pressure_plate",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "furnace",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "polished_granite",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "polished_diorite",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "polished_andesite",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "coal",
+  "ok": true,
+  "problems": [],
+  "note": "ore gen: named after its mineral like every ore gen (Gold, Copper...); gives 1 coal + vanilla ore Fortune, wooden pickaxe, hardness 3; top shows coal ore - fine"
+ },
+ {
+  "id": "iron",
+  "ok": true,
+  "problems": [],
+  "note": "ore gen: gives 1 raw iron + vanilla ore Fortune, stone pickaxe or better (block has stone_tier_destructible), hardness 3; name 'Iron' follows the ore-gen convention (item is 'Raw Iron')"
+ },
+ {
+  "id": "sandstone",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "chiseled_sandstone",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "smooth_sandstone",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "sandstone_slab",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "sandstone_stairs",
+  "ok": false,
+  "problems": [
+   "sound: RP/blocks.json gives sg:genblock_sandstone_stairs \"sound\": \"metal\" - tools/make_genblocks.mjs:239 falls back to \"metal\" because the vanilla blocks.json entry for sandstone_stairs has no \"sound\" key; the vanilla block uses the stone sound (a metal clank on every hit/break is wrong)"
+  ],
+  "fix": {
+   "RP/blocks.json sg:genblock_sandstone_stairs.sound": "stone",
+   "root_cause": "tools/make_genblocks.mjs:239 fallback \"metal\" -> \"stone\" (or list it in genblock_rules.mjs SOUND), then regenerate"
+  }
+ },
+ {
+  "id": "red_sandstone",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "chiseled_red_sandstone",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "smooth_red_sandstone",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "red_sandstone_slab",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "red_sandstone_stairs",
+  "ok": false,
+  "problems": [
+   "sound: RP/blocks.json gives sg:genblock_red_sandstone_stairs \"sound\": \"metal\" - tools/make_genblocks.mjs:239 falls back to \"metal\" because the vanilla blocks.json entry for red_sandstone_stairs has no \"sound\" key; the vanilla block uses the stone sound (a metal clank on every hit/break is wrong)"
+  ],
+  "fix": {
+   "RP/blocks.json sg:genblock_red_sandstone_stairs.sound": "stone",
+   "root_cause": "tools/make_genblocks.mjs:239 fallback \"metal\" -> \"stone\" (or list it in genblock_rules.mjs SOUND), then regenerate"
+  }
+ },
+ {
+  "id": "bricks",
+  "ok": false,
+  "problems": [
+   "sound: RP/blocks.json gives sg:genblock_bricks \"sound\": \"metal\" - tools/make_genblocks.mjs:239 falls back to \"metal\" because the vanilla blocks.json entry for brick_block has no \"sound\" key; the vanilla block uses the stone sound (a metal clank on every hit/break is wrong)"
+  ],
+  "fix": {
+   "RP/blocks.json sg:genblock_bricks.sound": "stone",
+   "root_cause": "tools/make_genblocks.mjs:239 fallback \"metal\" -> \"stone\" (or list it in genblock_rules.mjs SOUND), then regenerate"
+  }
+ },
+ {
+  "id": "brick_slab",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "brick_stairs",
+  "ok": false,
+  "problems": [
+   "sound: RP/blocks.json gives sg:genblock_brick_stairs \"sound\": \"metal\" - tools/make_genblocks.mjs:239 falls back to \"metal\" because the vanilla blocks.json entry for brick_stairs has no \"sound\" key; the vanilla block uses the stone sound (a metal clank on every hit/break is wrong)"
+  ],
+  "fix": {
+   "RP/blocks.json sg:genblock_brick_stairs.sound": "stone",
+   "root_cause": "tools/make_genblocks.mjs:239 fallback \"metal\" -> \"stone\" (or list it in genblock_rules.mjs SOUND), then regenerate"
+  }
+ },
+ {
+  "id": "mossy_stone_bricks",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "cracked_stone_bricks",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "chiseled_stone_bricks",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "stone_brick_slab",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "stone_brick_stairs",
+  "ok": false,
+  "problems": [
+   "sound: RP/blocks.json gives sg:genblock_stone_brick_stairs \"sound\": \"metal\" - tools/make_genblocks.mjs:239 falls back to \"metal\" because the vanilla blocks.json entry for stone_brick_stairs has no \"sound\" key; the vanilla block uses the stone sound (a metal clank on every hit/break is wrong)"
+  ],
+  "fix": {
+   "RP/blocks.json sg:genblock_stone_brick_stairs.sound": "stone",
+   "root_cause": "tools/make_genblocks.mjs:239 fallback \"metal\" -> \"stone\" (or list it in genblock_rules.mjs SOUND), then regenerate"
+  }
+ },
+ {
+  "id": "cobblestone_double_slab",
+  "ok": true,
+  "problems": [],
+  "note": "gives 2 of its single slab (vanilla double-slab drop), valuePerBreak = 2 x slab price"
+ },
+ {
+  "id": "smooth_stone_slab",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "petrified_oak_slab",
+  "ok": true,
+  "problems": [],
+  "note": "top is a greyed oak slab on purpose (source '|stone') so it differs from the oak slab gen; the vanilla item itself looks like an oak slab"
+ },
+ {
+  "id": "glass_pane",
+  "ok": true,
+  "problems": [],
+  "note": "gives the pane itself (vanilla drops nothing without Silk Touch) per the owner's own-product rule"
+ },
+ {
+  "id": "white_wool",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "white_carpet",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "orange_wool",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "orange_carpet",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "magenta_wool",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "magenta_carpet",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "light_blue_wool",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "light_blue_carpet",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "yellow_wool",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "yellow_carpet",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "lime_wool",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "sandstone_double_slab",
+  "ok": true,
+  "problems": [],
+  "note": "gives 2 of its single slab (vanilla double-slab drop), valuePerBreak = 2 x slab price"
+ },
+ {
+  "id": "lime_carpet",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "pink_wool",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "pink_carpet",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "gray_wool",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "gray_carpet",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "red_sandstone_double_slab",
+  "ok": true,
+  "problems": [],
+  "note": "name uses 'Dbl' to fit the 24-char gen name cap - acceptable"
+ },
+ {
+  "id": "light_gray_wool",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "light_gray_carpet",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "cyan_wool",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "brick_double_slab",
+  "ok": true,
+  "problems": [],
+  "note": "gives 2 of its single slab (vanilla double-slab drop), valuePerBreak = 2 x slab price"
+ },
+ {
+  "id": "cyan_carpet",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "purple_wool",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "purple_carpet",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "blue_wool",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "stone_brick_double_slab",
+  "ok": true,
+  "problems": [],
+  "note": "gives 2 of its single slab (vanilla double-slab drop), valuePerBreak = 2 x slab price"
+ },
+ {
+  "id": "blue_carpet",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "brown_wool",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "brown_carpet",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "smooth_stone_double_slab",
+  "ok": true,
+  "problems": [],
+  "note": "gives 2 of its single slab (vanilla double-slab drop), valuePerBreak = 2 x slab price"
+ },
+ {
+  "id": "green_wool",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "petrified_oak_double_slab",
+  "ok": false,
+  "problems": [
+   "name (minor): \"Petrified Double Slab\" drops \"Oak\" (catalog: \"Petrified Oak Double Slab\"; the item it gives is minecraft:petrified_oak_slab). The 24-character cap (tools/gen_roster.mjs:150) allows \"Petrified Oak Dbl Slab\" (22), the abbreviation the roster already uses for \"Red Sandstone Dbl Slab\""
+  ],
+  "fix": {
+   "name": "Petrified Oak Dbl Slab",
+   "lang": "tile.sg:genblock_petrified_oak_double_slab.name=Petrified Oak Dbl Slab Generator",
+   "where": "tools/roster_data.mjs:233 DoubleWoodenSlab, then regenerate"
+  }
+ },
+ {
+  "id": "green_carpet",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "red_wool",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "red_carpet",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "black_wool",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "black_carpet",
+  "ok": true,
+  "problems": []
+ },
+ {
+  "id": "bookshelf",
+  "ok": true,
+  "problems": [],
+  "note": "gives the bookshelf itself (vanilla drops 3 books without Silk Touch) per the owner's own-product rule"
+ },
+ {
+  "id": "lever",
+  "ok": true,
+  "problems": [],
+  "note": "top is the vanilla lever icon (stick only, as the game's own inventory icon) - faithful but small"
+ }
+]

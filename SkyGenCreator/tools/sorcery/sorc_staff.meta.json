@@ -1,0 +1,12 @@
+{
+  "id": "sg:sorc_staff",
+  "name": "The Vesper Lamp",
+  "iconKey": "sg_sorc_staff",
+  "iconPath": "textures/items/sorc/sorc_staff",
+  "lore": [
+    "Idrenne's own lamp, carried up the ladder every night.",
+    "The star inside is still waiting for its turn."
+  ],
+  "class": "starwright",
+  "look": "A midnight-blue, brass-banded lamppost of a staff with a ladder-rest crossbar, crowned by a four-post brass lantern under a stepped night-blue roof, holding a caged fallen star that glows warm white-gold and leaks thin rays between the posts, with a star finial on top and three star motes orbiting the lamp."
+}

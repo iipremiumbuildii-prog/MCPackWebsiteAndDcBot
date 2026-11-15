@@ -1,0 +1,192 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.lord_demon_selado": {
+			"loop": true,
+			"override_previous_animation": true,
+			"bones": {
+				"root": {
+					"position": [
+						0,
+						-7,
+						0
+					]
+				},
+				"body": {
+					"rotation": [
+						12.5,
+						0,
+						0
+					],
+					"position": [
+						0,
+						0,
+						-2
+					]
+				},
+				"asa1": {
+					"rotation": [
+						79.07392,
+						10.39467,
+						-61.12072
+					],
+					"scale": 0
+				},
+				"faixa_5": {
+					"rotation": [
+						-22.5193,
+						2.30959,
+						-0.95723
+					]
+				},
+				"faixa_4": {
+					"rotation": [
+						-24.97621,
+						4.37771,
+						3.47755
+					]
+				},
+				"faixa_3": {
+					"rotation": [
+						-55.30156,
+						32.9492,
+						0.91514
+					]
+				},
+				"faixa_2": {
+					"rotation": [
+						-47.77371,
+						46.60184,
+						33.40267
+					]
+				},
+				"faixa_1": {
+					"rotation": [
+						-53.63976,
+						38.84468,
+						24.78507
+					]
+				},
+				"asa2": {
+					"rotation": [
+						0,
+						0,
+						77.5
+					],
+					"scale": 0
+				},
+				"faixa_6": {
+					"rotation": [
+						0,
+						-42.5,
+						0
+					]
+				},
+				"faixa_7": {
+					"rotation": [
+						0,
+						-47.5,
+						0
+					]
+				},
+				"faixa_8": {
+					"rotation": [
+						9.30823,
+						-43.43712,
+						-13.62163
+					]
+				},
+				"faixa_9": {
+					"rotation": [
+						15,
+						0,
+						-55
+					]
+				},
+				"faixa_10": {
+					"rotation": [
+						0,
+						0,
+						-55
+					]
+				},
+				"calda": {
+					"rotation": [
+						-52.5,
+						0,
+						0
+					]
+				},
+				"calda2": {
+					"rotation": [
+						20,
+						0,
+						0
+					]
+				},
+				"calda3": {
+					"rotation": [
+						17.5,
+						0,
+						0
+					]
+				},
+				"calda4": {
+					"rotation": [
+						15,
+						0,
+						0
+					]
+				},
+				"head": {
+					"rotation": [
+						27.5,
+						0,
+						0
+					]
+				},
+				"rightArm": {
+					"rotation": [
+						-70.28049,
+						-47.42918,
+						72.59167
+					]
+				},
+				"leftArm": {
+					"rotation": [
+						-39.56869,
+						6.40865,
+						7.69263
+					]
+				},
+				"rightLeg": {
+					"rotation": [
+						-49.8924,
+						3.82821,
+						-69.28127
+					],
+					"position": [
+						-2,
+						2,
+						0
+					]
+				},
+				"leftLeg": {
+					"rotation": [
+						-29.97638,
+						-1.2497,
+						77.83459
+					],
+					"position": [
+						3,
+						-1,
+						-1
+					]
+				},
+				"olho": {
+					"scale": 0
+				}
+			}
+		}
+	}
+}

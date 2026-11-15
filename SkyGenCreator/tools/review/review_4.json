@@ -1,0 +1,901 @@
+[
+ {
+  "id": "light_gray_concrete",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "light_gray_stained_glass",
+  "ok": false,
+  "problems": [
+   "art/lookalike: light-gray tint ~= the grey slot plate (8b8b8b), so this top looks like the clear Glass gen's top (mean colour distance 10.8/255) - reads as an empty slot"
+  ],
+  "fix": {
+   "genblock_rules.mjs GEN_ART.light_gray_stained_glass": "block:light_gray_stained_glass|kind:block",
+   "why": "kind:block composites the glass over the dark machine panel (windowTop), so the tint shows as grey glass instead of vanishing into the grey slot - preview tools/review/proposal_4.png row 1 (distinct from Glass, but loses the slot look)",
+   "alt": "or in genblock_lib.mjs glassTop: when the glass's mean colour is within 0.12 luminance of SLOT (8b8b8b), darken the slot under it x0.75 before compositing (the trick spriteTop already uses for grey icons) - fixes it for any grey glass"
+  },
+  "severity": "medium"
+ },
+ {
+  "id": "light_gray_stained_glass_pane",
+  "ok": false,
+  "problems": [
+   "art/lookalike: same look-alike as the block: top ~= Glass Pane gen's top (mean colour distance 8.1/255)",
+   "name/minor: \"Light Gray Glass Pane\" - vanilla is \"Light Gray Stained Glass Pane\" (29 chars)"
+  ],
+  "fix": {
+   "genblock_rules.mjs GEN_ART.light_gray_stained_glass_pane": "block:light_gray_stained_glass|kind:block|badge:cross",
+   "name": "lang tile.sg:genblock_<id>.name = \"Light Gray Stained Glass Pane Generator\" (the block hover name has no 24-char limit); name field = \"Light Gray Stained Glass Pane\" - over the 24-char gen-name cap, so keep a short `name` for buttons/lore but put the full vanilla name in the lang"
+  },
+  "severity": "medium"
+ },
+ {
+  "id": "cyan_concrete",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "cyan_stained_glass",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "cyan_stained_glass_pane",
+  "ok": false,
+  "problems": [
+   "name/minor: \"Cyan Glass Pane\" - vanilla \"Cyan Stained Glass Pane\" (23 chars, fits)"
+  ],
+  "fix": {
+   "name": "Cyan Stained Glass Pane",
+   "why": "fits the 24-char cap: fix gen_roster.mjs makeUsg name rule (only rewrite 'Block of X' / 'Stained Glass Pane' when the vanilla name is longer than 24)"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "purple_concrete",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "purple_stained_glass",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "purple_stained_glass_pane",
+  "ok": false,
+  "problems": [
+   "name/minor: \"Purple Glass Pane\" - vanilla \"Purple Stained Glass Pane\" (25 chars)"
+  ],
+  "fix": {
+   "name": "lang tile.sg:genblock_<id>.name = \"Purple Stained Glass Pane Generator\" (the block hover name has no 24-char limit); name field = \"Purple Stained Glass Pane\" - over the 24-char gen-name cap, so keep a short `name` for buttons/lore but put the full vanilla name in the lang"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "blue_concrete",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "blue_stained_glass",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "blue_stained_glass_pane",
+  "ok": false,
+  "problems": [
+   "name/minor: \"Blue Glass Pane\" - vanilla \"Blue Stained Glass Pane\" (23 chars, fits)"
+  ],
+  "fix": {
+   "name": "Blue Stained Glass Pane",
+   "why": "fits the 24-char cap: fix gen_roster.mjs makeUsg name rule (only rewrite 'Block of X' / 'Stained Glass Pane' when the vanilla name is longer than 24)"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "brown_concrete",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "brown_stained_glass",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "brown_stained_glass_pane",
+  "ok": false,
+  "problems": [
+   "name/minor: \"Brown Glass Pane\" - vanilla \"Brown Stained Glass Pane\" (24 chars, fits)"
+  ],
+  "fix": {
+   "name": "Brown Stained Glass Pane",
+   "why": "fits the 24-char cap: fix gen_roster.mjs makeUsg name rule (only rewrite 'Block of X' / 'Stained Glass Pane' when the vanilla name is longer than 24)"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "green_concrete",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "green_stained_glass",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "green_stained_glass_pane",
+  "ok": false,
+  "problems": [
+   "name/minor: \"Green Glass Pane\" - vanilla \"Green Stained Glass Pane\" (24 chars, fits)"
+  ],
+  "fix": {
+   "name": "Green Stained Glass Pane",
+   "why": "fits the 24-char cap: fix gen_roster.mjs makeUsg name rule (only rewrite 'Block of X' / 'Stained Glass Pane' when the vanilla name is longer than 24)"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "red_concrete",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "red_stained_glass",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "red_stained_glass_pane",
+  "ok": false,
+  "problems": [
+   "name/minor: \"Red Glass Pane\" - vanilla \"Red Stained Glass Pane\" (22 chars, fits)"
+  ],
+  "fix": {
+   "name": "Red Stained Glass Pane",
+   "why": "fits the 24-char cap: fix gen_roster.mjs makeUsg name rule (only rewrite 'Block of X' / 'Stained Glass Pane' when the vanilla name is longer than 24)"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "black_concrete",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none",
+  "note": "top is very dark (mean lum 16) but that is vanilla black concrete - ok"
+ },
+ {
+  "id": "black_stained_glass",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "black_stained_glass_pane",
+  "ok": false,
+  "problems": [
+   "name/minor: \"Black Glass Pane\" - vanilla \"Black Stained Glass Pane\" (24 chars, fits)"
+  ],
+  "fix": {
+   "name": "Black Stained Glass Pane",
+   "why": "fits the 24-char cap: fix gen_roster.mjs makeUsg name rule (only rewrite 'Block of X' / 'Stained Glass Pane' when the vanilla name is longer than 24)"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "quartz_block",
+  "ok": false,
+  "problems": [
+   "name/minor: \"Quartz Block\" - vanilla \"Block of Quartz\" (tile.quartz_block.name)"
+  ],
+  "fix": {
+   "name": "Block of Quartz",
+   "why": "fits the 24-char cap: fix gen_roster.mjs makeUsg name rule (only rewrite 'Block of X' / 'Stained Glass Pane' when the vanilla name is longer than 24) (NAME_OVERRIDE.HopperQuartzBlock too)"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "chiseled_quartz",
+  "ok": false,
+  "problems": [
+   "name/minor: \"Chiseled Quartz\" (legacy name) - vanilla \"Chiseled Quartz Block\" (21 chars)"
+  ],
+  "fix": {
+   "name": "Chiseled Quartz Block",
+   "why": "LEGACY name in tools/roster_data.mjs; the id stays chiseled_quartz"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "quartz_pillar",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "quartz_slab",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none",
+  "note": "shares minecraft:quartz_slab with quartz_double_slab (x2) - intended rule"
+ },
+ {
+  "id": "quartz_stairs",
+  "ok": false,
+  "problems": [
+   "sound/minor: RP/blocks.json sound \"metal\" (make_genblocks fallback) - vanilla quartz_stairs sounds \"stone\""
+  ],
+  "fix": {
+   "sound": "genblock_rules.mjs SOUND.quartz_stairs = \"stone\""
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "iron_dropper",
+  "ok": false,
+  "problems": [
+   "name/minor: \"Iron Block\" - vanilla \"Block of Iron\""
+  ],
+  "fix": {
+   "name": "Block of Iron",
+   "why": "LEGACY name (id iron_dropper stays)"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "iron_bars",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "iron_door",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "iron_trapdoor",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "heavy_weighted_pressure_plate",
+  "ok": false,
+  "problems": [
+   "name/minor: \"Heavy Pressure Plate\" - vanilla \"Heavy Weighted Pressure Plate\" (29 chars)"
+  ],
+  "fix": {
+   "name": "lang tile.sg:genblock_<id>.name = \"Heavy Weighted Pressure Plate Generator\" (the block hover name has no 24-char limit); name field = \"Heavy Weighted Pressure Plate\" - over the 24-char gen-name cap, so keep a short `name` for buttons/lore but put the full vanilla name in the lang"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "cauldron",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "prismarine",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "prismarine_bricks",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "dark_prismarine",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "sea_lantern",
+  "ok": false,
+  "problems": [
+   "sound/minor: RP/blocks.json sound \"metal\" (make_genblocks fallback) - vanilla sea_lantern sounds \"glass\""
+  ],
+  "fix": {
+   "sound": "genblock_rules.mjs SOUND.sea_lantern = \"glass\""
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "mycelium",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "podzol",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "packed_ice",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "slime",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "white_glazed_terracotta",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "orange_glazed_terracotta",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "magenta_glazed_terracotta",
+  "ok": false,
+  "problems": [
+   "name/minor: \"Magenta Glazed Terra\" (truncated) - vanilla \"Magenta Glazed Terracotta\" (25 chars)"
+  ],
+  "fix": {
+   "name": "lang tile.sg:genblock_<id>.name = \"Magenta Glazed Terracotta Generator\" (the block hover name has no 24-char limit); name field = \"Magenta Glazed Terracotta\" - over the 24-char gen-name cap, so keep a short `name` for buttons/lore but put the full vanilla name in the lang"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "light_blue_glazed_terracotta",
+  "ok": false,
+  "problems": [
+   "name/minor: \"Light Blue Glazed Terra\" (truncated) - vanilla \"Light Blue Glazed Terracotta\" (28 chars)"
+  ],
+  "fix": {
+   "name": "lang tile.sg:genblock_<id>.name = \"Light Blue Glazed Terracotta Generator\" (the block hover name has no 24-char limit); name field = \"Light Blue Glazed Terracotta\" - over the 24-char gen-name cap, so keep a short `name` for buttons/lore but put the full vanilla name in the lang"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "yellow_glazed_terracotta",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "lime_glazed_terracotta",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "pink_glazed_terracotta",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "gray_glazed_terracotta",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "silver_glazed_terracotta",
+  "ok": false,
+  "problems": [
+   "name/minor: \"Light Gray Glazed Terra\" (truncated) - vanilla \"Light Gray Glazed Terracotta\" (28 chars)"
+  ],
+  "fix": {
+   "name": "lang tile.sg:genblock_<id>.name = \"Light Gray Glazed Terracotta Generator\" (the block hover name has no 24-char limit); name field = \"Light Gray Glazed Terracotta\" - over the 24-char gen-name cap, so keep a short `name` for buttons/lore but put the full vanilla name in the lang"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "cyan_glazed_terracotta",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "purple_glazed_terracotta",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "blue_glazed_terracotta",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "brown_glazed_terracotta",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "quartz_double_slab",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none",
+  "note": "gives 2 Quartz Slabs (shared item with quartz_slab x1) - intended rule"
+ },
+ {
+  "id": "green_glazed_terracotta",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "red_glazed_terracotta",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "black_glazed_terracotta",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "gold_dropper",
+  "ok": false,
+  "problems": [
+   "name/minor: \"Gold Block\" - vanilla \"Block of Gold\"",
+   "economy/minor: Block of Gold ($710/break) ranks below Flower Pot / Cake / TNT (see diamond)"
+  ],
+  "fix": {
+   "name": "Block of Gold",
+   "why": "LEGACY name (id gold_dropper stays)",
+   "economy": "tools/roster_data.mjs USG_ORDER: move \"GoldBlock\", \"DiamondOre\", \"EmeraldOre\" from the glazed-terracotta group to just before \"DiamondBlock\" (after ...each(\"ShulkerBlock\")), then node tools/gen_roster.mjs --write + sync_prices (lead's call - the ladder order is otherwise intended)"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "lapis_block",
+  "ok": false,
+  "problems": [
+   "name/minor: \"Lapis Block\" - vanilla \"Block of Lapis Lazuli\" (21 chars, fits)"
+  ],
+  "fix": {
+   "name": "Block of Lapis Lazuli",
+   "why": "fits the 24-char cap: fix gen_roster.mjs makeUsg name rule (only rewrite 'Block of X' / 'Stained Glass Pane' when the vanilla name is longer than 24)"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "redstone_block",
+  "ok": false,
+  "problems": [
+   "name/minor: \"Redstone Block\" - vanilla \"Block of Redstone\" (17 chars, fits)"
+  ],
+  "fix": {
+   "name": "Block of Redstone",
+   "why": "fits the 24-char cap: fix gen_roster.mjs makeUsg name rule (only rewrite 'Block of X' / 'Stained Glass Pane' when the vanilla name is longer than 24)"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "diamond",
+  "ok": false,
+  "problems": [
+   "economy/minor: Diamond (r357, $765/break) and Emerald (r358, $784) sit BELOW Flower Pot ($1080), Cake ($1140), TNT ($979), Skeleton Skull, Banner, Trapped Chest, Frosted Ice, all 6 infested blocks and the shulker boxes - a flower pot or a cake sells for more than a diamond"
+  ],
+  "fix": {
+   "economy": "tools/roster_data.mjs USG_ORDER: move \"GoldBlock\", \"DiamondOre\", \"EmeraldOre\" from the glazed-terracotta group to just before \"DiamondBlock\" (after ...each(\"ShulkerBlock\")), then node tools/gen_roster.mjs --write + sync_prices (lead's call - the ladder order is otherwise intended)"
+  },
+  "severity": "minor",
+  "note": "top shows diamond ore while the product is the gem - fine (ore gen)"
+ },
+ {
+  "id": "emerald",
+  "ok": false,
+  "problems": [
+   "economy/minor: Diamond (r357, $765/break) and Emerald (r358, $784) sit BELOW Flower Pot ($1080), Cake ($1140), TNT ($979), Skeleton Skull, Banner, Trapped Chest, Frosted Ice, all 6 infested blocks and the shulker boxes - a flower pot or a cake sells for more than a diamond"
+  ],
+  "fix": {
+   "economy": "tools/roster_data.mjs USG_ORDER: move \"GoldBlock\", \"DiamondOre\", \"EmeraldOre\" from the glazed-terracotta group to just before \"DiamondBlock\" (after ...each(\"ShulkerBlock\")), then node tools/gen_roster.mjs --write + sync_prices (lead's call - the ladder order is otherwise intended)"
+  },
+  "severity": "minor",
+  "note": "top shows emerald ore while the product is the gem - fine (ore gen)"
+ },
+ {
+  "id": "end_stone",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "end_bricks",
+  "ok": false,
+  "problems": [
+   "hardness: 3 is the JAVA value; Bedrock End Stone Bricks have destroy time 0.8 (much softer than End Stone's 3 in BE)"
+  ],
+  "fix": {
+   "hardness": 0.8,
+   "seconds_to_destroy": 0.8,
+   "where": "tools/roster_data.mjs H.end_bricks: 3 -> 0.8, regenerate (hf stays 1, so no price change)"
+  },
+  "severity": "major"
+ },
+ {
+  "id": "purpur",
+  "ok": false,
+  "problems": [
+   "name/minor: \"Purpur\" (legacy name) - vanilla \"Purpur Block\" (tile.purpur_block.default.name)"
+  ],
+  "fix": {
+   "name": "Purpur Block",
+   "why": "LEGACY name (id purpur stays)"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "purpur_pillar",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "purpur_slab",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none",
+  "note": "shares minecraft:purpur_slab with purpur_double_slab (x2) - intended rule"
+ },
+ {
+  "id": "purpur_stairs",
+  "ok": false,
+  "problems": [
+   "sound/minor: RP/blocks.json sound \"metal\" (make_genblocks fallback) - vanilla purpur_stairs sounds \"stone\""
+  ],
+  "fix": {
+   "sound": "genblock_rules.mjs SOUND.purpur_stairs = \"stone\""
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "end_rod",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "chorus_flower",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "tnt",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "anvil",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "brewing_stand",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "enchanting_table",
+  "ok": false,
+  "problems": [
+   "sound/minor: RP/blocks.json sound \"metal\" (make_genblocks fallback) - vanilla enchanting_table sounds \"stone\""
+  ],
+  "fix": {
+   "sound": "genblock_rules.mjs SOUND.enchanting_table = \"stone\""
+  },
+  "severity": "minor",
+  "note": "light 7 = Java value; Bedrock may be 12 - verify in game before changing (not flagged)"
+ },
+ {
+  "id": "flower_pot",
+  "ok": false,
+  "problems": [
+   "sound/minor: RP/blocks.json sound \"metal\" (make_genblocks fallback) - vanilla flower_pot sounds \"stone\""
+  ],
+  "fix": {
+   "sound": "genblock_rules.mjs SOUND.flower_pot = \"stone\""
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "skeleton_skull",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "cake",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "standing_banner",
+  "ok": false,
+  "problems": [
+   "art: the top is a WHITE banner, but the gen gives new ItemStack('minecraft:banner') = data 0 = a BLACK Banner in Bedrock (banner data 0 = black, 15 = white; the catalog note says the same) - the picture shows a different item than the one received",
+   "name/minor: \"Banner\" - what the player receives is named \"Black Banner\""
+  ],
+  "fix": {
+   "genblock_rules.mjs ART.standing_banner": "block:black_wool|shape:banner",
+   "genblock_rules.mjs ART.wall_banner": "block:black_wool|shape:wall_banner (slice 5, same item)",
+   "name": "Black Banner",
+   "alt": "or give a WHITE banner (data 15) - the Script API ItemStack cannot set data, so that would need a /give command path; the art change is the simple fix"
+  },
+  "severity": "major"
+ },
+ {
+  "id": "trapped_chest",
+  "ok": false,
+  "problems": [
+   "art/lookalike: top differs from the Chest gen's top in only 14 of 256 px (the latch tint), mean colour distance 3.5/255 - the two gens cannot be told apart"
+  ],
+  "fix": {
+   "genblock_rules.mjs ART.trapped_chest": "terrain:trapped_chest_inventory_front|kind:block|badge:trap",
+   "badge": "add BADGES.trap in genblock_lib.mjs like the silverfish one: a small OUTLINE box in the bottom-right corner with a redstone-red (#b3261e/#ff3030) tripwire-hook or dust mark"
+  },
+  "severity": "medium"
+ },
+ {
+  "id": "frosted_ice",
+  "ok": false,
+  "problems": [
+   "art/lookalike: top (frosted_ice_0, the first stage) is almost identical to the Ice gen's top (mean colour distance 4.7/255)"
+  ],
+  "fix": {
+   "genblock_rules.mjs ART.frosted_ice": "terrain:frosted_ice#3|kind:glass",
+   "why": "frosted_ice_3 is the most-cracked of the 4 vanilla frosted stages and clearly different from plain ice"
+  },
+  "severity": "medium"
+ },
+ {
+  "id": "infested_stone",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none",
+  "note": "top = stone + silverfish badge, distinct from the Stone gen - ok"
+ },
+ {
+  "id": "infested_cobblestone",
+  "ok": false,
+  "problems": [
+   "hardness: 1 is the JAVA value; in Bedrock all six infested blocks were the one legacy block monster_egg with a single destroy time of 0.75"
+  ],
+  "fix": {
+   "hardness": 0.75,
+   "seconds_to_destroy": 0.75,
+   "where": "tools/roster_data.mjs H.infested_cobblestone: 1 -> 0.75, regenerate"
+  },
+  "severity": "major"
+ },
+ {
+  "id": "infested_stone_bricks",
+  "ok": true,
+  "problems": [],
+  "fix": null,
+  "severity": "none"
+ },
+ {
+  "id": "infested_mossy_stone_bricks",
+  "ok": false,
+  "problems": [
+   "name/minor: \"Infested Mossy Bricks\" - vanilla \"Infested Mossy Stone Brick\" (26 chars; Bedrock lang is singular \"Brick\")"
+  ],
+  "fix": {
+   "name": "lang tile.sg:genblock_<id>.name = \"Infested Mossy Stone Brick Generator\" (the block hover name has no 24-char limit); name field = \"Infested Mossy Stone Brick\" - over the 24-char gen-name cap, so keep a short `name` for buttons/lore but put the full vanilla name in the lang"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "infested_cracked_stone_bricks",
+  "ok": false,
+  "problems": [
+   "name/minor: \"Infested Cracked Bricks\" - vanilla \"Infested Cracked Stone Brick\" (28 chars)"
+  ],
+  "fix": {
+   "name": "lang tile.sg:genblock_<id>.name = \"Infested Cracked Stone Brick Generator\" (the block hover name has no 24-char limit); name field = \"Infested Cracked Stone Brick\" - over the 24-char gen-name cap, so keep a short `name` for buttons/lore but put the full vanilla name in the lang"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "infested_chiseled_stone_bricks",
+  "ok": false,
+  "problems": [
+   "name/minor: \"Infested Chiseled Bricks\" - vanilla \"Infested Chiseled Stone Brick\" (29 chars)"
+  ],
+  "fix": {
+   "name": "lang tile.sg:genblock_<id>.name = \"Infested Chiseled Stone Brick Generator\" (the block hover name has no 24-char limit); name field = \"Infested Chiseled Stone Brick\" - over the 24-char gen-name cap, so keep a short `name` for buttons/lore but put the full vanilla name in the lang"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "white_shulker_box",
+  "ok": false,
+  "problems": [
+   "art/minor: the top is the flat shulker_top_<colour> particle texture and reads as a plain concrete/wool square of the same colour (light_gray_shulker_box vs light_gray_concrete are both in this slice; gray_shulker_box vs gray_concrete mean colour distance only 8/255)"
+  ],
+  "fix": {
+   "art": "add a 'lid' badge in tools/genblock_lib.mjs BADGES (OUTLINE line across x=2..13 at y=9 = the lid seam, rows y=10..13 shaded x0.8 = the darker base) and use it for every *_shulker_box (genblock_rules shapeOf/ART: 'face:up|kind:block|badge:lid'), so all 16 shulker gens read as boxes"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "orange_shulker_box",
+  "ok": false,
+  "problems": [
+   "art/minor: the top is the flat shulker_top_<colour> particle texture and reads as a plain concrete/wool square of the same colour (light_gray_shulker_box vs light_gray_concrete are both in this slice; gray_shulker_box vs gray_concrete mean colour distance only 8/255)"
+  ],
+  "fix": {
+   "art": "add a 'lid' badge in tools/genblock_lib.mjs BADGES (OUTLINE line across x=2..13 at y=9 = the lid seam, rows y=10..13 shaded x0.8 = the darker base) and use it for every *_shulker_box (genblock_rules shapeOf/ART: 'face:up|kind:block|badge:lid'), so all 16 shulker gens read as boxes"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "magenta_shulker_box",
+  "ok": false,
+  "problems": [
+   "art/minor: the top is the flat shulker_top_<colour> particle texture and reads as a plain concrete/wool square of the same colour (light_gray_shulker_box vs light_gray_concrete are both in this slice; gray_shulker_box vs gray_concrete mean colour distance only 8/255)"
+  ],
+  "fix": {
+   "art": "add a 'lid' badge in tools/genblock_lib.mjs BADGES (OUTLINE line across x=2..13 at y=9 = the lid seam, rows y=10..13 shaded x0.8 = the darker base) and use it for every *_shulker_box (genblock_rules shapeOf/ART: 'face:up|kind:block|badge:lid'), so all 16 shulker gens read as boxes"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "light_blue_shulker_box",
+  "ok": false,
+  "problems": [
+   "art/minor: the top is the flat shulker_top_<colour> particle texture and reads as a plain concrete/wool square of the same colour (light_gray_shulker_box vs light_gray_concrete are both in this slice; gray_shulker_box vs gray_concrete mean colour distance only 8/255)"
+  ],
+  "fix": {
+   "art": "add a 'lid' badge in tools/genblock_lib.mjs BADGES (OUTLINE line across x=2..13 at y=9 = the lid seam, rows y=10..13 shaded x0.8 = the darker base) and use it for every *_shulker_box (genblock_rules shapeOf/ART: 'face:up|kind:block|badge:lid'), so all 16 shulker gens read as boxes"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "yellow_shulker_box",
+  "ok": false,
+  "problems": [
+   "art/minor: the top is the flat shulker_top_<colour> particle texture and reads as a plain concrete/wool square of the same colour (light_gray_shulker_box vs light_gray_concrete are both in this slice; gray_shulker_box vs gray_concrete mean colour distance only 8/255)"
+  ],
+  "fix": {
+   "art": "add a 'lid' badge in tools/genblock_lib.mjs BADGES (OUTLINE line across x=2..13 at y=9 = the lid seam, rows y=10..13 shaded x0.8 = the darker base) and use it for every *_shulker_box (genblock_rules shapeOf/ART: 'face:up|kind:block|badge:lid'), so all 16 shulker gens read as boxes"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "lime_shulker_box",
+  "ok": false,
+  "problems": [
+   "art/minor: the top is the flat shulker_top_<colour> particle texture and reads as a plain concrete/wool square of the same colour (light_gray_shulker_box vs light_gray_concrete are both in this slice; gray_shulker_box vs gray_concrete mean colour distance only 8/255)"
+  ],
+  "fix": {
+   "art": "add a 'lid' badge in tools/genblock_lib.mjs BADGES (OUTLINE line across x=2..13 at y=9 = the lid seam, rows y=10..13 shaded x0.8 = the darker base) and use it for every *_shulker_box (genblock_rules shapeOf/ART: 'face:up|kind:block|badge:lid'), so all 16 shulker gens read as boxes"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "pink_shulker_box",
+  "ok": false,
+  "problems": [
+   "art/minor: the top is the flat shulker_top_<colour> particle texture and reads as a plain concrete/wool square of the same colour (light_gray_shulker_box vs light_gray_concrete are both in this slice; gray_shulker_box vs gray_concrete mean colour distance only 8/255)"
+  ],
+  "fix": {
+   "art": "add a 'lid' badge in tools/genblock_lib.mjs BADGES (OUTLINE line across x=2..13 at y=9 = the lid seam, rows y=10..13 shaded x0.8 = the darker base) and use it for every *_shulker_box (genblock_rules shapeOf/ART: 'face:up|kind:block|badge:lid'), so all 16 shulker gens read as boxes"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "gray_shulker_box",
+  "ok": false,
+  "problems": [
+   "art/minor: the top is the flat shulker_top_<colour> particle texture and reads as a plain concrete/wool square of the same colour (light_gray_shulker_box vs light_gray_concrete are both in this slice; gray_shulker_box vs gray_concrete mean colour distance only 8/255)"
+  ],
+  "fix": {
+   "art": "add a 'lid' badge in tools/genblock_lib.mjs BADGES (OUTLINE line across x=2..13 at y=9 = the lid seam, rows y=10..13 shaded x0.8 = the darker base) and use it for every *_shulker_box (genblock_rules shapeOf/ART: 'face:up|kind:block|badge:lid'), so all 16 shulker gens read as boxes"
+  },
+  "severity": "minor"
+ },
+ {
+  "id": "light_gray_shulker_box",
+  "ok": false,
+  "problems": [
+   "art/minor: the top is the flat shulker_top_<colour> particle texture and reads as a plain concrete/wool square of the same colour (light_gray_shulker_box vs light_gray_concrete are both in this slice; gray_shulker_box vs gray_concrete mean colour distance only 8/255)"
+  ],
+  "fix": {
+   "art": "add a 'lid' badge in tools/genblock_lib.mjs BADGES (OUTLINE line across x=2..13 at y=9 = the lid seam, rows y=10..13 shaded x0.8 = the darker base) and use it for every *_shulker_box (genblock_rules shapeOf/ART: 'face:up|kind:block|badge:lid'), so all 16 shulker gens read as boxes"
+  },
+  "severity": "minor"
+ }
+]

@@ -1,0 +1,232 @@
+{
+  "namespace": "hud",
+
+  "sg_sidebar": {
+    "type": "image",
+    "texture": "textures/ui/hud_tip_text_background",
+    "alpha": 0.85,
+    "size": ["100%c + 10px", "100%c + 12px"],
+    "anchor_from": "right_middle",
+    "anchor_to": "right_middle",
+    "offset": [-8, 0],
+    "layer": 20,
+    "controls": [
+      {
+        "sg_sidebar_text": {
+          "type": "label",
+          "text": "#text",
+          "layer": 21,
+          "color": [1, 1, 1],
+          "shadow": true,
+          "localize": false,
+          "enable_profanity_filter": false,
+          "font_size": "normal",
+          "font_scale_factor": 0.8,
+          "text_alignment": "left",
+          "line_padding": 1,
+          "bindings": [
+            {
+              "binding_name": "#hud_title_text_string",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#hud_title_text_string - 'sgsb:')",
+              "target_property_name": "#text"
+            }
+          ]
+        }
+      }
+    ],
+    "bindings": [
+      {
+        "binding_name": "#hud_title_text_string",
+        "binding_type": "global"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(not ((#hud_title_text_string - 'sgsb:') = #hud_title_text_string))",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+
+  "sg_sidebar_left": {
+    "type": "image",
+    "texture": "textures/ui/hud_tip_text_background",
+    "alpha": 0.85,
+    "size": ["100%c + 10px", "100%c + 12px"],
+    "anchor_from": "left_middle",
+    "anchor_to": "left_middle",
+    "offset": [2, 0],
+    "layer": 20,
+    "controls": [
+      {
+        "sg_sidebar_left_text": {
+          "type": "label",
+          "text": "#text",
+          "layer": 21,
+          "color": [1, 1, 1],
+          "shadow": true,
+          "localize": false,
+          "enable_profanity_filter": false,
+          "font_size": "normal",
+          "font_scale_factor": 0.8,
+          "text_alignment": "left",
+          "line_padding": 1,
+          "bindings": [
+            {
+              "binding_name": "#hud_title_text_string",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#hud_title_text_string - 'sglm:')",
+              "target_property_name": "#text"
+            }
+          ]
+        }
+      }
+    ],
+    "bindings": [
+      {
+        "binding_name": "#hud_title_text_string",
+        "binding_type": "global"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(not ((#hud_title_text_string - 'sglm:') = #hud_title_text_string))",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+
+  "sg_sidebar_topright": {
+    "type": "image",
+    "texture": "textures/ui/hud_tip_text_background",
+    "alpha": 0.85,
+    "size": ["100%c + 10px", "100%c + 12px"],
+    "anchor_from": "top_right",
+    "anchor_to": "top_right",
+    "offset": [-2, 2],
+    "layer": 20,
+    "controls": [
+      {
+        "sg_sidebar_topright_text": {
+          "type": "label",
+          "text": "#text",
+          "layer": 21,
+          "color": [1, 1, 1],
+          "shadow": true,
+          "localize": false,
+          "enable_profanity_filter": false,
+          "font_size": "normal",
+          "font_scale_factor": 0.8,
+          "text_alignment": "left",
+          "line_padding": 1,
+          "bindings": [
+            {
+              "binding_name": "#hud_title_text_string",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#hud_title_text_string - 'sgtr:')",
+              "target_property_name": "#text"
+            }
+          ]
+        }
+      }
+    ],
+    "bindings": [
+      {
+        "binding_name": "#hud_title_text_string",
+        "binding_type": "global"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(not ((#hud_title_text_string - 'sgtr:') = #hud_title_text_string))",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+
+  "sg_sidebar_topleft": {
+    "type": "image",
+    "texture": "textures/ui/hud_tip_text_background",
+    "alpha": 0.85,
+    "size": ["100%c + 10px", "100%c + 12px"],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "offset": [2, 2],
+    "layer": 20,
+    "controls": [
+      {
+        "sg_sidebar_topleft_text": {
+          "type": "label",
+          "text": "#text",
+          "layer": 21,
+          "color": [1, 1, 1],
+          "shadow": true,
+          "localize": false,
+          "enable_profanity_filter": false,
+          "font_size": "normal",
+          "font_scale_factor": 0.8,
+          "text_alignment": "left",
+          "line_padding": 1,
+          "bindings": [
+            {
+              "binding_name": "#hud_title_text_string",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#hud_title_text_string - 'sgtl:')",
+              "target_property_name": "#text"
+            }
+          ]
+        }
+      }
+    ],
+    "bindings": [
+      {
+        "binding_name": "#hud_title_text_string",
+        "binding_type": "global"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(not ((#hud_title_text_string - 'sgtl:') = #hud_title_text_string))",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+
+  "hud_title_text": {
+    "bindings": [
+      {
+        "binding_name": "#hud_title_text_string",
+        "binding_type": "global"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(((#hud_title_text_string - 'sgsb:') = #hud_title_text_string) and ((#hud_title_text_string - 'sglm:') = #hud_title_text_string) and ((#hud_title_text_string - 'sgtr:') = #hud_title_text_string) and ((#hud_title_text_string - 'sgtl:') = #hud_title_text_string))",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+
+  "root_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_back",
+        "value": [
+          { "sg_sidebar@hud.sg_sidebar": {} },
+          { "sg_sidebar_left@hud.sg_sidebar_left": {} },
+          { "sg_sidebar_topright@hud.sg_sidebar_topright": {} },
+          { "sg_sidebar_topleft@hud.sg_sidebar_topleft": {} }
+        ]
+      }
+    ]
+  }
+}

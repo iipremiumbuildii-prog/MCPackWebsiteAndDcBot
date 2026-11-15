@@ -1,0 +1,483 @@
+minecraft:addrider.entity_type: REMOVED
+    cave_spider.json 1.21.100->1.26.0 (vanilla_1.21.100->vanilla_1.21.130)
+    cave_spider.json 1.21.100->1.26.0 (vanilla_1.21.100->vanilla_1.21.130)
+    cave_spider.json 1.21.100->1.26.0 (vanilla_1.21.100->vanilla_1.21.130)
+    ... +7
+minecraft:addrider.spawn_event: REMOVED
+    strider.json 1.21.90->1.26.0 (vanilla_1.21.90->vanilla_1.26.0)
+    strider.json 1.21.90->1.26.0 (vanilla_1.21.90->vanilla_1.26.0)
+minecraft:ageable.feed_items: string -> array
+    fox.json 1.26.0->1.26.0 (vanilla_1.16.100->vanilla_1.17.0)
+    axolotl.json 1.21.90->1.21.130 (vanilla_1.21.90->vanilla_1.21.130)
+minecraft:ageable.transform_to_item: REMOVED
+    axolotl.json 1.21.90->1.21.130 (vanilla_1.21.90->vanilla_1.21.130)
+minecraft:attack.effect_duration: REMOVED
+    bogged.json 1.26.0->1.26.0 (vanilla_1.21.0->vanilla_1.21.10)
+minecraft:attack.effect_name: REMOVED
+    bogged.json 1.26.0->1.26.0 (vanilla_1.21.0->vanilla_1.21.10)
+minecraft:balloonable.mass: REMOVED
+    panda.json 1.26.0->1.26.0 (vanilla_1.17.0->vanilla_1.18.10)
+minecraft:behavior.aquatic_charge_attack.attack_reach: REMOVED
+    zombie_nautilus.json 1.21.130->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+minecraft:behavior.aquatic_charge_attack.charge_overshoot_distance: REMOVED
+    nautilus.json 1.21.130->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+    zombie_nautilus.json 1.21.130->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+minecraft:behavior.aquatic_charge_attack.charge_speed_multiplier: REMOVED
+    nautilus.json 1.21.130->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+    zombie_nautilus.json 1.21.130->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+minecraft:behavior.aquatic_charge_attack.knockback_force: REMOVED
+    nautilus.json 1.21.130->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+    zombie_nautilus.json 1.21.130->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+minecraft:behavior.aquatic_charge_attack.max_charge_distance: REMOVED
+    nautilus.json 1.21.130->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+    zombie_nautilus.json 1.21.130->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+minecraft:behavior.avoid_block.target_blocks[]: object -> string
+    hoglin.json 1.26.0->1.16.0 (vanilla_1.16.100->vanilla_1.17.0)
+    piglin.json 1.26.0->1.16.0 (vanilla_1.16.100->vanilla_1.17.0)
+minecraft:behavior.beg.items[]: string -> object
+    wolf.json 1.26.10->1.26.50 (vanilla_1.26.10->vanilla_1.26.50)
+minecraft:behavior.beg.look_time: array -> object
+    wolf.json 1.26.10->1.26.50 (vanilla_1.26.10->vanilla_1.26.50)
+minecraft:behavior.beg.look_time[]: REMOVED
+    wolf.json 1.26.10->1.26.50 (vanilla_1.26.10->vanilla_1.26.50)
+minecraft:behavior.breed.speed_multiplier: REMOVED
+    strider.json 1.21.90->1.26.0 (vanilla_1.21.90->vanilla_1.26.0)
+    axolotl.json 1.21.130->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+    nautilus.json 1.21.130->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+minecraft:behavior.charge_attack.speed_multiplier: REMOVED
+    vex.json 1.26.0->1.26.0 (vanilla_1.16->vanilla_1.16.100)
+minecraft:behavior.circle_around_anchor.height_adjustment_chance: REMOVED
+    phantom.json 1.26.0->1.26.0 (vanilla->vanilla_1.15)
+minecraft:behavior.controlled_by_player.priority: REMOVED
+    strider.json 1.21.90->1.26.0 (vanilla_1.21.90->vanilla_1.26.0)
+minecraft:behavior.croak.duration: number -> object
+    frog.json 1.26.0->1.26.50 (vanilla_1.26.0->vanilla_1.26.50)
+minecraft:behavior.croak.interval: array -> object
+    frog.json 1.26.0->1.26.50 (vanilla_1.26.0->vanilla_1.26.50)
+minecraft:behavior.croak.interval[]: REMOVED
+    frog.json 1.26.0->1.26.50 (vanilla_1.26.0->vanilla_1.26.50)
+minecraft:behavior.defend_trusted_target.sound_chance: REMOVED
+    fox.json 1.26.20->1.26.50 (vanilla_1.26.20->vanilla_1.26.50)
+minecraft:behavior.delayed_attack.sound_event: REMOVED
+    ravager.json 1.13.0->1.13.0 (vanilla->vanilla_1.15)
+minecraft:behavior.drink_potion.potions[].filters.all_of[].none_of: object -> array
+    witch.json 1.26.0->1.26.0 (vanilla_1.19.0->vanilla_1.19.70)
+minecraft:behavior.drop_item_for.search_count: REMOVED
+    cat.json 1.26.10->1.26.50 (vanilla_1.26.10->vanilla_1.26.50)
+minecraft:behavior.drop_item_for.speed_multiplier: REMOVED
+    cat.json 1.26.10->1.26.50 (vanilla_1.26.10->vanilla_1.26.50)
+minecraft:behavior.drop_item_for.time_of_day_range: array -> object
+    cat.json 1.26.0->1.26.10 (vanilla_1.26.0->vanilla_1.26.10)
+minecraft:behavior.drop_item_for.time_of_day_range[]: REMOVED
+    cat.json 1.26.0->1.26.10 (vanilla_1.26.0->vanilla_1.26.10)
+minecraft:behavior.fire_at_target.attack_range: array -> object
+    breeze.json 1.26.0->1.26.50 (vanilla_1.21.30->vanilla_1.26.50)
+minecraft:behavior.fire_at_target.attack_range[]: REMOVED
+    breeze.json 1.26.0->1.26.50 (vanilla_1.21.30->vanilla_1.26.50)
+minecraft:behavior.float.sink_with_passengers: REMOVED
+    camel.json 1.26.0->1.26.0 (vanilla_1.21.110->vanilla_1.21.130)
+minecraft:behavior.float_wander.use_home_position_restriction: REMOVED
+    ghast.json 1.26.0->1.26.0 (vanilla_1.21.50->vanilla_1.21.90)
+minecraft:behavior.follow_owner.post_teleport_distance: REMOVED
+    cat.json 1.26.0->1.26.0 (vanilla_1.21.0->vanilla_1.21.40)
+    ocelot.json 1.26.0->1.26.0 (vanilla_1.21.0->vanilla_1.21.40)
+    parrot.json 1.26.0->1.26.0 (vanilla_1.21.0->vanilla_1.21.40)
+    ... +2
+minecraft:behavior.harvest_farm_block.max_seconds_before_search: REMOVED
+    villager_v2.json 1.26.0->1.26.0 (vanilla_1.18.20->vanilla_1.18.30)
+minecraft:behavior.harvest_farm_block.search_cooldown_max_seconds: REMOVED
+    villager_v2.json 1.26.0->1.26.0 (vanilla_1.18.20->vanilla_1.18.30)
+minecraft:behavior.harvest_farm_block.seconds_until_new_task: REMOVED
+    villager_v2.json 1.26.0->1.26.0 (vanilla_1.18.20->vanilla_1.18.30)
+minecraft:behavior.harvest_farm_block.speed_multiplier: REMOVED
+    villager_v2.json 1.26.0->1.26.0 (vanilla_1.18.20->vanilla_1.18.30)
+minecraft:behavior.hurt_by_target.alert_same_type: REMOVED
+    silverfish.json 1.26.0->1.26.50 (vanilla_1.21.50->vanilla_1.26.50)
+minecraft:behavior.hurt_by_target.entity_types: REMOVED
+    creeper.json 1.26.0->1.26.0 (vanilla_1.17.0->vanilla_1.17.10)
+minecraft:behavior.jump_around_target.landing_distance_from_target: array -> object
+    breeze.json 1.26.0->1.26.50 (vanilla_1.21.30->vanilla_1.26.50)
+minecraft:behavior.jump_around_target.landing_distance_from_target[]: REMOVED
+    breeze.json 1.26.0->1.26.50 (vanilla_1.21.30->vanilla_1.26.50)
+minecraft:behavior.jump_around_target.valid_distance_to_target: array -> object
+    breeze.json 1.26.0->1.26.50 (vanilla_1.21.30->vanilla_1.26.50)
+minecraft:behavior.jump_around_target.valid_distance_to_target[]: REMOVED
+    breeze.json 1.26.0->1.26.50 (vanilla_1.21.30->vanilla_1.26.50)
+minecraft:behavior.jump_to_block.cooldown_range: array -> object
+    frog.json 1.26.0->1.26.50 (vanilla_1.26.0->vanilla_1.26.50)
+minecraft:behavior.jump_to_block.cooldown_range[]: REMOVED
+    frog.json 1.26.0->1.26.50 (vanilla_1.26.0->vanilla_1.26.50)
+minecraft:behavior.jump_to_block.forbidden_blocks[]: string -> object
+    frog.json 1.26.0->1.26.50 (vanilla_1.26.0->vanilla_1.26.50)
+minecraft:behavior.jump_to_block.preferred_blocks[]: string -> object
+    frog.json 1.26.0->1.26.50 (vanilla_1.26.0->vanilla_1.26.50)
+minecraft:behavior.knockback_roar.knockback_strength: REMOVED
+    ravager.json 1.16.0->1.17.20 (vanilla_1.17.0->vanilla_1.17.20)
+minecraft:behavior.leap_at_target.set_persistent: REMOVED
+    cat.json 1.26.0->1.26.0 (vanilla_1.15->vanilla_1.16)
+    ocelot.json 1.26.0->1.26.0 (vanilla_1.15->vanilla_1.16)
+    wolf.json 1.26.0->1.26.0 (vanilla_1.15->vanilla_1.16)
+minecraft:behavior.leap_at_target.target_dist: REMOVED
+    cat.json 1.26.10->1.26.50 (vanilla_1.26.10->vanilla_1.26.50)
+    wolf.json 1.26.0->1.26.0 (vanilla_1.20.70->vanilla_1.20.80)
+minecraft:behavior.look_at_player.look_time: REMOVED
+    cat.json 1.26.0->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+    cave_spider.json 1.26.0->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+    chicken.json 1.26.0->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+    ... +42
+minecraft:behavior.look_at_player.probability: REMOVED
+    cave_spider.json 1.21.100->1.26.0 (vanilla_1.21.100->vanilla_1.21.130)
+    spider.json 1.21.100->1.26.0 (vanilla_1.21.100->vanilla_1.21.130)
+    strider.json 1.21.90->1.26.0 (vanilla_1.21.90->vanilla_1.26.0)
+    ... +1
+minecraft:behavior.look_at_player.target_distance: REMOVED
+    axolotl.json 1.21.130->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+minecraft:behavior.look_at_trading_player.look_time: REMOVED
+    villager_v2.json 1.26.0->1.26.0 (vanilla_1.21.40->vanilla_1.26.0)
+minecraft:behavior.melee_attack.reach_multiplier: REMOVED
+    wolf.json 1.26.0->1.26.0 (vanilla_1.14->vanilla_1.15)
+minecraft:behavior.melee_attack.speed_multiplier: REMOVED
+    cave_spider.json 1.13.0->1.13.0 (vanilla->vanilla_1.15)
+    cave_spider.json 1.13.0->1.13.0 (vanilla->vanilla_1.15)
+    enderman.json 1.13.0->1.13.0 (vanilla->vanilla_1.15)
+    ... +1
+minecraft:behavior.melee_attack.track_target: REMOVED
+    enderman.json 1.13.0->1.13.0 (vanilla->vanilla_1.15)
+    wolf.json 1.26.0->1.26.0 (vanilla_1.14->vanilla_1.15)
+minecraft:behavior.melee_box_attack.on_attack: REMOVED
+    axolotl.json 1.26.0->1.26.10 (vanilla_1.26.0->vanilla_1.26.10)
+minecraft:behavior.melee_box_attack.on_kill: REMOVED
+    bee.json 1.26.0->1.26.10 (vanilla_1.26.0->vanilla_1.26.10)
+    axolotl.json 1.26.10->1.26.50 (vanilla_1.26.10->vanilla_1.26.50)
+minecraft:behavior.move_around_target.destination_position_range: array -> object
+    breeze.json 1.26.0->1.26.50 (vanilla_1.21.30->vanilla_1.26.50)
+minecraft:behavior.move_around_target.destination_position_range[]: REMOVED
+    breeze.json 1.26.0->1.26.50 (vanilla_1.21.30->vanilla_1.26.50)
+minecraft:behavior.move_to_water.search_count: REMOVED
+    turtle.json 1.26.0->1.26.0 (vanilla_1.16->vanilla_1.16.100)
+minecraft:behavior.nearest_attackable_target.attack_interval: REMOVED
+    cat.json 1.26.0->1.26.0 (vanilla->vanilla_1.15)
+    ocelot.json 1.26.0->1.26.0 (vanilla_1.14->vanilla_1.15)
+    wolf.json 1.26.0->1.26.0 (vanilla_1.14->vanilla_1.15)
+    ... +1
+minecraft:behavior.nearest_attackable_target.attack_interval: number -> object
+    cave_spider.json 1.21.100->1.26.0 (vanilla_1.21.100->vanilla_1.21.130)
+    cave_spider.json 1.21.100->1.26.0 (vanilla_1.21.100->vanilla_1.21.130)
+    enderman.json 1.21.100->1.26.10 (vanilla_1.21.100->vanilla_1.26.10)
+    ... +1
+minecraft:behavior.nearest_attackable_target.entity_types[].filters.AND[].value: string -> number
+    iron_golem.json 1.26.0->1.26.0 (vanilla_1.15->vanilla_1.16.100)
+minecraft:behavior.nearest_attackable_target.entity_types[].filters.any_of[].value: boolean -> string
+    piglin.json 1.21.90->1.21.130 (vanilla_1.21.110->vanilla_1.21.130)
+minecraft:behavior.nearest_attackable_target.must_reach: REMOVED
+    snow_golem.json 1.26.0->1.26.0 (vanilla->vanilla_1.15)
+minecraft:behavior.nearest_attackable_target.must_see_forget_duration: REMOVED
+    creeper.json 1.26.0->1.26.0 (vanilla->vanilla_1.15)
+minecraft:behavior.nearest_attackable_target.set_persistent: REMOVED
+    blaze.json 1.26.0->1.26.0 (vanilla_1.15->vanilla_1.16)
+    cat.json 1.26.0->1.26.0 (vanilla_1.15->vanilla_1.16)
+    creeper.json 1.26.0->1.26.0 (vanilla_1.15->vanilla_1.16)
+    ... +34
+minecraft:behavior.nearest_prioritized_attackable_target.set_persistent: REMOVED
+    fox.json 1.26.0->1.26.0 (vanilla_1.15->vanilla_1.16)
+    fox.json 1.26.0->1.26.0 (vanilla_1.15->vanilla_1.16)
+minecraft:behavior.offer_flower.filters: array -> object
+    iron_golem.json 1.26.0->1.26.0 (vanilla_1.18.10->vanilla_1.19.50)
+minecraft:behavior.offer_flower.filters[]: REMOVED
+    iron_golem.json 1.26.0->1.26.0 (vanilla_1.18.10->vanilla_1.19.50)
+minecraft:behavior.panic.damage_sources: REMOVED
+    cat.json 1.26.0->1.26.0 (vanilla_1.20.80->vanilla_1.21.0)
+    chicken.json 1.26.0->1.26.0 (vanilla_1.20.80->vanilla_1.21.0)
+    cow.json 1.26.0->1.26.0 (vanilla_1.20.80->vanilla_1.21.0)
+    ... +34
+minecraft:behavior.panic.damage_sources[]: REMOVED
+    cat.json 1.26.0->1.26.0 (vanilla_1.20.80->vanilla_1.21.0)
+    chicken.json 1.26.0->1.26.0 (vanilla_1.20.80->vanilla_1.21.0)
+    cow.json 1.26.0->1.26.0 (vanilla_1.20.80->vanilla_1.21.0)
+    ... +34
+minecraft:behavior.pet_sleep_with_owner.search_radius: REMOVED
+    cat.json 1.26.10->1.26.50 (vanilla_1.26.10->vanilla_1.26.50)
+minecraft:behavior.pickup_items.excluded_items[]: string -> object
+    drowned.json 1.26.0->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+minecraft:behavior.place_block.xz_range: array -> object
+    enderman.json 1.26.10->1.26.50 (vanilla_1.26.10->vanilla_1.26.50)
+minecraft:behavior.place_block.xz_range[]: REMOVED
+    enderman.json 1.26.10->1.26.50 (vanilla_1.26.10->vanilla_1.26.50)
+minecraft:behavior.place_block.y_range: array -> object
+    enderman.json 1.26.10->1.26.50 (vanilla_1.26.10->vanilla_1.26.50)
+minecraft:behavior.place_block.y_range[]: REMOVED
+    enderman.json 1.26.10->1.26.50 (vanilla_1.26.10->vanilla_1.26.50)
+minecraft:behavior.play_dead.random_damage_range: array -> object
+    axolotl.json 1.26.0->1.26.10 (vanilla_1.26.0->vanilla_1.26.10)
+minecraft:behavior.play_dead.random_damage_range[]: REMOVED
+    axolotl.json 1.26.0->1.26.10 (vanilla_1.26.0->vanilla_1.26.10)
+minecraft:behavior.ram_attack.cooldown_range: array -> object
+    goat.json 1.26.0->1.26.10 (vanilla_1.26.0->vanilla_1.26.10)
+    goat.json 1.26.0->1.26.10 (vanilla_1.26.0->vanilla_1.26.10)
+minecraft:behavior.ram_attack.cooldown_range[]: REMOVED
+    goat.json 1.26.0->1.26.10 (vanilla_1.26.0->vanilla_1.26.10)
+    goat.json 1.26.0->1.26.10 (vanilla_1.26.0->vanilla_1.26.10)
+minecraft:behavior.random_hover.hover_height: array -> object
+    happy_ghast.json 1.26.10->1.26.30 (vanilla_1.26.10->vanilla_1.26.30)
+minecraft:behavior.random_hover.hover_height[]: REMOVED
+    happy_ghast.json 1.26.10->1.26.30 (vanilla_1.26.10->vanilla_1.26.30)
+minecraft:behavior.random_search_and_dig.cooldown_range: number -> object
+    sniffer.json 1.26.0->1.26.10 (vanilla_1.26.0->vanilla_1.26.10)
+minecraft:behavior.random_search_and_dig.digging_duration_range: array -> object
+    sniffer.json 1.26.0->1.26.10 (vanilla_1.26.0->vanilla_1.26.10)
+minecraft:behavior.random_search_and_dig.digging_duration_range[]: REMOVED
+    sniffer.json 1.26.0->1.26.10 (vanilla_1.26.0->vanilla_1.26.10)
+minecraft:behavior.ranged_attack.attack_interval: number -> object
+    snow_golem.json 1.26.0->1.26.50 (vanilla_1.26.0->vanilla_1.26.50)
+minecraft:behavior.ranged_attack.attack_interval_max: REMOVED
+    blaze.json 1.26.0->1.26.50 (vanilla_1.21.90->vanilla_1.26.50)
+    drowned.json 1.26.20->1.26.50 (vanilla_1.26.20->vanilla_1.26.50)
+    skeleton.json 1.26.30->1.26.50 (vanilla_1.26.30->vanilla_1.26.50)
+    ... +5
+minecraft:behavior.ranged_attack.attack_interval_min: REMOVED
+    blaze.json 1.26.0->1.26.50 (vanilla_1.21.90->vanilla_1.26.50)
+    drowned.json 1.26.20->1.26.50 (vanilla_1.26.20->vanilla_1.26.50)
+    skeleton.json 1.26.30->1.26.50 (vanilla_1.26.30->vanilla_1.26.50)
+    ... +5
+minecraft:behavior.ranged_attack.attack_radius: REMOVED
+    blaze.json 1.26.0->1.26.50 (vanilla_1.21.90->vanilla_1.26.50)
+    drowned.json 1.26.20->1.26.50 (vanilla_1.26.20->vanilla_1.26.50)
+    skeleton.json 1.26.30->1.26.50 (vanilla_1.26.30->vanilla_1.26.50)
+    ... +6
+minecraft:behavior.ranged_attack.charge_charged_trigger: REMOVED
+    blaze.json 1.26.0->1.26.50 (vanilla_1.21.90->vanilla_1.26.50)
+minecraft:behavior.ranged_attack.set_persistent: REMOVED
+    blaze.json 1.26.0->1.26.0 (vanilla_1.15->vanilla_1.16)
+    drowned.json 1.26.0->1.26.0 (vanilla_1.15->vanilla_1.16)
+    ghast.json 1.26.0->1.26.0 (vanilla->vanilla_1.16)
+    ... +14
+minecraft:behavior.scared.sound_interval: REMOVED
+    panda.json 1.26.20->1.26.50 (vanilla_1.26.20->vanilla_1.26.50)
+minecraft:behavior.sleep.can_sleep_while_riding: REMOVED
+    villager_v2.json 1.26.0->1.26.0 (vanilla_1.18.30->vanilla_1.19.0)
+    villager_v2.json 1.26.0->1.26.0 (vanilla_1.18.30->vanilla_1.19.0)
+minecraft:behavior.sleep.goal_radius: REMOVED
+    villager_v2.json 1.26.0->1.26.20 (vanilla_1.26.0->vanilla_1.26.20)
+minecraft:behavior.slime_attack.set_persistent: REMOVED
+    magma_cube.json 1.26.0->1.26.0 (vanilla_1.15->vanilla_1.16)
+    slime.json 1.26.0->1.26.0 (vanilla_1.15->vanilla_1.16)
+minecraft:behavior.snacking.items[]: string -> object
+    panda.json 1.26.20->1.26.50 (vanilla_1.26.20->vanilla_1.26.50)
+    panda.json 1.26.20->1.26.50 (vanilla_1.26.20->vanilla_1.26.50)
+minecraft:behavior.stalk_and_pounce_on_target.set_persistent: REMOVED
+    fox.json 1.26.0->1.26.0 (vanilla_1.15->vanilla_1.16)
+minecraft:behavior.swim_idle.idle_time: REMOVED
+    axolotl.json 1.21.130->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+    nautilus.json 1.21.130->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+    zombie_nautilus.json 1.21.130->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+minecraft:behavior.swim_idle.success_rate: REMOVED
+    nautilus.json 1.21.130->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+    zombie_nautilus.json 1.21.130->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+minecraft:behavior.swim_wander.wander_time: REMOVED
+    nautilus.json 1.21.130->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+    zombie_nautilus.json 1.21.130->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+minecraft:behavior.take_block.xz_range: array -> object
+    enderman.json 1.26.10->1.26.50 (vanilla_1.26.10->vanilla_1.26.50)
+minecraft:behavior.take_block.xz_range[]: REMOVED
+    enderman.json 1.26.10->1.26.50 (vanilla_1.26.10->vanilla_1.26.50)
+minecraft:behavior.take_block.y_range: array -> object
+    enderman.json 1.26.10->1.26.50 (vanilla_1.26.10->vanilla_1.26.50)
+minecraft:behavior.take_block.y_range[]: REMOVED
+    enderman.json 1.26.10->1.26.50 (vanilla_1.26.10->vanilla_1.26.50)
+minecraft:behavior.take_flower.filters: array -> object
+    villager.json 1.26.0->1.26.0 (vanilla_1.18.20->vanilla_1.19.50)
+    villager_v2.json 1.26.0->1.26.0 (vanilla_1.19.40->vanilla_1.19.50)
+minecraft:behavior.take_flower.filters[]: REMOVED
+    villager.json 1.26.0->1.26.0 (vanilla_1.18.20->vanilla_1.19.50)
+    villager_v2.json 1.26.0->1.26.0 (vanilla_1.19.40->vanilla_1.19.50)
+minecraft:breathable.breathes_lava: REMOVED
+    bat.json 1.26.0->1.26.0 (vanilla->vanilla_1.16)
+    cat.json 1.26.0->1.26.0 (vanilla_1.15->vanilla_1.16)
+    chicken.json 1.26.0->1.26.0 (vanilla_1.15->vanilla_1.16)
+    ... +55
+minecraft:breathable.suffocateTime: REMOVED
+    fox.json 1.26.20->1.26.50 (vanilla_1.26.20->vanilla_1.26.50)
+minecraft:breathable.totalSupply: REMOVED
+    fox.json 1.26.20->1.26.50 (vanilla_1.26.20->vanilla_1.26.50)
+minecraft:breedable.breed_items: string -> array
+    axolotl.json 1.21.90->1.21.130 (vanilla_1.21.90->vanilla_1.21.130)
+minecraft:breedable.breed_items[]: object -> string
+    cat.json 1.26.0->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+    chicken.json 1.26.0->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+    cow.json 1.26.0->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+    ... +20
+minecraft:breedable.love_filters: REMOVED
+    llama.json 1.26.0->1.26.0 (vanilla_1.18.0->vanilla_1.19.0)
+minecraft:breedable.mutation_factor: REMOVED
+    axolotl.json 1.21.130->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+minecraft:breedable.transform_to_item: REMOVED
+    axolotl.json 1.21.90->1.21.130 (vanilla_1.21.90->vanilla_1.21.130)
+minecraft:buoyant.simulate_waves: REMOVED
+    boat.json 1.26.0->1.26.30 (vanilla_1.21.110->vanilla_1.26.30)
+    boat.json 1.26.0->1.26.30 (vanilla_1.21.110->vanilla_1.26.30)
+    boat.json 1.26.0->1.26.30 (vanilla_1.21.110->vanilla_1.26.30)
+    ... +5
+minecraft:damage_sensor.triggers.deals_damage: boolean -> string
+    axolotl.json 1.16.0->1.21.70 (vanilla_1.20.80->vanilla_1.21.70)
+minecraft:damage_sensor.triggers.on_damage.filters: object -> array
+    pig.json 1.26.0->1.26.0 (vanilla_1.16->vanilla_1.16.100)
+minecraft:damage_sensor.triggers: object -> array
+    bee.json 1.26.0->1.26.0 (vanilla_1.20.50->vanilla_1.20.60)
+minecraft:damage_sensor.triggers[].on_damage.filters.all_of[].value: boolean -> string
+    allay.json 1.26.0->1.26.0 (vanilla_1.21.0->vanilla_1.21.90)
+minecraft:dash_action.direction: REMOVED
+    camel.json 1.26.0->1.26.0 (vanilla_1.21.90->vanilla_1.21.110)
+minecraft:despawn.filters: REMOVED
+    bat.json 1.26.0->1.26.0 (vanilla->vanilla_1.16)
+    blaze.json 1.26.0->1.26.0 (vanilla_1.15->vanilla_1.16)
+    cat.json 1.26.0->1.26.0 (vanilla_1.15->vanilla_1.16)
+    ... +45
+minecraft:despawn.filters[]: REMOVED
+    bat.json 1.26.0->1.26.0 (vanilla->vanilla_1.16)
+    blaze.json 1.26.0->1.26.0 (vanilla_1.15->vanilla_1.16)
+    cat.json 1.26.0->1.26.0 (vanilla_1.15->vanilla_1.16)
+    ... +45
+minecraft:economy_trade_table.use_legacy_price_formula: REMOVED
+    villager_v2.json 1.26.0->1.26.0 (vanilla_1.16->vanilla_1.16.100)
+    villager_v2.json 1.26.0->1.26.0 (vanilla_1.16->vanilla_1.16.100)
+    villager_v2.json 1.26.0->1.26.0 (vanilla_1.16->vanilla_1.16.100)
+    ... +12
+minecraft:environment_sensor.triggers: object -> array
+    husk.json 1.26.0->1.26.0 (vanilla_1.21.110->vanilla_1.21.130)
+    husk.json 1.26.0->1.26.0 (vanilla_1.21.110->vanilla_1.21.130)
+    llama.json 1.26.0->1.26.0 (vanilla_1.18.0->vanilla_1.19.0)
+    ... +11
+minecraft:environment_sensor.triggers[].filters.value: boolean -> string
+    skeleton.json 1.26.0->1.26.0 (vanilla_1.16.100->vanilla_1.17.0)
+    skeleton.json 1.26.0->1.26.0 (vanilla_1.16.100->vanilla_1.17.0)
+    stray.json 1.26.0->1.26.30 (vanilla_1.26.0->vanilla_1.26.30)
+    ... +2
+minecraft:exhaustion_values: string -> object
+    player.json 1.26.0->1.26.0 (vanilla_1.18.10->vanilla_1.18.20)
+minecraft:experience_reward.on_bred: REMOVED
+    zoglin.json 1.26.0->1.26.0 (vanilla_1.20.50->vanilla_1.20.60)
+minecraft:experience_reward.on_death: number -> string
+    wither.json 1.26.0->1.26.0 (vanilla_1.20.80->vanilla_1.21.130)
+minecraft:interact.interactions[].on_interact.filters.all_of[].value: boolean -> string
+    iron_golem.json 1.26.0->1.26.0 (vanilla_1.21.40->vanilla_1.21.90)
+minecraft:interact.interactions[].on_interact.filters.all_of[].value: string -> boolean
+    llama.json 1.26.0->1.26.0 (vanilla_1.19.10->vanilla_1.19.60)
+    mule.json 1.26.0->1.26.0 (vanilla_1.17.0->vanilla_1.19.60)
+    allay.json 1.26.0->1.26.0 (vanilla_1.19.60->vanilla_1.20.0)
+minecraft:interact.interactions[].play_sounds: string -> array
+    horse.json 1.26.30->1.26.50 (vanilla_1.26.30->vanilla_1.26.50)
+    pig.json 1.26.30->1.26.50 (vanilla_1.26.30->vanilla_1.26.50)
+    pig.json 1.26.30->1.26.50 (vanilla_1.26.30->vanilla_1.26.50)
+    ... +7
+minecraft:leashable.can_be_cut: REMOVED
+    boat.json 1.26.0->1.26.0 (vanilla_1.21.70->vanilla_1.21.90)
+    cat.json 1.26.0->1.26.0 (vanilla_1.21.60->vanilla_1.21.90)
+    chicken.json 1.26.0->1.26.0 (vanilla_1.21.70->vanilla_1.21.90)
+    ... +32
+minecraft:leashable.can_be_stolen: REMOVED
+    boat.json 1.26.0->1.26.0 (vanilla_1.21.70->vanilla_1.21.90)
+    cat.json 1.26.0->1.26.0 (vanilla_1.21.60->vanilla_1.21.90)
+    chicken.json 1.26.0->1.26.0 (vanilla_1.21.70->vanilla_1.21.90)
+    ... +32
+minecraft:leashable.hard_distance: REMOVED
+    hoglin.json 1.21.0->1.21.90 (vanilla_1.21.0->vanilla_1.21.90)
+    strider.json 1.21.60->1.21.90 (vanilla_1.21.60->vanilla_1.21.90)
+    axolotl.json 1.21.70->1.21.90 (vanilla_1.21.70->vanilla_1.21.90)
+minecraft:leashable.max_distance: REMOVED
+    hoglin.json 1.21.0->1.21.90 (vanilla_1.21.0->vanilla_1.21.90)
+    strider.json 1.21.60->1.21.90 (vanilla_1.21.60->vanilla_1.21.90)
+    axolotl.json 1.21.70->1.21.90 (vanilla_1.21.70->vanilla_1.21.90)
+minecraft:leashable.on_unleash_interact_only: REMOVED
+    boat.json 1.26.0->1.26.0 (vanilla_1.21.70->vanilla_1.21.90)
+    cat.json 1.26.0->1.26.0 (vanilla_1.21.60->vanilla_1.21.90)
+    chicken.json 1.26.0->1.26.0 (vanilla_1.21.70->vanilla_1.21.90)
+    ... +32
+minecraft:leashable.presets: REMOVED
+    cat.json 1.26.0->1.26.0 (vanilla_1.21.60->vanilla_1.21.90)
+    chicken.json 1.26.0->1.26.0 (vanilla_1.21.70->vanilla_1.21.90)
+    cow.json 1.26.0->1.26.0 (vanilla_1.21.70->vanilla_1.21.90)
+    ... +23
+minecraft:leashable.presets[]: REMOVED
+    cat.json 1.26.0->1.26.0 (vanilla_1.21.60->vanilla_1.21.90)
+    chicken.json 1.26.0->1.26.0 (vanilla_1.21.70->vanilla_1.21.90)
+    cow.json 1.26.0->1.26.0 (vanilla_1.21.70->vanilla_1.21.90)
+    ... +23
+minecraft:leashable.soft_distance: REMOVED
+    hoglin.json 1.21.0->1.21.90 (vanilla_1.21.0->vanilla_1.21.90)
+    strider.json 1.21.60->1.21.90 (vanilla_1.21.60->vanilla_1.21.90)
+    axolotl.json 1.21.70->1.21.90 (vanilla_1.21.70->vanilla_1.21.90)
+minecraft:looked_at.looked_at_cooldown: REMOVED
+    enderman.json 1.21.40->1.21.60 (vanilla_1.21.40->vanilla_1.21.60)
+minecraft:movement.value: number -> object
+    zombie_horse.json 1.26.0->1.26.0 (vanilla_1.21.90->vanilla_1.21.130)
+minecraft:navigation.climb.using_door_annotation: REMOVED
+    cave_spider.json 1.26.0->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+    spider.json 1.26.0->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+minecraft:navigation.generic.using_door_annotation: REMOVED
+    dolphin.json 1.26.0->1.26.0 (vanilla_1.21.90->vanilla_1.26.0)
+    drowned.json 1.26.0->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+    turtle.json 1.26.0->1.26.0 (vanilla_1.21.70->vanilla_1.26.0)
+    ... +2
+minecraft:navigation.walk.avoid_sun: REMOVED
+    zombie_horse.json 1.26.0->1.26.10 (vanilla_1.26.0->vanilla_1.26.10)
+minecraft:navigation.walk.avoid_water: REMOVED
+    warden.json 1.26.0->1.26.0 (vanilla_1.19.0->vanilla_1.19.10)
+minecraft:navigation.walk.blocks_to_avoid: REMOVED
+    zombie_horse.json 1.26.0->1.26.10 (vanilla_1.26.0->vanilla_1.26.10)
+minecraft:navigation.walk.blocks_to_avoid[]: REMOVED
+    zombie_horse.json 1.26.0->1.26.10 (vanilla_1.26.0->vanilla_1.26.10)
+minecraft:navigation.walk.can_open_doors: REMOVED
+    zombie_villager_v2.json 1.26.0->1.26.0 (vanilla->vanilla_1.15)
+minecraft:navigation.walk.is_amphibious: REMOVED
+    zombie_horse.json 1.26.0->1.26.10 (vanilla_1.26.0->vanilla_1.26.10)
+minecraft:navigation.walk.using_door_annotation: REMOVED
+    cat.json 1.26.0->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+    chicken.json 1.26.0->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+    cow.json 1.26.0->1.26.0 (vanilla_1.21.130->vanilla_1.26.0)
+    ... +36
+minecraft:on_target_escape.event: REMOVED
+    dolphin.json 1.26.0->1.26.0 (vanilla_1.16->vanilla_1.16.100)
+minecraft:projectile.anchor: number -> string
+    arrow.json 1.26.40->1.26.50 (vanilla_1.26.40->vanilla_1.26.50)
+    arrow.json 1.26.40->1.26.50 (vanilla_1.26.40->vanilla_1.26.50)
+    arrow.json 1.26.40->1.26.50 (vanilla_1.26.40->vanilla_1.26.50)
+    ... +11
+minecraft:projectile.destroyOnHurt: REMOVED
+    shulker_bullet.json 1.26.40->1.26.50 (vanilla_1.26.40->vanilla_1.26.50)
+minecraft:projectile.hit_nearest_passenger: REMOVED
+    breeze_wind_charge_projectile.json 1.26.0->1.26.0 (vanilla_1.21.0->vanilla_1.21.10)
+minecraft:projectile.on_hit.impact_damage.damage: array -> number
+    arrow.json 1.26.0->1.26.40 (vanilla_1.21.120->vanilla_1.26.40)
+minecraft:projectile.on_hit.impact_damage.damage: number -> object
+    arrow.json 1.26.40->1.26.50 (vanilla_1.26.40->vanilla_1.26.50)
+    arrow.json 1.26.40->1.26.50 (vanilla_1.26.40->vanilla_1.26.50)
+    arrow.json 1.26.40->1.26.50 (vanilla_1.26.40->vanilla_1.26.50)
+    ... +11
+minecraft:projectile.on_hit.impact_damage: null -> object
+    fireball.json 1.26.0->1.26.0 (vanilla_1.17.20->vanilla_1.19.20)
+minecraft:projectile.semi_random_diff_damage: REMOVED
+    dragon_fireball.json 1.26.40->1.26.50 (vanilla_1.26.40->vanilla_1.26.50)
+    small_fireball.json 1.26.40->1.26.50 (vanilla_1.26.40->vanilla_1.26.50)
+minecraft:projectile.should_bounce: boolean -> string
+    arrow.json 1.26.0->1.26.40 (vanilla_1.21.120->vanilla_1.26.40)
+    arrow.json 1.26.0->1.26.40 (vanilla_1.21.120->vanilla_1.26.40)
+    thrown_trident.json 1.26.0->1.26.40 (vanilla_1.21.40->vanilla_1.26.40)
+minecraft:rideable.priority: REMOVED
+    strider.json 1.14.0->1.18.10 (vanilla_1.17.0->vanilla_1.18.10)
+    strider.json 1.14.0->1.18.10 (vanilla_1.17.0->vanilla_1.18.10)
+minecraft:rideable.seats[].rotate_rider_by: number -> string
+    boat.json 1.26.0->1.26.0 (vanilla->vanilla_1.16)
+    boat.json 1.26.0->1.26.0 (vanilla->vanilla_1.16)
+minecraft:shooter.projectiles[].filters.all_of[].none_of: object -> array
+    witch.json 1.26.0->1.26.0 (vanilla_1.19.0->vanilla_1.19.70)
+minecraft:spawn_entity.entities: object -> array
+    chicken.json 1.26.0->1.26.0 (vanilla_1.21.0->vanilla_1.21.70)
+minecraft:tamemount.auto_reject_items: REMOVED
+    llama.json 1.26.0->1.26.0 (vanilla_1.19.10->vanilla_1.19.60)
+minecraft:tamemount.auto_reject_items[]: REMOVED
+    llama.json 1.26.0->1.26.0 (vanilla_1.19.10->vanilla_1.19.60)
+minecraft:transformation.drop_equipment: REMOVED
+    husk.json 1.26.20->1.26.50 (vanilla_1.26.20->vanilla_1.26.50)
+    husk.json 1.26.20->1.26.50 (vanilla_1.26.20->vanilla_1.26.50)
+    zombie.json 1.26.20->1.26.50 (vanilla_1.26.20->vanilla_1.26.50)
+    ... +1

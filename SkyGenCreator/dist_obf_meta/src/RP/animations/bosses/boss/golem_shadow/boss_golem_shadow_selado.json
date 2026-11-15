@@ -1,0 +1,140 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.boss_golem_shadow_selado": {
+			"loop": true,
+			"animation_length": 0.25,
+			"bones": {
+				"boss_shodow_peito": {
+					"rotation": [
+						-90,
+						0,
+						0
+					],
+					"position": [
+						0,
+						-21,
+						0
+					]
+				},
+				"boss_shadow_braco": {
+					"rotation": [
+						0,
+						0,
+						27.5
+					]
+				},
+				"boss_shadow_braco_dividido": {
+					"rotation": [
+						0,
+						-92.5,
+						0
+					],
+					"position": [
+						0,
+						0,
+						3
+					]
+				},
+				"pedra6": {
+					"position": [
+						6.99334,
+						0,
+						-0.30534
+					]
+				},
+				"pedra": {
+					"position": [
+						0,
+						0,
+						4
+					]
+				},
+				"pedra2": {
+					"position": [
+						0,
+						0,
+						9
+					]
+				},
+				"pedra3": {
+					"position": [
+						0,
+						0,
+						1
+					]
+				},
+				"pedra4": {
+					"position": [
+						0,
+						0,
+						9
+					]
+				},
+				"boss_shadow_braco2": {
+					"rotation": [
+						0,
+						0,
+						-10
+					]
+				},
+				"boss_shadow_braco_dividido2": {
+					"position": [
+						0,
+						0,
+						2
+					]
+				},
+				"pedra7": {
+					"position": [
+						0,
+						0,
+						4
+					]
+				},
+				"pedra8": {
+					"position": [
+						0,
+						0,
+						1
+					]
+				},
+				"pedra9": {
+					"position": [
+						0,
+						0,
+						4
+					]
+				},
+				"pedra10": {
+					"position": [
+						0,
+						0,
+						9
+					]
+				},
+				"pedra11": {
+					"position": [
+						0,
+						0,
+						1
+					]
+				},
+				"pedra12": {
+					"position": [
+						0,
+						-3,
+						9
+					]
+				},
+				"cabea_shodow": {
+					"rotation": [
+						-90,
+						0,
+						0
+					]
+				}
+			}
+		}
+	}
+}

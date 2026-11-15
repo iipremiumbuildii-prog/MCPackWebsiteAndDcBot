@@ -1,0 +1,50 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "sg:genblock_resin",
+      "menu_category": {
+        "category": "none"
+      }
+    },
+    "components": {
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0
+      },
+      "minecraft:destructible_by_explosion": false,
+      "minecraft:loot": "loot_tables/empty.json",
+      "minecraft:map_color": "#d96319",
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "sg_gen_resin_block",
+          "render_method": "opaque"
+        },
+        "up": {
+          "texture": "sg_gen_resin_block",
+          "render_method": "opaque"
+        },
+        "down": {
+          "texture": "sg_gen_resin_block",
+          "render_method": "opaque"
+        },
+        "north": {
+          "texture": "sg_gen_resin_block",
+          "render_method": "opaque"
+        },
+        "south": {
+          "texture": "sg_gen_resin_block",
+          "render_method": "opaque"
+        },
+        "east": {
+          "texture": "sg_gen_resin_block",
+          "render_method": "opaque"
+        },
+        "west": {
+          "texture": "sg_gen_resin_block",
+          "render_method": "opaque"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "sg:genblock_lava",
+      "menu_category": {
+        "category": "none"
+      }
+    },
+    "components": {
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 50
+      },
+      "minecraft:destructible_by_explosion": false,
+      "minecraft:loot": "loot_tables/empty.json",
+      "minecraft:map_color": "#d46117",
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "sg_gen_lava_flow",
+          "render_method": "opaque"
+        },
+        "up": {
+          "texture": "sg_gen_lava_still",
+          "render_method": "opaque"
+        },
+        "down": {
+          "texture": "sg_gen_lava_still",
+          "render_method": "opaque"
+        },
+        "north": {
+          "texture": "sg_gen_lava_flow",
+          "render_method": "opaque"
+        },
+        "south": {
+          "texture": "sg_gen_lava_flow",
+          "render_method": "opaque"
+        },
+        "east": {
+          "texture": "sg_gen_lava_flow",
+          "render_method": "opaque"
+        },
+        "west": {
+          "texture": "sg_gen_lava_flow",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:light_emission": 15,
+      "tag:minecraft:is_pickaxe_item_destructible": {},
+      "tag:minecraft:diamond_tier_destructible": {}
+    }
+  }
+}

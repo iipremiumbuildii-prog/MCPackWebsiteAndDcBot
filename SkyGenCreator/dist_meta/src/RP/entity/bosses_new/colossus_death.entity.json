@@ -1,0 +1,35 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "sg:colossus_death",
+			"materials": { "default": "entity_emissive_alpha" },
+			"textures": { "default": "textures/bosses_new/colossus" },
+			"geometry": { "default": "geometry.sg_colossus" },
+			"render_controllers": ["controller.render.sg_colossus"],
+			"animations": {
+				"death": "animation.sg_colossus.death"
+			},
+			"scripts": {
+				"scale": "1.2",
+				"animate": ["death"]
+			},
+			"particle_effects": {
+				"embers": "sg:colossus_embers",
+				"glints": "sg:colossus_glints",
+				"core_flare": "sg:colossus_core_flare",
+				"dust_burst": "sg:colossus_dust_burst",
+				"slam_dust": "sg:colossus_slam_dust",
+				"shockwave": "sg:colossus_shockwave",
+				"ring": "sg:colossus_ring",
+				"debris": "sg:colossus_debris",
+				"shock": "minecraft:knockback_roar_particle"
+			},
+			"sound_effects": {
+				"death": "mob.irongolem.death",
+				"smash": "random.anvil_land",
+				"boom": "random.explode"
+			}
+		}
+	}
+}

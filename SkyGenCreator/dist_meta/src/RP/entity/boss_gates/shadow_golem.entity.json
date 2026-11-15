@@ -1,0 +1,37 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "sg:gate_shadow_golem",
+			"materials": {
+				"default": "entity_emissive_alpha"
+			},
+			"textures": {
+				"default": "textures/boss_gates/shadow_golem"
+			},
+			"geometry": {
+				"default": "geometry.sg_gate_shadow_golem"
+			},
+			"render_controllers": [
+				"controller.render.default"
+			],
+			"animations": {
+				"idle": "animation.sg_gate_shadow_golem.idle",
+				"fx": "controller.animation.sg_gate_shadow_golem.fx"
+			},
+			"scripts": {
+				"animate": [
+					"idle",
+					"fx"
+				]
+			},
+			"particle_effects": {
+				"smoke": "sg:gate_shadow_golem_smoke",
+				"runes": "sg:gate_shadow_golem_runes",
+				"motes": "sg:gate_shadow_golem_motes",
+				"dust": "sg:gate_shadow_golem_dust",
+				"eyes": "sg:gate_shadow_golem_eyes"
+			}
+		}
+	}
+}

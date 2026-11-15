@@ -1,0 +1,1 @@
+{"format_version":"1.21.40","minecraft:item":{"description":{"identifier":"sg:invsee_next","menu_category":{"category":"none","is_hidden_in_commands":false}},"components":{"minecraft:icon":{"textures":{"default":"sg_invsee_next"}},"minecraft:display_name":{"value":"§eNext page"},"minecraft:max_stack_size":1,"minecraft:can_destroy_in_creative":false}}}

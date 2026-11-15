@@ -1,0 +1,6392 @@
+[
+ {
+  "id": "dirt",
+  "name": "Dirt",
+  "lang": "Dirt Generator",
+  "rarity": "common",
+  "block": "minecraft:dirt",
+  "product": "minecraft:dirt",
+  "hardness": 0.5,
+  "price": 25,
+  "valuePerBreak": 0.07,
+  "rung": 0,
+  "legacy": false,
+  "usg": "skygenhub:generator_dirtv4",
+  "drop": {
+   "block": "minecraft:dirt",
+   "item": "minecraft:dirt",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.07,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "shovel",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_dirt",
+   "seconds": 0.5,
+   "tags": [
+    "tag:minecraft:is_shovel_item_destructible"
+   ],
+   "upTex": "sg_gen_dirt_top",
+   "upPath": "textures/blocks/sg_gen/dirt_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 31
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:dirt",
+   "product": "minecraft:dirt",
+   "kind": "block",
+   "source": "block:dirt:up"
+  },
+  "catalog": {
+   "fn": "Dirt",
+   "command": "setblock ~~1~ dirt",
+   "name": "Dirt",
+   "block": "minecraft:dirt",
+   "item": "minecraft:dirt",
+   "kind": "full",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "coarse_dirt",
+  "name": "Coarse Dirt",
+  "lang": "Coarse Dirt Generator",
+  "rarity": "common",
+  "block": "minecraft:coarse_dirt",
+  "product": "minecraft:coarse_dirt",
+  "hardness": 0.5,
+  "price": 42.2,
+  "valuePerBreak": 0.08,
+  "rung": 1,
+  "legacy": false,
+  "usg": "skygenhub:generator_coarsedirtv4",
+  "drop": {
+   "block": "minecraft:coarse_dirt",
+   "item": "minecraft:coarse_dirt",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.08,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "shovel",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_coarse_dirt",
+   "seconds": 0.5,
+   "tags": [
+    "tag:minecraft:is_shovel_item_destructible"
+   ],
+   "upTex": "sg_gen_coarse_dirt_top",
+   "upPath": "textures/blocks/sg_gen/coarse_dirt_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 100
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:coarse_dirt",
+   "product": "minecraft:coarse_dirt",
+   "kind": "block",
+   "source": "block:coarse_dirt:up"
+  },
+  "catalog": {
+   "fn": "CoarseDirt",
+   "command": "setblock ~~1~ dirt 1",
+   "name": "Coarse Dirt",
+   "block": "minecraft:coarse_dirt",
+   "item": "minecraft:coarse_dirt",
+   "kind": "full",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "grass_block",
+  "name": "Grass Block",
+  "lang": "Grass Block Generator",
+  "rarity": "common",
+  "block": "minecraft:grass_block",
+  "product": "minecraft:grass_block",
+  "hardness": 0.6,
+  "price": 48.3,
+  "valuePerBreak": 0.09,
+  "rung": 2,
+  "legacy": false,
+  "usg": "skygenhub:generator_grassv4",
+  "drop": {
+   "block": "minecraft:grass_block",
+   "item": "minecraft:grass_block",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.09,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "shovel",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_grass_block",
+   "seconds": 0.6,
+   "tags": [
+    "tag:minecraft:is_shovel_item_destructible"
+   ],
+   "upTex": "sg_gen_grass_block_top",
+   "upPath": "textures/blocks/sg_gen/grass_block_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 48
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:grass_block",
+   "product": "minecraft:grass_block",
+   "kind": "block",
+   "source": "face:north"
+  },
+  "catalog": {
+   "fn": "Grass",
+   "command": "setblock ~~1~ grass",
+   "name": "Grass Block",
+   "block": "minecraft:grass_block",
+   "item": "minecraft:grass_block",
+   "kind": "full",
+   "proposal": null,
+   "notes": "Legacy id \"grass\" = the grass BLOCK (modern minecraft:grass_block), not the plant (that is short_grass)."
+  }
+ },
+ {
+  "id": "sand",
+  "name": "Sand",
+  "lang": "Sand Generator",
+  "rarity": "common",
+  "block": "minecraft:sand",
+  "product": "minecraft:sand",
+  "hardness": 0.5,
+  "price": 54.45,
+  "valuePerBreak": 0.1,
+  "rung": 3,
+  "legacy": false,
+  "usg": "skygenhub:generator_sandv4",
+  "drop": {
+   "block": "minecraft:sand",
+   "item": "minecraft:sand",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.1,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "shovel",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_sand",
+   "seconds": 0.5,
+   "tags": [
+    "tag:minecraft:is_shovel_item_destructible"
+   ],
+   "upTex": "sg_gen_sand_top",
+   "upPath": "textures/blocks/sg_gen/sand_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 30
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:sand",
+   "product": "minecraft:sand",
+   "kind": "block",
+   "source": "block:sand:up"
+  },
+  "catalog": {
+   "fn": "Sand",
+   "command": "setblock ~~1~ sand",
+   "name": "Sand",
+   "block": "minecraft:sand",
+   "item": "minecraft:sand",
+   "kind": "full",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "red_sand",
+  "name": "Red Sand",
+  "lang": "Red Sand Generator",
+  "rarity": "common",
+  "block": "minecraft:red_sand",
+  "product": "minecraft:red_sand",
+  "hardness": 0.5,
+  "price": 60.6,
+  "valuePerBreak": 0.11,
+  "rung": 4,
+  "legacy": false,
+  "usg": "skygenhub:generator_redsandv4",
+  "drop": {
+   "block": "minecraft:red_sand",
+   "item": "minecraft:red_sand",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.11,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "shovel",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_red_sand",
+   "seconds": 0.5,
+   "tags": [
+    "tag:minecraft:is_shovel_item_destructible"
+   ],
+   "upTex": "sg_gen_red_sand_top",
+   "upPath": "textures/blocks/sg_gen/red_sand_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 30
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:red_sand",
+   "product": "minecraft:red_sand",
+   "kind": "block",
+   "source": "block:red_sand:up"
+  },
+  "catalog": {
+   "fn": "RedSand",
+   "command": "setblock ~~1~ sand 1",
+   "name": "Red Sand",
+   "block": "minecraft:red_sand",
+   "item": "minecraft:red_sand",
+   "kind": "full",
+   "proposal": null,
+   "notes": "legacy sand 1."
+  }
+ },
+ {
+  "id": "glass",
+  "name": "Glass",
+  "lang": "Glass Generator",
+  "rarity": "common",
+  "block": "minecraft:glass",
+  "product": "minecraft:glass",
+  "hardness": 0.3,
+  "price": 66.75,
+  "valuePerBreak": 0.12,
+  "rung": 5,
+  "legacy": false,
+  "usg": "skygenhub:generator_glassv4",
+  "drop": {
+   "block": "minecraft:glass",
+   "item": "minecraft:glass",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.12,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_glass",
+   "seconds": 0.3,
+   "tags": [],
+   "upTex": "sg_gen_glass_top",
+   "upPath": "textures/blocks/sg_gen/glass_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 16
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:glass",
+   "product": "minecraft:glass",
+   "kind": "sprite",
+   "source": "block:glass:up"
+  },
+  "catalog": {
+   "fn": "Glass",
+   "command": "setblock ~~1~ glass",
+   "name": "Glass",
+   "block": "minecraft:glass",
+   "item": "minecraft:glass",
+   "kind": "full",
+   "proposal": null,
+   "notes": "Breaking without silk touch drops nothing."
+  }
+ },
+ {
+  "id": "gravel",
+  "name": "Gravel",
+  "lang": "Gravel Generator",
+  "rarity": "common",
+  "block": "minecraft:gravel",
+  "product": "minecraft:gravel",
+  "hardness": 0.6,
+  "price": 72.95,
+  "valuePerBreak": 0.13,
+  "rung": 6,
+  "legacy": false,
+  "usg": "skygenhub:generator_gravelv4",
+  "drop": {
+   "block": "minecraft:gravel",
+   "item": "minecraft:gravel",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.13,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "shovel",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_gravel",
+   "seconds": 0.6,
+   "tags": [
+    "tag:minecraft:is_shovel_item_destructible"
+   ],
+   "upTex": "sg_gen_gravel_top",
+   "upPath": "textures/blocks/sg_gen/gravel_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 32
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:gravel",
+   "product": "minecraft:gravel",
+   "kind": "block",
+   "source": "block:gravel:up"
+  },
+  "catalog": {
+   "fn": "Gravel",
+   "command": "setblock ~~1~ gravel",
+   "name": "Gravel",
+   "block": "minecraft:gravel",
+   "item": "minecraft:gravel",
+   "kind": "full",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "cobblestone",
+  "name": "Cobblestone",
+  "lang": "Cobblestone Generator",
+  "rarity": "common",
+  "block": "minecraft:cobblestone",
+  "product": "minecraft:cobblestone",
+  "hardness": 2,
+  "price": 79.15,
+  "valuePerBreak": 0.14,
+  "rung": 7,
+  "legacy": false,
+  "usg": "skygenhub:generator_cobblestonev4",
+  "drop": {
+   "block": "minecraft:cobblestone",
+   "item": "minecraft:cobblestone",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.14,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "requiredTool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_cobblestone",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_pickaxe_item_destructible"
+   ],
+   "upTex": "sg_gen_cobblestone_top",
+   "upPath": "textures/blocks/sg_gen/cobblestone_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 30
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:cobblestone",
+   "product": "minecraft:cobblestone",
+   "kind": "block",
+   "source": "block:cobblestone:up"
+  },
+  "catalog": {
+   "fn": "Cobblestone",
+   "command": "setblock ~~1~ cobblestone",
+   "name": "Cobblestone",
+   "block": "minecraft:cobblestone",
+   "item": "minecraft:cobblestone",
+   "kind": "full",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "stone",
+  "name": "Stone",
+  "lang": "Stone Generator",
+  "rarity": "common",
+  "block": "minecraft:stone",
+  "product": "minecraft:stone",
+  "hardness": 1.5,
+  "price": 85.4,
+  "valuePerBreak": 0.15,
+  "rung": 8,
+  "legacy": false,
+  "usg": "skygenhub:generator_stonev4",
+  "drop": {
+   "block": "minecraft:stone",
+   "item": "minecraft:stone",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.15,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "requiredTool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_stone",
+   "seconds": 1.5,
+   "tags": [
+    "tag:minecraft:is_pickaxe_item_destructible"
+   ],
+   "upTex": "sg_gen_stone_top",
+   "upPath": "textures/blocks/sg_gen/stone_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 23
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:stone",
+   "product": "minecraft:stone",
+   "kind": "block",
+   "source": "block:stone:up"
+  },
+  "catalog": {
+   "fn": "stone",
+   "command": "setblock ~~1~ stone",
+   "name": "Stone",
+   "block": "minecraft:stone",
+   "item": "minecraft:stone",
+   "kind": "full",
+   "proposal": null,
+   "notes": "function name is lower-case \"stone\"."
+  }
+ },
+ {
+  "id": "dandelion",
+  "name": "Dandelion",
+  "lang": "Dandelion Generator",
+  "rarity": "common",
+  "block": "minecraft:dandelion",
+  "product": "minecraft:dandelion",
+  "hardness": 0,
+  "price": 91.65,
+  "valuePerBreak": 0.16,
+  "rung": 9,
+  "legacy": false,
+  "usg": "skygenhub:generator_dandelionv4",
+  "drop": {
+   "block": "minecraft:dandelion",
+   "item": "minecraft:dandelion",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.16,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_dandelion",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_dandelion_top",
+   "upPath": "textures/blocks/sg_gen/dandelion_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 22
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:dandelion",
+   "product": "minecraft:dandelion",
+   "kind": "sprite",
+   "source": "block:dandelion:up"
+  },
+  "catalog": {
+   "fn": "Dandelion",
+   "command": "setblock ~~1~ yellow_flower",
+   "name": "Dandelion",
+   "block": "minecraft:dandelion",
+   "item": "minecraft:dandelion",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "poppy",
+  "name": "Poppy",
+  "lang": "Poppy Generator",
+  "rarity": "common",
+  "block": "minecraft:poppy",
+  "product": "minecraft:poppy",
+  "hardness": 0,
+  "price": 97.9,
+  "valuePerBreak": 0.17,
+  "rung": 10,
+  "legacy": false,
+  "usg": "skygenhub:generator_poppyv4",
+  "drop": {
+   "block": "minecraft:poppy",
+   "item": "minecraft:poppy",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.17,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_poppy",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_poppy_top",
+   "upPath": "textures/blocks/sg_gen/poppy_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 22
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:poppy",
+   "product": "minecraft:poppy",
+   "kind": "sprite",
+   "source": "block:poppy:up"
+  },
+  "catalog": {
+   "fn": "Poppy",
+   "command": "setblock ~~1~ red_flower",
+   "name": "Poppy",
+   "block": "minecraft:poppy",
+   "item": "minecraft:poppy",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "legacy red_flower 0."
+  }
+ },
+ {
+  "id": "oak_sapling",
+  "name": "Oak Sapling",
+  "lang": "Oak Sapling Generator",
+  "rarity": "common",
+  "block": "minecraft:oak_sapling",
+  "product": "minecraft:oak_sapling",
+  "hardness": 0,
+  "price": 104,
+  "valuePerBreak": 0.18,
+  "rung": 11,
+  "legacy": false,
+  "usg": "skygenhub:generator_oaksaplingv4",
+  "drop": {
+   "block": "minecraft:oak_sapling",
+   "item": "minecraft:oak_sapling",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.18,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_oak_sapling",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_oak_sapling_top",
+   "upPath": "textures/blocks/sg_gen/oak_sapling_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 22
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:oak_sapling",
+   "product": "minecraft:oak_sapling",
+   "kind": "sprite",
+   "source": "block:oak_sapling:up"
+  },
+  "catalog": {
+   "fn": "OakSapling",
+   "command": "setblock ~~1~ sapling",
+   "name": "Oak Sapling",
+   "block": "minecraft:oak_sapling",
+   "item": "minecraft:oak_sapling",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "legacy sapling 0."
+  }
+ },
+ {
+  "id": "fern",
+  "name": "Fern",
+  "lang": "Fern Generator",
+  "rarity": "common",
+  "block": "minecraft:fern",
+  "product": "minecraft:fern",
+  "hardness": 0,
+  "price": 110,
+  "valuePerBreak": 0.19,
+  "rung": 12,
+  "legacy": false,
+  "usg": "skygenhub:generator_fernv4",
+  "drop": {
+   "block": "minecraft:fern",
+   "item": "minecraft:fern",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.19,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "requiredTool": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_fern",
+   "seconds": 0,
+   "tags": [
+    "tag:minecraft:is_shears_item_destructible"
+   ],
+   "upTex": "sg_gen_fern_top",
+   "upPath": "textures/blocks/sg_gen/fern_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 20
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:fern",
+   "product": "minecraft:fern",
+   "kind": "sprite",
+   "source": "terrain:tallgrass_carried#2|kind:sprite"
+  },
+  "catalog": {
+   "fn": "Fern",
+   "command": "setblock ~~1~ tallgrass 2",
+   "name": "Fern",
+   "block": "minecraft:fern",
+   "item": "minecraft:fern",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "Legacy tallgrass data 2 = fern."
+  }
+ },
+ {
+  "id": "deadbush",
+  "name": "Dead Bush",
+  "lang": "Dead Bush Generator",
+  "rarity": "common",
+  "block": "minecraft:deadbush",
+  "product": "minecraft:deadbush",
+  "hardness": 0,
+  "price": 117,
+  "valuePerBreak": 0.2,
+  "rung": 13,
+  "legacy": false,
+  "usg": "skygenhub:generator_deadbushv4",
+  "drop": {
+   "block": "minecraft:deadbush",
+   "item": "minecraft:deadbush",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.2,
+  "sameItemGens": [
+   "dead_shrub"
+  ],
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "requiredTool": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_deadbush",
+   "seconds": 0,
+   "tags": [
+    "tag:minecraft:is_shears_item_destructible"
+   ],
+   "upTex": "sg_gen_deadbush_top",
+   "upPath": "textures/blocks/sg_gen/deadbush_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 18
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:deadbush",
+   "product": "minecraft:deadbush",
+   "kind": "sprite",
+   "source": "block:deadbush:up"
+  },
+  "catalog": {
+   "fn": "DeadBush",
+   "command": "setblock ~~1~ deadbush",
+   "name": "Dead Bush",
+   "block": "minecraft:deadbush",
+   "item": "minecraft:deadbush",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "oak_wood",
+  "name": "Oak Wood",
+  "lang": "Oak Wood Generator",
+  "rarity": "common",
+  "block": "minecraft:oak_wood",
+  "product": "minecraft:oak_wood",
+  "hardness": 2,
+  "price": 123,
+  "valuePerBreak": 0.21,
+  "rung": 14,
+  "legacy": false,
+  "usg": "skygenhub:generator_oakwoodv4",
+  "drop": {
+   "block": "minecraft:oak_wood",
+   "item": "minecraft:oak_wood",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.21,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_oak_wood",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_oak_wood_top",
+   "upPath": "textures/blocks/sg_gen/oak_wood_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 28
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:oak_wood",
+   "product": "minecraft:oak_wood",
+   "kind": "block",
+   "source": "block:oak_wood:up"
+  },
+  "catalog": {
+   "fn": "OakWood",
+   "command": "setblock ~~1~ wood",
+   "name": "Oak Wood",
+   "block": "minecraft:oak_wood",
+   "item": "minecraft:oak_wood",
+   "kind": "full",
+   "proposal": null,
+   "notes": "legacy Bedrock \"wood\" = the 6-sided bark block, which is what \"Oak Wood\" means today. The Java-1.12 list this pack copied called the LOG \"Oak Wood\"; alt minecraft:oak_log."
+  }
+ },
+ {
+  "id": "oak_leaves",
+  "name": "Oak Leaves",
+  "lang": "Oak Leaves Generator",
+  "rarity": "common",
+  "block": "minecraft:oak_leaves",
+  "product": "minecraft:oak_leaves",
+  "hardness": 0.2,
+  "price": 130,
+  "valuePerBreak": 0.22,
+  "rung": 15,
+  "legacy": false,
+  "usg": "skygenhub:generator_oakleavesv4",
+  "drop": {
+   "block": "minecraft:oak_leaves",
+   "item": "minecraft:oak_leaves",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.22,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "requiredTool": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_oak_leaves",
+   "seconds": 0.2,
+   "tags": [
+    "tag:minecraft:is_shears_item_destructible"
+   ],
+   "upTex": "sg_gen_oak_leaves_top",
+   "upPath": "textures/blocks/sg_gen/oak_leaves_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 18
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:oak_leaves",
+   "product": "minecraft:oak_leaves",
+   "kind": "sprite",
+   "source": "block:oak_leaves:up"
+  },
+  "catalog": {
+   "fn": "OakLeaves",
+   "command": "setblock ~~1~ leaves",
+   "name": "Oak Leaves",
+   "block": "minecraft:oak_leaves",
+   "item": "minecraft:oak_leaves",
+   "kind": "full",
+   "proposal": null,
+   "notes": "legacy leaves 0."
+  }
+ },
+ {
+  "id": "spruce_sapling",
+  "name": "Spruce Sapling",
+  "lang": "Spruce Sapling Generator",
+  "rarity": "common",
+  "block": "minecraft:spruce_sapling",
+  "product": "minecraft:spruce_sapling",
+  "hardness": 0,
+  "price": 136,
+  "valuePerBreak": 0.23,
+  "rung": 16,
+  "legacy": false,
+  "usg": "skygenhub:generator_sprucesaplingv4",
+  "drop": {
+   "block": "minecraft:spruce_sapling",
+   "item": "minecraft:spruce_sapling",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.23,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_spruce_sapling",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_spruce_sapling_top",
+   "upPath": "textures/blocks/sg_gen/spruce_sapling_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 20
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:spruce_sapling",
+   "product": "minecraft:spruce_sapling",
+   "kind": "sprite",
+   "source": "block:spruce_sapling:up"
+  },
+  "catalog": {
+   "fn": "SpruceSapling",
+   "command": "setblock ~~1~ sapling 1",
+   "name": "Spruce Sapling",
+   "block": "minecraft:spruce_sapling",
+   "item": "minecraft:spruce_sapling",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "legacy sapling 1."
+  }
+ },
+ {
+  "id": "birch_sapling",
+  "name": "Birch Sapling",
+  "lang": "Birch Sapling Generator",
+  "rarity": "common",
+  "block": "minecraft:birch_sapling",
+  "product": "minecraft:birch_sapling",
+  "hardness": 0,
+  "price": 142,
+  "valuePerBreak": 0.24,
+  "rung": 17,
+  "legacy": false,
+  "usg": "skygenhub:generator_birchsaplingv4",
+  "drop": {
+   "block": "minecraft:birch_sapling",
+   "item": "minecraft:birch_sapling",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.24,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_birch_sapling",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_birch_sapling_top",
+   "upPath": "textures/blocks/sg_gen/birch_sapling_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 21
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:birch_sapling",
+   "product": "minecraft:birch_sapling",
+   "kind": "sprite",
+   "source": "block:birch_sapling:up"
+  },
+  "catalog": {
+   "fn": "BirchSapling",
+   "command": "setblock ~~1~ sapling 2",
+   "name": "Birch Sapling",
+   "block": "minecraft:birch_sapling",
+   "item": "minecraft:birch_sapling",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "granite",
+  "name": "Granite",
+  "lang": "Granite Generator",
+  "rarity": "common",
+  "block": "minecraft:granite",
+  "product": "minecraft:granite",
+  "hardness": 1.5,
+  "price": 149,
+  "valuePerBreak": 0.25,
+  "rung": 18,
+  "legacy": false,
+  "usg": "skygenhub:generator_granitev4",
+  "drop": {
+   "block": "minecraft:granite",
+   "item": "minecraft:granite",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.25,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "requiredTool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_granite",
+   "seconds": 1.5,
+   "tags": [
+    "tag:minecraft:is_pickaxe_item_destructible"
+   ],
+   "upTex": "sg_gen_granite_top",
+   "upPath": "textures/blocks/sg_gen/granite_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 37
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:granite",
+   "product": "minecraft:granite",
+   "kind": "block",
+   "source": "block:granite:up"
+  },
+  "catalog": {
+   "fn": "Granite",
+   "command": "setblock ~~1~ stone 1",
+   "name": "Granite",
+   "block": "minecraft:granite",
+   "item": "minecraft:granite",
+   "kind": "full",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "diorite",
+  "name": "Diorite",
+  "lang": "Diorite Generator",
+  "rarity": "common",
+  "block": "minecraft:diorite",
+  "product": "minecraft:diorite",
+  "hardness": 1.5,
+  "price": 155,
+  "valuePerBreak": 0.26,
+  "rung": 19,
+  "legacy": false,
+  "usg": "skygenhub:generator_dioritev4",
+  "drop": {
+   "block": "minecraft:diorite",
+   "item": "minecraft:diorite",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.26,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "requiredTool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_diorite",
+   "seconds": 1.5,
+   "tags": [
+    "tag:minecraft:is_pickaxe_item_destructible"
+   ],
+   "upTex": "sg_gen_diorite_top",
+   "upPath": "textures/blocks/sg_gen/diorite_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 31
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:diorite",
+   "product": "minecraft:diorite",
+   "kind": "block",
+   "source": "block:diorite:up"
+  },
+  "catalog": {
+   "fn": "Diorite",
+   "command": "setblock ~~1~ stone 3",
+   "name": "Diorite",
+   "block": "minecraft:diorite",
+   "item": "minecraft:diorite",
+   "kind": "full",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "andesite",
+  "name": "Andesite",
+  "lang": "Andesite Generator",
+  "rarity": "common",
+  "block": "minecraft:andesite",
+  "product": "minecraft:andesite",
+  "hardness": 1.5,
+  "price": 162,
+  "valuePerBreak": 0.27,
+  "rung": 20,
+  "legacy": false,
+  "usg": "skygenhub:generator_andesitev4",
+  "drop": {
+   "block": "minecraft:andesite",
+   "item": "minecraft:andesite",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.27,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "requiredTool": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_andesite",
+   "seconds": 1.5,
+   "tags": [
+    "tag:minecraft:is_pickaxe_item_destructible"
+   ],
+   "upTex": "sg_gen_andesite_top",
+   "upPath": "textures/blocks/sg_gen/andesite_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 29
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:andesite",
+   "product": "minecraft:andesite",
+   "kind": "block",
+   "source": "block:andesite:up"
+  },
+  "catalog": {
+   "fn": "Andesite",
+   "command": "setblock ~~1~ stone 5",
+   "name": "Andesite",
+   "block": "minecraft:andesite",
+   "item": "minecraft:andesite",
+   "kind": "full",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "spruce_wood",
+  "name": "Spruce Wood",
+  "lang": "Spruce Wood Generator",
+  "rarity": "common",
+  "block": "minecraft:spruce_wood",
+  "product": "minecraft:spruce_wood",
+  "hardness": 2,
+  "price": 168,
+  "valuePerBreak": 0.28,
+  "rung": 21,
+  "legacy": false,
+  "usg": "skygenhub:generator_sprucewoodv4",
+  "drop": {
+   "block": "minecraft:spruce_wood",
+   "item": "minecraft:spruce_wood",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.28,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_spruce_wood",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_spruce_wood_top",
+   "upPath": "textures/blocks/sg_gen/spruce_wood_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 29
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:spruce_wood",
+   "product": "minecraft:spruce_wood",
+   "kind": "block",
+   "source": "block:spruce_wood:up"
+  },
+  "catalog": {
+   "fn": "SpruceWood",
+   "command": "setblock ~~1~ wood 1",
+   "name": "Spruce Wood",
+   "block": "minecraft:spruce_wood",
+   "item": "minecraft:spruce_wood",
+   "kind": "full",
+   "proposal": null,
+   "notes": "legacy wood 1 = spruce bark block (see OakWood note); alt minecraft:spruce_log."
+  }
+ },
+ {
+  "id": "birch_wood",
+  "name": "Birch Wood",
+  "lang": "Birch Wood Generator",
+  "rarity": "common",
+  "block": "minecraft:birch_wood",
+  "product": "minecraft:birch_wood",
+  "hardness": 2,
+  "price": 175,
+  "valuePerBreak": 0.29,
+  "rung": 22,
+  "legacy": false,
+  "usg": "skygenhub:generator_birchwoodv4",
+  "drop": {
+   "block": "minecraft:birch_wood",
+   "item": "minecraft:birch_wood",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.29,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_birch_wood",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_birch_wood_top",
+   "upPath": "textures/blocks/sg_gen/birch_wood_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 33
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:birch_wood",
+   "product": "minecraft:birch_wood",
+   "kind": "block",
+   "source": "block:birch_wood:up"
+  },
+  "catalog": {
+   "fn": "BirchWood",
+   "command": "setblock ~~1~ wood 2",
+   "name": "Birch Wood",
+   "block": "minecraft:birch_wood",
+   "item": "minecraft:birch_wood",
+   "kind": "full",
+   "proposal": null,
+   "notes": "Legacy \"wood\" is Bedrock's 6-sided bark block = modern minecraft:birch_wood (\"Birch Wood\"). The Java-1.12 list this pack copied called the LOG \"Birch Wood\"; alt minecraft:birch_log."
+  }
+ },
+ {
+  "id": "spruce_leaves",
+  "name": "Spruce Leaves",
+  "lang": "Spruce Leaves Generator",
+  "rarity": "common",
+  "block": "minecraft:spruce_leaves",
+  "product": "minecraft:spruce_leaves",
+  "hardness": 0.2,
+  "price": 181,
+  "valuePerBreak": 0.3,
+  "rung": 23,
+  "legacy": false,
+  "usg": "skygenhub:generator_spruceleavesv4",
+  "drop": {
+   "block": "minecraft:spruce_leaves",
+   "item": "minecraft:spruce_leaves",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.3,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "requiredTool": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_spruce_leaves",
+   "seconds": 0.2,
+   "tags": [
+    "tag:minecraft:is_shears_item_destructible"
+   ],
+   "upTex": "sg_gen_spruce_leaves_top",
+   "upPath": "textures/blocks/sg_gen/spruce_leaves_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 20
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:spruce_leaves",
+   "product": "minecraft:spruce_leaves",
+   "kind": "sprite",
+   "source": "block:spruce_leaves:up"
+  },
+  "catalog": {
+   "fn": "SpruceLeaves",
+   "command": "setblock ~~1~ leaves 1",
+   "name": "Spruce Leaves",
+   "block": "minecraft:spruce_leaves",
+   "item": "minecraft:spruce_leaves",
+   "kind": "full",
+   "proposal": null,
+   "notes": "legacy leaves 1."
+  }
+ },
+ {
+  "id": "birch_leaves",
+  "name": "Birch Leaves",
+  "lang": "Birch Leaves Generator",
+  "rarity": "common",
+  "block": "minecraft:birch_leaves",
+  "product": "minecraft:birch_leaves",
+  "hardness": 0.2,
+  "price": 188,
+  "valuePerBreak": 0.31,
+  "rung": 24,
+  "legacy": false,
+  "usg": "skygenhub:generator_birchleavesv4",
+  "drop": {
+   "block": "minecraft:birch_leaves",
+   "item": "minecraft:birch_leaves",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.31,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "requiredTool": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_birch_leaves",
+   "seconds": 0.2,
+   "tags": [
+    "tag:minecraft:is_shears_item_destructible"
+   ],
+   "upTex": "sg_gen_birch_leaves_top",
+   "upPath": "textures/blocks/sg_gen/birch_leaves_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 18
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:birch_leaves",
+   "product": "minecraft:birch_leaves",
+   "kind": "sprite",
+   "source": "block:birch_leaves:up"
+  },
+  "catalog": {
+   "fn": "BirchLeaves",
+   "command": "setblock ~~1~ leaves 2",
+   "name": "Birch Leaves",
+   "block": "minecraft:birch_leaves",
+   "item": "minecraft:birch_leaves",
+   "kind": "full",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "oak_planks",
+  "name": "Oak Planks",
+  "lang": "Oak Planks Generator",
+  "rarity": "common",
+  "block": "minecraft:oak_planks",
+  "product": "minecraft:oak_planks",
+  "hardness": 2,
+  "price": 194,
+  "valuePerBreak": 0.32,
+  "rung": 25,
+  "legacy": false,
+  "usg": "skygenhub:generator_oakwoodplankv4",
+  "drop": {
+   "block": "minecraft:oak_planks",
+   "item": "minecraft:oak_planks",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.32,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_oak_planks",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_oak_planks_top",
+   "upPath": "textures/blocks/sg_gen/oak_planks_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 33
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:oak_planks",
+   "product": "minecraft:oak_planks",
+   "kind": "block",
+   "source": "block:oak_planks:up"
+  },
+  "catalog": {
+   "fn": "OakWoodPlank",
+   "command": "setblock ~~1~ planks",
+   "name": "Oak Planks",
+   "block": "minecraft:oak_planks",
+   "item": "minecraft:oak_planks",
+   "kind": "full",
+   "proposal": null,
+   "notes": "legacy planks 0."
+  }
+ },
+ {
+  "id": "spruce_planks",
+  "name": "Spruce Planks",
+  "lang": "Spruce Planks Generator",
+  "rarity": "common",
+  "block": "minecraft:spruce_planks",
+  "product": "minecraft:spruce_planks",
+  "hardness": 2,
+  "price": 201,
+  "valuePerBreak": 0.33,
+  "rung": 26,
+  "legacy": false,
+  "usg": "skygenhub:generator_sprucewoodplankv4",
+  "drop": {
+   "block": "minecraft:spruce_planks",
+   "item": "minecraft:spruce_planks",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.33,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_spruce_planks",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_spruce_planks_top",
+   "upPath": "textures/blocks/sg_gen/spruce_planks_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 34
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:spruce_planks",
+   "product": "minecraft:spruce_planks",
+   "kind": "block",
+   "source": "block:spruce_planks:up"
+  },
+  "catalog": {
+   "fn": "SpruceWoodPlank",
+   "command": "setblock ~~1~ planks 1",
+   "name": "Spruce Planks",
+   "block": "minecraft:spruce_planks",
+   "item": "minecraft:spruce_planks",
+   "kind": "full",
+   "proposal": null,
+   "notes": "legacy planks 1."
+  }
+ },
+ {
+  "id": "birch_planks",
+  "name": "Birch Planks",
+  "lang": "Birch Planks Generator",
+  "rarity": "common",
+  "block": "minecraft:birch_planks",
+  "product": "minecraft:birch_planks",
+  "hardness": 2,
+  "price": 208,
+  "valuePerBreak": 0.34,
+  "rung": 27,
+  "legacy": false,
+  "usg": "skygenhub:generator_birchwoodplankv4",
+  "drop": {
+   "block": "minecraft:birch_planks",
+   "item": "minecraft:birch_planks",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.34,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_birch_planks",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_birch_planks_top",
+   "upPath": "textures/blocks/sg_gen/birch_planks_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 33
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:birch_planks",
+   "product": "minecraft:birch_planks",
+   "kind": "block",
+   "source": "block:birch_planks:up"
+  },
+  "catalog": {
+   "fn": "BirchWoodPlank",
+   "command": "setblock ~~1~ planks 2",
+   "name": "Birch Planks",
+   "block": "minecraft:birch_planks",
+   "item": "minecraft:birch_planks",
+   "kind": "full",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "reeds",
+  "name": "Sugar Cane",
+  "lang": "Sugar Cane Generator",
+  "rarity": "common",
+  "block": "minecraft:reeds",
+  "product": "minecraft:sugar_cane",
+  "hardness": 0,
+  "price": 214,
+  "valuePerBreak": 0.35,
+  "rung": 28,
+  "legacy": false,
+  "usg": "skygenhub:generator_sugarcanesv4",
+  "drop": {
+   "block": "minecraft:reeds",
+   "item": "minecraft:sugar_cane",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.35,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_reeds",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_reeds_top",
+   "upPath": "textures/blocks/sg_gen/reeds_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 21
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:reeds",
+   "product": "minecraft:sugar_cane",
+   "kind": "sprite",
+   "source": "item:reeds"
+  },
+  "catalog": {
+   "fn": "SugarCanes",
+   "command": "setblock ~~1~ reeds",
+   "name": "Sugar Cane",
+   "block": "minecraft:reeds",
+   "item": "minecraft:sugar_cane",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "Bedrock block id is still minecraft:reeds; the sugar_cane item places it."
+  }
+ },
+ {
+  "id": "cactus",
+  "name": "Cactus",
+  "lang": "Cactus Generator",
+  "rarity": "common",
+  "block": "minecraft:cactus",
+  "product": "minecraft:cactus",
+  "hardness": 0.4,
+  "price": 221,
+  "valuePerBreak": 0.36,
+  "rung": 29,
+  "legacy": false,
+  "usg": "skygenhub:generator_cactusv4",
+  "drop": {
+   "block": "minecraft:cactus",
+   "item": "minecraft:cactus",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.36,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_cactus",
+   "seconds": 0.4,
+   "tags": [],
+   "upTex": "sg_gen_cactus_top",
+   "upPath": "textures/blocks/sg_gen/cactus_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 35
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:cactus",
+   "product": "minecraft:cactus",
+   "kind": "block",
+   "source": "face:north"
+  },
+  "catalog": {
+   "fn": "Cactus",
+   "command": "setblock ~~1~ cactus",
+   "name": "Cactus",
+   "block": "minecraft:cactus",
+   "item": "minecraft:cactus",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "Pops off if a block is beside it; needs sand to be placed by a player."
+  }
+ },
+ {
+  "id": "wheat",
+  "name": "Wheat Crops",
+  "lang": "Wheat Crops Generator",
+  "rarity": "common",
+  "block": "minecraft:wheat",
+  "product": "minecraft:wheat_seeds",
+  "hardness": 0,
+  "price": 227,
+  "valuePerBreak": 0.37,
+  "rung": 30,
+  "legacy": false,
+  "usg": "skygenhub:generator_wheatcropsv4",
+  "drop": {
+   "block": "minecraft:wheat",
+   "item": "minecraft:wheat_seeds",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.37,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_wheat",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_wheat_top",
+   "upPath": "textures/blocks/sg_gen/wheat_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 21
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:wheat",
+   "product": "minecraft:wheat_seeds",
+   "kind": "sprite",
+   "source": "item:wheat"
+  },
+  "catalog": {
+   "fn": "WheatCrops",
+   "command": "setblock ~~1~ wheat",
+   "name": "Wheat Crops",
+   "block": "minecraft:wheat",
+   "item": "minecraft:wheat_seeds",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "crop block (lang \"Crops\") has no item; wheat_seeds plants it. Produce alternative: minecraft:wheat."
+  }
+ },
+ {
+  "id": "carrots",
+  "name": "Carrots",
+  "lang": "Carrots Generator",
+  "rarity": "common",
+  "block": "minecraft:carrots",
+  "product": "minecraft:carrot",
+  "hardness": 0,
+  "price": 234,
+  "valuePerBreak": 0.38,
+  "rung": 31,
+  "legacy": false,
+  "usg": "skygenhub:generator_carrotsv4",
+  "drop": {
+   "block": "minecraft:carrots",
+   "item": "minecraft:carrot",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.38,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_carrots",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_carrots_top",
+   "upPath": "textures/blocks/sg_gen/carrots_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 24
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:carrots",
+   "product": "minecraft:carrot",
+   "kind": "sprite",
+   "source": "item:carrot"
+  },
+  "catalog": {
+   "fn": "Carrots",
+   "command": "setblock ~~1~ carrots",
+   "name": "Carrots",
+   "block": "minecraft:carrots",
+   "item": "minecraft:carrot",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "Crop block; placer item (and produce) is minecraft:carrot."
+  }
+ },
+ {
+  "id": "potatoes",
+  "name": "Potatoes",
+  "lang": "Potatoes Generator",
+  "rarity": "common",
+  "block": "minecraft:potatoes",
+  "product": "minecraft:potato",
+  "hardness": 0,
+  "price": 241,
+  "valuePerBreak": 0.39,
+  "rung": 32,
+  "legacy": false,
+  "usg": "skygenhub:generator_potatoesv4",
+  "drop": {
+   "block": "minecraft:potatoes",
+   "item": "minecraft:potato",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.39,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_potatoes",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_potatoes_top",
+   "upPath": "textures/blocks/sg_gen/potatoes_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 24
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:potatoes",
+   "product": "minecraft:potato",
+   "kind": "sprite",
+   "source": "item:potato"
+  },
+  "catalog": {
+   "fn": "Potatoes",
+   "command": "setblock ~~1~ potatoes",
+   "name": "Potatoes",
+   "block": "minecraft:potatoes",
+   "item": "minecraft:potato",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "crop block has no item; the potato item plants it."
+  }
+ },
+ {
+  "id": "dead_shrub",
+  "name": "Dead Shrub",
+  "lang": "Dead Shrub Generator",
+  "rarity": "common",
+  "block": "minecraft:deadbush",
+  "product": "minecraft:deadbush",
+  "productAmount": 2,
+  "hardness": 0,
+  "price": 248,
+  "valuePerBreak": 0.4,
+  "rung": 33,
+  "legacy": false,
+  "usg": "skygenhub:generator_deadshrubv4",
+  "drop": {
+   "block": "minecraft:deadbush",
+   "item": "minecraft:deadbush",
+   "min": 2,
+   "max": 2
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.2,
+  "sameItemGens": [
+   "deadbush"
+  ],
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "requiredTool": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_dead_shrub",
+   "seconds": 0,
+   "tags": [
+    "tag:minecraft:is_shears_item_destructible"
+   ],
+   "upTex": "sg_gen_dead_shrub_top",
+   "upPath": "textures/blocks/sg_gen/dead_shrub_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 18
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:deadbush",
+   "product": "minecraft:deadbush",
+   "kind": "sprite",
+   "source": "terrain:deadbush|kind:sprite|scale:11"
+  },
+  "catalog": {
+   "fn": "DeadShrub",
+   "command": "setblock ~~1~ deadbush",
+   "name": "Dead Bush",
+   "block": "minecraft:deadbush",
+   "item": "minecraft:deadbush",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "DUPLICATE: identical command to DeadBush (setblock deadbush), so both gens make the same product. (Legacy tallgrass data 0 \"Shrub\" was not used.)"
+  }
+ },
+ {
+  "id": "beetroot",
+  "name": "Beetroot",
+  "lang": "Beetroot Generator",
+  "rarity": "common",
+  "block": "minecraft:beetroot",
+  "product": "minecraft:beetroot_seeds",
+  "hardness": 0,
+  "price": 254,
+  "valuePerBreak": 0.41,
+  "rung": 34,
+  "legacy": false,
+  "usg": "skygenhub:generator_beetrootblockv4",
+  "drop": {
+   "block": "minecraft:beetroot",
+   "item": "minecraft:beetroot_seeds",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.41,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_beetroot",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_beetroot_top",
+   "upPath": "textures/blocks/sg_gen/beetroot_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 21
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:beetroot",
+   "product": "minecraft:beetroot_seeds",
+   "kind": "sprite",
+   "source": "item:beetroot"
+  },
+  "catalog": {
+   "fn": "BeetrootBlock",
+   "command": "setblock ~~1~ beetroot",
+   "name": "Beetroot",
+   "block": "minecraft:beetroot",
+   "item": "minecraft:beetroot_seeds",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "Crop block; placer item is minecraft:beetroot_seeds (an age-0 crop drops only seeds). Produce alternative: minecraft:beetroot."
+  }
+ },
+ {
+  "id": "pumpkin_stem",
+  "name": "Pumpkin Stem",
+  "lang": "Pumpkin Stem Generator",
+  "rarity": "common",
+  "block": "minecraft:pumpkin_stem",
+  "product": "minecraft:pumpkin_seeds",
+  "hardness": 0,
+  "price": 261,
+  "valuePerBreak": 0.42,
+  "rung": 35,
+  "legacy": false,
+  "usg": "skygenhub:generator_pumpkinstemv4",
+  "drop": {
+   "block": "minecraft:pumpkin_stem",
+   "item": "minecraft:pumpkin_seeds",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.42,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_pumpkin_stem",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_pumpkin_stem_top",
+   "upPath": "textures/blocks/sg_gen/pumpkin_stem_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 17
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:pumpkin_stem",
+   "product": "minecraft:pumpkin_seeds",
+   "kind": "sprite",
+   "source": "item:seeds_pumpkin"
+  },
+  "catalog": {
+   "fn": "PumpkinStem",
+   "command": "setblock ~~1~ pumpkin_stem",
+   "name": "Pumpkin Stem",
+   "block": "minecraft:pumpkin_stem",
+   "item": "minecraft:pumpkin_seeds",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "stem block has no item; pumpkin_seeds is the item that plants it."
+  }
+ },
+ {
+  "id": "melon_stem",
+  "name": "Melon Stem",
+  "lang": "Melon Stem Generator",
+  "rarity": "common",
+  "block": "minecraft:melon_stem",
+  "product": "minecraft:melon_seeds",
+  "hardness": 0,
+  "price": 268,
+  "valuePerBreak": 0.43,
+  "rung": 36,
+  "legacy": false,
+  "usg": "skygenhub:generator_melonstemv4",
+  "drop": {
+   "block": "minecraft:melon_stem",
+   "item": "minecraft:melon_seeds",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.43,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_melon_stem",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_melon_stem_top",
+   "upPath": "textures/blocks/sg_gen/melon_stem_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 17
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:melon_stem",
+   "product": "minecraft:melon_seeds",
+   "kind": "sprite",
+   "source": "item:seeds_melon"
+  },
+  "catalog": {
+   "fn": "MelonStem",
+   "command": "setblock ~~1~ melon_stem",
+   "name": "Melon Stem",
+   "block": "minecraft:melon_stem",
+   "item": "minecraft:melon_seeds",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "stem block has no item; melon_seeds is the item that plants it."
+  }
+ },
+ {
+  "id": "cocoa",
+  "name": "Cocoa",
+  "lang": "Cocoa Generator",
+  "rarity": "common",
+  "block": "minecraft:cocoa",
+  "product": "minecraft:cocoa_beans",
+  "hardness": 0.2,
+  "price": 275,
+  "valuePerBreak": 0.44,
+  "rung": 37,
+  "legacy": false,
+  "usg": "skygenhub:generator_cocoav4",
+  "drop": {
+   "block": "minecraft:cocoa",
+   "item": "minecraft:cocoa_beans",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.44,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_cocoa",
+   "seconds": 0.2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_cocoa_top",
+   "upPath": "textures/blocks/sg_gen/cocoa_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 18
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:cocoa",
+   "product": "minecraft:cocoa_beans",
+   "kind": "sprite",
+   "source": "item:dye_powder#3"
+  },
+  "catalog": {
+   "fn": "Cocoa",
+   "command": "setblock ~~1~ cocoa",
+   "name": "Cocoa",
+   "block": "minecraft:cocoa",
+   "item": "minecraft:cocoa_beans",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "Crop block; placer item is minecraft:cocoa_beans. Needs a jungle log beside it, so a setblock on top of a gen pops off and drops beans."
+  }
+ },
+ {
+  "id": "clay",
+  "name": "Clay",
+  "lang": "Clay Generator",
+  "rarity": "common",
+  "block": "minecraft:clay",
+  "product": "minecraft:clay",
+  "hardness": 0.6,
+  "price": 282,
+  "valuePerBreak": 0.45,
+  "rung": 38,
+  "legacy": false,
+  "usg": "skygenhub:generator_clayv4",
+  "drop": {
+   "block": "minecraft:clay",
+   "item": "minecraft:clay",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.45,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "shovel",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_clay",
+   "seconds": 0.6,
+   "tags": [
+    "tag:minecraft:is_shovel_item_destructible"
+   ],
+   "upTex": "sg_gen_clay_top",
+   "upPath": "textures/blocks/sg_gen/clay_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 29
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:clay",
+   "product": "minecraft:clay",
+   "kind": "block",
+   "source": "block:clay:up"
+  },
+  "catalog": {
+   "fn": "Clay",
+   "command": "setblock ~~1~ clay",
+   "name": "Clay",
+   "block": "minecraft:clay",
+   "item": "minecraft:clay",
+   "kind": "full",
+   "proposal": null,
+   "notes": "Clay BLOCK; breaking it drops 4 clay_ball."
+  }
+ },
+ {
+  "id": "blue_orchid",
+  "name": "Blue Orchid",
+  "lang": "Blue Orchid Generator",
+  "rarity": "common",
+  "block": "minecraft:blue_orchid",
+  "product": "minecraft:blue_orchid",
+  "hardness": 0,
+  "price": 289,
+  "valuePerBreak": 0.46,
+  "rung": 39,
+  "legacy": false,
+  "usg": "skygenhub:generator_blueorchidv4",
+  "drop": {
+   "block": "minecraft:blue_orchid",
+   "item": "minecraft:blue_orchid",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.46,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_blue_orchid",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_blue_orchid_top",
+   "upPath": "textures/blocks/sg_gen/blue_orchid_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 22
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:blue_orchid",
+   "product": "minecraft:blue_orchid",
+   "kind": "sprite",
+   "source": "block:blue_orchid:up"
+  },
+  "catalog": {
+   "fn": "BlueOrchid",
+   "command": "setblock ~~1~ red_flower 1",
+   "name": "Blue Orchid",
+   "block": "minecraft:blue_orchid",
+   "item": "minecraft:blue_orchid",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "allium",
+  "name": "Allium",
+  "lang": "Allium Generator",
+  "rarity": "common",
+  "block": "minecraft:allium",
+  "product": "minecraft:allium",
+  "hardness": 0,
+  "price": 295,
+  "valuePerBreak": 0.47,
+  "rung": 40,
+  "legacy": false,
+  "usg": "skygenhub:generator_alliumv4",
+  "drop": {
+   "block": "minecraft:allium",
+   "item": "minecraft:allium",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.47,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_allium",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_allium_top",
+   "upPath": "textures/blocks/sg_gen/allium_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 23
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:allium",
+   "product": "minecraft:allium",
+   "kind": "sprite",
+   "source": "block:allium:up"
+  },
+  "catalog": {
+   "fn": "Allium",
+   "command": "setblock ~~1~ red_flower 2",
+   "name": "Allium",
+   "block": "minecraft:allium",
+   "item": "minecraft:allium",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "azure_bluet",
+  "name": "Azure Bluet",
+  "lang": "Azure Bluet Generator",
+  "rarity": "common",
+  "block": "minecraft:azure_bluet",
+  "product": "minecraft:azure_bluet",
+  "hardness": 0,
+  "price": 302,
+  "valuePerBreak": 0.48,
+  "rung": 41,
+  "legacy": false,
+  "usg": "skygenhub:generator_azurebluetv4",
+  "drop": {
+   "block": "minecraft:azure_bluet",
+   "item": "minecraft:azure_bluet",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.48,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_azure_bluet",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_azure_bluet_top",
+   "upPath": "textures/blocks/sg_gen/azure_bluet_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 20
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:azure_bluet",
+   "product": "minecraft:azure_bluet",
+   "kind": "sprite",
+   "source": "block:azure_bluet:up"
+  },
+  "catalog": {
+   "fn": "AzureBluet",
+   "command": "setblock ~~1~ red_flower 3",
+   "name": "Azure Bluet",
+   "block": "minecraft:azure_bluet",
+   "item": "minecraft:azure_bluet",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "red_tulip",
+  "name": "Red Tulip",
+  "lang": "Red Tulip Generator",
+  "rarity": "common",
+  "block": "minecraft:red_tulip",
+  "product": "minecraft:red_tulip",
+  "hardness": 0,
+  "price": 309,
+  "valuePerBreak": 0.49,
+  "rung": 42,
+  "legacy": false,
+  "usg": "skygenhub:generator_redtulipv4",
+  "drop": {
+   "block": "minecraft:red_tulip",
+   "item": "minecraft:red_tulip",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.49,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_red_tulip",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_red_tulip_top",
+   "upPath": "textures/blocks/sg_gen/red_tulip_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 22
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:red_tulip",
+   "product": "minecraft:red_tulip",
+   "kind": "sprite",
+   "source": "block:red_tulip:up"
+  },
+  "catalog": {
+   "fn": "RedTulip",
+   "command": "setblock ~~1~ red_flower 4",
+   "name": "Red Tulip",
+   "block": "minecraft:red_tulip",
+   "item": "minecraft:red_tulip",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "legacy red_flower 4."
+  }
+ },
+ {
+  "id": "orange_tulip",
+  "name": "Orange Tulip",
+  "lang": "Orange Tulip Generator",
+  "rarity": "common",
+  "block": "minecraft:orange_tulip",
+  "product": "minecraft:orange_tulip",
+  "hardness": 0,
+  "price": 316,
+  "valuePerBreak": 0.5,
+  "rung": 43,
+  "legacy": false,
+  "usg": "skygenhub:generator_orangetulipv4",
+  "drop": {
+   "block": "minecraft:orange_tulip",
+   "item": "minecraft:orange_tulip",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.5,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_orange_tulip",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_orange_tulip_top",
+   "upPath": "textures/blocks/sg_gen/orange_tulip_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 22
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:orange_tulip",
+   "product": "minecraft:orange_tulip",
+   "kind": "sprite",
+   "source": "block:orange_tulip:up"
+  },
+  "catalog": {
+   "fn": "OrangeTulip",
+   "command": "setblock ~~1~ red_flower 5",
+   "name": "Orange Tulip",
+   "block": "minecraft:orange_tulip",
+   "item": "minecraft:orange_tulip",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "legacy red_flower 5."
+  }
+ },
+ {
+  "id": "white_tulip",
+  "name": "White Tulip",
+  "lang": "White Tulip Generator",
+  "rarity": "common",
+  "block": "minecraft:white_tulip",
+  "product": "minecraft:white_tulip",
+  "hardness": 0,
+  "price": 323,
+  "valuePerBreak": 0.51,
+  "rung": 44,
+  "legacy": false,
+  "usg": "skygenhub:generator_whitetulipv4",
+  "drop": {
+   "block": "minecraft:white_tulip",
+   "item": "minecraft:white_tulip",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.51,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_white_tulip",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_white_tulip_top",
+   "upPath": "textures/blocks/sg_gen/white_tulip_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 22
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:white_tulip",
+   "product": "minecraft:white_tulip",
+   "kind": "sprite",
+   "source": "block:white_tulip:up"
+  },
+  "catalog": {
+   "fn": "WhiteTulip",
+   "command": "setblock ~~1~ red_flower 6",
+   "name": "White Tulip",
+   "block": "minecraft:white_tulip",
+   "item": "minecraft:white_tulip",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "legacy red_flower 6."
+  }
+ },
+ {
+  "id": "pink_tulip",
+  "name": "Pink Tulip",
+  "lang": "Pink Tulip Generator",
+  "rarity": "common",
+  "block": "minecraft:pink_tulip",
+  "product": "minecraft:pink_tulip",
+  "hardness": 0,
+  "price": 330,
+  "valuePerBreak": 0.52,
+  "rung": 45,
+  "legacy": false,
+  "usg": "skygenhub:generator_pinktulipv4",
+  "drop": {
+   "block": "minecraft:pink_tulip",
+   "item": "minecraft:pink_tulip",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.52,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_pink_tulip",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_pink_tulip_top",
+   "upPath": "textures/blocks/sg_gen/pink_tulip_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 22
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:pink_tulip",
+   "product": "minecraft:pink_tulip",
+   "kind": "sprite",
+   "source": "block:pink_tulip:up"
+  },
+  "catalog": {
+   "fn": "PinkTulip",
+   "command": "setblock ~~1~ red_flower 7",
+   "name": "Pink Tulip",
+   "block": "minecraft:pink_tulip",
+   "item": "minecraft:pink_tulip",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "legacy red_flower 7."
+  }
+ },
+ {
+  "id": "oxeye_daisy",
+  "name": "Oxeye Daisy",
+  "lang": "Oxeye Daisy Generator",
+  "rarity": "common",
+  "block": "minecraft:oxeye_daisy",
+  "product": "minecraft:oxeye_daisy",
+  "hardness": 0,
+  "price": 337,
+  "valuePerBreak": 0.54,
+  "rung": 46,
+  "legacy": false,
+  "usg": "skygenhub:generator_oxeyedaisyv4",
+  "drop": {
+   "block": "minecraft:oxeye_daisy",
+   "item": "minecraft:oxeye_daisy",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.54,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_oxeye_daisy",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_oxeye_daisy_top",
+   "upPath": "textures/blocks/sg_gen/oxeye_daisy_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 24
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:oxeye_daisy",
+   "product": "minecraft:oxeye_daisy",
+   "kind": "sprite",
+   "source": "block:oxeye_daisy:up"
+  },
+  "catalog": {
+   "fn": "OxeyeDaisy",
+   "command": "setblock ~~1~ red_flower 8",
+   "name": "Oxeye Daisy",
+   "block": "minecraft:oxeye_daisy",
+   "item": "minecraft:oxeye_daisy",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "legacy red_flower 8."
+  }
+ },
+ {
+  "id": "tall_grass",
+  "name": "Tall Grass",
+  "lang": "Tall Grass Generator",
+  "rarity": "common",
+  "block": "minecraft:tall_grass",
+  "product": "minecraft:tall_grass",
+  "hardness": 0,
+  "price": 351,
+  "valuePerBreak": 0.55,
+  "rung": 47,
+  "legacy": false,
+  "usg": "skygenhub:generator_doubletallgrassv4",
+  "drop": {
+   "block": "minecraft:tall_grass",
+   "item": "minecraft:tall_grass",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.55,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "requiredTool": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_tall_grass",
+   "seconds": 0,
+   "tags": [
+    "tag:minecraft:is_shears_item_destructible"
+   ],
+   "upTex": "sg_gen_tall_grass_top",
+   "upPath": "textures/blocks/sg_gen/tall_grass_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 19
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:tall_grass",
+   "product": "minecraft:tall_grass",
+   "kind": "sprite",
+   "source": "terrain:double_plant_carried#2|kind:sprite"
+  },
+  "catalog": {
+   "fn": "DoubleTallgrass",
+   "command": "setblock ~~1~ double_plant 2",
+   "name": "Tall Grass",
+   "block": "minecraft:tall_grass",
+   "item": "minecraft:tall_grass",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "Legacy double_plant data 2 = two-block tall grass = modern minecraft:tall_grass (the one-block plant is short_grass)."
+  }
+ },
+ {
+  "id": "large_fern",
+  "name": "Large Fern",
+  "lang": "Large Fern Generator",
+  "rarity": "common",
+  "block": "minecraft:large_fern",
+  "product": "minecraft:large_fern",
+  "hardness": 0,
+  "price": 358,
+  "valuePerBreak": 0.57,
+  "rung": 48,
+  "legacy": false,
+  "usg": "skygenhub:generator_largefernv4",
+  "drop": {
+   "block": "minecraft:large_fern",
+   "item": "minecraft:large_fern",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.57,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "requiredTool": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_large_fern",
+   "seconds": 0,
+   "tags": [
+    "tag:minecraft:is_shears_item_destructible"
+   ],
+   "upTex": "sg_gen_large_fern_top",
+   "upPath": "textures/blocks/sg_gen/large_fern_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 18
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:large_fern",
+   "product": "minecraft:large_fern",
+   "kind": "sprite",
+   "source": "terrain:double_plant_carried#3|kind:sprite"
+  },
+  "catalog": {
+   "fn": "LargeFern",
+   "command": "setblock ~~1~ double_plant 3",
+   "name": "Large Fern",
+   "block": "minecraft:large_fern",
+   "item": "minecraft:large_fern",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "Two blocks tall."
+  }
+ },
+ {
+  "id": "sunflower",
+  "name": "Sunflower",
+  "lang": "Sunflower Generator",
+  "rarity": "common",
+  "block": "minecraft:sunflower",
+  "product": "minecraft:sunflower",
+  "hardness": 0,
+  "price": 371,
+  "valuePerBreak": 0.58,
+  "rung": 49,
+  "legacy": false,
+  "usg": "skygenhub:generator_sunflowerv4",
+  "drop": {
+   "block": "minecraft:sunflower",
+   "item": "minecraft:sunflower",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.58,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_sunflower",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_sunflower_top",
+   "upPath": "textures/blocks/sg_gen/sunflower_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 20
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:sunflower",
+   "product": "minecraft:sunflower",
+   "kind": "sprite",
+   "source": "terrain:double_plant_carried#0|kind:sprite"
+  },
+  "catalog": {
+   "fn": "Sunflower",
+   "command": "setblock ~~1~ double_plant",
+   "name": "Sunflower",
+   "block": "minecraft:sunflower",
+   "item": "minecraft:sunflower",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "legacy double_plant 0 (two blocks tall)."
+  }
+ },
+ {
+  "id": "lilac",
+  "name": "Lilac",
+  "lang": "Lilac Generator",
+  "rarity": "common",
+  "block": "minecraft:lilac",
+  "product": "minecraft:lilac",
+  "hardness": 0,
+  "price": 379,
+  "valuePerBreak": 0.59,
+  "rung": 50,
+  "legacy": false,
+  "usg": "skygenhub:generator_lilacv4",
+  "drop": {
+   "block": "minecraft:lilac",
+   "item": "minecraft:lilac",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.59,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_lilac",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_lilac_top",
+   "upPath": "textures/blocks/sg_gen/lilac_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 23
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:lilac",
+   "product": "minecraft:lilac",
+   "kind": "sprite",
+   "source": "terrain:double_plant_carried#1|kind:sprite"
+  },
+  "catalog": {
+   "fn": "Lilac",
+   "command": "setblock ~~1~ double_plant 1",
+   "name": "Lilac",
+   "block": "minecraft:lilac",
+   "item": "minecraft:lilac",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "Two blocks tall."
+  }
+ },
+ {
+  "id": "rose_bush",
+  "name": "Rose Bush",
+  "lang": "Rose Bush Generator",
+  "rarity": "common",
+  "block": "minecraft:rose_bush",
+  "product": "minecraft:rose_bush",
+  "hardness": 0,
+  "price": 386,
+  "valuePerBreak": 0.61,
+  "rung": 51,
+  "legacy": false,
+  "usg": "skygenhub:generator_rosebushv4",
+  "drop": {
+   "block": "minecraft:rose_bush",
+   "item": "minecraft:rose_bush",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.61,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_rose_bush",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_rose_bush_top",
+   "upPath": "textures/blocks/sg_gen/rose_bush_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 24
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:rose_bush",
+   "product": "minecraft:rose_bush",
+   "kind": "sprite",
+   "source": "terrain:double_plant_carried#4|kind:sprite"
+  },
+  "catalog": {
+   "fn": "RoseBush",
+   "command": "setblock ~~1~ double_plant 4",
+   "name": "Rose Bush",
+   "block": "minecraft:rose_bush",
+   "item": "minecraft:rose_bush",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "legacy double_plant 4 (two blocks tall)."
+  }
+ },
+ {
+  "id": "peony",
+  "name": "Peony",
+  "lang": "Peony Generator",
+  "rarity": "common",
+  "block": "minecraft:peony",
+  "product": "minecraft:peony",
+  "hardness": 0,
+  "price": 399,
+  "valuePerBreak": 0.62,
+  "rung": 52,
+  "legacy": false,
+  "usg": "skygenhub:generator_peonyv4",
+  "drop": {
+   "block": "minecraft:peony",
+   "item": "minecraft:peony",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.62,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_peony",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_peony_top",
+   "upPath": "textures/blocks/sg_gen/peony_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 24
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:peony",
+   "product": "minecraft:peony",
+   "kind": "sprite",
+   "source": "terrain:double_plant_carried#5|kind:sprite"
+  },
+  "catalog": {
+   "fn": "Peony",
+   "command": "setblock ~~1~ double_plant 5",
+   "name": "Peony",
+   "block": "minecraft:peony",
+   "item": "minecraft:peony",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "legacy double_plant 5 (two blocks tall)."
+  }
+ },
+ {
+  "id": "waterlily",
+  "name": "Lily Pad",
+  "lang": "Lily Pad Generator",
+  "rarity": "common",
+  "block": "minecraft:waterlily",
+  "product": "minecraft:waterlily",
+  "hardness": 0,
+  "price": 407,
+  "valuePerBreak": 0.64,
+  "rung": 53,
+  "legacy": false,
+  "usg": "skygenhub:generator_lilypadv4",
+  "drop": {
+   "block": "minecraft:waterlily",
+   "item": "minecraft:waterlily",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.64,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_waterlily",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_waterlily_top",
+   "upPath": "textures/blocks/sg_gen/waterlily_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 19
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:waterlily",
+   "product": "minecraft:waterlily",
+   "kind": "sprite",
+   "source": "terrain:waterlily_carried|kind:sprite"
+  },
+  "catalog": {
+   "fn": "LilyPad",
+   "command": "setblock ~~1~ waterlily",
+   "name": "Lily Pad",
+   "block": "minecraft:waterlily",
+   "item": "minecraft:waterlily",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "Modern id is still minecraft:waterlily. Only survives on water."
+  }
+ },
+ {
+  "id": "vine",
+  "name": "Vines",
+  "lang": "Vines Generator",
+  "rarity": "common",
+  "block": "minecraft:vine",
+  "product": "minecraft:vine",
+  "hardness": 0.2,
+  "price": 420,
+  "valuePerBreak": 0.66,
+  "rung": 54,
+  "legacy": false,
+  "usg": "skygenhub:generator_vinesv4",
+  "drop": {
+   "block": "minecraft:vine",
+   "item": "minecraft:vine",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.66,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "requiredTool": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_vine",
+   "seconds": 0.2,
+   "tags": [
+    "tag:minecraft:is_shears_item_destructible"
+   ],
+   "upTex": "sg_gen_vine_top",
+   "upPath": "textures/blocks/sg_gen/vine_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 18
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:vine",
+   "product": "minecraft:vine",
+   "kind": "sprite",
+   "source": "terrain:vine_carried|kind:sprite"
+  },
+  "catalog": {
+   "fn": "Vines",
+   "command": "setblock ~~1~ vine",
+   "name": "Vines",
+   "block": "minecraft:vine",
+   "item": "minecraft:vine",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "brown_mushroom",
+  "name": "Brown Mushroom",
+  "lang": "Brown Mushroom Generator",
+  "rarity": "common",
+  "block": "minecraft:brown_mushroom",
+  "product": "minecraft:brown_mushroom",
+  "hardness": 0,
+  "price": 434,
+  "valuePerBreak": 0.67,
+  "rung": 55,
+  "legacy": false,
+  "usg": "skygenhub:generator_brownmushroomv4",
+  "drop": {
+   "block": "minecraft:brown_mushroom",
+   "item": "minecraft:brown_mushroom",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.67,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_brown_mushroom",
+   "seconds": 0,
+   "tags": [],
+   "light": 1,
+   "upTex": "sg_gen_brown_mushroom_top",
+   "upPath": "textures/blocks/sg_gen/brown_mushroom_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 22
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:brown_mushroom",
+   "product": "minecraft:brown_mushroom",
+   "kind": "sprite",
+   "source": "block:brown_mushroom:up"
+  },
+  "catalog": {
+   "fn": "BrownMushroom",
+   "command": "setblock ~~1~ brown_mushroom",
+   "name": "Brown Mushroom",
+   "block": "minecraft:brown_mushroom",
+   "item": "minecraft:brown_mushroom",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "red_mushroom",
+  "name": "Red Mushroom",
+  "lang": "Red Mushroom Generator",
+  "rarity": "common",
+  "block": "minecraft:red_mushroom",
+  "product": "minecraft:red_mushroom",
+  "hardness": 0,
+  "price": 442,
+  "valuePerBreak": 0.69,
+  "rung": 56,
+  "legacy": false,
+  "usg": "skygenhub:generator_redmushroomv4",
+  "drop": {
+   "block": "minecraft:red_mushroom",
+   "item": "minecraft:red_mushroom",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.69,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_red_mushroom",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_red_mushroom_top",
+   "upPath": "textures/blocks/sg_gen/red_mushroom_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 24
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:red_mushroom",
+   "product": "minecraft:red_mushroom",
+   "kind": "sprite",
+   "source": "block:red_mushroom:up"
+  },
+  "catalog": {
+   "fn": "RedMushroom",
+   "command": "setblock ~~1~ red_mushroom",
+   "name": "Red Mushroom",
+   "block": "minecraft:red_mushroom",
+   "item": "minecraft:red_mushroom",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "brown_mushroom_block",
+  "name": "Brown Mushroom Block",
+  "lang": "Brown Mushroom Block Generator",
+  "rarity": "common",
+  "block": "minecraft:brown_mushroom_block",
+  "product": "minecraft:brown_mushroom_block",
+  "hardness": 0.2,
+  "price": 455,
+  "valuePerBreak": 0.71,
+  "rung": 57,
+  "legacy": false,
+  "usg": "skygenhub:generator_brownmushroomblockv4",
+  "drop": {
+   "block": "minecraft:brown_mushroom_block",
+   "item": "minecraft:brown_mushroom_block",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.71,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_brown_mushroom_block",
+   "seconds": 0.2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_brown_mushroom_block_top",
+   "upPath": "textures/blocks/sg_gen/brown_mushroom_block_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 24
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:brown_mushroom_block",
+   "product": "minecraft:brown_mushroom_block",
+   "kind": "block",
+   "source": "terrain:mushroom_brown_top#1|kind:block"
+  },
+  "catalog": {
+   "fn": "BrownMushroomBlock",
+   "command": "setblock ~~1~ brown_mushroom_block",
+   "name": "Brown Mushroom Block",
+   "block": "minecraft:brown_mushroom_block",
+   "item": "minecraft:brown_mushroom_block",
+   "kind": "full",
+   "proposal": null,
+   "notes": "Legacy data 0 places the all-pores variant (lang \"Mushroom\"); the item places the all-cap variant. Breaking it drops 0-2 brown_mushroom without silk touch."
+  }
+ },
+ {
+  "id": "red_mushroom_block",
+  "name": "Red Mushroom Block",
+  "lang": "Red Mushroom Block Generator",
+  "rarity": "common",
+  "block": "minecraft:red_mushroom_block",
+  "product": "minecraft:red_mushroom_block",
+  "hardness": 0.2,
+  "price": 469,
+  "valuePerBreak": 0.72,
+  "rung": 58,
+  "legacy": false,
+  "usg": "skygenhub:generator_redmushroomblockv4",
+  "drop": {
+   "block": "minecraft:red_mushroom_block",
+   "item": "minecraft:red_mushroom_block",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.72,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_red_mushroom_block",
+   "seconds": 0.2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_red_mushroom_block_top",
+   "upPath": "textures/blocks/sg_gen/red_mushroom_block_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 25
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:red_mushroom_block",
+   "product": "minecraft:red_mushroom_block",
+   "kind": "block",
+   "source": "terrain:mushroom_red_top#1|kind:block"
+  },
+  "catalog": {
+   "fn": "RedMushroomBlock",
+   "command": "setblock ~~1~ red_mushroom_block",
+   "name": "Red Mushroom Block",
+   "block": "minecraft:red_mushroom_block",
+   "item": "minecraft:red_mushroom_block",
+   "kind": "full",
+   "proposal": null,
+   "notes": "setblock with legacy data 0 shows pores on every face; the item places the all-cap variant."
+  }
+ },
+ {
+  "id": "pumpkin",
+  "name": "Pumpkin",
+  "lang": "Pumpkin Generator",
+  "rarity": "common",
+  "block": "minecraft:pumpkin",
+  "product": "minecraft:pumpkin",
+  "hardness": 1,
+  "price": 477,
+  "valuePerBreak": 0.74,
+  "rung": 59,
+  "legacy": false,
+  "usg": "skygenhub:generator_pumpkinv4",
+  "drop": {
+   "block": "minecraft:pumpkin",
+   "item": "minecraft:pumpkin",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.74,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_pumpkin",
+   "seconds": 1,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_pumpkin_top",
+   "upPath": "textures/blocks/sg_gen/pumpkin_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 28
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:pumpkin",
+   "product": "minecraft:pumpkin",
+   "kind": "block",
+   "source": "face:north"
+  },
+  "catalog": {
+   "fn": "Pumpkin",
+   "command": "setblock ~~1~ pumpkin",
+   "name": "Pumpkin",
+   "block": "minecraft:pumpkin",
+   "item": "minecraft:pumpkin",
+   "kind": "full",
+   "proposal": null,
+   "notes": "uncarved pumpkin."
+  }
+ },
+ {
+  "id": "melon",
+  "name": "Melon",
+  "lang": "Melon Generator",
+  "rarity": "common",
+  "block": "minecraft:melon_block",
+  "product": "minecraft:melon_block",
+  "hardness": 1,
+  "price": 491,
+  "valuePerBreak": 0.76,
+  "rung": 60,
+  "legacy": false,
+  "usg": "skygenhub:generator_melonblockv4",
+  "drop": {
+   "block": "minecraft:melon_block",
+   "item": "minecraft:melon_block",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.76,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_melon",
+   "seconds": 1,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_melon_top",
+   "upPath": "textures/blocks/sg_gen/melon_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 26
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:melon_block",
+   "product": "minecraft:melon_block",
+   "kind": "block",
+   "source": "face:north"
+  },
+  "catalog": {
+   "fn": "MelonBlock",
+   "command": "setblock ~~1~ melon_block",
+   "name": "Melon",
+   "block": "minecraft:melon_block",
+   "item": "minecraft:melon_block",
+   "kind": "full",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "snow",
+  "name": "Snow Block",
+  "lang": "Snow Block Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:snow",
+  "product": "minecraft:snow",
+  "hardness": 0.2,
+  "price": 505,
+  "valuePerBreak": 0.78,
+  "rung": 61,
+  "legacy": false,
+  "usg": "skygenhub:generator_snowblockv4",
+  "drop": {
+   "block": "minecraft:snow",
+   "item": "minecraft:snow",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.78,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "shovel",
+   "tier": 1
+  },
+  "requiredTool": {
+   "kind": "shovel",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_snow",
+   "seconds": 0.2,
+   "tags": [
+    "tag:minecraft:is_shovel_item_destructible"
+   ],
+   "upTex": "sg_gen_snow_top",
+   "upPath": "textures/blocks/sg_gen/snow_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 22
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:snow",
+   "product": "minecraft:snow",
+   "kind": "block",
+   "source": "block:snow:up"
+  },
+  "catalog": {
+   "fn": "SnowBlock",
+   "command": "setblock ~~1~ snow",
+   "name": "Snow Block",
+   "block": "minecraft:snow",
+   "item": "minecraft:snow",
+   "kind": "full",
+   "proposal": null,
+   "notes": "Bedrock id minecraft:snow is the full snow block."
+  }
+ },
+ {
+  "id": "snow_layer",
+  "name": "Snow",
+  "lang": "Snow Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:snow_layer",
+  "product": "minecraft:snow_layer",
+  "hardness": 0.1,
+  "price": 519,
+  "valuePerBreak": 0.8,
+  "rung": 62,
+  "legacy": false,
+  "usg": "skygenhub:generator_snowv4",
+  "drop": {
+   "block": "minecraft:snow_layer",
+   "item": "minecraft:snow_layer",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.8,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "shovel",
+   "tier": 1
+  },
+  "requiredTool": {
+   "kind": "shovel",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_snow_layer",
+   "seconds": 0.1,
+   "tags": [
+    "tag:minecraft:is_shovel_item_destructible"
+   ],
+   "upTex": "sg_gen_snow_layer_top",
+   "upPath": "textures/blocks/sg_gen/snow_layer_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 20
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:snow_layer",
+   "product": "minecraft:snow_layer",
+   "kind": "shape",
+   "shape": "layer",
+   "source": "shape:layer:snow"
+  },
+  "catalog": {
+   "fn": "Snow",
+   "command": "setblock ~~1~ snow_layer",
+   "name": "Snow",
+   "block": "minecraft:snow_layer",
+   "item": "minecraft:snow_layer",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "the thin snow layer (legacy snow_layer, lang \"Snow\"); the SnowBlock gen is the full block."
+  }
+ },
+ {
+  "id": "ice",
+  "name": "Ice",
+  "lang": "Ice Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:ice",
+  "product": "minecraft:ice",
+  "hardness": 0.5,
+  "price": 533,
+  "valuePerBreak": 0.82,
+  "rung": 63,
+  "legacy": false,
+  "usg": "skygenhub:generator_icev4",
+  "drop": {
+   "block": "minecraft:ice",
+   "item": "minecraft:ice",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.82,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "pickaxe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_ice",
+   "seconds": 0.5,
+   "tags": [
+    "tag:minecraft:is_pickaxe_item_destructible"
+   ],
+   "upTex": "sg_gen_ice_top",
+   "upPath": "textures/blocks/sg_gen/ice_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 20
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:ice",
+   "product": "minecraft:ice",
+   "kind": "glass",
+   "source": "block:ice:up"
+  },
+  "catalog": {
+   "fn": "Ice",
+   "command": "setblock ~~1~ ice",
+   "name": "Ice",
+   "block": "minecraft:ice",
+   "item": "minecraft:ice",
+   "kind": "full",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "torch",
+  "name": "Torch",
+  "lang": "Torch Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:torch",
+  "product": "minecraft:torch",
+  "hardness": 0,
+  "price": 547,
+  "valuePerBreak": 0.84,
+  "rung": 64,
+  "legacy": false,
+  "usg": "skygenhub:generator_torchv4",
+  "drop": {
+   "block": "minecraft:torch",
+   "item": "minecraft:torch",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.84,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_torch",
+   "seconds": 0,
+   "tags": [],
+   "light": 14,
+   "upTex": "sg_gen_torch_top",
+   "upPath": "textures/blocks/sg_gen/torch_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 25
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:torch",
+   "product": "minecraft:torch",
+   "kind": "sprite",
+   "source": "terrain:torch_on|kind:sprite"
+  },
+  "catalog": {
+   "fn": "Torch",
+   "command": "setblock ~~1~ torch",
+   "name": "Torch",
+   "block": "minecraft:torch",
+   "item": "minecraft:torch",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "crafting_table",
+  "name": "Crafting Table",
+  "lang": "Crafting Table Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:crafting_table",
+  "product": "minecraft:crafting_table",
+  "hardness": 2.5,
+  "price": 562,
+  "valuePerBreak": 0.86,
+  "rung": 65,
+  "legacy": false,
+  "usg": "skygenhub:generator_craftingtablev4",
+  "drop": {
+   "block": "minecraft:crafting_table",
+   "item": "minecraft:crafting_table",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.86,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_crafting_table",
+   "seconds": 2.5,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_crafting_table_top",
+   "upPath": "textures/blocks/sg_gen/crafting_table_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 25
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:crafting_table",
+   "product": "minecraft:crafting_table",
+   "kind": "block",
+   "source": "block:crafting_table:up"
+  },
+  "catalog": {
+   "fn": "CraftingTable",
+   "command": "setblock ~~1~ crafting_table",
+   "name": "Crafting Table",
+   "block": "minecraft:crafting_table",
+   "item": "minecraft:crafting_table",
+   "kind": "full",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "oak_slab",
+  "name": "Oak Slab",
+  "lang": "Oak Slab Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:oak_slab",
+  "product": "minecraft:oak_slab",
+  "hardness": 2,
+  "price": 576,
+  "valuePerBreak": 0.88,
+  "rung": 66,
+  "legacy": false,
+  "usg": "skygenhub:generator_oakwoodslabv4",
+  "drop": {
+   "block": "minecraft:oak_slab",
+   "item": "minecraft:oak_slab",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.88,
+  "sameItemGens": [
+   "oak_double_slab"
+  ],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_oak_slab",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_oak_slab_top",
+   "upPath": "textures/blocks/sg_gen/oak_slab_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 30
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:oak_slab",
+   "product": "minecraft:oak_slab",
+   "kind": "shape",
+   "shape": "slab",
+   "source": "shape:slab:oak_slab"
+  },
+  "catalog": {
+   "fn": "OakWoodSlab",
+   "command": "setblock ~~1~ wooden_slab",
+   "name": "Oak Slab",
+   "block": "minecraft:oak_slab",
+   "item": "minecraft:oak_slab",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "legacy wooden_slab 0."
+  }
+ },
+ {
+  "id": "oak_stairs",
+  "name": "Oak Stairs",
+  "lang": "Oak Stairs Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:oak_stairs",
+  "product": "minecraft:oak_stairs",
+  "hardness": 2,
+  "price": 590,
+  "valuePerBreak": 0.9,
+  "rung": 67,
+  "legacy": false,
+  "usg": "skygenhub:generator_oakwoodsstairsv4",
+  "drop": {
+   "block": "minecraft:oak_stairs",
+   "item": "minecraft:oak_stairs",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.9,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_oak_stairs",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_oak_stairs_top",
+   "upPath": "textures/blocks/sg_gen/oak_stairs_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 33
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:oak_stairs",
+   "product": "minecraft:oak_stairs",
+   "kind": "shape",
+   "shape": "stairs",
+   "source": "shape:stairs:oak_stairs"
+  },
+  "catalog": {
+   "fn": "OakWoodsStairs",
+   "command": "setblock ~~1~ oak_stairs",
+   "name": "Oak Stairs",
+   "block": "minecraft:oak_stairs",
+   "item": "minecraft:oak_stairs",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "oak_fence",
+  "name": "Oak Fence",
+  "lang": "Oak Fence Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:oak_fence",
+  "product": "minecraft:oak_fence",
+  "hardness": 2,
+  "price": 605,
+  "valuePerBreak": 0.93,
+  "rung": 68,
+  "legacy": false,
+  "usg": "skygenhub:generator_oakfencev4",
+  "drop": {
+   "block": "minecraft:oak_fence",
+   "item": "minecraft:oak_fence",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.93,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_oak_fence",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_oak_fence_top",
+   "upPath": "textures/blocks/sg_gen/oak_fence_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 36
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:oak_fence",
+   "product": "minecraft:oak_fence",
+   "kind": "shape",
+   "shape": "fence",
+   "source": "shape:fence:oak_fence"
+  },
+  "catalog": {
+   "fn": "OakFence",
+   "command": "setblock ~~1~ oak_fence",
+   "name": "Oak Fence",
+   "block": "minecraft:oak_fence",
+   "item": "minecraft:oak_fence",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "wooden_button",
+  "name": "Oak Button",
+  "lang": "Oak Button Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:wooden_button",
+  "product": "minecraft:wooden_button",
+  "hardness": 0.5,
+  "price": 626,
+  "valuePerBreak": 0.95,
+  "rung": 69,
+  "legacy": false,
+  "usg": "skygenhub:generator_woodenbuttonv4",
+  "drop": {
+   "block": "minecraft:wooden_button",
+   "item": "minecraft:wooden_button",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.95,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_wooden_button",
+   "seconds": 0.5,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_wooden_button_top",
+   "upPath": "textures/blocks/sg_gen/wooden_button_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 28
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:wooden_button",
+   "product": "minecraft:wooden_button",
+   "kind": "shape",
+   "shape": "button",
+   "source": "shape:button:wooden_button"
+  },
+  "catalog": {
+   "fn": "WoodenButton",
+   "command": "setblock ~~1~ wooden_button",
+   "name": "Oak Button",
+   "block": "minecraft:wooden_button",
+   "item": "minecraft:wooden_button",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "minecraft:wooden_button is the oak button."
+  }
+ },
+ {
+  "id": "wooden_pressure_plate",
+  "name": "Oak Pressure Plate",
+  "lang": "Oak Pressure Plate Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:wooden_pressure_plate",
+  "product": "minecraft:wooden_pressure_plate",
+  "hardness": 0.5,
+  "price": 640,
+  "valuePerBreak": 0.97,
+  "rung": 70,
+  "legacy": false,
+  "usg": "skygenhub:generator_woodenpressureplatev4",
+  "drop": {
+   "block": "minecraft:wooden_pressure_plate",
+   "item": "minecraft:wooden_pressure_plate",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.97,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_wooden_pressure_plate",
+   "seconds": 0.5,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_wooden_pressure_plate_top",
+   "upPath": "textures/blocks/sg_gen/wooden_pressure_plate_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 22
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:wooden_pressure_plate",
+   "product": "minecraft:wooden_pressure_plate",
+   "kind": "shape",
+   "shape": "plate",
+   "source": "shape:plate:wooden_pressure_plate"
+  },
+  "catalog": {
+   "fn": "WoodenPressurePlate",
+   "command": "setblock ~~1~ wooden_pressure_plate",
+   "name": "Oak Pressure Plate",
+   "block": "minecraft:wooden_pressure_plate",
+   "item": "minecraft:wooden_pressure_plate",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "minecraft:wooden_pressure_plate is the oak pressure plate."
+  }
+ },
+ {
+  "id": "jungle_sapling",
+  "name": "Jungle Sapling",
+  "lang": "Jungle Sapling Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:jungle_sapling",
+  "product": "minecraft:jungle_sapling",
+  "hardness": 0,
+  "price": 655,
+  "valuePerBreak": 1,
+  "rung": 71,
+  "legacy": false,
+  "usg": "skygenhub:generator_junglesaplingv4",
+  "drop": {
+   "block": "minecraft:jungle_sapling",
+   "item": "minecraft:jungle_sapling",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_jungle_sapling",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_jungle_sapling_top",
+   "upPath": "textures/blocks/sg_gen/jungle_sapling_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 20
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:jungle_sapling",
+   "product": "minecraft:jungle_sapling",
+   "kind": "sprite",
+   "source": "block:jungle_sapling:up"
+  },
+  "catalog": {
+   "fn": "JungleSapling",
+   "command": "setblock ~~1~ sapling 3",
+   "name": "Jungle Sapling",
+   "block": "minecraft:jungle_sapling",
+   "item": "minecraft:jungle_sapling",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "acacia_sapling",
+  "name": "Acacia Sapling",
+  "lang": "Acacia Sapling Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:acacia_sapling",
+  "product": "minecraft:acacia_sapling",
+  "hardness": 0,
+  "price": 676,
+  "valuePerBreak": 1.02,
+  "rung": 72,
+  "legacy": false,
+  "usg": "skygenhub:generator_acaciasaplingv4",
+  "drop": {
+   "block": "minecraft:acacia_sapling",
+   "item": "minecraft:acacia_sapling",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.02,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_acacia_sapling",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_acacia_sapling_top",
+   "upPath": "textures/blocks/sg_gen/acacia_sapling_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 20
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:acacia_sapling",
+   "product": "minecraft:acacia_sapling",
+   "kind": "sprite",
+   "source": "block:acacia_sapling:up"
+  },
+  "catalog": {
+   "fn": "AcaciaSapling",
+   "command": "setblock ~~1~ sapling 4",
+   "name": "Acacia Sapling",
+   "block": "minecraft:acacia_sapling",
+   "item": "minecraft:acacia_sapling",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "dark_oak_sapling",
+  "name": "Dark Oak Sapling",
+  "lang": "Dark Oak Sapling Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:dark_oak_sapling",
+  "product": "minecraft:dark_oak_sapling",
+  "hardness": 0,
+  "price": 691,
+  "valuePerBreak": 1.05,
+  "rung": 73,
+  "legacy": false,
+  "usg": "skygenhub:generator_darkoaksaplingv4",
+  "drop": {
+   "block": "minecraft:dark_oak_sapling",
+   "item": "minecraft:dark_oak_sapling",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.05,
+  "sameItemGens": [],
+  "json": {
+   "identifier": "sg:genblock_dark_oak_sapling",
+   "seconds": 0,
+   "tags": [],
+   "upTex": "sg_gen_dark_oak_sapling_top",
+   "upPath": "textures/blocks/sg_gen/dark_oak_sapling_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 22
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:dark_oak_sapling",
+   "product": "minecraft:dark_oak_sapling",
+   "kind": "sprite",
+   "source": "block:dark_oak_sapling:up"
+  },
+  "catalog": {
+   "fn": "DarkOakSapling",
+   "command": "setblock ~~1~ sapling 5",
+   "name": "Dark Oak Sapling",
+   "block": "minecraft:dark_oak_sapling",
+   "item": "minecraft:dark_oak_sapling",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "jungle_wood",
+  "name": "Jungle Wood",
+  "lang": "Jungle Wood Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:jungle_wood",
+  "product": "minecraft:jungle_wood",
+  "hardness": 2,
+  "price": 712,
+  "valuePerBreak": 1.07,
+  "rung": 74,
+  "legacy": false,
+  "usg": "skygenhub:generator_junglewoodv4",
+  "drop": {
+   "block": "minecraft:jungle_wood",
+   "item": "minecraft:jungle_wood",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.07,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_jungle_wood",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_jungle_wood_top",
+   "upPath": "textures/blocks/sg_gen/jungle_wood_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 36
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:jungle_wood",
+   "product": "minecraft:jungle_wood",
+   "kind": "block",
+   "source": "block:jungle_wood:up"
+  },
+  "catalog": {
+   "fn": "JungleWood",
+   "command": "setblock ~~1~ wood 3",
+   "name": "Jungle Wood",
+   "block": "minecraft:jungle_wood",
+   "item": "minecraft:jungle_wood",
+   "kind": "full",
+   "proposal": null,
+   "notes": "Legacy \"wood\" is Bedrock's 6-sided bark block = modern minecraft:jungle_wood (\"Jungle Wood\"). The Java-1.12 list this pack copied called the LOG \"Jungle Wood\"; alt minecraft:jungle_log."
+  }
+ },
+ {
+  "id": "acacia_wood",
+  "name": "Acacia Wood",
+  "lang": "Acacia Wood Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:acacia_wood",
+  "product": "minecraft:acacia_wood",
+  "hardness": 2,
+  "price": 727,
+  "valuePerBreak": 1.1,
+  "rung": 75,
+  "legacy": false,
+  "usg": "skygenhub:generator_acaciawoodv4",
+  "drop": {
+   "block": "minecraft:acacia_wood",
+   "item": "minecraft:acacia_wood",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.1,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_acacia_wood",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_acacia_wood_top",
+   "upPath": "textures/blocks/sg_gen/acacia_wood_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 29
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:acacia_wood",
+   "product": "minecraft:acacia_wood",
+   "kind": "block",
+   "source": "block:acacia_wood:up"
+  },
+  "catalog": {
+   "fn": "AcaciaWood",
+   "command": "setblock ~~1~ wood 4",
+   "name": "Acacia Wood",
+   "block": "minecraft:acacia_wood",
+   "item": "minecraft:acacia_wood",
+   "kind": "full",
+   "proposal": null,
+   "notes": "Legacy \"wood\" is Bedrock's 6-sided bark block = modern minecraft:acacia_wood (\"Acacia Wood\"). The Java-1.12 list this pack copied called the LOG \"Acacia Wood\"; alt minecraft:acacia_log."
+  }
+ },
+ {
+  "id": "dark_oak_wood",
+  "name": "Dark Oak Wood",
+  "lang": "Dark Oak Wood Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:dark_oak_wood",
+  "product": "minecraft:dark_oak_wood",
+  "hardness": 2,
+  "price": 749,
+  "valuePerBreak": 1.13,
+  "rung": 76,
+  "legacy": false,
+  "usg": "skygenhub:generator_darkoakwoodv4",
+  "drop": {
+   "block": "minecraft:dark_oak_wood",
+   "item": "minecraft:dark_oak_wood",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.13,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_dark_oak_wood",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_dark_oak_wood_top",
+   "upPath": "textures/blocks/sg_gen/dark_oak_wood_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 29
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:dark_oak_wood",
+   "product": "minecraft:dark_oak_wood",
+   "kind": "block",
+   "source": "block:dark_oak_wood:up"
+  },
+  "catalog": {
+   "fn": "DarkOakWood",
+   "command": "setblock ~~1~ wood 5",
+   "name": "Dark Oak Wood",
+   "block": "minecraft:dark_oak_wood",
+   "item": "minecraft:dark_oak_wood",
+   "kind": "full",
+   "proposal": null,
+   "notes": "Legacy \"wood\" is Bedrock's 6-sided bark block = modern minecraft:dark_oak_wood (\"Dark Oak Wood\"). The Java-1.12 list this pack copied called the LOG \"Dark Oak Wood\"; alt minecraft:dark_oak_log."
+  }
+ },
+ {
+  "id": "jungle_leaves",
+  "name": "Jungle Leaves",
+  "lang": "Jungle Leaves Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:jungle_leaves",
+  "product": "minecraft:jungle_leaves",
+  "hardness": 0.2,
+  "price": 770,
+  "valuePerBreak": 1.16,
+  "rung": 77,
+  "legacy": false,
+  "usg": "skygenhub:generator_jungleleavesv4",
+  "drop": {
+   "block": "minecraft:jungle_leaves",
+   "item": "minecraft:jungle_leaves",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.16,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "requiredTool": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_jungle_leaves",
+   "seconds": 0.2,
+   "tags": [
+    "tag:minecraft:is_shears_item_destructible"
+   ],
+   "upTex": "sg_gen_jungle_leaves_top",
+   "upPath": "textures/blocks/sg_gen/jungle_leaves_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 24
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:jungle_leaves",
+   "product": "minecraft:jungle_leaves",
+   "kind": "sprite",
+   "source": "block:jungle_leaves:up"
+  },
+  "catalog": {
+   "fn": "JungleLeaves",
+   "command": "setblock ~~1~ leaves 3",
+   "name": "Jungle Leaves",
+   "block": "minecraft:jungle_leaves",
+   "item": "minecraft:jungle_leaves",
+   "kind": "full",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "acacia_leaves",
+  "name": "Acacia Leaves",
+  "lang": "Acacia Leaves Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:acacia_leaves",
+  "product": "minecraft:acacia_leaves",
+  "hardness": 0.2,
+  "price": 792,
+  "valuePerBreak": 1.19,
+  "rung": 78,
+  "legacy": false,
+  "usg": "skygenhub:generator_acacialeavesv4",
+  "drop": {
+   "block": "minecraft:acacia_leaves",
+   "item": "minecraft:acacia_leaves",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.19,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "requiredTool": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_acacia_leaves",
+   "seconds": 0.2,
+   "tags": [
+    "tag:minecraft:is_shears_item_destructible"
+   ],
+   "upTex": "sg_gen_acacia_leaves_top",
+   "upPath": "textures/blocks/sg_gen/acacia_leaves_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 18
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:acacia_leaves",
+   "product": "minecraft:acacia_leaves",
+   "kind": "sprite",
+   "source": "block:acacia_leaves:up"
+  },
+  "catalog": {
+   "fn": "AcaciaLeaves",
+   "command": "setblock ~~1~ leaves2",
+   "name": "Acacia Leaves",
+   "block": "minecraft:acacia_leaves",
+   "item": "minecraft:acacia_leaves",
+   "kind": "full",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "dark_oak_leaves",
+  "name": "Dark Oak Leaves",
+  "lang": "Dark Oak Leaves Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:dark_oak_leaves",
+  "product": "minecraft:dark_oak_leaves",
+  "hardness": 0.2,
+  "price": 814,
+  "valuePerBreak": 1.22,
+  "rung": 79,
+  "legacy": false,
+  "usg": "skygenhub:generator_darkoakleavesv4",
+  "drop": {
+   "block": "minecraft:dark_oak_leaves",
+   "item": "minecraft:dark_oak_leaves",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.22,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "requiredTool": {
+   "kind": "shears",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_dark_oak_leaves",
+   "seconds": 0.2,
+   "tags": [
+    "tag:minecraft:is_shears_item_destructible"
+   ],
+   "upTex": "sg_gen_dark_oak_leaves_top",
+   "upPath": "textures/blocks/sg_gen/dark_oak_leaves_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 18
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:dark_oak_leaves",
+   "product": "minecraft:dark_oak_leaves",
+   "kind": "sprite",
+   "source": "block:dark_oak_leaves:up"
+  },
+  "catalog": {
+   "fn": "DarkOakLeaves",
+   "command": "setblock ~~1~ leaves2 1",
+   "name": "Dark Oak Leaves",
+   "block": "minecraft:dark_oak_leaves",
+   "item": "minecraft:dark_oak_leaves",
+   "kind": "full",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "acacia_planks",
+  "name": "Acacia Planks",
+  "lang": "Acacia Planks Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:acacia_planks",
+  "product": "minecraft:acacia_planks",
+  "hardness": 2,
+  "price": 836,
+  "valuePerBreak": 1.25,
+  "rung": 80,
+  "legacy": false,
+  "usg": "skygenhub:generator_acaciawoodplankv4",
+  "drop": {
+   "block": "minecraft:acacia_planks",
+   "item": "minecraft:acacia_planks",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.25,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_acacia_planks",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_acacia_planks_top",
+   "upPath": "textures/blocks/sg_gen/acacia_planks_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 33
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:acacia_planks",
+   "product": "minecraft:acacia_planks",
+   "kind": "block",
+   "source": "block:acacia_planks:up"
+  },
+  "catalog": {
+   "fn": "AcaciaWoodPlank",
+   "command": "setblock ~~1~ planks 4",
+   "name": "Acacia Planks",
+   "block": "minecraft:acacia_planks",
+   "item": "minecraft:acacia_planks",
+   "kind": "full",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "dark_oak_planks",
+  "name": "Dark Oak Planks",
+  "lang": "Dark Oak Planks Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:dark_oak_planks",
+  "product": "minecraft:dark_oak_planks",
+  "hardness": 2,
+  "price": 858,
+  "valuePerBreak": 1.28,
+  "rung": 81,
+  "legacy": false,
+  "usg": "skygenhub:generator_darkoakwoodplankv4",
+  "drop": {
+   "block": "minecraft:dark_oak_planks",
+   "item": "minecraft:dark_oak_planks",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.28,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_dark_oak_planks",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_dark_oak_planks_top",
+   "upPath": "textures/blocks/sg_gen/dark_oak_planks_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 32
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:dark_oak_planks",
+   "product": "minecraft:dark_oak_planks",
+   "kind": "block",
+   "source": "block:dark_oak_planks:up"
+  },
+  "catalog": {
+   "fn": "DarkOakWoodPlank",
+   "command": "setblock ~~1~ planks 5",
+   "name": "Dark Oak Planks",
+   "block": "minecraft:dark_oak_planks",
+   "item": "minecraft:dark_oak_planks",
+   "kind": "full",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "spruce_slab",
+  "name": "Spruce Slab",
+  "lang": "Spruce Slab Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:spruce_slab",
+  "product": "minecraft:spruce_slab",
+  "hardness": 2,
+  "price": 880,
+  "valuePerBreak": 1.31,
+  "rung": 82,
+  "legacy": false,
+  "usg": "skygenhub:generator_sprucewoodslabv4",
+  "drop": {
+   "block": "minecraft:spruce_slab",
+   "item": "minecraft:spruce_slab",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.31,
+  "sameItemGens": [
+   "spruce_double_slab"
+  ],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_spruce_slab",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_spruce_slab_top",
+   "upPath": "textures/blocks/sg_gen/spruce_slab_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 30
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:spruce_slab",
+   "product": "minecraft:spruce_slab",
+   "kind": "shape",
+   "shape": "slab",
+   "source": "shape:slab:spruce_slab"
+  },
+  "catalog": {
+   "fn": "SpruceWoodSlab",
+   "command": "setblock ~~1~ wooden_slab 1",
+   "name": "Spruce Slab",
+   "block": "minecraft:spruce_slab",
+   "item": "minecraft:spruce_slab",
+   "kind": "shape",
+   "proposal": null,
+   "notes": "legacy wooden_slab 1."
+  }
+ },
+ {
+  "id": "birch_slab",
+  "name": "Birch Slab",
+  "lang": "Birch Slab Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:birch_slab",
+  "product": "minecraft:birch_slab",
+  "hardness": 2,
+  "price": 902,
+  "valuePerBreak": 1.34,
+  "rung": 83,
+  "legacy": false,
+  "usg": "skygenhub:generator_birchwoodslabv4",
+  "drop": {
+   "block": "minecraft:birch_slab",
+   "item": "minecraft:birch_slab",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.34,
+  "sameItemGens": [
+   "birch_double_slab"
+  ],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_birch_slab",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_birch_slab_top",
+   "upPath": "textures/blocks/sg_gen/birch_slab_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 30
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:birch_slab",
+   "product": "minecraft:birch_slab",
+   "kind": "shape",
+   "shape": "slab",
+   "source": "shape:slab:birch_slab"
+  },
+  "catalog": {
+   "fn": "BirchWoodSlab",
+   "command": "setblock ~~1~ wooden_slab 2",
+   "name": "Birch Slab",
+   "block": "minecraft:birch_slab",
+   "item": "minecraft:birch_slab",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "jungle_slab",
+  "name": "Jungle Slab",
+  "lang": "Jungle Slab Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:jungle_slab",
+  "product": "minecraft:jungle_slab",
+  "hardness": 2,
+  "price": 924,
+  "valuePerBreak": 1.37,
+  "rung": 84,
+  "legacy": false,
+  "usg": "skygenhub:generator_junglewoodslabv4",
+  "drop": {
+   "block": "minecraft:jungle_slab",
+   "item": "minecraft:jungle_slab",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.37,
+  "sameItemGens": [
+   "jungle_double_slab"
+  ],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_jungle_slab",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_jungle_slab_top",
+   "upPath": "textures/blocks/sg_gen/jungle_slab_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 30
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:jungle_slab",
+   "product": "minecraft:jungle_slab",
+   "kind": "shape",
+   "shape": "slab",
+   "source": "shape:slab:jungle_slab"
+  },
+  "catalog": {
+   "fn": "JungleWoodSlab",
+   "command": "setblock ~~1~ wooden_slab 3",
+   "name": "Jungle Slab",
+   "block": "minecraft:jungle_slab",
+   "item": "minecraft:jungle_slab",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "acacia_slab",
+  "name": "Acacia Slab",
+  "lang": "Acacia Slab Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:acacia_slab",
+  "product": "minecraft:acacia_slab",
+  "hardness": 2,
+  "price": 946,
+  "valuePerBreak": 1.41,
+  "rung": 85,
+  "legacy": false,
+  "usg": "skygenhub:generator_acaciawoodslabv4",
+  "drop": {
+   "block": "minecraft:acacia_slab",
+   "item": "minecraft:acacia_slab",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.41,
+  "sameItemGens": [
+   "acacia_double_slab"
+  ],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_acacia_slab",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_acacia_slab_top",
+   "upPath": "textures/blocks/sg_gen/acacia_slab_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 30
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:acacia_slab",
+   "product": "minecraft:acacia_slab",
+   "kind": "shape",
+   "shape": "slab",
+   "source": "shape:slab:acacia_slab"
+  },
+  "catalog": {
+   "fn": "AcaciaWoodSlab",
+   "command": "setblock ~~1~ wooden_slab 4",
+   "name": "Acacia Slab",
+   "block": "minecraft:acacia_slab",
+   "item": "minecraft:acacia_slab",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "dark_oak_slab",
+  "name": "Dark Oak Slab",
+  "lang": "Dark Oak Slab Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:dark_oak_slab",
+  "product": "minecraft:dark_oak_slab",
+  "hardness": 2,
+  "price": 975,
+  "valuePerBreak": 1.44,
+  "rung": 86,
+  "legacy": false,
+  "usg": "skygenhub:generator_darkoakwoodslabv4",
+  "drop": {
+   "block": "minecraft:dark_oak_slab",
+   "item": "minecraft:dark_oak_slab",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.44,
+  "sameItemGens": [
+   "dark_oak_double_slab"
+  ],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_dark_oak_slab",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_dark_oak_slab_top",
+   "upPath": "textures/blocks/sg_gen/dark_oak_slab_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 30
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:dark_oak_slab",
+   "product": "minecraft:dark_oak_slab",
+   "kind": "shape",
+   "shape": "slab",
+   "source": "shape:slab:dark_oak_slab"
+  },
+  "catalog": {
+   "fn": "DarkOakWoodSlab",
+   "command": "setblock ~~1~ wooden_slab 5",
+   "name": "Dark Oak Slab",
+   "block": "minecraft:dark_oak_slab",
+   "item": "minecraft:dark_oak_slab",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "spruce_stairs",
+  "name": "Spruce Stairs",
+  "lang": "Spruce Stairs Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:spruce_stairs",
+  "product": "minecraft:spruce_stairs",
+  "hardness": 2,
+  "price": 998,
+  "valuePerBreak": 1.48,
+  "rung": 87,
+  "legacy": false,
+  "usg": "skygenhub:generator_sprucewoodstairsv4",
+  "drop": {
+   "block": "minecraft:spruce_stairs",
+   "item": "minecraft:spruce_stairs",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.48,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_spruce_stairs",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_spruce_stairs_top",
+   "upPath": "textures/blocks/sg_gen/spruce_stairs_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 33
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:spruce_stairs",
+   "product": "minecraft:spruce_stairs",
+   "kind": "shape",
+   "shape": "stairs",
+   "source": "shape:stairs:spruce_stairs"
+  },
+  "catalog": {
+   "fn": "SpruceWoodStairs",
+   "command": "setblock ~~1~ spruce_stairs",
+   "name": "Spruce Stairs",
+   "block": "minecraft:spruce_stairs",
+   "item": "minecraft:spruce_stairs",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "birch_stairs",
+  "name": "Birch Stairs",
+  "lang": "Birch Stairs Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:birch_stairs",
+  "product": "minecraft:birch_stairs",
+  "hardness": 2,
+  "price": 1030,
+  "valuePerBreak": 1.52,
+  "rung": 88,
+  "legacy": false,
+  "usg": "skygenhub:generator_birchwoodstairsv4",
+  "drop": {
+   "block": "minecraft:birch_stairs",
+   "item": "minecraft:birch_stairs",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.52,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_birch_stairs",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_birch_stairs_top",
+   "upPath": "textures/blocks/sg_gen/birch_stairs_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 33
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:birch_stairs",
+   "product": "minecraft:birch_stairs",
+   "kind": "shape",
+   "shape": "stairs",
+   "source": "shape:stairs:birch_stairs"
+  },
+  "catalog": {
+   "fn": "BirchWoodStairs",
+   "command": "setblock ~~1~ birch_stairs",
+   "name": "Birch Stairs",
+   "block": "minecraft:birch_stairs",
+   "item": "minecraft:birch_stairs",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "jungle_stairs",
+  "name": "Jungle Stairs",
+  "lang": "Jungle Stairs Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:jungle_stairs",
+  "product": "minecraft:jungle_stairs",
+  "hardness": 2,
+  "price": 1060,
+  "valuePerBreak": 1.56,
+  "rung": 89,
+  "legacy": false,
+  "usg": "skygenhub:generator_junglewoodstairsv4",
+  "drop": {
+   "block": "minecraft:jungle_stairs",
+   "item": "minecraft:jungle_stairs",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.56,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_jungle_stairs",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_jungle_stairs_top",
+   "upPath": "textures/blocks/sg_gen/jungle_stairs_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 33
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:jungle_stairs",
+   "product": "minecraft:jungle_stairs",
+   "kind": "shape",
+   "shape": "stairs",
+   "source": "shape:stairs:jungle_stairs"
+  },
+  "catalog": {
+   "fn": "JungleWoodStairs",
+   "command": "setblock ~~1~ jungle_stairs",
+   "name": "Jungle Stairs",
+   "block": "minecraft:jungle_stairs",
+   "item": "minecraft:jungle_stairs",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "acacia_stairs",
+  "name": "Acacia Stairs",
+  "lang": "Acacia Stairs Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:acacia_stairs",
+  "product": "minecraft:acacia_stairs",
+  "hardness": 2,
+  "price": 1090,
+  "valuePerBreak": 1.59,
+  "rung": 90,
+  "legacy": false,
+  "usg": "skygenhub:generator_acaciawoodstairsv4",
+  "drop": {
+   "block": "minecraft:acacia_stairs",
+   "item": "minecraft:acacia_stairs",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.59,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_acacia_stairs",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_acacia_stairs_top",
+   "upPath": "textures/blocks/sg_gen/acacia_stairs_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 33
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:acacia_stairs",
+   "product": "minecraft:acacia_stairs",
+   "kind": "shape",
+   "shape": "stairs",
+   "source": "shape:stairs:acacia_stairs"
+  },
+  "catalog": {
+   "fn": "AcaciaWoodStairs",
+   "command": "setblock ~~1~ acacia_stairs",
+   "name": "Acacia Stairs",
+   "block": "minecraft:acacia_stairs",
+   "item": "minecraft:acacia_stairs",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "dark_oak_stairs",
+  "name": "Dark Oak Stairs",
+  "lang": "Dark Oak Stairs Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:dark_oak_stairs",
+  "product": "minecraft:dark_oak_stairs",
+  "hardness": 2,
+  "price": 1110,
+  "valuePerBreak": 1.63,
+  "rung": 91,
+  "legacy": false,
+  "usg": "skygenhub:generator_darkoakstairsv4",
+  "drop": {
+   "block": "minecraft:dark_oak_stairs",
+   "item": "minecraft:dark_oak_stairs",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.63,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_dark_oak_stairs",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_dark_oak_stairs_top",
+   "upPath": "textures/blocks/sg_gen/dark_oak_stairs_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 33
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:dark_oak_stairs",
+   "product": "minecraft:dark_oak_stairs",
+   "kind": "shape",
+   "shape": "stairs",
+   "source": "shape:stairs:dark_oak_stairs"
+  },
+  "catalog": {
+   "fn": "DarkOakStairs",
+   "command": "setblock ~~1~ dark_oak_stairs",
+   "name": "Dark Oak Stairs",
+   "block": "minecraft:dark_oak_stairs",
+   "item": "minecraft:dark_oak_stairs",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "spruce_fence",
+  "name": "Spruce Fence",
+  "lang": "Spruce Fence Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:spruce_fence",
+  "product": "minecraft:spruce_fence",
+  "hardness": 2,
+  "price": 1140,
+  "valuePerBreak": 1.68,
+  "rung": 92,
+  "legacy": false,
+  "usg": "skygenhub:generator_sprucefencev4",
+  "drop": {
+   "block": "minecraft:spruce_fence",
+   "item": "minecraft:spruce_fence",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.68,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_spruce_fence",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_spruce_fence_top",
+   "upPath": "textures/blocks/sg_gen/spruce_fence_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 36
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:spruce_fence",
+   "product": "minecraft:spruce_fence",
+   "kind": "shape",
+   "shape": "fence",
+   "source": "shape:fence:spruce_fence"
+  },
+  "catalog": {
+   "fn": "SpruceFence",
+   "command": "setblock ~~1~ spruce_fence",
+   "name": "Spruce Fence",
+   "block": "minecraft:spruce_fence",
+   "item": "minecraft:spruce_fence",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "birch_fence",
+  "name": "Birch Fence",
+  "lang": "Birch Fence Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:birch_fence",
+  "product": "minecraft:birch_fence",
+  "hardness": 2,
+  "price": 1180,
+  "valuePerBreak": 1.72,
+  "rung": 93,
+  "legacy": false,
+  "usg": "skygenhub:generator_birchfencev4",
+  "drop": {
+   "block": "minecraft:birch_fence",
+   "item": "minecraft:birch_fence",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.72,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_birch_fence",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_birch_fence_top",
+   "upPath": "textures/blocks/sg_gen/birch_fence_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 36
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:birch_fence",
+   "product": "minecraft:birch_fence",
+   "kind": "shape",
+   "shape": "fence",
+   "source": "shape:fence:birch_fence"
+  },
+  "catalog": {
+   "fn": "BirchFence",
+   "command": "setblock ~~1~ birch_fence",
+   "name": "Birch Fence",
+   "block": "minecraft:birch_fence",
+   "item": "minecraft:birch_fence",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "oak_double_slab",
+  "name": "Oak Double Slab",
+  "lang": "Oak Double Slab Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:oak_double_slab",
+  "product": "minecraft:oak_slab",
+  "productAmount": 2,
+  "hardness": 2,
+  "price": 1210,
+  "valuePerBreak": 1.76,
+  "rung": 94,
+  "legacy": false,
+  "usg": "skygenhub:generator_doubleoakwoodslabv4",
+  "drop": {
+   "block": "minecraft:oak_double_slab",
+   "item": "minecraft:oak_slab",
+   "min": 2,
+   "max": 2
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 0.88,
+  "sameItemGens": [
+   "oak_slab"
+  ],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_oak_double_slab",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_oak_double_slab_top",
+   "upPath": "textures/blocks/sg_gen/oak_double_slab_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 43
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:oak_double_slab",
+   "product": "minecraft:oak_slab",
+   "kind": "shape",
+   "shape": "double_slab",
+   "source": "shape:double_slab:oak_double_slab"
+  },
+  "catalog": {
+   "fn": "DoubleOakWoodSlab",
+   "command": "setblock ~~1~ double_wooden_slab",
+   "name": "Oak Double Slab",
+   "block": "minecraft:oak_double_slab",
+   "item": "minecraft:oak_slab",
+   "kind": "full",
+   "proposal": null,
+   "notes": "No double-slab item exists; item = the single Oak Slab (breaking a double slab drops 2 slabs, so consider giving 2)."
+  }
+ },
+ {
+  "id": "jungle_fence",
+  "name": "Jungle Fence",
+  "lang": "Jungle Fence Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:jungle_fence",
+  "product": "minecraft:jungle_fence",
+  "hardness": 2,
+  "price": 1240,
+  "valuePerBreak": 1.77,
+  "rung": 95,
+  "legacy": false,
+  "usg": "skygenhub:generator_junglefencev4",
+  "drop": {
+   "block": "minecraft:jungle_fence",
+   "item": "minecraft:jungle_fence",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.77,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_jungle_fence",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_jungle_fence_top",
+   "upPath": "textures/blocks/sg_gen/jungle_fence_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 36
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:jungle_fence",
+   "product": "minecraft:jungle_fence",
+   "kind": "shape",
+   "shape": "fence",
+   "source": "shape:fence:jungle_fence"
+  },
+  "catalog": {
+   "fn": "JungleFence",
+   "command": "setblock ~~1~ jungle_fence",
+   "name": "Jungle Fence",
+   "block": "minecraft:jungle_fence",
+   "item": "minecraft:jungle_fence",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "acacia_fence",
+  "name": "Acacia Fence",
+  "lang": "Acacia Fence Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:acacia_fence",
+  "product": "minecraft:acacia_fence",
+  "hardness": 2,
+  "price": 1240,
+  "valuePerBreak": 1.8,
+  "rung": 96,
+  "legacy": false,
+  "usg": "skygenhub:generator_acaciafencev4",
+  "drop": {
+   "block": "minecraft:acacia_fence",
+   "item": "minecraft:acacia_fence",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.8,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_acacia_fence",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_acacia_fence_top",
+   "upPath": "textures/blocks/sg_gen/acacia_fence_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 36
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:acacia_fence",
+   "product": "minecraft:acacia_fence",
+   "kind": "shape",
+   "shape": "fence",
+   "source": "shape:fence:acacia_fence"
+  },
+  "catalog": {
+   "fn": "AcaciaFence",
+   "command": "setblock ~~1~ acacia_fence",
+   "name": "Acacia Fence",
+   "block": "minecraft:acacia_fence",
+   "item": "minecraft:acacia_fence",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ },
+ {
+  "id": "dark_oak_fence",
+  "name": "Dark Oak Fence",
+  "lang": "Dark Oak Fence Generator",
+  "rarity": "uncommon",
+  "block": "minecraft:dark_oak_fence",
+  "product": "minecraft:dark_oak_fence",
+  "hardness": 2,
+  "price": 1270,
+  "valuePerBreak": 1.85,
+  "rung": 97,
+  "legacy": false,
+  "usg": "skygenhub:generator_darkoakfencev4",
+  "drop": {
+   "block": "minecraft:dark_oak_fence",
+   "item": "minecraft:dark_oak_fence",
+   "min": 1,
+   "max": 1
+  },
+  "dropItemValid": true,
+  "blockValid": true,
+  "sellPrice": 1.85,
+  "sameItemGens": [],
+  "toolFor": {
+   "kind": "axe",
+   "tier": 1
+  },
+  "json": {
+   "identifier": "sg:genblock_dark_oak_fence",
+   "seconds": 2,
+   "tags": [
+    "tag:minecraft:is_axe_item_destructible"
+   ],
+   "upTex": "sg_gen_dark_oak_fence_top",
+   "upPath": "textures/blocks/sg_gen/dark_oak_fence_top",
+   "sideTex": "sg_gen_machine",
+   "loot": "loot_tables/empty.json"
+  },
+  "top": {
+   "w": 16,
+   "h": 16,
+   "transp": 0,
+   "magenta": 0,
+   "black": 0,
+   "colours": 36
+  },
+  "topFileExists": true,
+  "topPathMatches": true,
+  "dupTops": [],
+  "art": {
+   "block": "minecraft:dark_oak_fence",
+   "product": "minecraft:dark_oak_fence",
+   "kind": "shape",
+   "shape": "fence",
+   "source": "shape:fence:dark_oak_fence"
+  },
+  "catalog": {
+   "fn": "DarkOakFence",
+   "command": "setblock ~~1~ dark_oak_fence",
+   "name": "Dark Oak Fence",
+   "block": "minecraft:dark_oak_fence",
+   "item": "minecraft:dark_oak_fence",
+   "kind": "shape",
+   "proposal": null,
+   "notes": ""
+  }
+ }
+]

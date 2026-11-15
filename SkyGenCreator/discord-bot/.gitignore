@@ -1,0 +1,12 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# bot data (links, delivery queue, settings) - back it up, never commit it
+data/
+
+node_modules/
+*.log
+npm-debug.log*
+.DS_Store

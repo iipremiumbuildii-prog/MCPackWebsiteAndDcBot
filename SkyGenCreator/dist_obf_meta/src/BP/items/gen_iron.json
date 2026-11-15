@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:item": {
+    "description": {
+      "identifier": "sg:gen_iron",
+      "menu_category": {
+        "category": "none"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "textures": {
+          "default": "sg_gen_iron"
+        }
+      },
+      "minecraft:display_name": {
+        "value": "§eIron Ore Gen"
+      },
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

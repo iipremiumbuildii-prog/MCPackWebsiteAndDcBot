@@ -1,0 +1,7 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "gu_staff",
+    "metalness_emissive_roughness": "gu_staff_mer"
+  }
+}

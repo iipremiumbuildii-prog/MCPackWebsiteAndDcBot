@@ -1,0 +1,75 @@
+{
+	"format_version": "1.10.0",
+	"animation_controllers": {
+		"controller.animation.sg_colossus.move": {
+			"initial_state": "standing",
+			"states": {
+				"standing": {
+					"transitions": [{ "walking": "q.modified_move_speed > 0.1" }],
+					"blend_transition": 0.3
+				},
+				"walking": {
+					"animations": [{ "walk": "math.clamp(q.modified_move_speed * 2.5, 0.4, 1)" }],
+					"transitions": [{ "standing": "q.modified_move_speed < 0.05" }],
+					"blend_transition": 0.3
+				}
+			}
+		},
+		"controller.animation.sg_colossus.action": {
+			"initial_state": "spawn",
+			"states": {
+				"spawn": {
+					"transitions": [{ "rise": "q.property('sg:intro')" }, { "default": "!q.property('sg:intro')" }]
+				},
+				"default": {
+					"animations": [{ "flex": "1 - math.clamp(q.modified_move_speed * 10, 0, 1)" }],
+					"transitions": [
+						{ "rise": "q.property('sg:intro')" },
+						{ "slam": "q.property('sg:state') == 'slam'" },
+						{ "throw": "q.property('sg:state') == 'throw'" },
+						{ "attack": "q.is_delayed_attacking" }
+					],
+					"blend_transition": 0.2
+				},
+				"rise": {
+					"animations": ["rise"],
+					"transitions": [{ "default": "!q.property('sg:intro') && q.all_animations_finished" }],
+					"blend_transition": 0.3
+				},
+				"attack": {
+					"animations": ["attack"],
+					"transitions": [{ "default": "q.all_animations_finished" }],
+					"blend_transition": 0.15
+				},
+				"slam": {
+					"animations": ["slam"],
+					"transitions": [{ "default": "q.property('sg:state') != 'slam'" }],
+					"blend_transition": 0.2
+				},
+				"throw": {
+					"animations": ["throw"],
+					"transitions": [{ "default": "q.property('sg:state') != 'throw'" }],
+					"blend_transition": 0.25
+				}
+			}
+		},
+		"controller.animation.sg_colossus.blast": {
+			"initial_state": "init",
+			"states": {
+				"init": {
+					"on_entry": ["v.shots_seen = q.property('sg:shot');"],
+					"transitions": [{ "ready": "1" }]
+				},
+				"ready": {
+					"transitions": [{ "fire": "q.property('sg:shot') != v.shots_seen" }]
+				},
+				"fire": {
+					"on_entry": ["v.shots_seen = q.property('sg:shot');"],
+					"animations": ["blast"],
+					"transitions": [{ "ready": "q.all_animations_finished" }],
+					"blend_transition": 0.08
+				}
+			}
+		}
+	}
+}

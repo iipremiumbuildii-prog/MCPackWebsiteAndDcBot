@@ -1,0 +1,56 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "tnt:boost_lava",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:damage_sensor": [
+        {
+          "cause": "all",
+          "deals_damage": false
+        }
+      ],
+      "minecraft:type_family": {
+        "family": [
+          "cbtae"
+        ]
+      },
+      "minecraft:collision_box": {
+        "width": 0.25,
+        "height": 0.25
+      },
+      "minecraft:scale": {
+        "value": 0
+      },
+      "minecraft:explode": {
+        "fuseLength": 1,
+        "fuseLit": true,
+        "power": 0,
+        "fireAffectedByGriefing": false,
+        "destroyAffectedByGriefing": false,
+        "breaks_blocks": true
+      },
+      "minecraft:behavior.knockback_roar": {
+        "priority": 1,
+        "duration": 0.1,
+        "attack_time": 0.1,
+        "knockback_damage": 0,
+        "knockback_strength": 4,
+        "knockback_range": 3,
+        "cooldown_time": 0.1
+      },
+      "minecraft:pushable": {
+        "is_pushable": true,
+        "is_pushable_by_piston": true
+      },
+      "minecraft:physics": {
+        "has_gravity": false,
+        "has_collision": false
+      }
+    }
+  }
+}

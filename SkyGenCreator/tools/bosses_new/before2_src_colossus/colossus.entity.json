@@ -1,0 +1,56 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "sg:boss_colossus",
+			"materials": { "default": "entity_emissive_alpha" },
+			"textures": { "default": "textures/bosses_new/colossus" },
+			"geometry": { "default": "geometry.sg_colossus" },
+			"render_controllers": ["controller.render.sg_colossus"],
+			"spawn_egg": { "base_color": "#2b2833", "overlay_color": "#ff8a1c" },
+			"animations": {
+				"idle": "animation.sg_colossus.idle",
+				"look": "animation.sg_colossus.look",
+				"fx": "animation.sg_colossus.fx",
+				"flex": "animation.sg_colossus.flex",
+				"walk": "animation.sg_colossus.walk",
+				"attack": "animation.sg_colossus.attack",
+				"slam": "animation.sg_colossus.slam",
+				"throw": "animation.sg_colossus.throw",
+				"rise": "animation.sg_colossus.rise",
+				"move_ctrl": "controller.animation.sg_colossus.move",
+				"action_ctrl": "controller.animation.sg_colossus.action"
+			},
+			"scripts": {
+				"scale": "1.2",
+				"animate": ["idle", "look", "fx", "move_ctrl", "action_ctrl"]
+			},
+			"particle_effects": {
+				"embers": "sg:colossus_embers",
+				"smoke": "sg:colossus_smoke",
+				"vent_sparks": "sg:colossus_vent_sparks",
+				"motes": "sg:colossus_motes",
+				"glints": "sg:colossus_glints",
+				"crown_glints": "sg:colossus_crown_glints",
+				"step": "sg:colossus_step",
+				"impact": "sg:colossus_impact",
+				"dust_burst": "sg:colossus_dust_burst",
+				"slam_dust": "sg:colossus_slam_dust",
+				"shockwave": "sg:colossus_shockwave",
+				"ring": "sg:colossus_ring",
+				"debris": "sg:colossus_debris",
+				"core_flare": "sg:colossus_core_flare",
+				"shock": "minecraft:knockback_roar_particle"
+			},
+			"sound_effects": {
+				"step": "mob.irongolem.walk",
+				"swing": "mob.irongolem.throw",
+				"throw": "mob.irongolem.throw",
+				"smash": "random.anvil_land",
+				"roar": "mob.ravager.roar",
+				"boom": "random.explode",
+				"huff": "block.blastfurnace.fire_crackle"
+			}
+		}
+	}
+}

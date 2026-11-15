@@ -1,0 +1,102 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "tnt:portao_shadow",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "component_groups": {
+      "minecraft:evoluir": {
+        "minecraft:timer": {
+          "time": 1,
+          "looping": true,
+          "time_down_event": {
+            "event": "minecraft:evol2",
+            "target": "self"
+          }
+        }
+      },
+      "minecraft:evoluir2": {
+        "minecraft:transformation": {
+          "into": "tnt:portao_shadow_aberto",
+          "delay": 0
+        }
+      }
+    },
+    "components": {
+      "minecraft:interact": {
+        "interactions": [
+          {
+            "on_interact": {
+              "filters": {
+                "all_of": [
+                  {
+                    "test": "has_equipment",
+                    "domain": "hand",
+                    "subject": "other",
+                    "value": "minecraft:stick"
+                  }
+                ]
+              },
+              "event": "minecraft:evol",
+              "target": "self"
+            },
+            "hurt_item": 1,
+            "swing": true,
+            "play_sounds": "",
+            "interact_text": "Open Gate"
+          }
+        ]
+      },
+      "minecraft:type_family": {
+        "family": [
+          "estruturas"
+        ]
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "all",
+            "deals_damage": false
+          }
+        ]
+      },
+      "minecraft:collision_box": {
+        "width": 0.5,
+        "height": 0.5
+      },
+      "minecraft:knockback_resistance": {
+        "value": 10.5
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": true
+      },
+      "minecraft:physics": {},
+      "minecraft:scaffolding_climber": {}
+    },
+    "events": {
+      "minecraft:evol": {
+        "add": {
+          "component_groups": [
+            "minecraft:evoluir"
+          ]
+        },
+        "queue_command": {
+          "command": [
+            "playanimation @s animation.portao_shadow_abrir"
+          ]
+        }
+      },
+      "minecraft:evol2": {
+        "add": {
+          "component_groups": [
+            "minecraft:evoluir2"
+          ]
+        }
+      }
+    }
+  }
+}

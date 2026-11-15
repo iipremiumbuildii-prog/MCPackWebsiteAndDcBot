@@ -1,0 +1,1 @@
+{"format_version":"1.21.40","minecraft:item":{"description":{"identifier":"sg:class_sigil","menu_category":{"category":"items"}},"components":{"minecraft:icon":{"textures":{"default":"sg_class_sigil"}},"minecraft:display_name":{"value":"§eOath Sigil"},"minecraft:max_stack_size":1,"minecraft:hand_equipped":true,"minecraft:can_destroy_in_creative":false}}}

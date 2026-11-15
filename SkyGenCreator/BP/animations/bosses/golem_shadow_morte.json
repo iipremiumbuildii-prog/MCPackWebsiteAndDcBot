@@ -1,0 +1,21 @@
+{
+  "format_version": "1.10.0",
+  "animations": {
+    "animation.golem_shadow_morte": {
+      "loop": false,
+      "animation_length": 6,
+      "timeline": {
+        "0.0": [
+          "/event entity @s minecraft:evol"
+        ],
+        "5.5": [
+          "/particle tnt:morte_golem_shadow_final",
+          "/particle tnt:morte_golem_shadow_final_fumasa"
+        ],
+        "5.8": [
+          "/summon tnt:sword_shadow_drop"
+        ]
+      }
+    }
+  }
+}

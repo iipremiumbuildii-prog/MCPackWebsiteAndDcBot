@@ -1,0 +1,12 @@
+{
+  "id": "sg:sorc_bow",
+  "name": "Ashstring",
+  "iconKey": "sg_sorc_bow",
+  "iconPath": "textures/items/sorc/sorc_bow",
+  "lore": [
+    "Tamsin strung it with the last of her rope.",
+    "Where its arrows land, the wind breaks open."
+  ],
+  "class": "gapwalker",
+  "look": "A pale cloudwood recurve longbow with glowing sky-blue rune channels down its limbs, a rope-wound grip under a faceted sky crystal held between sky-stone bands (arrows are drawn through the crystal), a softly glowing white string, and ash-white, sky-tipped feathers sweeping back from both tips."
+}

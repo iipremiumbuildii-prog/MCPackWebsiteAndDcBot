@@ -1,0 +1,1 @@
+{"format_version":"1.8.0","render_controllers":{"controller.render.sword_shadow":{"geometry":"Geometry.sword_shadow","materials":[{"*":"Material.default"}],"textures":["Texture.sword_shadow"]},"controller.render.sword_shadow_ativo":{"geometry":"Geometry.sword_shadow_ativo","materials":[{"*":"Material.default"}],"textures":["Texture.sword_shadow_ativo"]}}}

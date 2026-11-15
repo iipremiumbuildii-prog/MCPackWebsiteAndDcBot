@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:item": {
+    "description": {
+      "identifier": "sg:dust_starwright",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "textures": {
+          "default": "sg_dust_starwright"
+        }
+      },
+      "minecraft:display_name": {
+        "value": "§eStarwright Dust"
+      },
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

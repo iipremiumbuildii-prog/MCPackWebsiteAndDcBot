@@ -1,0 +1,22 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.espada_p_": {
+			"loop": true,
+			"bones": {
+				"sword": {
+					"rotation": [
+						-6.76498,
+						63.106,
+						-48.76425
+					],
+					"position": [
+						3.58948,
+						3.08102,
+						5.96849
+					]
+				}
+			}
+		}
+	}
+}

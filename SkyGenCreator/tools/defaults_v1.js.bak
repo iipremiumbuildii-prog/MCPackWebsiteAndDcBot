@@ -1,0 +1,51 @@
+// The gen types every new world starts with. Data only. An egg is now the block's own item
+// (gens/eggs.js); the `sg:gen_<id>` items in BP/items were generated from this table and are kept
+// only so eggs issued before that change still place - an id here must never be renamed.
+//
+//   mode "block": `block` regrows `delay` ticks after it is mined (classic ore gen). Every default.
+//   mode "drop":  `block` is a machine that drops `amount` x `item` on top of itself every `interval`
+//                 ticks. Admin-made types only, and only while genAllowDroppers is on.
+//   price:        shop price of the egg (0 = not sold).   next / upgradeCost: the in-place upgrade path.
+//   colors:       [shell, spots] used to paint the egg icon.
+//   product:      what the AUTO MINER puts in the gen's storage (gens/levels.js) - the block's own
+//                 drop, not the block itself, so it matches what a player mining it by hand gets.
+//                 `productAmount` (default 1) is how many of them one production batch makes.
+//                 Every product below has a sell price in eco/prices.js; a custom type made in game
+//                 defaults to its own block id, which an admin may have to price.
+export const DEFAULT_GEN_TYPES = [
+    // --- the ore ladder -------------------------------------------------------------------------
+    { id: "cobblestone", name: "Cobblestone", mode: "block", block: "minecraft:cobblestone", product: "minecraft:cobblestone", delay: 20, price: 100, next: "coal", upgradeCost: 400, colors: ["#7f7f7f", "#5a5a5a"] },
+    { id: "coal", name: "Coal", mode: "block", block: "minecraft:coal_ore", product: "minecraft:coal", delay: 30, price: 500, next: "copper", upgradeCost: 1500, colors: ["#7f7f7f", "#2b2b2b"] },
+    { id: "copper", name: "Copper", mode: "block", block: "minecraft:copper_ore", product: "minecraft:raw_copper", delay: 40, price: 2000, next: "iron", upgradeCost: 4000, colors: ["#7f7f7f", "#e0734d"] },
+    { id: "iron", name: "Iron", mode: "block", block: "minecraft:iron_ore", product: "minecraft:raw_iron", delay: 40, price: 6000, next: "gold", upgradeCost: 12000, colors: ["#7f7f7f", "#d8af93"] },
+    { id: "gold", name: "Gold", mode: "block", block: "minecraft:gold_ore", product: "minecraft:raw_gold", delay: 50, price: 18000, next: "redstone", upgradeCost: 30000, colors: ["#7f7f7f", "#fcee4b"] },
+    { id: "redstone", name: "Redstone", mode: "block", block: "minecraft:redstone_ore", product: "minecraft:redstone", delay: 50, price: 48000, next: "lapis", upgradeCost: 70000, colors: ["#7f7f7f", "#ff1a1a"] },
+    { id: "lapis", name: "Lapis", mode: "block", block: "minecraft:lapis_ore", product: "minecraft:lapis_lazuli", delay: 60, price: 120000, next: "diamond", upgradeCost: 180000, colors: ["#7f7f7f", "#2a5bd7"] },
+    { id: "diamond", name: "Diamond", mode: "block", block: "minecraft:diamond_ore", product: "minecraft:diamond", delay: 60, price: 300000, next: "emerald", upgradeCost: 450000, colors: ["#7f7f7f", "#4aedd9"] },
+    { id: "emerald", name: "Emerald", mode: "block", block: "minecraft:emerald_ore", product: "minecraft:emerald", delay: 70, price: 750000, next: "quartz", upgradeCost: 1100000, colors: ["#7f7f7f", "#17dd62"] },
+    { id: "quartz", name: "Quartz", mode: "block", block: "minecraft:quartz_ore", product: "minecraft:quartz", delay: 70, price: 1800000, next: "obsidian", upgradeCost: 2500000, colors: ["#723232", "#eae5de"] },
+    { id: "obsidian", name: "Obsidian", mode: "block", block: "minecraft:obsidian", product: "minecraft:obsidian", delay: 80, price: 4500000, next: "netherite", upgradeCost: 7000000, colors: ["#15101f", "#3b2754"] },
+    { id: "netherite", name: "Netherite", mode: "block", block: "minecraft:ancient_debris", product: "minecraft:ancient_debris", delay: 100, price: 12000000, colors: ["#5e4740", "#3a2b2a"] },
+
+    // --- building and farming gens (no upgrade path) --------------------------------------------
+    { id: "stone", name: "Stone", mode: "block", block: "minecraft:stone", product: "minecraft:cobblestone", delay: 20, price: 150, colors: ["#8a8a8a", "#6e6e6e"] },
+    { id: "oak_log", name: "Oak Log", mode: "block", block: "minecraft:oak_log", product: "minecraft:oak_log", delay: 40, price: 400, colors: ["#6b5232", "#b8945f"] },
+    { id: "clay", name: "Clay", mode: "block", block: "minecraft:clay", product: "minecraft:clay_ball", delay: 40, price: 800, colors: ["#9ea4b0", "#868c99"] },
+    { id: "melon", name: "Melon", mode: "block", block: "minecraft:melon_block", product: "minecraft:melon_slice", delay: 40, price: 1200, colors: ["#6f9a1e", "#3e6b12"] },
+    { id: "pumpkin", name: "Pumpkin", mode: "block", block: "minecraft:pumpkin", product: "minecraft:pumpkin", delay: 40, price: 1200, colors: ["#d47a1c", "#8f4d0c"] },
+    { id: "glowstone", name: "Glowstone", mode: "block", block: "minecraft:glowstone", product: "minecraft:glowstone_dust", delay: 60, price: 9000, colors: ["#8a6a36", "#ffd98a"] },
+    { id: "amethyst", name: "Amethyst", mode: "block", block: "minecraft:amethyst_block", product: "minecraft:amethyst_shard", delay: 60, price: 25000, colors: ["#7b5bb5", "#c9a6f5"] },
+    { id: "nether_gold", name: "Nether Gold", mode: "block", block: "minecraft:nether_gold_ore", product: "minecraft:gold_nugget", delay: 50, price: 15000, colors: ["#723232", "#fcee4b"] },
+
+    // --- storage-block gens ---------------------------------------------------------------------
+    // These five used to be tycoon "droppers" that popped items out on a timer. Every gen is now
+    // break-to-get: they are ordinary block gens of the same block, broken for the block itself.
+    // The ids stay "*_dropper" for ever - standing gens and legacy sg:gen_*_dropper eggs carry them.
+    // `delay` is the old drop interval. Drop mode still exists for admin-made types, but only while
+    // the genAllowDroppers setting is on (gens/registry.js).
+    { id: "coal_dropper", name: "Coal Block", mode: "block", block: "minecraft:coal_block", product: "minecraft:coal_block", delay: 100, price: 2500, next: "iron_dropper", upgradeCost: 20000, colors: ["#1c1c1c", "#4a4a4a"] },
+    { id: "iron_dropper", name: "Iron Block", mode: "block", block: "minecraft:iron_block", product: "minecraft:iron_block", delay: 100, price: 30000, next: "gold_dropper", upgradeCost: 90000, colors: ["#d8d8d8", "#a8a8a8"] },
+    { id: "gold_dropper", name: "Gold Block", mode: "block", block: "minecraft:gold_block", product: "minecraft:gold_block", delay: 100, price: 140000, next: "diamond_dropper", upgradeCost: 600000, colors: ["#f9d849", "#d19a1e"] },
+    { id: "diamond_dropper", name: "Diamond Block", mode: "block", block: "minecraft:diamond_block", product: "minecraft:diamond_block", delay: 220, price: 900000, next: "emerald_dropper", upgradeCost: 3000000, colors: ["#62ede4", "#2cb9ae"] },
+    { id: "emerald_dropper", name: "Emerald Block", mode: "block", block: "minecraft:emerald_block", product: "minecraft:emerald_block", delay: 130, price: 4500000, colors: ["#2dd36a", "#14913f"] },
+];
