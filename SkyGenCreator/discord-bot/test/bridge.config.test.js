@@ -94,6 +94,21 @@ describe('loadConfig', () => {
   });
 });
 
+describe('PUBLIC_SITE_ORIGINS (the website endpoint)', () => {
+  test('off by default; a list of site addresses is cleaned up (lower case, no trailing slash, no duplicates)', () => {
+    assert.deepEqual([...loadConfig({ env: good() }).publicSiteOrigins], []);
+    const c = loadConfig({ env: good({ PUBLIC_SITE_ORIGINS: 'https://Premium.Example/, http://localhost:5500 ,https://premium.example' }) });
+    assert.deepEqual([...c.publicSiteOrigins], ['https://premium.example', 'http://localhost:5500']);
+    assert.ok(Object.isFrozen(c.publicSiteOrigins));
+  });
+
+  test('"*", paths and non-http addresses are refused with the setting named', () => {
+    for (const value of ['*', 'https://example.com/shop', 'example.com', 'ftp://example.com', 'https://exa mple.com']) {
+      assert.throws(() => loadConfig({ env: good({ PUBLIC_SITE_ORIGINS: value }) }), /PUBLIC_SITE_ORIGINS/, value);
+    }
+  });
+});
+
 describe('parseEnv', () => {
   test('comments, quotes, export, inline comments', () => {
     const env = parseEnv(['# c', 'export A=1', 'B="two words" ', "C='x # y'", 'D=plain # note', 'bad line', 'E='].join('\n'));

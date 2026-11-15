@@ -58,6 +58,7 @@ Copy `.env.example` to `.env` and fill it in (section 3 shows where). **Never sh
 | `BRIDGE_HOST` | `127.0.0.1` with pm2 and Caddy on the same VPS (recommended). With **Docker**, keep `0.0.0.0`: the `-p 127.0.0.1:8787:8787` in the run command is what keeps the port private. Panel host or no proxy: `0.0.0.0`. |
 | `BRIDGE_TRUST_PROXY` | `1` only when Caddy is in front **and** port 8787 can't be reached from the internet (pm2 with `BRIDGE_HOST=127.0.0.1`, or Docker with `-p 127.0.0.1:...`). Otherwise `0`: with `1` and an open port, anyone could fake their address. The bot only believes the forwarded address from a proxy on the same machine or a private network (Docker included), and warns if it sees one from the internet. |
 | `BRIDGE_PATH_PREFIX` | Optional extra path, e.g. `/sg`. If you set it, add it to `bridge_url` too. |
+| `PUBLIC_SITE_ORIGINS` | Optional. The address of your website (e.g. `https://premiumskygen.example`; several separated by commas). Turns on the read-only website endpoint, see 3.4. Empty = off. |
 | `SERVER_ID` | Default `main`. Must equal `server_id` in `variables.json`. |
 | `STAFF_ROLE_ID`, `ADMIN_ROLE_ID` | Optional **role** IDs. Not the server ID: that is the @everyone role, so the bot refuses to start with it. You can also set them later with `/setup`. |
 | `DATA_DIR` | Where links and the delivery queue are saved (default `data/`) |
@@ -153,6 +154,16 @@ If your "bot host" is a control panel with a file manager and a console instead 
 - Register the commands once: set the startup file to `src/discord/register-commands.js`, start, wait for "Registered 12 slash commands", then set it back to `src/index.js` and start again. Do it again after every bot update.
 - The pm2 and Docker steps don't apply: the panel restarts the bot.
 - HTTPS: if the panel offers a domain with HTTPS for your server, use that as `bridge_url`. If it only gives you `IP:port`, the bridge is plain http: add `"allow_http": true` to `variables.json` and use `"bridge_url": "http://IP:PORT"`. That works, but anyone on the way can read the traffic, so a small VPS with Caddy is the better choice.
+
+### 3.4 Connect the website (optional)
+
+The website in `../website/` can show the **live player count** and your **current shop** (names, prices and perks) straight from the bot, so a price you change in `data/donations.json` changes on the site too. Without this step the site still works: it shows the shop that is written into `index.html`.
+
+1. In `.env` set `PUBLIC_SITE_ORIGINS` to your website's address, e.g. `PUBLIC_SITE_ORIGINS=https://premiumskygen.example`. Restart the bot. (Only that address may read the endpoint from a browser.)
+2. The bot must be reachable over HTTPS (3.2). Check `https://bot.yourdomain.com/public/v1/site` in a browser: you should see JSON with `server` and `shop`. If you set `BRIDGE_PATH_PREFIX`, the path starts with it.
+3. In `website/index.html` set `api: "https://bot.yourdomain.com/public/v1/site"` in `CONFIG`, then upload the website again.
+
+The endpoint is read-only and never gives out player names, staff notes, role names or package ids. It is limited to 30 quick requests per address. If `data/donations.json` can't be read (a typo in the JSON), the site keeps showing its own list and the bot log says why.
 
 ## 4. Set up the Bedrock Dedicated Server
 

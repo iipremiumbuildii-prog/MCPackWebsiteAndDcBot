@@ -1,7 +1,9 @@
 // Entry point: config -> store -> bridge (HTTP endpoint the Bedrock server polls) -> Discord.
 // Stops cleanly on SIGINT/SIGTERM (pm2, Docker, Ctrl+C): Discord first, then the bridge, then the store.
+import { createPublicSite } from './bridge/public.js';
 import { startBridge } from './bridge/server.js';
 import { ConfigError, loadConfig } from './config.js';
+import { catalogPath, loadCatalog } from './donations/catalog.js';
 import { startDiscord } from './discord/index.js';
 import { createLogger } from './logger.js';
 import { openStore } from './store/index.js';
@@ -54,8 +56,16 @@ process.on('uncaughtException', (err) => {
 async function main() {
   log.info(`SkyGen Discord bot starting (node ${process.version}, server id "${config.serverId}", data in ${config.dataDir})`);
   store = openStore(config.dataDir, { log: log.child('store'), serverId: config.serverId });
-  bridge = startBridge({ store, config, log: log.child('bridge') });
+  // The website's read-only endpoint (off unless PUBLIC_SITE_ORIGINS is set): it reads the same donations.json the
+  // Discord donation posts come from, so a price changed there changes on the site too.
+  const publicSite = createPublicSite({
+    config,
+    log: log.child('site'),
+    loadShop: () => loadCatalog(catalogPath({ config }), { seed: false, upgrade: false }),
+  });
+  bridge = startBridge({ store, config, log: log.child('bridge'), publicSite });
   await bridge.ready;
+  if (publicSite) log.info(`website endpoint on: GET ${publicSite.path} for ${config.publicSiteOrigins.join(', ')}`);
   discord = await startDiscord({ store, bridge, config, log });
   log.info('ready: Discord is connected and the bridge is waiting for the Minecraft server');
 }

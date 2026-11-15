@@ -57,13 +57,13 @@ export function testConfig(over = {}) {
  *   to THIS request.
  * sync({ events, acks, seq }) -> parsed response (asserts nothing).
  */
-export async function startKit({ dir = tmpDir(), now = makeClock(), config: over = {}, log = captureLog() } = {}) {
+export async function startKit({ dir = tmpDir(), now = makeClock(), config: over = {}, log = captureLog(), publicSite = null } = {}) {
   const config = testConfig(over);
   const kit = { dir, now, log, config, seq: 0 };
 
   async function boot() {
     kit.store = openStore(dir, { now, log, serverId: config.serverId });
-    kit.bridge = startBridge({ store: kit.store, config, log, now });
+    kit.bridge = startBridge({ store: kit.store, config, log, now, publicSite });
     const { port } = await kit.bridge.ready;
     kit.url = `http://127.0.0.1:${port}`;
   }

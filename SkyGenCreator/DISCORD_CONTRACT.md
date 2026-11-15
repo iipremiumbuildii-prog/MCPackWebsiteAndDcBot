@@ -254,3 +254,18 @@ or a copy of their inventory in picture form".
   on demand), atlases + blocks.json merged; items flat, blocks as isometric cubes (slab/stairs/fence/wall/carpet shapes),
   plants flat, heads/shield cut from their model texture, leather dyed brown; unknown -> a coloured tile with 2-3
   letters. Font: the game's `font/default8.png` (pixel-font.js without it).
+
+### Website (2026-11-15) - the fourth part
+The website (`website/index.html`, one static page, hosted anywhere) reads the bot over one extra, read-only endpoint on the
+same HTTP server as the bridge. It does not touch the signed bridge protocol, the link pack or the main pack.
+- `GET {BRIDGE_PATH_PREFIX}/public/v1/site` (`discord-bot/src/bridge/public.js`). OFF unless `PUBLIC_SITE_ORIGINS` is set
+  (comma-separated site addresses; then only those get CORS `Access-Control-Allow-Origin`, curl works for anyone). 30-request
+  burst per address (429 + Retry-After); GET/HEAD/OPTIONS only; browsers may cache it 10 s.
+- Answer: `{ ok, at, server: { online, players, max, updatedAt }, shop: { pricesConfirmed, items: [{ id, name, price, color,
+  about, perks, group }] } | null }`. `server` comes from `bridge.status()` (the `status` event the game sends every 30 s);
+  `online` = the link pack is syncing. `shop` is `<DATA_DIR>/donations.json` (the file the Discord donation posts come from),
+  read at most every 10 s, markdown stripped; `null` when that file can't be read (the site then keeps its built-in list).
+- Never in the answer: player names, `staffNote`, `discordRole`, `chatRank`, `package` ids. The site writes it with
+  `textContent` only and validates colours, so a bad catalog value can't inject markup.
+- The ids in `shop.items[].id` are the "ticket refs" the site tells buyers to quote (`donator-2`...), the same ones the bot's
+  how-to-buy post lists.

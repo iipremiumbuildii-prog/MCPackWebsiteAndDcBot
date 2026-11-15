@@ -141,6 +141,18 @@ export function loadConfig(opts = {}) {
     bridgePrefix = '';
   }
 
+  // Website (optional): the exact address(es) of the site allowed to read GET /public/v1/site from a browser,
+  // e.g. https://premiumskygen.example (no path, no "*"). Empty = that read-only endpoint is off.
+  const publicSiteOrigins = [];
+  for (const raw of str('PUBLIC_SITE_ORIGINS').split(',')) {
+    const origin = raw.trim().replace(/\/+$/, '').toLowerCase();
+    if (!origin) continue;
+    if (!/^https?:\/\/[a-z0-9]([a-z0-9.-]*[a-z0-9])?(:\d{1,5})?$/.test(origin)) {
+      problems.push(`PUBLIC_SITE_ORIGINS: "${raw.trim().slice(0, 60)}" is not a site address like https://example.com (no path, no "*").`);
+    } else if (!publicSiteOrigins.includes(origin)) publicSiteOrigins.push(origin);
+  }
+  if (publicSiteOrigins.length > 10) problems.push('PUBLIC_SITE_ORIGINS lists more than 10 addresses.');
+
   const serverId = str('SERVER_ID') || 'main';
   if (!/^[A-Za-z0-9_-]{1,32}$/.test(serverId)) problems.push(`SERVER_ID must be 1-32 letters, digits, "_" or "-" (it must match "server_id" in the BDS variables.json), got "${serverId.slice(0, 40)}".`);
 
@@ -167,6 +179,7 @@ export function loadConfig(opts = {}) {
     port,
     bridgeHost,
     bridgePrefix,
+    publicSiteOrigins: Object.freeze(publicSiteOrigins),
     dataDir,
     serverId,
     pollSeconds,

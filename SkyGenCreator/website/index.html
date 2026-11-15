@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Premium Skygen | Minecraft Bedrock Skygen Server</title>
+<meta name="description" content="Premium Skygen is a Minecraft Bedrock skygen server. Add PremiumSkygen on Xbox, join the Discord, and start building your sky island.">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACABAMAAAAxEHz4AAAAKlBMVEX3yUjP6P9syz/Ymx9P0ehKnyt6f4yLWivlSE1uRCFeY3BKTlk6PUYOFjDL1MfyAAABBklEQVR42u2YzQnCQBCFv6iIqDnYgWgDAS3Ag7bg2S685moXnj1Zgg0IaSDBEoSIiIh6iJEVBRFJzMrb2wzZt5n35mdZJ+S7VUIAAhCAAB4BYs/aEBz1xO8BKq/dXXCDNDlCiD3coEgh7Aa//oPmKnMVgLhrSKJUtrKYgJrPKcmXIRx8kZj/XBg/u+pzkWiBjKNPtjWWIjGTltZLANsQmR90TPtu1ERicXvicW7odd6Y57QNuzoRidlOptPqzYahSLTkgjFLK+tWNVHSKoGpSMzzmrcGYD+BReoqeyLRNhl5nkwi8RcqAJctAC2RaO8DBOC08g2hX8BU/ts86ItEAQhAANkAXAG2hjFsD/J2uwAAAABJRU5ErkJggg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ====== EDIT LINKS IN THE SCRIPT AT THE BOTTOM ====== */
+:root{
+  --band:rgba(255,255,255,.55); --tile:#ffffff;
+  --sky-top:#4aa8f0; --sky-bottom:#cfeaff;
+  --grass:#5bae3a; --grass-dark:#438a2a; --dirt:#8b5a2b; --dirt-dark:#6b4220;
+  --stone:#7c7f86; --gold:#f2b63d; --diamond:#3bd9d0; --leaf:#2f7a2a; --wood:#6b4a2a;
+  --ink:#14263a; --panel:#ffffff; --discord:#5865f2; --discord-dark:#4752c4;
+  --shop:#f2b63d; --shop-dark:#c98f12;
+  --display:"Silkscreen","Courier New",monospace; --body:"Rubik",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --sky-top:#14233f; --sky-bottom:#3a5a8c; --ink:#eaf3ff; --panel:#1c2b44; --band:rgba(10,20,40,.45); --tile:#1c2b44; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);line-height:1.6;
+  background:linear-gradient(180deg,var(--sky-top) 0,var(--sky-bottom) 720px,var(--sky-bottom) 100%) fixed;
+  background-color:var(--sky-bottom);min-height:100vh}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+/* sticky tab bar */
+html{scroll-padding-top:64px}
+.bar{position:sticky;top:0;z-index:50;background:rgba(20,38,58,.9);box-shadow:0 0 0 100vmax rgba(20,38,58,.9);clip-path:inset(0 -100vmax);backdrop-filter:blur(8px)}
+nav{display:flex;align-items:center;gap:18px;padding:10px 0}
+.logo{font-family:var(--display);font-weight:700;font-size:18px;text-decoration:none;color:#fff;white-space:nowrap}
+.tabs{position:relative;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{color:#dbe9f7;text-decoration:none;font-weight:500;padding:8px 14px;border-radius:4px;white-space:nowrap;border-bottom:3px solid transparent}
+.tabs a:hover{background:rgba(255,255,255,.1)}
+.tabs a.active{color:#fff;background:rgba(255,255,255,.14);border-bottom-color:var(--gold)}
+.navbtn{display:none}
+@media (min-width:760px){.btn.navbtn{display:inline-block;font-size:13px;padding:9px 16px;white-space:nowrap;border-width:2px;box-shadow:inset 0 -4px 0 rgba(0,0,0,.25)}}
+@media (max-width:620px){.logo span{display:none}.logo{padding-right:2px}}
+
+/* hero */
+.hero{text-align:center;padding:36px 0 50px}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(34px,8vw,68px);line-height:1.05;margin:18px 0 12px;
+  color:#fff;text-shadow:4px 4px 0 rgba(0,0,0,.28)}
+.tag{font-size:clamp(16px,2.4vw,20px);color:#fff;max-width:560px;margin:0 auto 26px;text-shadow:1px 1px 0 rgba(0,0,0,.3)}
+.cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.btn{font-family:var(--display);font-weight:700;font-size:18px;text-decoration:none;padding:16px 28px;
+  border:3px solid rgba(0,0,0,.35);border-radius:4px;color:#fff;display:inline-block;
+  box-shadow:inset 0 -6px 0 rgba(0,0,0,.25),0 4px 0 rgba(0,0,0,.25);transition:transform .08s,box-shadow .08s}
+.btn:hover{transform:translateY(2px);box-shadow:inset 0 -6px 0 rgba(0,0,0,.25),0 2px 0 rgba(0,0,0,.25)}
+.btn:active{transform:translateY(4px);box-shadow:inset 0 -6px 0 rgba(0,0,0,.25),0 0 0 rgba(0,0,0,.25)}
+.btn.discord{background:var(--discord)} .btn.discord:hover{background:var(--discord-dark)}
+.btn.shop{background:var(--shop);color:#2a1d00;border-color:rgba(60,40,0,.45)} .btn.shop:hover{background:var(--shop-dark)}
+.btn.ghost{background:var(--stone);} .btn.ghost:hover{background:#686b72}
+
+/* logo */
+.logo-img{display:block;margin:0 auto;width:min(230px,62vw);height:auto;image-rendering:pixelated;
+  border:4px solid rgba(0,0,0,.4);border-radius:6px;box-shadow:0 6px 0 rgba(0,0,0,.28);animation:bob 5s ease-in-out infinite}
+.logo .mini{width:34px;height:34px;image-rendering:pixelated;border-radius:4px;vertical-align:middle;margin-right:10px;border:2px solid rgba(255,255,255,.25)}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+
+/* ip box */
+.ip{display:inline-flex;align-items:center;gap:12px;margin-top:30px;background:var(--panel);border:3px solid rgba(0,0,0,.3);
+  border-radius:4px;padding:10px 12px 10px 18px;box-shadow:0 4px 0 rgba(0,0,0,.2)}
+.ip span{font-family:var(--display);font-size:16px}
+.ip small{display:block;font-size:12px;opacity:.7;font-family:var(--body)}
+.ip button{font-family:var(--display);font-weight:700;background:var(--grass);color:#fff;border:3px solid rgba(0,0,0,.3);
+  border-radius:4px;padding:8px 14px;cursor:pointer;font-size:14px}
+.ip button:hover{background:var(--grass-dark)}
+
+/* live player count (shown only when CONFIG.api is set and the bot answers) */
+.live{margin:18px 0 0;font-family:var(--display);font-size:15px;color:#fff;text-shadow:1px 1px 0 rgba(0,0,0,.3)}
+.live[hidden]{display:none}
+.live .dot{display:inline-block;width:12px;height:12px;margin-right:8px;background:#55ff55;box-shadow:inset -2px -2px 0 rgba(0,0,0,.25)}
+.live.off .dot{background:#ff5555}
+
+/* shop items */
+.items{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:18px}
+.item{border:3px solid rgba(0,0,0,.25);border-radius:4px;padding:16px;display:flex;flex-direction:column;gap:8px;border-top:10px solid var(--c,var(--gold))}
+.item h3{font-family:var(--display);font-size:18px;margin:0}
+.item .price{font-family:var(--display);font-weight:700;font-size:22px}
+.item ul{margin:0;padding-left:18px;flex:1;font-size:15px}
+.item .btn{font-size:14px;padding:12px 16px;text-align:center}
+
+.sub{font-family:var(--display);font-size:18px;margin:18px 0 8px}
+.group{margin-top:28px}
+.group p{margin:4px 0 0;font-size:15px;opacity:.85}
+.item .ref{font-size:13px;opacity:.7}
+.item .ref b{font-family:var(--display)}
+.item .tagline{font-size:14px;opacity:.85;margin:0}
+.rules{margin:0;padding-left:22px}
+.rules li{margin:8px 0}
+.fine{font-size:13px;opacity:.75;margin-top:26px}
+
+/* content */
+main section{position:relative;padding:60px 0}
+main section:nth-child(even){background:var(--band);box-shadow:0 0 0 100vmax var(--band);clip-path:inset(0 -100vmax)}
+.lead{max-width:600px;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.tile{background:var(--tile);border:3px solid rgba(0,0,0,.22);border-radius:4px;padding:20px;box-shadow:0 4px 0 rgba(0,0,0,.15)}
+.tile h3{font-family:var(--display);font-size:17px;margin:12px 0 6px}
+.tile p{margin:0;font-size:15px}
+.ico{width:44px;height:44px;background:var(--c);box-shadow:inset -6px -6px 0 rgba(0,0,0,.22),inset 6px 6px 0 rgba(255,255,255,.28)}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:0 0 20px}
+.strip div{background:var(--tile);border:3px solid rgba(0,0,0,.22);border-radius:4px;padding:14px 16px;text-align:center;box-shadow:0 4px 0 rgba(0,0,0,.15)}
+.strip b{display:block;font-family:var(--display);font-size:17px}
+.strip span{font-size:13px;opacity:.75}
+.step .n{font-family:var(--display);font-weight:700;font-size:34px;color:var(--grass-dark);line-height:1}
+.rgrid{counter-reset:r}
+.rgrid .tile::before{counter-increment:r;content:counter(r);display:inline-block;font-family:var(--display);font-weight:700;background:var(--grass);color:#fff;padding:2px 9px;border-radius:3px}
+.faq details{background:var(--tile);border:3px solid rgba(0,0,0,.22);border-radius:4px;padding:14px 18px;margin:0 0 12px}
+.faq summary{cursor:pointer;font-weight:600}
+.faq details p{margin:10px 0 0}
+.cta-band{text-align:center}
+.cta-band h2{font-size:clamp(24px,5vw,36px)}
+.cta-band p{max-width:520px;margin:0 auto 22px}
+h2{font-family:var(--display);font-weight:700;font-size:26px;margin:0 0 14px}
+.feat{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px 28px}
+.feat li{display:flex;gap:12px}
+.feat i{flex:none;width:16px;height:16px;margin-top:6px;box-shadow:inset -3px -3px 0 rgba(0,0,0,.2)}
+.feat b{display:block;font-weight:600}
+.steps{margin:0;padding-left:22px}
+.steps li{margin:8px 0}
+.shopbox{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.shopbox p{margin:0;max-width:520px}
+footer{text-align:center;color:#fff;padding:24px 0 40px;font-size:14px;text-shadow:1px 1px 0 rgba(0,0,0,.3)}
+footer a{margin:0 8px}
+
+@media (max-width:520px){
+  nav .links{gap:12px;font-size:14px}
+  .btn{width:100%;text-align:center}
+  .ip{flex-direction:column;align-items:stretch;text-align:center}
+}
+@media (prefers-reduced-motion: reduce){
+  .logo-img{animation:none} .btn{transition:none} html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar"><nav>
+    <a class="logo" href="#top"><img class="mini" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACABAMAAAAxEHz4AAAAKlBMVEX3yUjP6P9syz/Ymx9P0ehKnyt6f4yLWivlSE1uRCFeY3BKTlk6PUYOFjDL1MfyAAABBklEQVR42u2YzQnCQBCFv6iIqDnYgWgDAS3Ag7bg2S685moXnj1Zgg0IaSDBEoSIiIh6iJEVBRFJzMrb2wzZt5n35mdZJ+S7VUIAAhCAAB4BYs/aEBz1xO8BKq/dXXCDNDlCiD3coEgh7Aa//oPmKnMVgLhrSKJUtrKYgJrPKcmXIRx8kZj/XBg/u+pzkWiBjKNPtjWWIjGTltZLANsQmR90TPtu1ERicXvicW7odd6Y57QNuzoRidlOptPqzYahSLTkgjFLK+tWNVHSKoGpSMzzmrcGYD+BReoqeyLRNhl5nkwi8RcqAJctAC2RaO8DBOC08g2hX8BU/ts86ItEAQhAANkAXAG2hjFsD/J2uwAAAABJRU5ErkJggg==" width="34" height="34" alt=""><span>Premium Skygen</span></a>
+    <div class="tabs">
+      <a href="#top">Home</a>
+      <a href="#about">About</a>
+      <a href="#join">How to join</a>
+      <a href="#shop">Shop</a>
+      <a href="#rules">Rules</a>
+      <a href="#faq">FAQ</a>
+      <a href="#discord">Discord</a>
+    </div>
+    <a class="btn discord navbtn" data-link="discord" href="#" target="_blank" rel="noopener">Join Discord</a>
+  </nav></div>
+
+
+  <header class="hero" id="top">
+    <img class="logo-img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACABAMAAAAxEHz4AAAAKlBMVEX3yUjP6P9syz/Ymx9P0ehKnyt6f4yLWivlSE1uRCFeY3BKTlk6PUYOFjDL1MfyAAABBklEQVR42u2YzQnCQBCFv6iIqDnYgWgDAS3Ag7bg2S685moXnj1Zgg0IaSDBEoSIiIh6iJEVBRFJzMrb2wzZt5n35mdZJ+S7VUIAAhCAAB4BYs/aEBz1xO8BKq/dXXCDNDlCiD3coEgh7Aa//oPmKnMVgLhrSKJUtrKYgJrPKcmXIRx8kZj/XBg/u+pzkWiBjKNPtjWWIjGTltZLANsQmR90TPtu1ERicXvicW7odd6Y57QNuzoRidlOptPqzYahSLTkgjFLK+tWNVHSKoGpSMzzmrcGYD+BReoqeyLRNhl5nkwi8RcqAJctAC2RaO8DBOC08g2hX8BU/ts86ItEAQhAANkAXAG2hjFsD/J2uwAAAABJRU5ErkJggg==" width="230" height="230" alt="Premium Skygen logo: a floating sky island wearing a gold crown">
+    <h1>Premium Skygen</h1>
+    <p class="tag">Start on a tiny sky island. Mine, upgrade, and build your way to the top of the Bedrock skygen server.</p>
+    <div class="cta">
+      <a class="btn discord" data-link="discord" href="#" target="_blank" rel="noopener">Join our Discord</a>
+      <a class="btn shop" href="#shop">Visit the shop</a>
+    </div>
+    <div class="ip">
+      <div style="text-align:left">
+        <small>Add this gamertag on Xbox to join</small>
+        <span id="ipText">PremiumSkygen</span>
+      </div>
+      <button id="copyBtn" type="button">Copy name</button>
+    </div>
+    <p class="live" id="liveStatus" hidden></p>
+  </header>
+
+  <div class="strip">
+    <div><b>Bedrock</b><span>Minecraft Bedrock Edition</span></div>
+    <div><b>Xbox friends</b><span>Join by adding PremiumSkygen</span></div>
+    <div><b>3 classes</b><span>Premium supporter classes</span></div>
+    <div><b>Earn it</b><span>Crate keys are never sold</span></div>
+  </div>
+
+  <main>
+    <section id="about">
+      <h2>What is Premium Skygen?</h2>
+      <p class="lead">A Minecraft Bedrock skygen server. You start on your own floating island and work your way up.</p>
+      <div class="grid">
+        <div class="tile"><div class="ico" style="--c:var(--grass)"></div><h3>Your own sky island</h3><p>Spawn on a floating island and expand it as you progress.</p></div>
+        <div class="tile"><div class="ico" style="--c:var(--stone)"></div><h3>Generators and upgrades</h3><p>Mine generator blocks, sell them, and unlock better generators.</p></div>
+        <div class="tile"><div class="ico" style="--c:var(--diamond)"></div><h3>Classes and story quests</h3><p>Pick a class, follow its story quests, and earn its class weapon.</p></div>
+        <div class="tile"><div class="ico" style="--c:var(--gold)"></div><h3>Perk passes</h3><p>Supporters get passes like Auto-Sell, Haste, Magnet, and Night Vision.</p></div>
+        <div class="tile"><div class="ico" style="--c:var(--dirt)"></div><h3>Weekly Supporter kits</h3><p>Donators claim a free kit every 7 days with armour, tools, and food.</p></div>
+        <div class="tile"><div class="ico" style="--c:var(--leaf)"></div><h3>Earn it by playing</h3><p>Crate keys, loot boxes, and in-game money are never sold.</p></div>
+      </div>
+    </section>
+
+    <section id="join">
+      <h2>How to join</h2>
+      <p class="lead">It takes about a minute. You join through Xbox, so there’s no server address to type.</p>
+      <div class="grid">
+        <div class="tile step"><div class="n">1</div><h3>Add us on Xbox</h3><p>Add <b>PremiumSkygen</b> as a friend on Xbox.</p></div>
+        <div class="tile step"><div class="n">2</div><h3>Open Minecraft</h3><p>Start Minecraft Bedrock Edition.</p></div>
+        <div class="tile step"><div class="n">3</div><h3>Join from Friends</h3><p>Go to Play, then Friends, and join PremiumSkygen’s world.</p></div>
+        <div class="tile step"><div class="n">4</div><h3>Start building</h3><p>Pick up your island and get going. Ask in Discord if you need help.</p></div>
+      </div>
+    </section>
+
+    <section id="shop">
+      <h2>Shop</h2>
+      <p>Every purchase helps keep the server online and the updates coming. Thank you!</p>
+      <h3 class="sub">How to buy</h3>
+      <ol class="steps">
+        <li>Link your Minecraft account: type <b>/connect</b> in the bot-commands channel on Discord, then <b>/link CODE</b> in game.</li>
+        <li>Open a ticket in the tickets channel with the Purchase / Donation button and write the item’s ref, like <b>donator-2</b>.</li>
+        <li>Staff tell you how to pay, then give your perks: the Discord role right away, everything in game the next time you’re online.</li>
+      </ol>
+      <p><a class="btn discord" data-link="discord" href="#" target="_blank" rel="noopener">Open a ticket on Discord</a></p>
+      <div id="shopGroups"></div>
+      <p class="fine">Crate keys, loot boxes and in-game money are never sold. You earn those by playing. Perk passes last the days shown. Buy again and the days add on top (a pass holds up to 30 days). Ender chest slots are yours to keep (up to 27). Donator ranks come with a Supporter kit you can claim every 7 days, and a higher tier claims the lower tiers’ kits too. <span id="priceNote">Prices are not final. </span>Under 18? Ask a parent or guardian first.</p>
+    </section>
+
+    <section id="rules">
+      <h2>Server rules</h2>
+      <p class="lead">Staff decide punishments, which can include a warning, mute, kick, or ban. Rules can change, so check back here and in Discord.</p>
+      <div class="grid rgrid">
+        <div class="tile"><h3>Be respectful</h3><p>No harassment, hate speech, threats, or discrimination, in game or on Discord.</p></div>
+        <div class="tile"><h3>No cheating</h3><p>No hacked clients, x-ray, duplication, or exploiting bugs. Report bugs to staff instead.</p></div>
+        <div class="tile"><h3>No griefing or stealing</h3><p>Leave other players’ islands and items alone unless they invited you.</p></div>
+        <div class="tile"><h3>No spam or advertising</h3><p>Don’t flood chat or promote other servers, links, or channels.</p></div>
+        <div class="tile"><h3>Keep it clean</h3><p>No NSFW content, and no inappropriate names, nicknames, or chat tags.</p></div>
+        <div class="tile"><h3>Respect staff</h3><p>Don’t impersonate staff. If you disagree with a decision, open a ticket instead of arguing in chat.</p></div>
+        <div class="tile"><h3>Buy through tickets only</h3><p>Purchases are handled in Discord tickets. Contact staff first if there’s a problem with an order.</p></div>
+        <div class="tile"><h3>Follow the platform rules</h3><p>Xbox Community Standards, the Minecraft EULA, and Discord’s Terms of Service apply here too.</p></div>
+      </div>
+    </section>
+
+    <section id="faq" class="faq">
+      <h2>Questions</h2>
+      <details><summary>Do I need to pay to play?</summary><p>No. There are free classes, and the shop is optional. Every purchase helps keep the server online.</p></details>
+      <details><summary>How do I buy something?</summary><p>Open a ticket in Discord with the item’s ref, like donator-2. Staff tell you how to pay and give you your perks.</p></details>
+      <details><summary>How do I link my Minecraft account?</summary><p>Type /connect in the bot-commands channel on Discord, then /link CODE in game.</p></details>
+      <details><summary>Are crate keys or in-game money sold?</summary><p>No. Crate keys, loot boxes, and in-game money are never sold. You earn them by playing.</p></details>
+      <details><summary>How long do perk passes last?</summary><p>Donator I lasts 7 days, Donator II 14 days, and Donator III 30 days. Buying again adds days on top, up to 30 days. Ender chest slots are yours to keep, up to 27.</p></details>
+      <details><summary>I’m under 18. Can I buy something?</summary><p>Ask a parent or guardian first.</p></details>
+    </section>
+
+    <section id="discord" class="cta-band">
+      <h2>Join the community</h2>
+      <p>Get announcements, report bugs, find players to trade with, and open a support ticket in our Discord.</p>
+      <a class="btn discord" data-link="discord" href="#" target="_blank" rel="noopener">Join our Discord</a>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <a data-link="discord" href="#" target="_blank" rel="noopener">Discord</a>
+      <a href="#shop">Shop</a>
+      <a href="#rules">Rules</a>
+    </div>
+    <p>Contact: <a href="mailto:ii.premiumbuild.ii@gmail.com">ii.premiumbuild.ii@gmail.com</a></p>
+    <p>Premium Skygen is not affiliated with Mojang or Microsoft. Minecraft is a trademark of Mojang AB.</p>
+  </footer>
+</div>
+
+<script>
+/* ===== EDIT YOUR LINKS HERE ===== */
+var CONFIG = {
+  gamertag: "PremiumSkygen",
+  links: {
+    discord: "https://discord.gg/EZVQW59hgE"
+  },
+  /* LIVE DATA FROM YOUR DISCORD BOT (optional). Leave "" and this page stays fully static.
+     Set it to the bot's address, e.g. "https://bot.yourdomain.com/public/v1/site" (and put this page's address in
+     the bot's PUBLIC_SITE_ORIGINS, see discord-bot/README.md 3.4). Then the page shows how many players are online
+     and builds the shop from the bot's donations.json, so a price you change there changes here too.
+     If the bot can't be reached the shop below is shown, so keep it roughly up to date. */
+  api: "",
+  /* SHOP: edit names, prices, refs and perks here. Every Buy button opens your Discord for a ticket. */
+  shop: [
+    { title: "Donator ranks", items: [
+      { name: "Donator I", price: "$4.99", ref: "donator-1", color: "#5bae3a",
+        tag: "A green tag, a week of six perk passes and a free kit every week.",
+        perks: ["1st Level Donator role on Discord", "[Donator I] green chat tag, in chat and above your head",
+          "7-day passes: Auto-Sell, Auto-Smelt, Haste I, Speed I, Magnet I, Night Vision", "+3 ender chest slots",
+          "Weekly Supporter kit: iron armour, Efficiency II iron pickaxe, iron sword, golden apples, XP bottles, food"] },
+      { name: "Donator II", price: "$9.99", ref: "donator-2", color: "#3bd9d0",
+        tag: "Everything in Donator I and more: two weeks of 11 perk passes, your own nickname and two kits every week.",
+        perks: ["2nd Level Donator role on Discord", "[Donator II] aqua chat tag", "/nick: pick your own nickname in game",
+          "14-day passes: Auto-Sell, Auto-Smelt, Haste II, Speed I, Magnet I, Night Vision, Jump Boost I, Fire Resistance, Water Breathing",
+          "Plus Sell Boost I (+10%) and Unbreakable Tools I", "+6 ender chest slots",
+          "Weekly Supporter II kit (diamond chestplate, Efficiency III diamond pickaxe, diamond sword) plus the Supporter kit"] },
+      { name: "Donator III", price: "$19.99", ref: "donator-3", color: "#f2b63d",
+        tag: "The top tier: a bold gold tag, all 13 perk passes for a month, all three kits every week and a supporter class of your choice.",
+        perks: ["3rd Level Donator role on Discord", "[Donator III] bold gold chat tag", "/nick: pick your own nickname in game",
+          "30-day passes: Auto-Sell, Auto-Smelt, Haste III, Speed II, Magnet II (8 blocks), Night Vision, Jump Boost I, Fire Resistance, Water Breathing",
+          "Plus Sell Boost II (+25%), Double Drops I, Unbreakable Tools I and Keep Inventory",
+          "1 supporter class of your choice included", "+9 ender chest slots",
+          "Weekly Supporter III kit (Efficiency V diamond pickaxe, Sharpness V diamond sword, 16 golden apples, 64 XP bottles) plus the Supporter II and Supporter kits"] }
+    ]},
+    { title: "Custom chat tags", items: [
+      { name: "Custom Chat Tag", price: "$7.99", ref: "custom-tag", color: "#d96bd0",
+        tag: "A chat tag made just for you.",
+        perks: ["Your own [Tag] in chat and above your head: up to 16 letters, numbers, spaces or _ + ! -",
+          "Any of the 16 Minecraft colours, bold or not", "Staff check the text first: no staff titles, nothing rude",
+          "One tag shows at a time. This one wins over a donator tag."] },
+      { name: "Custom Tag Change", price: "$1.99", ref: "tag-change", color: "#b04fa8",
+        tag: "Already have a custom chat tag? Give it new text or a new colour.",
+        perks: ["New text and/or colour for your custom chat tag", "Same rules as a new tag"] }
+    ]},
+    { title: "Classes", note: "Every class has Free Will (use any 2 actives and 1 passive from every class’s pool), its own story quests, a class weapon to earn and a particle trail, at the same power budget as the free classes. Unlock the class, then swear its oath at its shrine.", items: [
+      { name: "Hollowborn Class", price: "$4.99", ref: "class-hollowborn", color: "#8a8f98",
+        tag: "The Returned. Step off the edge, Driftborn. It is not as far down as they told you.",
+        perks: ["Controller: Greystep (step 8 blocks through the grey and slow enemies)", "Undertow (drag enemies in and blind them)", "No fall damage"] },
+      { name: "Galeborn Class", price: "$4.99", ref: "class-galeborn", color: "#6fb6ff",
+        tag: "The Stormrider. Jump, Driftborn. The wind has been waiting for you.",
+        perks: ["Skirmisher: Gust Lance (two spears of wind that fling what they hit)", "Thunderclap (ride an updraft and throw enemies back)", "Speed II when you’re hurt"] },
+      { name: "Starwright Class", price: "$4.99", ref: "class-starwright", color: "#ffd84a",
+        tag: "The Last Lamp. Pick up the tinderbox, Driftborn. There are still a few dark patches up there.",
+        perks: ["Support: Lamplight (heal yourself and shield allies nearby)", "Falling Star (5 damage and a blinding glare)", "Invisibility while sneaking"] }
+    ]}
+  ]
+};
+
+var groupsEl = document.getElementById("shopGroups");
+function el(tag, cls, text){ var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
+function renderShop(groups){
+groupsEl.textContent = "";
+groups.forEach(function(g){
+  var box = el("div", "group");
+  box.appendChild(el("h3", "sub", g.title));
+  if (g.note) box.appendChild(el("p", "", g.note));
+  var grid = el("div", "items");
+  g.items.forEach(function(it){
+    var card = el("div", "item"); card.style.setProperty("--c", it.color);
+    card.appendChild(el("h3", "", it.name));
+    card.appendChild(el("div", "price", it.price));
+    var r = el("div", "ref", "Ticket ref: "); r.appendChild(el("b", "", it.ref)); card.appendChild(r);
+    card.appendChild(el("p", "tagline", it.tag));
+    var ul = el("ul"); it.perks.forEach(function(t){ ul.appendChild(el("li", "", t)); }); card.appendChild(ul);
+    var a = el("a", "btn shop", "Buy on Discord"); a.href = CONFIG.links.discord; a.target = "_blank"; a.rel = "noopener";
+    card.appendChild(a); grid.appendChild(card);
+  });
+  box.appendChild(grid); groupsEl.appendChild(box);
+});
+}
+renderShop(CONFIG.shop);
+
+/* ----- live data from the Discord bot (only when CONFIG.api is set; any failure leaves the page as it is) ----- */
+var liveEl = document.getElementById("liveStatus");
+var priceNote = document.getElementById("priceNote");
+var shopFromBot = false;
+function groupsFromBot(items){
+  var notes = {}; CONFIG.shop.forEach(function(g){ if (g.note) notes[g.title] = g.note; });
+  var order = [], by = {};
+  items.forEach(function(it){
+    var key = String(it.group || "More");
+    if (!by[key]) { by[key] = { title: key, note: notes[key], items: [] }; order.push(by[key]); }
+    by[key].items.push({ name: String(it.name), price: String(it.price), ref: String(it.id), tag: String(it.about || ""),
+      perks: (it.perks || []).map(String), color: /^#[0-9a-f]{6}$/i.test(it.color) ? it.color : "#f2b63d" });
+  });
+  return order;
+}
+function showLive(data){
+  var s = data.server;
+  if (s && liveEl) {
+    var n = Number(s.players) || 0;
+    var text = s.online ? n + (s.max ? " / " + s.max : "") + (n === 1 && !s.max ? " player online" : " players online") : "Server offline";
+    liveEl.textContent = ""; liveEl.className = "live" + (s.online ? "" : " off");
+    liveEl.appendChild(el("span", "dot")); liveEl.appendChild(document.createTextNode(text)); liveEl.hidden = false;
+  }
+  if (data.shop && data.shop.items && data.shop.items.length) {
+    if (!shopFromBot) { renderShop(groupsFromBot(data.shop.items)); shopFromBot = true; }
+    if (priceNote) priceNote.hidden = data.shop.pricesConfirmed === true;
+  }
+}
+function loadLive(){
+  if (!CONFIG.api || !window.fetch) return;
+  var ctl = window.AbortController ? new AbortController() : null;
+  var timer = setTimeout(function(){ if (ctl) ctl.abort(); }, 6000);
+  fetch(CONFIG.api, { cache: "no-store", signal: ctl ? ctl.signal : undefined })
+    .then(function(r){ if (!r.ok) throw new Error("bot answered " + r.status); return r.json(); })
+    .then(function(data){ clearTimeout(timer); if (data && data.ok) showLive(data); })
+    .catch(function(){ clearTimeout(timer); if (liveEl) liveEl.hidden = true; });
+}
+loadLive(); setInterval(loadLive, 60000);
+
+document.getElementById("ipText").textContent = CONFIG.gamertag;
+document.querySelectorAll("[data-link]").forEach(function(a){
+  a.href = CONFIG.links[a.getAttribute("data-link")] || "#";
+});
+
+var btn = document.getElementById("copyBtn");
+btn.addEventListener("click", function(){
+  var done = function(){ btn.textContent = "Copied!"; setTimeout(function(){ btn.textContent = "Copy name"; }, 1800); };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(CONFIG.gamertag).then(done, done);
+  } else {
+    var t = document.createElement("textarea"); t.value = CONFIG.gamertag;
+    document.body.appendChild(t); t.select();
+    try { document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(t); done();
+  }
+});
+
+var tabs = [].slice.call(document.querySelectorAll(".tabs a"));
+var secs = tabs.map(function(a){ return document.querySelector(a.getAttribute("href")); });
+function spy(){
+  var cur = 0;
+  secs.forEach(function(sec, i){ if (sec && sec.getBoundingClientRect().top <= 120) cur = i; });
+  if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) cur = secs.length - 1;
+  tabs.forEach(function(a, i){ a.classList.toggle("active", i === cur); });
+  var act = tabs[cur]; if (act && act.scrollIntoView) { var t = act.parentNode; t.scrollLeft = Math.max(0, act.offsetLeft - 20); }
+}
+window.addEventListener("scroll", spy, { passive: true }); spy();
+</script>
+</body>
+</html>

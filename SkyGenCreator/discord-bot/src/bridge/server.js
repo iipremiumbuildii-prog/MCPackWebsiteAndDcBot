@@ -5,7 +5,8 @@
 // IP can't lock the real server out). Only 200 replies to authenticated requests are signed (scheme 2 binds
 // the reply to the request nonce, see auth.js); every reply body is ASCII-only JSON.
 //
-// startBridge({ store, config, log, now? }) -> bridge (EventEmitter)
+// startBridge({ store, config, log, now?, publicSite? }) -> bridge (EventEmitter)
+//   publicSite (optional, from public.js createPublicSite): the website's read-only GET endpoint; null = off.
 //   events: link.request, linked, link.failed, unlink (+ discordId when a link was removed), cmd.result (ev, record),
 //           chat, join, leave, ban, unban, status, packages, connected, disconnected
 //   bridge.status()   -> { connected, lastSyncMs, agoMs, online, max, tps, statusAt, serverId, lastSeq, waiting }
@@ -29,7 +30,7 @@ const BLOCKED_HINT = 'blocked for a few minutes after repeated rejected requests
 const decoder = new TextDecoder('utf-8', { fatal: true });
 const LOOPBACK_HOST = /^(127\.|::1$|localhost$|\[::1\]$)/i;
 
-export function startBridge({ store, config, log = silentLogger, now = Date.now }) {
+export function startBridge({ store, config, log = silentLogger, now = Date.now, publicSite = null }) {
   if (!store || !config) throw new TypeError('startBridge needs { store, config }');
   const secret = config.bridgeSecret;
   if (typeof secret !== 'string' || secret.length < 32) throw new TypeError('startBridge: config.bridgeSecret is missing or too short');
@@ -248,6 +249,14 @@ export function startBridge({ store, config, log = silentLogger, now = Date.now 
       req.resume();
       return send(res, 200, { ok: true });
     }
+    if (publicSite && path === publicSite.path) {
+      try {
+        return publicSite.handle(req, res, { ip: clientIp(req), status: bridge.status, send });
+      } catch (err) {
+        log.error('bridge: the website endpoint failed:', err);
+        return send(res, 500, { error: 'internal' });
+      }
+    }
     if (path !== syncPath) {
       req.resume();
       return send(res, 404, { error: 'not_found' });
@@ -282,6 +291,7 @@ export function startBridge({ store, config, log = silentLogger, now = Date.now 
     try {
       limiter.sweep();
       jail.sweep();
+      publicSite?.sweep();
       const emits = store.closed ? [] : store.transaction(() => sync.sweep());
       if (state.connected && now() - state.lastSyncAt > disconnectMs) {
         state.connected = false;
