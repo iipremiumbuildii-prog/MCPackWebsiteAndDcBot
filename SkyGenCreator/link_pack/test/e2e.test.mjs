@@ -73,7 +73,7 @@ test("config written later is picked up within 30 s; hello turns ok; heartbeat e
     bot = await startFakeBot({ secret: SECRET });
     adminControl.set({ bridge_url: bot.url, bridge_secret: SECRET, server_id: "main" });
     await until(() => lastHello()?.ok === true, { label: "connected hello", maxTicks: 1500 });
-    assert.equal(lastHello().version, "1.0.3");
+    assert.equal(lastHello().version, "1.0.4");
     assert.ok(lastHello().lastSyncMs > Date.now() - 60000);
     assert.ok(!consoleLines.join("\n").includes(SECRET), "secret never printed");
     const n = game.hellos.length;

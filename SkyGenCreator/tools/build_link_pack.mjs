@@ -31,7 +31,7 @@ const OUT_BDS = OUT.replace(/(\.mcpack)?$/i, "_BDS.zip");
 const BDS_FOLDER = "SkyGenDiscordLink";
 const CHECK_ONLY = args.includes("--check");
 const SKIP_TESTS = args.includes("--skip-tests");
-const REQUIRED_DEPS = { "@minecraft/server": "2.11.0-beta", "@minecraft/server-net": "1.0.0-beta", "@minecraft/server-admin": "1.0.0-beta" };
+const REQUIRED_DEPS = { "@minecraft/server": "2.11.0", "@minecraft/server-net": "1.0.0-beta", "@minecraft/server-admin": "1.0.0-beta" };
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 
 const errors = [];
