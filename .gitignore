@@ -1,0 +1,13 @@
+# Secrets must never be committed. Keep real values in local files only.
+.env
+.env.*
+!.env.example
+.dev.vars
+worker-secrets.json
+SECRETS.txt
+bot-account.txt
+auth-cache/
+discord-bot.zip
+
+# Dependencies and build output
+node_modules/
