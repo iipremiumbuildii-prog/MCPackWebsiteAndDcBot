@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Advertise | Premium Skygen</title>
+<meta name="description" content="Put your server, community or brand in front of Premium Skygen players. Sponsor slots are reviewed by staff and paid by invoice.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Pixelify+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="/favicon.png" width="36" height="36" alt=""><span>Premium Skygen</span></a>
+  <a class="btn" href="/">Back to the site</a>
+</header>
+
+<main class="window adpage" id="window">
+  <h1>Advertise on Premium Skygen</h1>
+  <p class="lead">Put your Minecraft server, community, shop or brand in front of our players. Sponsors appear in the strip at the top of every page and in the home-page sponsor cards.</p>
+
+  <div class="grid">
+    <div class="card"><h3>Top strip</h3><p>A single line across the site, seen on every tab. One sponsor at a time.</p></div>
+    <div class="card"><h3>Home cards</h3><p>Two cards in the home page rotation, with an image, a short line and your link.</p></div>
+    <div class="card"><h3>Reviewed by staff</h3><p>Every ad is checked before it runs: family-friendly, no gambling, no scams, no NSFW, no other-server drama.</p></div>
+  </div>
+
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><h3>Send the form</h3><p>Tell us who you are, what the ad says and where it should link. You get a reference number.</p></li>
+    <li><h3>We reply with an invoice</h3><p>Staff confirm the slot and dates, and send a simple invoice. Ads are paid by invoice, never by card on this site.</p></li>
+    <li><h3>It goes live</h3><p>Once the invoice is recorded the ad is approved and starts rotating in its slot until the end date.</p></li>
+  </ol>
+
+  <p class="fine">We can refuse or stop any ad that breaks the server rules or the platform rules. Impressions and clicks are counted so you can see how it did. Questions: <a href="mailto:ii.premiumbuild.ii@gmail.com">ii.premiumbuild.ii@gmail.com</a>.</p>
+
+  <form id="adForm" class="adform" autocomplete="off">
+    <h2>Request a slot</h2>
+    <label for="adName">Your name or brand</label>
+    <input id="adName" class="nameinput" type="text" maxlength="60" required>
+    <label for="adContact">Email we can reply to</label>
+    <input id="adContact" class="nameinput" type="email" maxlength="120" required>
+    <label for="adTitle">Ad title (short)</label>
+    <input id="adTitle" class="nameinput" type="text" maxlength="60" required>
+    <label for="adBody">One line about it (optional)</label>
+    <input id="adBody" class="nameinput" type="text" maxlength="200">
+    <label for="adLink">Link (full https:// address)</label>
+    <input id="adLink" class="nameinput" type="url" maxlength="500" placeholder="https://" required>
+    <label for="adImage">Image URL (optional, https://, landscape works best)</label>
+    <input id="adImage" class="nameinput" type="url" maxlength="500" placeholder="https://">
+    <label for="adSlot">Slot</label>
+    <select id="adSlot" class="nameinput">
+      <option value="bar">Top strip (one at a time)</option>
+      <option value="home">Home cards</option>
+      <option value="sidebar">Sidebar (small)</option>
+    </select>
+    <div id="adTs" class="tsbox"></div>
+    <button id="adSubmit" class="btn shop" type="submit">Send request</button>
+    <p id="adMsg" class="friendmsg" role="status" aria-live="polite"></p>
+  </form>
+</main>
+
+<script src="turnstile.js" defer></script>
+<script src="advertise.js" defer></script>
+</body>
+</html>

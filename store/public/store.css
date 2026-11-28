@@ -1,0 +1,66 @@
+/* Store popup + account chip + toast, in the same Minecraft-menu theme as site.css */
+[hidden]{display:none!important}
+button.btn{cursor:pointer}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+.btn.link{background:none;border:0;box-shadow:none;padding:0;margin:0;color:inherit;font-size:18px;text-decoration:underline;text-shadow:none;opacity:.85}
+.btn.link:hover{background:none;box-shadow:none;opacity:1}
+
+.acct{display:none;align-items:center;gap:12px;color:var(--muted);font-size:18px;white-space:nowrap}
+.acct .btn.link{color:var(--text)}
+@media (min-width:900px){.acct{display:flex}}
+
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.75);display:flex;align-items:center;justify-content:center;padding:16px;z-index:100}
+.mcard{position:relative;background:var(--panel);color:var(--text);padding:28px 24px 24px;width:100%;max-width:440px;text-align:center;max-height:92vh;overflow:auto}
+.mcard h2{font-size:27px;margin:0 0 8px}
+.mcard p{margin:8px 0 16px;font-size:18px;color:var(--muted)}
+.mclose{position:absolute;top:8px;right:12px;background:none;border:0;color:inherit;font:700 27px/1 var(--display);cursor:pointer;opacity:.7}
+.mclose:hover{opacity:1}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.actions .btn{font-size:18px;padding:9px 18px}
+.skin{image-rendering:pixelated;background:var(--inset);padding:10px;margin:6px 0;box-shadow:inset 3px 3px 0 #000,inset -3px -3px 0 #3a3b3d}
+.gamertag{font:27px var(--display);text-shadow:2px 2px 0 var(--shade);margin:4px 0}
+
+#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);max-width:92vw;background:var(--panel);color:var(--text);
+  box-shadow:inset 3px 3px 0 var(--panel-hi),inset -3px -3px 0 var(--panel-lo),0 0 0 3px #000;padding:12px 18px;z-index:120;font-size:18px}
+
+.nameinput{width:100%;font-family:"Times New Roman",Times,serif;font-size:18px;padding:11px 14px;border:0;background:#fff;color:#14263a;text-align:center;margin:4px 0;
+  box-shadow:inset 3px 3px 0 #8a8a8a,0 0 0 3px #000}
+.formerr{min-height:1.4em;color:var(--red);font-size:18px;margin:6px 0 12px}
+.formerr a{color:var(--aqua)}
+
+.lbl{display:block;text-align:left;font-size:18px;margin:12px 0 2px;color:var(--text)}
+.note{text-align:left;font-size:18px;line-height:1.45;background:rgba(255,170,0,.14);border-left:5px solid var(--gold);padding:10px 12px;margin:14px 0 6px}
+
+/* Join tab: "type your gamertag and we'll add you" */
+.friendbox{background:var(--inset);padding:16px 18px;margin:0 0 20px;box-shadow:inset 3px 3px 0 #000,inset -3px -3px 0 #3a3b3d}
+.friendbox h3{margin:0 0 6px;font-size:24px}
+.friendbox p{margin:0 0 12px;font-size:18px;color:var(--muted)}
+.friendrow{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.friendrow .nameinput{flex:1 1 220px;width:auto;text-align:left;margin:0}
+.friendbox .friendmsg{min-height:1.4em;margin:12px 0 0;color:var(--text)}
+.friendmsg.ok{color:var(--green-hi)!important}
+.friendmsg.bad{color:var(--red)!important}
+
+/* Cloudflare Turnstile verification box (empty until Turnstile is switched on) */
+.tsbox{margin:10px 0}
+.tsbox:empty{margin:0}
+
+/* ---- homepage sections ---- */
+.hsec{margin:40px 3px 0}
+.hsec>.head{margin-bottom:18px}
+.hsec .grid,.hsec .steps,.hsec .qa{margin-left:0;margin-right:0}
+.hsec .row{margin:16px 0 0}
+.hsec .fine{margin:14px 0 0;color:var(--muted)}
+.hsec .card h3 span{display:block;margin-top:2px;color:var(--accent);font-size:16px}
+.rankc{border-top:4px solid var(--c,var(--accent))}
+.rankc h3{margin:0 0 2px;font-size:20px;color:var(--c,#fff)}
+.rankc .rp{display:block;margin:0 0 10px;font-size:22px;color:#fff}
+.rankc ul{margin:0;padding-left:18px;color:var(--muted);font-size:16px;line-height:1.7}
+.keyrow{display:flex;flex-wrap:wrap;gap:10px}
+.keychip{flex:1 1 120px;padding:12px 10px;text-align:center;background:var(--inset);border-bottom:4px solid var(--c)}
+.keychip b{display:block;color:var(--c);font-size:18px}
+.keychip span{font-size:14px;color:var(--muted)}
+.ctaband{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:22px 24px;background:var(--inset);border-top:4px solid var(--accent)}
+.ctaband h2{margin:0;font-size:28px}
+.ctaband p{margin:4px 0 0;color:var(--muted)}
+.ctaband .row{margin:0}

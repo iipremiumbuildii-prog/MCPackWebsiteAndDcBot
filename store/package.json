@@ -1,0 +1,21 @@
+{
+  "name": "skygen-store-worker",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Discord-verified Stripe checkout with in-game delivery, running on Cloudflare Workers + D1",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:init:local": "wrangler d1 execute skygen --local --file=schema.sql",
+    "db:init": "wrangler d1 execute skygen --remote --file=schema.sql",
+    "test": "node test/smoke.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "workerd@1.20261113.1": true
+  }
+}

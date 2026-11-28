@@ -11,3 +11,6 @@ discord-bot.zip
 
 # Dependencies and build output
 node_modules/
+
+# Worker build/dev caches
+.wrangler/

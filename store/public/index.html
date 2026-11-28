@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Premium Skygen | Minecraft Bedrock Skygen Server</title>
+<meta name="description" content="Premium Skygen is a Minecraft Bedrock skygen server. Add PremiumSkygen on Xbox, join the Discord, and start building your sky island.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Pixelify+Sans:wght@400;500;600&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="store.css">
+<link rel="stylesheet" href="theme.css">
+<script src="consent.js"></script>
+</head>
+<body>
+
+<a class="skip" href="#window">Skip to content</a>
+<header class="top">
+  <button id="navToggle" class="iconbtn menu-btn" type="button" aria-label="Open menu" aria-controls="sideNav" aria-expanded="false"><span></span><span></span><span></span></button>
+  <a class="brand" href="#home">
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACABAMAAAAxEHz4AAAAKlBMVEX3yUjP6P9syz/Ymx9P0ehKnyt6f4yLWivlSE1uRCFeY3BKTlk6PUYOFjDL1MfyAAABBklEQVR42u2YzQnCQBCFv6iIqDnYgWgDAS3Ag7bg2S685moXnj1Zgg0IaSDBEoSIiIh6iJEVBRFJzMrb2wzZt5n35mdZJ+S7VUIAAhCAAB4BYs/aEBz1xO8BKq/dXXCDNDlCiD3coEgh7Aa//oPmKnMVgLhrSKJUtrKYgJrPKcmXIRx8kZj/XBg/u+pzkWiBjKNPtjWWIjGTltZLANsQmR90TPtu1ERicXvicW7odd6Y57QNuzoRidlOptPqzYahSLTkgjFLK+tWNVHSKoGpSMzzmrcGYD+BReoqeyLRNhl5nkwi8RcqAJctAC2RaO8DBOC08g2hX8BU/ts86ItEAQhAANkAXAG2hjFsD/J2uwAAAABJRU5ErkJggg==" width="36" height="36" alt="">
+    <span>Premium Skygen</span>
+  </a>
+  <div class="hwidgets" aria-label="Live server info">
+    <div class="pill" id="playersPill" hidden title="Players online right now"><i class="dot"></i><span id="playersText">…</span></div>
+    <a class="pill" id="discordPill" data-link="discord" href="#" target="_blank" rel="noopener" hidden title="Members online on Discord"><i class="dot blurple"></i><span id="discordText">…</span></a>
+  </div>
+  <div id="account" class="acct"></div>
+  <label class="curwrap" title="Display prices in another currency (approximate; you are charged in the store currency)">
+    <span class="sr">Display currency</span>
+    <select id="currency" aria-label="Display currency"></select>
+  </label>
+  <button id="cartBtn" class="iconbtn cart-btn" type="button" aria-label="Open cart" aria-controls="cartDrawer" aria-expanded="false">
+    <svg viewBox="0 0 10 9" width="22" height="20" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 0h2v1h1v1h7v3H8v1H4v1h5v1H3V5H2V2H0zM4 7h1v1H4zM8 7h1v1H8z"/></svg>
+    <b id="cartCount" hidden>0</b>
+  </button>
+  <a class="btn discord" data-link="discord" href="#" target="_blank" rel="noopener">Discord</a>
+</header>
+<div id="sponsorBar" class="sponsorbar" role="complementary" aria-label="Sponsored" hidden></div>
+<div id="scrim" class="scrim" hidden></div>
+
+<div class="shell">
+
+  <nav class="side" id="sideNav" aria-label="Site sections">
+    <a href="#home"    data-tab="home"    style="--c:#55ff55" title="Home"><svg class="pi" viewBox="0 0 8 8" width="20" height="20" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M3 0h2v1h1v1h1v1h1v1H7v4H5V5H3v3H1V4H0V3h1V2h2z"/></svg><span class="lbl-t">Home</span></a>
+    <a href="#about"   data-tab="about"   style="--c:#7c7f86" title="About"><svg class="pi" viewBox="0 0 8 8" width="20" height="20" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2 0h4v1h1v1h1v4H7v1H6v1H2V7H1V6H0V2h1V1h1zM3 2v1h2V2zM3 4v2h2V4z"/></svg><span class="lbl-t">About</span></a>
+    <a href="#store"   data-tab="store"   style="--c:#ffaa00" title="Store"><svg class="pi" viewBox="0 0 8 8" width="20" height="20" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M3 0h2v1h1v1h1v1h1v5H0V3h1V2h1V1h1zM3 1v1h2V1z"/></svg><span class="lbl-t">Store</span></a>
+    <a href="#compare" data-tab="compare" style="--c:#55ffff" title="Compare ranks"><svg class="pi" viewBox="0 0 8 8" width="20" height="20" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 4h2v4H0zM3 2h2v6H3zM6 0h2v8H6z"/></svg><span class="lbl-t">Compare ranks</span></a>
+    <a href="#join"    data-tab="join"    style="--c:#5b8fe0" title="How to join"><svg class="pi" viewBox="0 0 8 8" width="20" height="20" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M1 0h2v1h1v1h1v1h1v2H5v1H4v1H3v1H1z"/></svg><span class="lbl-t">How to join</span></a>
+    <a href="#rules"   data-tab="rules"   style="--c:#ff5555" title="Rules"><svg class="pi" viewBox="0 0 8 8" width="20" height="20" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 0h8v4H7v2H6v1H5v1H3V7H2V6H1V4H0z"/></svg><span class="lbl-t">Rules</span></a>
+    <a href="#faq"     data-tab="faq"     style="--c:#ff55ff" title="FAQ"><svg class="pi" viewBox="0 0 8 8" width="20" height="20" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2 0h4v1h1v3H5v1H4v1H3V4h2V1H2v1H1V1h1zM3 7h2v1H3z"/></svg><span class="lbl-t">FAQ</span></a>
+    <a href="#orders"  data-tab="orders"  style="--c:#ffff55" title="My orders"><svg class="pi" viewBox="0 0 8 8" width="20" height="20" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M1 0h6v8H6V7H5v1H3V7H2v1H1zM2 2v1h4V2zM2 4v1h4V4z"/></svg><span class="lbl-t">My orders</span></a>
+    <a href="#discord" data-tab="discord" style="--c:#5865f2" title="Support"><svg class="pi" viewBox="0 0 8 8" width="20" height="20" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 1h8v5H4v1H3v1H2V6H0z"/></svg><span class="lbl-t">Support</span></a>
+    <a href="#testers" data-tab="testers" style="--c:#55ff55;display:none" title="Testers"><span class="lbl-t">Testers</span></a>
+    <button id="collapseBtn" class="collapse" type="button" aria-pressed="false" title="Collapse menu"><svg viewBox="0 0 8 8" width="18" height="18" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M5 0h1v1h1v1H6v1H5V2H4V1h1zM5 5h1v1h1v1H6V6H5zM3 3h1v2H3z" transform="rotate(0)"/></svg><span class="lbl-t">Collapse</span></button>
+    <p class="legal">Premium Skygen is not affiliated with Mojang or Microsoft. Minecraft is a trademark of Mojang AB.<br><a href="/terms">Terms</a>, <a href="/privacy">Privacy</a>, <a href="/eula">EULA</a>, <a href="/dmca">DMCA</a>, <a href="/advertise">Advertise</a>, <a href="#" data-cookie-settings>Cookie settings</a>, <a href="/admin">Staff</a></p>
+  </nav>
+
+  <main class="window" id="window">
+
+    <!-- HOME -->
+    <section class="pane" data-tab="home" aria-labelledby="t-home">
+      <div class="sky">
+        <svg class="cloud c1" viewBox="0 0 40 12" width="160" height="48" shape-rendering="crispEdges" aria-hidden="true"><path fill="#fff" d="M4 6h6V3h8V0h12v3h4v3h4v6H0V9h4z"/></svg>
+        <svg class="cloud c2" viewBox="0 0 40 12" width="110" height="33" shape-rendering="crispEdges" aria-hidden="true"><path fill="#fff" d="M4 6h6V3h8V0h12v3h4v3h4v6H0V9h4z"/></svg>
+        <svg class="cloud c3" viewBox="0 0 40 12" width="130" height="39" shape-rendering="crispEdges" aria-hidden="true"><path fill="#fff" d="M4 6h6V3h8V0h12v3h4v3h4v6H0V9h4z"/></svg>
+        <div class="skytext">
+          <h1 id="t-home">Premium Skygen</h1>
+          <p>Start on a tiny sky island. Mine, upgrade, and build your way to the top of the Bedrock skygen server.</p>
+        </div>
+        <img class="island" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACABAMAAAAxEHz4AAAAKlBMVEX3yUjP6P9syz/Ymx9P0ehKnyt6f4yLWivlSE1uRCFeY3BKTlk6PUYOFjDL1MfyAAABBklEQVR42u2YzQnCQBCFv6iIqDnYgWgDAS3Ag7bg2S685moXnj1Zgg0IaSDBEoSIiIh6iJEVBRFJzMrb2wzZt5n35mdZJ+S7VUIAAhCAAB4BYs/aEBz1xO8BKq/dXXCDNDlCiD3coEgh7Aa//oPmKnMVgLhrSKJUtrKYgJrPKcmXIRx8kZj/XBg/u+pzkWiBjKNPtjWWIjGTltZLANsQmR90TPtu1ERicXvicW7odd6Y57QNuzoRidlOptPqzYahSLTkgjFLK+tWNVHSKoGpSMzzmrcGYD+BReoqeyLRNhl5nkwi8RcqAJctAC2RaO8DBOC08g2hX8BU/ts86ItEAQhAANkAXAG2hjFsD/J2uwAAAABJRU5ErkJggg==" width="300" height="300" alt="Premium Skygen logo: a floating sky island wearing a gold crown">
+      </div>
+
+      <div class="homebar">
+        <div class="joinbox">
+          <div>
+            <small>Add this gamertag on Xbox to join</small>
+            <span id="ipText">PremiumSkygen</span>
+          </div>
+          <button id="copyBtn" type="button" class="btn shop" aria-live="polite"><span class="ck" aria-hidden="true">✓</span><span class="cb-t">Copy name</span></button>
+        </div>
+        <div class="row">
+          <a class="btn shop" href="#store">Visit the store</a>
+          <a class="btn discord" data-link="discord" href="#" target="_blank" rel="noopener">Join our Discord</a>
+        </div>
+      </div>
+
+      <div class="live" aria-label="Server activity">
+        <div class="wcard" id="wPlayers" hidden>
+          <small>Players online</small>
+          <b id="wPlayersText">…</b>
+          <div class="meter" aria-hidden="true"><i id="wPlayersBar"></i></div>
+        </div>
+        <a class="wcard" id="wDiscord" data-link="discord" href="#" target="_blank" rel="noopener" hidden>
+          <small>Discord community</small>
+          <b id="wDiscordText">…</b>
+          <span id="wDiscordSub">Join the conversation</span>
+        </a>
+        <div class="wcard wide" id="wTicker" hidden aria-live="off">
+          <small>Recent community support</small>
+          <div class="tick" id="tickerText"></div>
+        </div>
+      </div>
+
+      <section class="showcase" id="showcase" aria-roledescription="carousel" aria-label="Server showcase">
+        <div class="sc-track" id="scTrack"></div>
+        <button class="sc-nav prev" type="button" id="scPrev" aria-label="Previous slide">‹</button>
+        <button class="sc-nav next" type="button" id="scNext" aria-label="Next slide">›</button>
+        <div class="sc-dots" id="scDots" role="tablist" aria-label="Choose slide"></div>
+      </section>
+
+
+      <div id="sponsorCards" class="sponsorcards" aria-label="Sponsored" hidden></div>
+
+      <div class="slots">
+        <div class="slot" style="--c:#8a8f98"><b>Bedrock</b><span>Minecraft Bedrock Edition</span></div>
+        <div class="slot" style="--c:#6fd34a"><b>Xbox friends</b><span>Join by adding PremiumSkygen</span></div>
+        <div class="slot" style="--c:#ffc857"><b>3 ranks</b><span>Premium supporter ranks</span></div>
+        <div class="slot" style="--c:#55ffff"><b>Free to play</b><span>Free classes, store is optional</span></div>
+      </div>
+
+      <!-- HOME: how the game works -->
+      <section class="hsec" aria-labelledby="h-how">
+        <div class="head"><h2 id="h-how">How it works</h2><p class="lead">From one tiny island to the top of the server.</p></div>
+        <ol class="steps">
+          <li><h3>Start on your island</h3><p>You spawn on your own floating sky island and expand it as you progress.</p></li>
+          <li><h3>Mine and sell</h3><p>Mine generator blocks, sell them, and unlock better generators.</p></li>
+          <li><h3>Choose a class</h3><p>Pick a class, follow its story quests, and earn its class weapon.</p></li>
+          <li><h3>Keep upgrading</h3><p>Reinvest, build up your island, and climb to the top of the server.</p></li>
+        </ol>
+      </section>
+
+      <!-- HOME: classes -->
+      <section class="hsec" aria-labelledby="h-classes">
+        <div class="head"><h2 id="h-classes">Classes</h2><p class="lead">Every class has its own story quests, a class weapon to earn and a particle trail.</p></div>
+        <div class="grid">
+          <div class="card" style="--c:#8a8f98"><h3>Free classes</h3><p>Start playing right away. Free Will lets you use any 2 actives and 1 passive from every class’s pool.</p></div>
+          <div class="card" style="--c:#7c5cff"><h3>Hollowborn <span data-price-ref="class-hollowborn">$4.99</span></h3><p>Premium class. Unlock it in the store, then swear its oath at its shrine.</p></div>
+          <div class="card" style="--c:#55ffff"><h3>Galeborn <span data-price-ref="class-galeborn">$4.99</span></h3><p>Premium class. Unlock it in the store, then swear its oath at its shrine.</p></div>
+          <div class="card" style="--c:#ffc857"><h3>Starwright <span data-price-ref="class-starwright">$4.99</span></h3><p>Premium class. Unlock it in the store, then swear its oath at its shrine.</p></div>
+        </div>
+        <div class="row"><a class="btn shop" href="#store">See classes in the store</a></div>
+      </section>
+
+      <!-- HOME: supporter ranks -->
+      <section class="hsec" aria-labelledby="h-ranks">
+        <div class="head"><h2 id="h-ranks">Supporter ranks</h2><p class="lead">Each tier includes everything in the one below it. Your rank is permanent.</p></div>
+        <div class="grid">
+          <div class="card rankc" style="--c:#5bae3a"><h3>Donator I</h3><b class="rp" data-price-ref="donator-1">$4.99</b>
+            <ul><li>Coloured chat tag</li><li>+5% sell multiplier</li><li>7 days of perk passes</li><li>Weekly Supporter I kit</li></ul></div>
+          <div class="card rankc" style="--c:#3bd9d0"><h3>Donator II</h3><b class="rp" data-price-ref="donator-2">$9.99</b>
+            <ul><li>Everything in Donator I</li><li>+10% sell multiplier</li><li>14 days of perk passes</li><li>Weekly Supporter II and I kits</li></ul></div>
+          <div class="card rankc" style="--c:#f2b63d"><h3>Donator III</h3><b class="rp" data-price-ref="donator-3">$19.99</b>
+            <ul><li>Everything in Donator II</li><li>+25% sell multiplier</li><li>30 days of perk passes</li><li>Weekly Supporter III, II and I kits</li></ul></div>
+        </div>
+        <p class="fine">Perk passes include Auto-Sell, Auto-Smelt, Haste, Speed, Magnet and Night Vision.</p>
+        <div class="row"><a class="btn shop" href="#compare">Compare every perk</a><a class="btn shop" href="#store">Visit the store</a></div>
+      </section>
+
+      <!-- HOME: crate keys -->
+      <section class="hsec" aria-labelledby="h-keys">
+        <div class="head"><h2 id="h-keys">Crate keys</h2><p class="lead">Eight crate tiers, from Common to Secret. Keys are sold in the store.</p></div>
+        <div class="keyrow">
+          <div class="keychip" style="--c:#aaaaaa"><b>Common</b><span>Tier 1</span></div>
+          <div class="keychip" style="--c:#55ff55"><b>Uncommon</b><span>Tier 2</span></div>
+          <div class="keychip" style="--c:#5b8fe0"><b>Rare</b><span>Tier 3</span></div>
+          <div class="keychip" style="--c:#55ffff"><b>Super Rare</b><span>Tier 4</span></div>
+          <div class="keychip" style="--c:#c75bff"><b>Epic</b><span>Tier 5</span></div>
+          <div class="keychip" style="--c:#ffaa00"><b>Legendary</b><span>Tier 6</span></div>
+          <div class="keychip" style="--c:#ff5555"><b>Mythic</b><span>Tier 7</span></div>
+          <div class="keychip" style="--c:#ff55ff"><b>Secret</b><span>Tier 8</span></div>
+        </div>
+      </section>
+
+      <!-- HOME: community -->
+      <section class="hsec" aria-labelledby="h-community">
+        <div class="head"><h2 id="h-community">Community and support</h2><p class="lead">Announcements, help and tickets all live on Discord.</p></div>
+        <div class="grid">
+          <div class="card"><h3>Join the Discord</h3><p>Hear about updates first, meet other players and link your account so purchases arrive in game.</p><div class="row"><a class="btn discord" data-link="discord" href="#" target="_blank" rel="noopener">Join our Discord</a></div></div>
+          <div class="card"><h3>Need help?</h3><p>Open a ticket in Discord with your Minecraft name ready. Staff can sort out orders, bugs and rule questions.</p><div class="row"><a class="btn shop" href="#discord">Support</a></div></div>
+          <div class="card"><h3>Play fair</h3><p>Be respectful, no cheating, no griefing. Read the short list before you join.</p><div class="row"><a class="btn shop" href="#rules">Server rules</a></div></div>
+        </div>
+      </section>
+
+      <!-- HOME: quick questions -->
+      <section class="hsec faq" aria-labelledby="h-faq">
+        <div class="head"><h2 id="h-faq">Quick questions</h2></div>
+        <div class="qa">
+          <details><summary>Do I need to pay to play?</summary><p>No. There are free classes, and the store is optional. Every purchase helps keep the server online.</p></details>
+          <details><summary>How do I join the server?</summary><p>Add <b>PremiumSkygen</b> as a friend on Xbox, open Minecraft Bedrock Edition, then go to Play, Friends and join PremiumSkygen’s world.</p></details>
+          <details><summary>Do I need Discord?</summary><p>You need Discord to buy from the store, because your account has to be linked. It is also where announcements and support tickets live.</p></details>
+          <details><summary>Is paying safe?</summary><p>Payments are handled by Stripe on its own secure checkout page. You are sent there when you check out and brought back afterwards.</p></details>
+        </div>
+        <div class="row"><a class="btn shop" href="#faq">See all questions</a></div>
+      </section>
+
+      <!-- HOME: final call to action -->
+      <section class="hsec" aria-labelledby="h-cta">
+        <div class="ctaband">
+          <div><h2 id="h-cta">Ready to start your island?</h2><p>It takes about a minute to join through Xbox.</p></div>
+          <div class="row"><a class="btn shop" href="#join">How to join</a><a class="btn shop" href="#store">Visit the store</a></div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="pane" data-tab="about" aria-labelledby="t-about" hidden>
+      <div class="head"><h2 id="t-about">What is Premium Skygen?</h2><p class="lead">A Minecraft Bedrock skygen server. You start on your own floating island and work your way up.</p></div>
+      <div class="grid">
+        <div class="card"><h3>Your own sky island</h3><p>Spawn on a floating island and expand it as you progress.</p></div>
+        <div class="card"><h3>Generators and upgrades</h3><p>Mine generator blocks, sell them, and unlock better generators.</p></div>
+        <div class="card"><h3>Classes and story quests</h3><p>Pick a class, follow its story quests, and earn its class weapon.</p></div>
+        <div class="card"><h3>Perk passes</h3><p>Supporters get passes like Auto-Sell, Haste, Magnet, and Night Vision.</p></div>
+        <div class="card"><h3>Weekly Supporter kits</h3><p>Donators claim a free kit every 7 days with armour, tools, and food.</p></div>
+        <div class="card"><h3>Free to play</h3><p>There are free classes, and the store is optional. Every purchase helps keep the server online.</p></div>
+      </div>
+    </section>
+
+    <!-- STORE -->
+    <section class="pane" data-tab="store" aria-labelledby="t-store" hidden>
+      <div class="head"><h2 id="t-store">Store</h2><p class="lead">Every purchase helps keep the server online and the updates coming. Thank you!</p></div>
+
+      <form class="redeem" id="redeemForm" autocomplete="off">
+        <label for="redeemInput">Have a creator code, gift card or promo code?</label>
+        <div class="redeemrow">
+          <input id="redeemInput" class="nameinput" type="text" maxlength="40" placeholder="Enter code" spellcheck="false" autocapitalize="characters">
+          <button type="submit" class="btn shop">Redeem</button>
+        </div>
+        <p id="redeemMsg" class="friendmsg" role="status" aria-live="polite"></p>
+      </form>
+
+      <details class="howto">
+        <summary>How to buy</summary>
+        <ol>
+          <li>Link your Minecraft account: type <b>/connect</b> in the bot-commands channel on Discord, then <b>/link CODE</b> in game.</li>
+          <li>Click <b>Buy now</b> on an item. Enter your Minecraft and Discord names, then confirm your character.</li>
+          <li>Pay securely with Stripe. Your Discord role is applied right away and everything in game arrives the next time you’re online.</li>
+        </ol>
+      </details>
+
+      <div class="subtabs" id="shopTabs" role="tablist" aria-label="Store categories"></div>
+      <div id="shopGroups"></div>
+
+      <p class="fine">Donator ranks are permanent, and so is the sell multiplier that comes with them (+5% for Donator I, +10% for II, +25% for III). The perk passes are temporary and last the days shown. Buy again and the days add on top (a pass holds up to 30 days). Ender chest slots are yours to keep (up to 27). Donator ranks come with a Supporter kit you can claim every 7 days, and a higher tier claims the lower tiers’ kits too. Prices are not final. Under 18? Ask a parent or guardian first.</p>
+
+      <p class="fine">By paying you agree to our <a href="/terms">Terms of Service</a> and <a href="/eula">EULA</a>. Everything we sell is digital content that is delivered to your account immediately after payment, so when you pay you ask for immediate delivery and accept that the 14-day right to cancel no longer applies once delivery has started. Nothing here affects your statutory rights.</p>
+    </section>
+
+    <!-- COMPARE -->
+    <section class="pane" data-tab="compare" aria-labelledby="t-compare" hidden>
+      <div class="head"><h2 id="t-compare">Compare donator ranks</h2><p class="lead">Donator ranks are permanent. The perk passes that come with them are temporary. Each tier includes everything in the one below it.</p></div>
+      <div class="tablewrap">
+        <table class="cmp"><caption class="sr">Donator rank comparison</caption>
+          <thead>
+            <tr>
+              <th scope="col">Perk</th>
+              <th scope="col" style="--c:#5bae3a">Donator I<span data-price-ref="donator-1">$4.99</span></th>
+              <th scope="col" style="--c:#3bd9d0">Donator II<span data-price-ref="donator-2">$9.99</span></th>
+              <th scope="col" style="--c:#f2b63d">Donator III<span data-price-ref="donator-3">$19.99</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="grp"><td colspan="4">Permanent with your rank</td></tr>
+            <tr><th scope="row"><span>Chat tag</span><button type="button" class="tip" data-tip="The coloured [Donator] tag shown in chat and above your head." aria-label="About Chat tag: The coloured [Donator] tag shown in chat and above your head.">?</button></th><td>Green</td><td>Aqua</td><td>Bold gold</td></tr>
+            <tr><th scope="row"><span>Sell multiplier</span><button type="button" class="tip" data-tip="Your sell multiplier: extra money whenever you sell (+5%, +10% or +25%). It is permanent while you have the rank: the higher the rank, the higher the multiplier.." aria-label="About Sell multiplier: Your sell multiplier: extra money whenever you sell (+5%, +10% or +25%). It is permanent while you have the rank: the higher the rank, the higher the multiplier..">?</button></th><td>+5%</td><td>+10%</td><td>+25%</td></tr>
+            <tr><th scope="row"><span>/nick custom nickname</span><button type="button" class="tip" data-tip="Pick your own nickname in game with /nick." aria-label="About /nick custom nickname: Pick your own nickname in game with /nick.">?</button></th><td class="no"><span class="mark" aria-hidden="true">✗</span><span class="sr">No</span></td><td class="yes"><span class="mark" aria-hidden="true">✓</span><span class="sr">Yes</span></td><td class="yes"><span class="mark" aria-hidden="true">✓</span><span class="sr">Yes</span></td></tr>
+            <tr><th scope="row"><span>Supporter class of your choice</span><button type="button" class="tip" data-tip="One supporter class of your choice is unlocked for free." aria-label="About Supporter class of your choice: One supporter class of your choice is unlocked for free.">?</button></th><td class="no"><span class="mark" aria-hidden="true">✗</span><span class="sr">No</span></td><td class="no"><span class="mark" aria-hidden="true">✗</span><span class="sr">No</span></td><td>1 included</td></tr>
+            <tr><th scope="row"><span>Ender chest slots</span><button type="button" class="tip" data-tip="Extra ender chest slots. They are yours to keep (up to 27)." aria-label="About Ender chest slots: Extra ender chest slots. They are yours to keep (up to 27).">?</button></th><td>+3</td><td>+6</td><td>+9</td></tr>
+            <tr><th scope="row"><span>Weekly kits</span><button type="button" class="tip" data-tip="Kit cooldown: claim a free kit every 7 days. A higher tier also claims the lower tiers’ kits." aria-label="About Weekly kits: Kit cooldown: claim a free kit every 7 days. A higher tier also claims the lower tiers’ kits.">?</button></th><td>Supporter</td><td>Supporter II + Supporter</td><td>Supporter III + II + I</td></tr>
+            <tr class="grp"><td colspan="4">Temporary perk passes (last the days shown)</td></tr>
+            <tr><th scope="row"><span>Perk pass length</span><button type="button" class="tip" data-tip="How long your perk passes last. Buy again and the days add on top (a pass holds up to 30 days)." aria-label="About Perk pass length: How long your perk passes last. Buy again and the days add on top (a pass holds up to 30 days).">?</button></th><td>7 days</td><td>14 days</td><td>30 days</td></tr>
+            <tr><th scope="row"><span>Auto-Sell, Auto-Smelt, Night Vision</span><button type="button" class="tip" data-tip="Auto-Sell sells what you mine for you, Auto-Smelt smelts as you mine, Night Vision lets you see in the dark." aria-label="About Auto-Sell, Auto-Smelt, Night Vision: Auto-Sell sells what you mine for you, Auto-Smelt smelts as you mine, Night Vision lets you see in the dark.">?</button></th><td class="yes"><span class="mark" aria-hidden="true">✓</span><span class="sr">Yes</span></td><td class="yes"><span class="mark" aria-hidden="true">✓</span><span class="sr">Yes</span></td><td class="yes"><span class="mark" aria-hidden="true">✓</span><span class="sr">Yes</span></td></tr>
+            <tr><th scope="row"><span>Haste</span><button type="button" class="tip" data-tip="Mine blocks faster. A higher level is faster." aria-label="About Haste: Mine blocks faster. A higher level is faster.">?</button></th><td>I</td><td>II</td><td>III</td></tr>
+            <tr><th scope="row"><span>Speed</span><button type="button" class="tip" data-tip="Move faster around your island." aria-label="About Speed: Move faster around your island.">?</button></th><td>I</td><td>I</td><td>II</td></tr>
+            <tr><th scope="row"><span>Magnet</span><button type="button" class="tip" data-tip="Pulls nearby drops straight to you." aria-label="About Magnet: Pulls nearby drops straight to you.">?</button></th><td>I</td><td>I</td><td>II (8 blocks)</td></tr>
+            <tr><th scope="row"><span>Jump Boost I, Fire Resistance, Water Breathing</span><button type="button" class="tip" data-tip="Jump higher, resist fire and lava damage, and breathe underwater." aria-label="About Jump Boost I, Fire Resistance, Water Breathing: Jump higher, resist fire and lava damage, and breathe underwater.">?</button></th><td class="no"><span class="mark" aria-hidden="true">✗</span><span class="sr">No</span></td><td class="yes"><span class="mark" aria-hidden="true">✓</span><span class="sr">Yes</span></td><td class="yes"><span class="mark" aria-hidden="true">✓</span><span class="sr">Yes</span></td></tr>
+            <tr><th scope="row"><span>Unbreakable Tools I</span><button type="button" class="tip" data-tip="Your tools do not wear out." aria-label="About Unbreakable Tools I: Your tools do not wear out.">?</button></th><td class="no"><span class="mark" aria-hidden="true">✗</span><span class="sr">No</span></td><td class="yes"><span class="mark" aria-hidden="true">✓</span><span class="sr">Yes</span></td><td class="yes"><span class="mark" aria-hidden="true">✓</span><span class="sr">Yes</span></td></tr>
+            <tr><th scope="row"><span>Double Drops I</span><button type="button" class="tip" data-tip="Bonus drops from what you mine." aria-label="About Double Drops I: Bonus drops from what you mine.">?</button></th><td class="no"><span class="mark" aria-hidden="true">✗</span><span class="sr">No</span></td><td class="no"><span class="mark" aria-hidden="true">✗</span><span class="sr">No</span></td><td class="yes"><span class="mark" aria-hidden="true">✓</span><span class="sr">Yes</span></td></tr>
+            <tr><th scope="row"><span>Keep Inventory</span><button type="button" class="tip" data-tip="Keep your items when you die." aria-label="About Keep Inventory: Keep your items when you die.">?</button></th><td class="no"><span class="mark" aria-hidden="true">✗</span><span class="sr">No</span></td><td class="no"><span class="mark" aria-hidden="true">✗</span><span class="sr">No</span></td><td class="yes"><span class="mark" aria-hidden="true">✓</span><span class="sr">Yes</span></td></tr>
+          </tbody>
+          <tfoot><tr><th scope="row"><span>Get it</span></th><td><button class="btn shop" type="button" data-buy="donator-1">Buy</button></td><td><button class="btn shop" type="button" data-buy="donator-2">Buy</button></td><td><button class="btn shop" type="button" data-buy="donator-3">Buy</button></td></tr></tfoot>
+        </table>
+      </div>
+      <div class="row"><a class="btn shop" href="#store">Go to the store</a></div>
+    </section>
+
+    <!-- JOIN -->
+    <section class="pane" data-tab="join" aria-labelledby="t-join" hidden>
+      <div class="head"><h2 id="t-join">How to join</h2><p class="lead">It takes about a minute. You join through Xbox, so there’s no server address to type.</p></div>
+      <div class="friendbox" id="friendBox">
+        <h3>Want us to add you?</h3>
+        <p>Type your Xbox gamertag and our bot will send you a friend request. Accept it on Xbox and you’re ready to join.</p>
+        <div class="friendrow">
+          <input id="friendInput" class="nameinput" type="text" maxlength="26" placeholder="Your Xbox gamertag" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Your Xbox gamertag">
+          <button id="friendBtn" type="button" class="btn shop">Send request</button>
+        </div>
+        <div id="friendTs" class="tsbox"></div>
+        <p id="friendMsg" class="friendmsg" role="status" aria-live="polite"></p>
+      </div>
+      <ol class="steps">
+        <li><h3>Add us on Xbox</h3><p>Add <b>PremiumSkygen</b> as a friend on Xbox, or use the box above and we’ll add you.</p></li>
+        <li><h3>Open Minecraft</h3><p>Start Minecraft Bedrock Edition.</p></li>
+        <li><h3>Join from Friends</h3><p>Go to Play, then Friends, and join PremiumSkygen’s world.</p></li>
+        <li><h3>Start building</h3><p>Pick up your island and get going. Ask in Discord if you need help.</p></li>
+      </ol>
+    </section>
+
+    <!-- RULES -->
+    <section class="pane" data-tab="rules" aria-labelledby="t-rules" hidden>
+      <div class="head"><h2 id="t-rules">Server rules</h2><p class="lead">Staff decide punishments, which can include a warning, mute, kick, or ban. Rules can change, so check back here and in Discord.</p></div>
+      <ol class="rules">
+        <li><h3>Be respectful</h3><p>No harassment, hate speech, threats, or discrimination, in game or on Discord.</p></li>
+        <li><h3>No cheating</h3><p>No hacked clients, x-ray, duplication, or exploiting bugs. Report bugs to staff instead.</p></li>
+        <li><h3>No griefing or stealing</h3><p>Leave other players’ islands and items alone unless they invited you.</p></li>
+        <li><h3>No spam or advertising</h3><p>Don’t flood chat or promote other servers, links, or channels.</p></li>
+        <li><h3>Keep it clean</h3><p>No NSFW content, and no inappropriate names, nicknames, or chat tags.</p></li>
+        <li><h3>Respect staff</h3><p>Don’t impersonate staff. If you disagree with a decision, open a ticket instead of arguing in chat.</p></li>
+        <li><h3>Buy through the store only</h3><p>Only buy through this website. Open a Discord ticket first if there’s a problem with an order.</p></li>
+        <li><h3>Follow the platform rules</h3><p>Xbox Community Standards, the Minecraft EULA, and Discord’s Terms of Service apply here too.</p></li>
+      </ol>
+    </section>
+
+    <!-- FAQ -->
+    <section class="pane faq" data-tab="faq" aria-labelledby="t-faq" hidden>
+      <div class="head"><h2 id="t-faq">Questions</h2></div>
+      <div class="qa">
+      <details><summary>Do I need to pay to play?</summary><p>No. There are free classes, and the store is optional. Every purchase helps keep the server online.</p></details>
+      <details><summary>How do I buy something?</summary><p>Click Buy now on the item, enter your Minecraft and Discord names, confirm your character and pay with Stripe. Custom chat tags are finished by staff in a ticket after payment.</p></details>
+      <details><summary>How do I link my Minecraft account?</summary><p>Type /connect in the bot-commands channel on Discord, then /link CODE in game.</p></details>
+      <details><summary>How long do perk passes last?</summary><p>Your Donator rank is permanent, but the perk passes that come with it are temporary: Donator I gives 7 days, Donator II 14 days, and Donator III 30 days. Buying again adds days on top, up to 30 days. Ender chest slots are yours to keep, up to 27.</p></details>
+      <details><summary>Where can I see if my purchase arrived?</summary><p>Open the My orders tab. It shows each order’s status once you’ve entered your details.</p></details>
+      <details><summary>Something went wrong with my order. What now?</summary><p>Open a ticket in our Discord before doing anything else, and have your Minecraft name ready.</p></details>
+      <details><summary>I’m under 18. Can I buy something?</summary><p>Ask a parent or guardian first.</p></details>
+            <details><summary>How do I join the server?</summary><p>Add <b>PremiumSkygen</b> as a friend on Xbox, open Minecraft Bedrock Edition, then go to Play, Friends and join PremiumSkygen’s world. You can also type your gamertag on the How to join tab and our bot will send you a friend request.</p></details>
+      <details><summary>Do I need Discord?</summary><p>You need Discord to buy from the store, because your Discord role is applied when you pay and your account has to be linked. It’s also where announcements and support tickets live, so we recommend joining either way.</p></details>
+      <details><summary>What do the Donator ranks include?</summary><p>Each tier includes everything in the one below it: a coloured chat tag, a sell multiplier that goes up with each tier (+5%, +10%, +25%), and temporary perk passes (Auto-Sell, Auto-Smelt, Haste, Speed, Magnet, Night Vision and more), extra ender chest slots and a weekly Supporter kit. Open the Compare ranks tab to see every perk side by side.</p></details>
+      <details><summary>How do the weekly Supporter kits work?</summary><p>Donators can claim a free kit every 7 days with armour, tools and food. A higher tier also claims the lower tiers’ kits, so Donator III gets the Supporter III, II and I kits.</p></details>
+      <details><summary>What happens if I buy a rank again?</summary><p>Your rank is permanent, so buying again is for the perk passes: the days add on top of what you have left, up to a maximum of 30 days. Ender chest slots are yours to keep, up to 27.</p></details>
+      <details><summary>How do custom chat tags work?</summary><p>Buy a Custom Chat Tag, then open a ticket on Discord with your tag text and colour. Tags can be up to 16 letters, numbers, spaces or _ + ! -, in any of the 16 Minecraft colours, bold or not. Staff check the text first (no staff titles, nothing rude). A custom tag shows instead of a donator tag.</p></details>
+      <details><summary>Can I change my custom chat tag later?</summary><p>Yes. The Custom Tag Change item lets you pick new text or a new colour, under the same rules as a new tag.</p></details>
+      <details><summary>How do classes work?</summary><p>Every class has Free Will (use any 2 actives and 1 passive from every class’s pool), its own story quests, a class weapon to earn and a particle trail. There are free classes, and paid classes are unlocked from the store. Unlock a class, then swear its oath at its shrine.</p></details>
+      <details><summary>When will I get my purchase?</summary><p>Your Discord role is applied right away after payment. Everything in game arrives the next time you’re online. You can follow the status on the My orders tab.</p></details>
+      <details><summary>Is paying safe?</summary><p>Payments are handled by Stripe on its own secure checkout page. You’re sent there when you check out and brought back to the site afterwards.</p></details>
+      <details><summary>What happens if I break a rule?</summary><p>Staff decide the punishment, which can include a warning, mute, kick or ban. Read the Rules tab, and open a ticket if you think a decision was wrong instead of arguing in chat.</p></details>
+      <details><summary>How do I report a bug or a rule breaker?</summary><p>Tell staff in Discord by opening a ticket. Please report bugs instead of exploiting them.</p></details>
+      <details><summary>How do I contact support?</summary><p>Open a ticket in our Discord, or email ii.premiumbuild.ii@gmail.com.</p></details>
+      </div>
+    </section>
+
+    <!-- ORDERS -->
+    <section class="pane" data-tab="orders" aria-labelledby="t-orders" hidden>
+      <div class="head"><h2 id="t-orders">My orders</h2><p class="lead">Check whether your payment went through and your purchase was delivered.</p></div>
+      <div id="ordersBox"></div>
+    </section>
+
+    <!-- DISCORD / SUPPORT -->
+    <section class="pane" data-tab="testers" aria-labelledby="t-testers" hidden>
+      <h2 id="t-testers">Site testers</h2>
+      <button id="testerMin" class="btn" type="button" title="Hide the Testers tab button">-</button>
+      <p>Click the - button to hide the Testers tab button. To get it back, add #testers to the end of the site address, then click +.</p>
+      <p>Testers can see and buy the free [TEST] packages. Add a person by their Discord ID (in Discord: Settings, Advanced, turn on Developer Mode, then right-click the person and choose Copy User ID).</p>
+      <input id="testerId" class="nameinput" type="text" maxlength="25" placeholder="Discord ID" autocomplete="off" spellcheck="false">
+      <input id="testerNote" class="nameinput" type="text" maxlength="60" placeholder="Note (optional, e.g. their name)" autocomplete="off">
+      <button id="testerAdd" class="btn shop" type="button">Add tester</button>
+      <p id="testerMsg" role="alert"></p>
+      <ul id="testerList"></ul>
+      <h3>Codes</h3>
+      <p>Creator and promo codes take a percent off. Gift cards hold a dollar balance and get a random code made for you.</p>
+      <select id="codeKind" class="nameinput">
+        <option value="creator">Creator code (percent off, credited to a creator)</option>
+        <option value="promo">Promo code (percent off)</option>
+        <option value="gift">Gift card (dollar balance)</option>
+      </select>
+      <input id="codeName" class="nameinput" type="text" maxlength="40" placeholder="Code, e.g. STEVE10" autocomplete="off" spellcheck="false">
+      <input id="codeCreator" class="nameinput" type="text" maxlength="40" placeholder="Creator name" autocomplete="off">
+      <input id="codePercent" class="nameinput" type="text" maxlength="3" placeholder="Percent off, e.g. 10" autocomplete="off">
+      <input id="codeAmount" class="nameinput" type="text" maxlength="7" placeholder="Gift card amount in dollars, e.g. 25" autocomplete="off">
+      <input id="codeDiscord" class="nameinput" type="text" maxlength="40" placeholder="Lock to Discord user ID (optional, only they can use it)" autocomplete="off" spellcheck="false">
+      <input id="codeMax" class="nameinput" type="text" maxlength="7" placeholder="Max uses (optional)" autocomplete="off">
+      <button id="codeAdd" class="btn shop" type="button">Create code</button>
+      <p id="codeMsg" role="alert"></p>
+      <ul id="codeList"></ul>
+      <div id="testerPkgs"></div>
+      <div id="adminOps"></div>
+    </section>
+    <section class="pane" data-tab="discord" aria-labelledby="t-discord" hidden>
+      <div class="head"><h2 id="t-discord">Support and community</h2><p class="lead">Get announcements, report bugs, find players to trade with, and open a support ticket in our Discord.</p></div>
+      <div class="row"><a class="btn discord" data-link="discord" href="#" target="_blank" rel="noopener">Join our Discord</a></div>
+      <p class="fine">Contact: <a href="mailto:ii.premiumbuild.ii@gmail.com">ii.premiumbuild.ii@gmail.com</a>. Read our <a href="/terms">Terms</a>, <a href="/privacy">Privacy Policy</a>, <a href="/eula">EULA</a> and <a href="/dmca">DMCA policy</a>. <a href="#" data-cookie-settings>Cookie settings</a></p>
+    </section>
+  </main>
+</div>
+
+<div id="modal" class="overlay" hidden>
+  <div id="modal-card" class="mcard" role="dialog" aria-modal="true"></div>
+</div>
+<aside id="cartDrawer" class="drawer" aria-label="Your cart" aria-hidden="true" inert>
+  <div class="dhead"><h2>Your cart</h2><button id="cartClose" class="iconbtn" type="button" aria-label="Close cart">×</button></div>
+  <div id="cartBody" class="dbody"></div>
+  <div class="dfoot">
+    <button id="cartPayAll" class="btn shop" type="button" hidden>Pay for everything</button>
+    <div class="dtotal"><span>Total</span><b id="cartTotal">$0.00</b></div>
+    <p class="dnote" id="cartNote">Everything in your cart is paid in one secure Stripe checkout. Paying means you agree to our <a href="/terms">Terms</a> and to immediate delivery, which ends the 14-day right to cancel.</p>
+  </div>
+</aside>
+<div id="cartScrim" class="scrim" hidden></div>
+<div id="cartToast" class="ctoast" role="status" aria-live="polite"></div>
+<div id="toast" role="status" hidden></div>
+
+<script src="site.js" defer></script>
+<script src="turnstile.js" defer></script>
+<script src="store.js" defer></script>
+<script src="friend.js" defer></script>
+<script src="enhance.js" defer></script>
+<script src="ads.js" defer></script>
+<script src="admin-ops.js"></script>
+<script src="testers.js"></script>
+<script src="admin-codes.js"></script>
+</body>
+</html>

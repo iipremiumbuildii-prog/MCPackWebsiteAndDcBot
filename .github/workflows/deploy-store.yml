@@ -1,0 +1,61 @@
+name: Deploy store
+
+# The live storefront + API is the Worker in store/. Push a change there and it is tested and
+# deployed from this repository. Add these repository secrets first (Settings > Secrets and
+# variables > Actions):
+#   CLOUDFLARE_API_TOKEN   scoped token: Workers Scripts:Edit, D1:Edit, Account Settings:Read
+#   CLOUDFLARE_ACCOUNT_ID  the account id shown by `npx wrangler whoami`
+# Runtime secrets (STRIPE_SECRET_KEY, DISCORD_BOT_TOKEN, SESSION_KEYS, PLUGIN_API_KEY,
+# STRIPE_WEBHOOK_SECRET, ADMIN_PASSWORD_HASH, ...) are NOT in the repo: they already live on the
+# Worker and survive a deploy. See store/README.md.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'store/**'
+      - '.github/workflows/deploy-store.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-store
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    defaults:
+      run:
+        working-directory: store
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: store/package-lock.json
+
+      - name: Install
+        run: npm ci
+
+      - name: Test
+        run: npm test
+
+      # Until the two secrets are added, the test still runs and the deploy is skipped instead of
+      # failing the build. Add them in Settings > Secrets and variables > Actions.
+      - name: Deploy Worker
+        if: env.CLOUDFLARE_API_TOKEN != '' && env.CLOUDFLARE_ACCOUNT_ID != ''
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ env.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ env.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: store
+          command: deploy
+
+      - name: Deploy skipped (no Cloudflare secrets yet)
+        if: env.CLOUDFLARE_API_TOKEN == '' || env.CLOUDFLARE_ACCOUNT_ID == ''
+        run: echo "::notice::Add CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID to deploy from GitHub. The local deploy command is in store/README.md."

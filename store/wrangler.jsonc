@@ -1,0 +1,28 @@
+{
+  // Deploys as a NEW worker so your current "premiumskygen" site is untouched while you test.
+  // When everything works, change "name" to "premiumskygen" (and BASE_URL below) to replace the old site.
+  "name": "skygen-store",
+  "main": "src/worker.js",
+  "compatibility_date": "2025-09-01",
+
+  // Static site (public/) is served by the same Worker; the Worker runs first so it can
+  // add security headers and handle /api, /auth, /skin and /webhook.
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": true },
+
+  "d1_databases": [
+    { "binding": "DB", "database_name": "skygen", "database_id": "c0fdfc93-789a-407d-becc-68d4eb2184b4" }
+  ],
+
+  // Non-secret settings. Secrets (Stripe, Discord token, session keys, plugin key) are NOT stored here:
+  // add them with `npx wrangler secret put NAME` (see README).
+  "vars": {
+    "BASE_URL": "https://skygen-store.ii-premiumbuild-ii.workers.dev",
+    "CURRENCY": "usd",
+    "DISCORD_GUILD_ID": "1556001191844913292",
+    "DISCORD_NOTIFY_CHANNEL_ID": "",
+    "DISCORD_INVITE_URL": "https://discord.gg/EZVQW59hgE",
+    "ROLE_DONATOR_1": "",
+    "ROLE_DONATOR_2": "",
+    "ROLE_DONATOR_3": ""
+  }
+}
